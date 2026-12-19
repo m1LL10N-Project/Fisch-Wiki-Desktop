@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 122">
+<g fill="#c6ecff" font-size="27"><text x="7" y="72">❄</text><text x="130" y="85">❄</text><text x="76" y="119">❄</text></g>
+<g stroke="#0c1118" stroke-width="4" stroke-linejoin="round">
+<path fill="white" d="M48 80Q21 69 19 78L37 95L38 116Q50 116 57 91Q112 94 135 39Q122 15 84 34Q55 44 48 80Z"/>
+<path d="M99 34Q96 57 122 60" fill="none"/><circle cx="115" cy="39" r="3"/>
+<path fill="#ec1433" d="M62 55Q35 20 91 6L107 22L84 34L63 25Z"/>
+<path fill="white" d="M58 44Q48 33 61 30Q62 20 74 21Q79 10 91 14Q107 3 112 18Q111 25 101 26Q96 35 86 34Q77 44 70 43Q63 49 58 44Z"/><circle fill="white" cx="53" cy="53" r="10"/></g></svg>
