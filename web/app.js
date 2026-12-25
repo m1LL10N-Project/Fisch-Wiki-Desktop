@@ -13,7 +13,7 @@ try {
 } catch {}
 const cnSpecial={utc:'UTC',npc:'NPC',kg:'kg',fisch:'Fisch',roblox:'Roblox',fischipedia:'Fischipedia',robux:'Robux',gps:'GPS',discord:'Discord',wiki:'Wiki',xp:'经验',afk:'挂机',ui:'界面',xmas:'圣诞',cauldron:'坩埚',blocks:'限制',pity:'保底',express:'快车',costs:'售价',level:'等级',hex:'诅咒',whistle:'哨子',distance:'距离',serenade:'小夜曲',rebalanced:'重新平衡',merch:'周边',clossal:'巨型',crews:'船队',leaderboard:'排行榜',duplicate:'复制',possible:'可能',kaito:'海斗',hunts:'狩猎',sale:'出售',seconds:'秒',boosts:'加成',scrap:'废料',caustic:'腐蚀',members:'成员',granting:'提供',gain:'获得',fischmas:'圣诞钓鱼节',fischfest:'钓鱼庆典',fischfright:'万圣钓鱼夜',santa:'圣诞老人',skins:'皮肤',spawn:'出现',cooldown:'冷却时间',ability:'技能',unlock:'解锁',totems:'图腾',activated:'激活',casts:'抛竿',storm:'风暴',enchantments:'附魔',daily:'每日',rewards:'奖励',weapon:'武器',mastery:'精通',unobtainable:'已绝版',admin:'管理员',infinite:'无限',inf:'无限',activated:'激活',rain:'雨天',progress:'进度',forced:'强制',perfect:'完美',rod:'鱼竿',chance:'概率',max:'最大',min:'最小',bait:'鱼饵',control:'控制力',weight:'重量',resilience:'韧性',lure:'上钩',speed:'速度',luck:'幸运值',buff:'增益',enhancement:'强化',limited:'限时',effect:'效果',bonus:'加成',passives:'被动效果',passive:'被动',per:'每',additional:'额外',fish:'鱼',title:'称号',original:'原版',stats:'属性',meter:'计量条',player:'玩家',slash:'斩击',mutations:'突变',gem:'宝石',code:'兑换码',step:'步',color:'颜色',xp:'经验',range:'范围',rarity:'稀有度',added:'新增',updated:'更新',removed:'移除'}
 Object.assign(cnSpecial,{vega:'维加',krypt:'克里普特',petri:'佩特里',larry:'拉里',crasher:'破坏者',legacy:'旧版',roslit:'罗斯利特',zapped:'雷击',nick:'尼克',carson:'卡森',daily:'每日',abyssal:'深渊',corruption:'腐化',infkg:'不限重量',petization:'石化',increased:'提高',upon:'当',metronome:'节拍器',finds:'发现',activate:'触发',bypasses:'无视',gradually:'逐渐',gained:'获得',second:'秒',interval:'间隔',regionless:'不限区域',mariana:'马里亚纳',glimerfin:'闪鳍',granted:'赋予',stars:'星辰',lowered:'降低',ablaze:'燃烧',mossripper:'苔藓撕裂者',perfection:'完美',pitchfork:'干草叉',double:'双倍',strength:'力量',stuns:'眩晕',drylands:'旱地',extra:'额外',reduction:'减少',warning:'警告',reputation:'声望',strikes:'打击',chances:'概率',spirits:'灵魂',value:'价值',dragons:'巨龙',leprechaun:'幸运精灵',gradual:'逐步',life:'生命',loss:'损失',spire:'尖塔',amount:'数量',thunderstorm:'雷暴',spectral:'幽灵',phantasm:'幻影',abysal:'深渊',chain:'连锁',pulses:'脉冲',destruction:'毁灭',laser:'激光',movement:'移动',during:'期间',blade:'利刃',blooming:'绽放',splendor:'辉光',slowly:'缓慢',activation:'触发',threshold:'门槛',recipe:'配方',obsidian:'黑曜石',trench:'海沟',bonanza:'盛典',sparkles:'星辉',goldstorm:'黄金风暴',overgrowd:'蔓生',alongside:'同时',omni:'全能',sunhat:'遮阳帽',globally:'全服',heaveny:'天国',bones:'白骨',anomaly:'异常',affect:'影响',vertigo:'眩晕深渊',aether:'以太',rampage:'暴走',petrification:'石化',guster:'阵风',limeade:'青柠汽水',berrynade:'莓果汽水',seas:'海域',seasstorm:'海上风暴',meteoric:'流星',outburst:'爆发',cranberry:'蔓越莓',kinetic:'动能',crumble:'崩解',state:'状态',striker:'突击者',cemetery:'墓地',shoreline:'海岸',tear:'泪滴',duped:'复制',ii:'Ⅱ',iii:'Ⅲ',iv:'Ⅳ'})
-Object.assign(cnSpecial,{"og": "元老", "pontasm": "幻影", "there": "这里", "following": "以下", "respective": "各自的", "astra": "星辰", "diviity": "神性", "astreeus": "星神", "falling": "坠落", "followed": "随后", "excluded": "排除", "rerity": "稀有度", "familiar": "熟悉的", "stranger": "陌生人", "ufo": "飞碟", "to": "至", "gleebous": "格利布斯", "disturbance": "干扰", "for": "用于", "the": "该", "of": "的", "glorp": "格洛普", "slams": "猛击", "create": "生成", "sec": "秒", "stracker": "追踪者", "leaving": "离开", "early": "提前", "stop": "停止", "fill": "填满", "made": "制作", "laboratory": "实验室", "freezes": "冻结", "fully": "完全", "totalling": "合计", "attempts": "尝试", "nearby": "附近", "follow": "跟随", "blacks": "黑色", "transmit": "传送", "delay": "延迟", "overdrive": "超载", "resets": "重置", "grants": "赋予", "instead": "改为", "if": "如果", "has": "拥有", "discovered": "发现", "detonated": "引爆", "bomb": "炸弹", "dusekkar": "杜塞卡", "past": "过去", "hard": "硬性", "limit": "上限", "serene": "宁静", "darkened": "暗化", "decreased": "降低", "barrage": "弹幕", "sets": "设置", "mosripper": "苔藓撕裂者", "thorns": "荆棘", "crystallized": "结晶", "prismize": "棱镜化", "spite": "怨恨", "ruin": "毁灭", "evil": "邪恶", "exalted": "崇高", "unholy": "邪祟", "whispers": "低语", "beyond": "超越", "obtaining": "获取", "glamorous": "华丽", "haul": "渔获", "frequency": "频率", "fabulos": "非凡", "sno": "雪", "frogs": "青蛙", "fruits": "水果", "despawn": "消失", "resplective": "各自的", "increments": "增量", "table": "表格", "landing": "上岸", "home": "家园", "towards": "朝向", "place": "地点", "parkling": "闪耀", "terminus": "终点", "flagment": "碎片", "flak": "弗拉克", "krakenling": "小海怪", "king": "国王", "catch": "鱼获", "xl": "特大", "luckyx": "幸运×", "lurex": "上钩速度×", "buffs": "增益", "bukaloid": "布卡洛伊德", "shiny": "闪光", "or": "或", "sparkling": "闪耀", "hymn": "赞歌", "sinfonia": "交响曲", "resillience": "韧性", "regardless": "无论", "luminesscent": "发光", "shrinking": "缩小", "every": "每", "ascendant": "升华", "orb": "宝珠", "trophy": "奖杯", "gains": "获得", "reaches": "达到", "meteors": "流星", "mesmerizer": "魅惑者", "keybind": "快捷键", "mythical": "神话", "mutation": "突变", "rate": "概率", "necrotics": "亡灵", "yarncaster": "纱线钓竿", "mrrp": "喵", "lifeless": "无生机", "dance": "舞蹈", "caprine": "山羊", "flow": "流动", "penalty": "惩罚", "souldord": "灵魂领主", "and": "和", "while": "当", "is": "是", "inside": "内部", "fishing": "钓鱼", "bar": "进度条", "summons": "召唤", "hole": "洞", "shower": "雨", "hatred": "憎恨", "features": "特性", "interchangeable": "可切换", "modes": "模式", "offensive": "进攻", "bypass": "无视", "work": "生效", "scyllas": "斯库拉", "floppys": "弗洛皮", "stocks": "库存", "finale": "终曲", "missing": "缺少", "row": "连续", "ghosts": "幽灵", "behind": "身后", "bells": "铃铛", "tuning": "调音", "pinion": "羽翼", "aria": "咏叹调", "shells": "贝壳", "tides": "潮汐", "change": "变化", "listed": "列出", "actually": "实际", "crashes": "撞击", "tiderasher": "破潮者", "archon": "执政官", "flowstate": "心流", "rest": "剩余", "maniac": "狂人", "hit": "命中", "crit": "暴击", "reset": "重置", "words": "文字", "same": "相同", "sorrow": "悲伤", "my": "我的", "breath": "呼吸", "depart": "离开", "cathedra": "圣座", "requiei": "安息", "labrys": "双刃斧", "aeternum": "永恒", "duplication": "复制", "ancient": "远古", "depthseeker": "深渊探索者", "regular": "普通", "escort": "护送", "ghostly": "幽灵", "fangs": "獠牙", "gifts": "礼物", "soulraper": "噬魂者", "totals": "合计", "purchasing": "购买", "crafting": "制作", "seraphic": "炽天使", "bossfight": "首领战", "spiribinder": "缚灵者", "pushes": "推动", "facing": "面朝", "once": "一次", "sweeps": "横扫", "stable": "稳定", "sales": "销售", "snap": "断裂", "sterrorwave": "恐惧之潮", "sign": "标志", "mutiations": "突变", "threads": "丝线", "electrifying": "带电", "tempest": "风暴", "electric": "电", "easier": "更容易", "what": "什么", "doing": "正在做", "hooked": "上钩", "poisonous": "有毒", "bursts": "爆发", "increasing": "提高", "silently": "悄悄地", "celtix": "凯尔提克", "tiderrasher": "破潮者", "arcon": "执政官", "wisps": "幽光", "orcarina": "虎鲸陶笛", "spear": "鱼矛", "elusive": "难觅", "striver": "奋斗者", "unleash": "释放", "stunning": "眩晕", "next": "下一次", "summon": "召唤", "boosting": "提高", "vfx": "视觉特效", "roamer": "游荡鱼", "freight": "货运", "minutes": "分钟", "mutiation": "突变", "sic": "原文如此", "buwundle": "布温德尔", "wobbly": "华布利", "jelli": "捷利", "milku": "牛奶", "panko": "潘科", "pup": "幼犬", "crawlie": "爬虫", "boombox": "音响", "pm": "下午", "antlers": "鹿角", "tnt": "炸药", "went": "已", "off": "离开", "ran": "跑", "out": "出", "janurary": "一月", "hydrangea": "绣球花", "tee": "短袖", "hoodie": "连帽衫", "pogo": "弹跳杆", "reapers": "收割者", "mojipearcat": "梨猫", "mojiskelecat": "骷髅猫", "jounce": "颠簸", "smodge": "斯莫奇", "ghoul": "食尸鬼", "placing": "放置", "duo": "双人", "them": "它们", "inventory": "背包", "adept": "熟练", "pro": "专业", "fishable": "可钓", "ps": "每秒", "new": "新", "roadmap": "路线图", "july": "七月", "october": "十月", "here": "这里", "in": "在", "niiiicholas": "尼古拉斯", "happy": "快乐", "quack": "嘎嘎", "brickshell": "砖壳", "sam": "山姆", "nyx": "尼克斯", "rin": "凛", "orik": "奥里克", "johnny": "约翰尼", "divers": "潜水员", "kenny": "肯尼", "cozy": "舒适", "clara": "克拉拉", "tim": "蒂姆", "mortimer": "莫蒂默", "mortis": "莫蒂斯", "sable": "塞布尔", "dreadmore": "德雷德莫尔", "boone": "布恩", "dylan": "迪伦", "peter": "彼得", "grillin": "格里林", "scott": "斯科特", "scout": "侦察员", "ryan": "瑞安", "elara": "埃拉拉", "lily": "莉莉", "clark": "克拉克", "lars": "拉尔斯", "timberjaw": "木颚", "silas": "塞拉斯", "ulemon": "柠檬", "aegis": "神盾", "restore": "恢复", "casing": "外壳", "token": "代币", "pot": "罐子", "statee": "状态", "chud": "查德", "noob": "新手", "spotlight": "聚光灯", "gemidium": "宝石", "gauge": "计量条", "tripmine": "绊雷", "cranium": "头骨", "pal": "伙伴", "bbq": "烧烤", "waters": "水域", "colossal": "巨型", "gleam": "微光", "cider": "苹果酒", "lit": "点亮", "haystack": "干草堆", "bop": "轻敲", "sit": "坐下", "caramell": "焦糖", "konton": "混沌", "hollis": "霍利斯", "official": "官方", "weighing": "重量", "valued": "价值", "dodged": "闪避", "system": "系统", "resize": "调整大小", "anywhere": "任意位置", "oversized": "超大", "able": "能够", "based": "基于", "pools": "鱼池", "preferred": "偏好", "universal": "通用", "mobile": "手机", "console": "主机", "lured": "引诱", "his": "他的", "saving": "保存", "achieving": "达成", "obtains": "获得", "recommended": "推荐", "minimum": "最低", "translators": "翻译者", "base": "基础", "prioritize": "优先", "few": "少数", "exceptions": "例外", "pull": "拉动", "appeared": "出现", "earliest": "最早", "proposed": "提议", "release": "发布", "weekend": "周末", "however": "不过", "postponed": "推迟", "due": "由于", "constraints": "限制", "ski": "滑雪", "am": "上午", "weathers": "天气", "online": "在线", "zero": "零", "tenebris": "特内布里斯", "cole": "科尔", "corin": "科林", "chimey": "奇米", "sweep": "横扫", "ghester": "格斯特", "molases": "糖蜜", "molly": "莫莉", "nipy": "尼皮", "wendy": "温迪", "fraight": "弗雷特", "poot": "普特", "bibbers": "比伯斯", "deal": "交易", "bubbly": "泡泡", "bust": "半身像", "product": "商品", "entire": "整体", "multipliers": "倍率", "options": "选项", "extensions": "扩展", "plushie": "毛绒玩具", "tricky": "棘手", "treats": "糖果", "skiggles": "斯基格尔", "bluffs": "悬崖", "rawrs": "咆哮", "rivalling": "匹敌", "cream": "奶油", "kitty": "小猫", "cuddly": "毛茸茸", "sushi": "寿司", "splash": "水花", "inky": "墨色", "amounts": "数量", "shirts": "衬衫", "hoodies": "连帽衫"})
+Object.assign(cnSpecial,{"og": "元老", "pontasm": "幻影", "there": "这里", "following": "以下", "respective": "各自的", "astra": "星辰", "diviity": "神性", "astreeus": "星神", "falling": "坠落", "followed": "随后", "excluded": "排除", "rerity": "稀有度", "familiar": "熟悉的", "stranger": "陌生人", "ufo": "飞碟", "to": "至", "gleebous": "格利布斯", "disturbance": "干扰", "for": "用于", "the": "该", "of": "的", "glorp": "格洛普", "slams": "猛击", "create": "生成", "sec": "秒", "stracker": "追踪者", "leaving": "离开", "early": "提前", "stop": "停止", "fill": "填满", "made": "制作", "laboratory": "实验室", "freezes": "冻结", "fully": "完全", "totalling": "合计", "attempts": "尝试", "nearby": "附近", "follow": "跟随", "blacks": "黑色", "transmit": "传送", "delay": "延迟", "overdrive": "超载", "resets": "重置", "grants": "赋予", "instead": "改为", "if": "如果", "has": "拥有", "discovered": "发现", "detonated": "引爆", "bomb": "炸弹", "dusekkar": "杜塞卡", "past": "过去", "hard": "硬性", "limit": "上限", "serene": "宁静", "darkened": "暗化", "decreased": "降低", "barrage": "弹幕", "sets": "设置", "mosripper": "苔藓撕裂者", "thorns": "荆棘", "crystallized": "结晶", "prismize": "棱镜化", "spite": "怨恨", "ruin": "毁灭", "evil": "邪恶", "exalted": "崇高", "unholy": "邪祟", "whispers": "低语", "beyond": "超越", "obtaining": "获取", "glamorous": "华丽", "haul": "渔获", "frequency": "频率", "fabulos": "非凡", "sno": "雪", "frogs": "青蛙", "fruits": "水果", "despawn": "消失", "resplective": "各自的", "increments": "增量", "table": "表格", "landing": "上岸", "home": "家园", "towards": "朝向", "place": "地点", "parkling": "闪耀", "terminus": "终点", "flagment": "碎片", "flak": "弗拉克", "krakenling": "小海怪", "king": "国王", "catch": "鱼获", "xl": "特大", "luckyx": "幸运×", "lurex": "上钩速度×", "buffs": "增益", "bukaloid": "布卡洛伊德", "shiny": "闪光", "or": "或", "sparkling": "闪耀", "hymn": "赞歌", "sinfonia": "交响曲", "resillience": "韧性", "regardless": "无论", "luminesscent": "发光", "shrinking": "缩小", "every": "每", "ascendant": "升华", "orb": "宝珠", "trophy": "奖杯", "gains": "获得", "reaches": "达到", "meteors": "流星", "mesmerizer": "魅惑者", "keybind": "快捷键", "mythical": "神话", "mutation": "突变", "rate": "概率", "necrotics": "亡灵", "yarncaster": "纱线钓竿", "mrrp": "喵", "lifeless": "无生机", "dance": "舞蹈", "caprine": "山羊", "flow": "流动", "penalty": "惩罚", "souldord": "灵魂领主", "and": "和", "while": "当", "is": "是", "inside": "内部", "fishing": "钓鱼", "bar": "进度条", "summons": "召唤", "hole": "洞", "shower": "雨", "hatred": "憎恨", "features": "特性", "interchangeable": "可切换", "modes": "模式", "offensive": "进攻", "bypass": "无视", "work": "生效", "scyllas": "斯库拉", "floppys": "弗洛皮", "stocks": "库存", "finale": "终曲", "missing": "缺少", "row": "连续", "ghosts": "幽灵", "behind": "身后", "bells": "铃铛", "tuning": "调音", "pinion": "羽翼", "aria": "咏叹调", "shells": "贝壳", "tides": "潮汐", "change": "变化", "listed": "列出", "actually": "实际", "crashes": "撞击", "tiderasher": "破潮者", "archon": "执政官", "flowstate": "心流", "rest": "剩余", "maniac": "狂人", "hit": "命中", "crit": "暴击", "reset": "重置", "words": "文字", "same": "相同", "sorrow": "悲伤", "my": "我的", "breath": "呼吸", "depart": "离开", "cathedra": "圣座", "requiei": "安息", "labrys": "双刃斧", "aeternum": "永恒", "duplication": "复制", "ancient": "远古", "depthseeker": "深渊探索者", "regular": "普通", "escort": "护送", "ghostly": "幽灵", "fangs": "獠牙", "gifts": "礼物", "soulraper": "噬魂者", "totals": "合计", "purchasing": "购买", "crafting": "制作", "seraphic": "炽天使", "bossfight": "首领战", "spiribinder": "缚灵者", "pushes": "推动", "facing": "面朝", "once": "一次", "sweeps": "横扫", "stable": "稳定", "sales": "销售", "snap": "断裂", "sterrorwave": "恐惧之潮", "sign": "标志", "mutiations": "突变", "threads": "丝线", "electrifying": "带电", "tempest": "风暴", "electric": "电", "easier": "更容易", "what": "什么", "doing": "正在做", "hooked": "上钩", "poisonous": "有毒", "bursts": "爆发", "increasing": "提高", "silently": "悄悄地", "celtix": "凯尔提克", "tiderrasher": "破潮者", "arcon": "执政官", "wisps": "幽光", "orcarina": "虎鲸陶笛", "spear": "鱼叉", "elusive": "难觅", "striver": "奋斗者", "unleash": "释放", "stunning": "眩晕", "next": "下一次", "summon": "召唤", "boosting": "提高", "vfx": "视觉特效", "roamer": "游荡鱼", "freight": "货运", "minutes": "分钟", "mutiation": "突变", "sic": "原文如此", "buwundle": "布温德尔", "wobbly": "华布利", "jelli": "捷利", "milku": "牛奶", "panko": "潘科", "pup": "幼犬", "crawlie": "爬虫", "boombox": "音响", "pm": "下午", "antlers": "鹿角", "tnt": "炸药", "went": "已", "off": "离开", "ran": "跑", "out": "出", "janurary": "一月", "hydrangea": "绣球花", "tee": "短袖", "hoodie": "连帽衫", "pogo": "弹跳杆", "reapers": "收割者", "mojipearcat": "梨猫", "mojiskelecat": "骷髅猫", "jounce": "颠簸", "smodge": "斯莫奇", "ghoul": "食尸鬼", "placing": "放置", "duo": "双人", "them": "它们", "inventory": "背包", "adept": "熟练", "pro": "专业", "fishable": "可钓", "ps": "每秒", "new": "新", "roadmap": "路线图", "july": "七月", "october": "十月", "here": "这里", "in": "在", "niiiicholas": "尼古拉斯", "happy": "快乐", "quack": "嘎嘎", "brickshell": "砖壳", "sam": "山姆", "nyx": "尼克斯", "rin": "凛", "orik": "奥里克", "johnny": "约翰尼", "divers": "潜水员", "kenny": "肯尼", "cozy": "舒适", "clara": "克拉拉", "tim": "蒂姆", "mortimer": "莫蒂默", "mortis": "莫蒂斯", "sable": "塞布尔", "dreadmore": "德雷德莫尔", "boone": "布恩", "dylan": "迪伦", "peter": "彼得", "grillin": "格里林", "scott": "斯科特", "scout": "侦察员", "ryan": "瑞安", "elara": "埃拉拉", "lily": "莉莉", "clark": "克拉克", "lars": "拉尔斯", "timberjaw": "木颚", "silas": "塞拉斯", "ulemon": "柠檬", "aegis": "神盾", "restore": "恢复", "casing": "外壳", "token": "代币", "pot": "罐子", "statee": "状态", "chud": "查德", "noob": "新手", "spotlight": "聚光灯", "gemidium": "宝石", "gauge": "计量条", "tripmine": "绊雷", "cranium": "头骨", "pal": "伙伴", "bbq": "烧烤", "waters": "水域", "colossal": "巨型", "gleam": "微光", "cider": "苹果酒", "lit": "点亮", "haystack": "干草堆", "bop": "轻敲", "sit": "坐下", "caramell": "焦糖", "konton": "混沌", "hollis": "霍利斯", "official": "官方", "weighing": "重量", "valued": "价值", "dodged": "闪避", "system": "系统", "resize": "调整大小", "anywhere": "任意位置", "oversized": "超大", "able": "能够", "based": "基于", "pools": "鱼池", "preferred": "偏好", "universal": "通用", "mobile": "手机", "console": "主机", "lured": "引诱", "his": "他的", "saving": "保存", "achieving": "达成", "obtains": "获得", "recommended": "推荐", "minimum": "最低", "translators": "翻译者", "base": "基础", "prioritize": "优先", "few": "少数", "exceptions": "例外", "pull": "拉动", "appeared": "出现", "earliest": "最早", "proposed": "提议", "release": "发布", "weekend": "周末", "however": "不过", "postponed": "推迟", "due": "由于", "constraints": "限制", "ski": "滑雪", "am": "上午", "weathers": "天气", "online": "在线", "zero": "零", "tenebris": "特内布里斯", "cole": "科尔", "corin": "科林", "chimey": "奇米", "sweep": "横扫", "ghester": "格斯特", "molases": "糖蜜", "molly": "莫莉", "nipy": "尼皮", "wendy": "温迪", "fraight": "弗雷特", "poot": "普特", "bibbers": "比伯斯", "deal": "交易", "bubbly": "泡泡", "bust": "半身像", "product": "商品", "entire": "整体", "multipliers": "倍率", "options": "选项", "extensions": "扩展", "plushie": "毛绒玩具", "tricky": "棘手", "treats": "糖果", "skiggles": "斯基格尔", "bluffs": "悬崖", "rawrs": "咆哮", "rivalling": "匹敌", "cream": "奶油", "kitty": "小猫", "cuddly": "毛茸茸", "sushi": "寿司", "splash": "水花", "inky": "墨色", "amounts": "数量", "shirts": "衬衫", "hoodies": "连帽衫"})
 const cnKey=s=>s.trim().replace(/\s+/g,' ')
 function cnRead(s){
  if(L!==1||!s||typeof s!=='string'||!/[a-zA-Z]{2}/.test(s))return s
@@ -96,7 +96,7 @@ function zhAuto(s){
  return out.trim()
 }
 const cnMutIntro={"1": {"Fish have a chance to be caught naturally with a mutation, or can be given one through": "钓上来的鱼有机会自带突变，也可以通过", "appraisal": "鉴定", ". Certain mutations are exclusive to a": "获得突变。部分突变只能通过特定的", "fishing rod": "鱼竿", ",": "、", "Weather": "天气", "Event": "活动", "limited-time event": "限时活动", ", or": "或", "Admin Event": "管理员活动", ". They can also boost the chances for acquiring mutated fish. The": "获得。这些条件也可能提高钓到突变鱼的概率。购买", "Appraiser's Luck": "鉴定师的幸运", "gamepass also increases the chance of obtaining mutations through Appraisal. For mutations which generate patterns (e.g.": "通行证可以提高鉴定出突变的概率。对于会生成图案的突变（例如", "Mosaic": "马赛克", "), the pattern is determined by the": "），图案取决于鱼的", "weight": "重量", "of the fish.": "。"}, "2": {"A fish can have only one mutation at a time. Mutations always take priority over ones with a lower multiplier. When the total chance for a mutation exceeds": "一条鱼同时只能拥有一种突变。通常，售价倍率越高的突变越优先。当各项突变的概率之和超过", "100%": "100%", ", mutations with the lowest multiplier will have their chances set to 0% to make room, unless that mutation has a higher Priority value.": "时，系统会先削减低倍率突变的概率，最低可降至 0%。如果低倍率突变的优先级更高，则优先保留它。"}, "3": {"Attributes": "属性", "can further modify a Fish while being able to stack with one another and alongside a mutation; for example, a": "可以彼此叠加，也能和突变同时生效。例如，一条鱼可以同时带有", "Glitched": "故障", "Shiny": "闪光", "Sparkling": "闪耀", "Big": "大型", "Silver": "白银", "Isonade": "矶抚", "is one possible combination. This makes Attributes desirable when": "等标签。多种属性叠加能大幅提高售价，因此在", "appraising": "鉴定", ", as the sell value of the fish can be raised substantially.": "时值得留意。"}, "4": {"The following table provides methods of getting or increasing the odds for Alpha, Shiny, Sparkling, Glitched, and Possessed.": "下表列出了获得首领、闪光、闪耀、故障和附身属性的方法，以及提高出现概率的途径。"}, "5": {"The following table provides methods of increasing the odds for size-indicating attributes. Bolded values are for fish weights.": "下表列出了提高各种体型属性出现概率的方法。粗体数字表示鱼的重量。"}, "6": {"Priority": "优先级", "determines how final mutation chances are calculated when the total mutation chance exceeds": "决定了总概率超过", "100%": "100%", ". If the total mutation chance exceeds": "时，如何计算每种突变的实际概率。如果总概率超过", ", the excess percentage is deducted directly from the mutation(s) with the lowest priority until the total equals exactly": "，系统会从优先级最低的突变开始扣除超出的部分，直到总概率正好为", ".": "。"}, "7": {"For example, if three mutations each have a": "例如，三种突变各有", "45%": "45%", "chance of being applied, the total mutation chance is": "的触发概率，加起来就是", "135%": "135%", "(45% × 3). The mutation with the lowest priority will have its chance reduced by": "（45% × 3）。系统会从优先级最低的突变中扣掉", "35%": "35%", "(down to": "，使它的概率降至", "10%": "10%", "), to ensure that the total mutation chance remains at": "。这样总概率就不会超过", "100%": "100%", "or below.": "。"}, "8": {"When multiple mutations share the same priority stat, priority is sorted by value multiplier (e.g., a": "优先级相同时，售价倍率高的突变优先。例如，", "7×": "7×", "mutation takes priority over a": "的突变优先于", "4×": "4×", "mutation). However, a higher priority stat will override a higher value multiplier (e.g., a": "的突变。优先级不同时，先看优先级。例如，倍率为", "mutation with": "、优先级为", "+1": "+1", "Priority takes priority over a": "的突变，会优先于倍率为", "0": "0", "Priority).": "的突变。"}, "9": {"The following table is in order of highest to lowest multiplier. To view in order of priority, click the \"priority\" header.": "下表默认按售价倍率从高到低排列。点击“优先级”表头即可按优先级排序。"}}
-const cnIntro={"0":{"Fish":"鱼类","are the core item and primary objective of":"是","Fisch":"Fisch",", mainly caught through":"的核心收集目标，主要通过","Fishing":"钓鱼",". Each":"获得。每个","location":"地点","and its sublocations host a variety of fish that players can catch and sell to any":"及其下属区域都有不同的鱼种。把鱼卖给任意一位","Merchant":"商人","for":"，就能获得","C$":"C$","- the game's main currency.":"（游戏中的主要货币）。"},"1":{"Fishing Rods":"鱼竿","are the main tools used for catching":"是捕捉","Fish":"鱼类",". There are currently":"的主要工具。本页共列出","286":"286","fishing rods in":"支鱼竿。在","Fisch":"Fisch","- each with their own benefits and drawbacks, making no particular rod objectively better than the others. Owned rods are stored in the":"中，各种鱼竿各有优劣，没有一支适合所有情况。已拥有的鱼竿存放在","Equipment Bag":"装备包",".":"里。"},"2":{"Bait":"鱼饵","is widely used to attract":"可以吸引","Fish":"鱼类",". While it is not required to initiate":"。即使不用鱼饵也能","fishing":"钓鱼",", using bait can greatly increase the chance of catching certain fish, cut down on time spent luring, or make a particularly strong fish easier to catch. Bait can be equipped in the":"，但选对鱼饵能提高特定鱼种的上钩概率、缩短等待时间，或让难钓的鱼更容易上岸。你可以在","Equipment Bag":"装备包",".":"里装上鱼饵。"},"3":{"This article is intended to give players advice on how to progress through the game.":"这篇攻略会介绍各个阶段的玩法，帮你决定下一步去哪儿、该准备什么装备。"},"4":{"Mutations":"突变","can modify the sell value of a":"会影响","Fish":"鱼类",", in addition to altering its appearance.":"的售价，也可能改变鱼的外观。"},"5":{"Spears":"鱼矛","are the main tool used for":"是进行","Spear Fishing":"刺鱼",". There are currently":"的主要工具。目前有","13":"13","spears in":"种鱼矛可供","Fisch -":"Fisch","each with their own benefits and drawbacks. Owned spears are stored in the":"玩家选择，各有优劣。已拥有的鱼矛存放在","Equipment Bag":"装备包",".":"里。"},"6":{"Harpoon Guns":"鱼叉枪","are a type of item specifically used in the catching of":"专门用来捕捉","Roaming Fish":"游荡鱼类",". There are currently":"。目前有","15":"15","Harpoon Guns in":"种鱼叉枪可供","Fisch -":"Fisch","each with their own benefits and drawbacks. Owned Harpoon Guns are stored in the":"玩家选择，各有优劣。已拥有的鱼叉枪存放在","Equipment Bag":"装备包",".":"里。"},"7":{"Locations":"地点","are explorable areas in":"指的是","Fisch":"Fisch","that players can visit throughout the game. They range from large islands and regions to smaller sub-locations, each offering unique NPCs, fish, quests, merchants, and points of interest. New players start their journey at":"中可以探索的各个区域，从大型岛屿到隐秘的小角落都有。每个区域都有独特的角色、鱼种、任务、商人和景点。新玩家从","Moosewood":"穆斯伍德","and can travel between locations by boat to access different content and progression paths.":"出发，可以乘船前往其他地区，解锁新玩法。"},"8":{"Boats":"船只","are the primary means by which the":"是穿越","Ocean":"海洋","between":"、往返各座","islands":"岛屿","is traversed. While crossing the ocean without using boats is possible, they offer a far more convenient and faster means of accomplishing this.":"的主要交通工具。不坐船也能渡海，但乘船更快、更方便。"},"9":{"Weather Conditions":"天气","are various occurrences that may affect fish spawn rates and/or reveal exclusive gameplay mechanics.":"会影响某些鱼的出现概率。部分玩法只在特定天气下开放。"},"10":{"Events":"活动","are temporary gameplay occurrences in":"会暂时改变","Fisch":"Fisch","that can affect fishing conditions, spawn special fish, alter specific locations, or introduce limited-time opportunities for players. Events can vary in scale, with some being large update-based events that introduce limited-time content, while others appear naturally in specific regions during regular gameplay.":"中的垂钓条件或地形，也可能带来特殊鱼种和限时奖励。有些大型活动随版本更新开放，有些则会在特定区域自然触发。"},"11":{"NPCs":"非玩家角色（NPC）","are non-player characters in":"会在","Fisch":"Fisch","that provide services or give quests to players. Most NPCs can be talked to, while others are supporting characters with no dialogue. The latter are not included on this page.":"中提供服务或发布任务。本页仅列出可以对话的角色。"},"12":{"The":"在","Shop":"商店","is where limited products, gamepasses, and credits can be purchased.":"里，你可以买到限时商品、游戏通行证和点数。"},"13":{"Items":"物品","are stored in the player's Inventory and can be 'favorited' (with right-click, or a double tap on mobile.) and moved around in the Backpack (openable by pressing `, ~ or G).":"存放在背包中。右键单击物品即可收藏，手机上则是双击。按反引号、波浪号或 G 键可以打开背包并整理物品。"},"14":{"Codes":"兑换码","are handed out by developers, usually after major updates or as compensation for prolonged maintenance. They are announced in the official Discord server for":"通常由开发团队在大型更新后发放，有时也用作长时间维护的补偿。你可以在","Fisch":"Fisch","or on their official Twitter (X) account.":"的官方 Discord 服务器或 X（原推特）账号上查看公告。"},"15":{"Enchanting":"附魔","is a mechanic that can modify the abilities of":"可以改变","Fishing Rods":"鱼竿",",":"、","Spears":"鱼矛",", and":"和","Harpoon Guns":"鱼叉枪",". If a fishing tool is enchanted, it will have a colored prefix when viewed in the player's inventory. Details pertaining to the enchantment are displayed above the hotbar when the enchanted fishing rod, spear, or harpoon gun is equipped.":"的能力。附魔后的工具在背包中会显示彩色前缀。装备工具后，可以在快捷栏上方查看附魔效果。"},"16":{"Badges":"徽章","are granted to players upon reaching certain milestones or completing":"可通过达成里程碑、完成","quests":"任务","or bestiary requirements. Some badges unlock cosmetics, such as":"或满足图鉴收集要求获得。部分徽章还能解锁","Titles":"称号","and":"和","Bobbers":"浮漂",". There are":"等装饰。本页收录了","94":"94","badges in":"枚","Fisch":"Fisch",".":"徽章。"},"17":{"Companions":"伙伴","are collectible entities found throughout":"散布在","Fisch":"Fisch","which give various boosts, such as finding":"的各个地区，能帮你寻找","Fish":"鱼类","or":"或","Bait":"鱼饵",". Owned companions are stored in the":"等。已获得的伙伴会收进","Companion Satchel":"伙伴背包","(openable by pressing C), which is unlocked after reaching":"（按 C 键打开）。背包的解锁","Level":"等级","30. Some companions have a passive ability that may aid in":"为 30 级。部分伙伴的被动技能可以辅助","Fishing":"钓鱼","or apply a certain":"，或让鱼获得特定的","Mutation":"突变",".":"。"},"18":{"Status Effects":"状态效果","are temporary or conditional effects applied to players through various":"通常有时限或触发条件，可能来自","Items":"物品",",":"、","Fishing Rods":"鱼竿","Companions":"伙伴","NPCs":"非玩家角色",", and other game mechanics. They can provide beneficial effects, impose penalties, or otherwise alter how certain mechanics function.":"或其他游戏机制。它们可能提供增益、带来负面影响，或改变某些玩法。"},"19":{"Bobbers":"浮漂","are cosmetics that can be applied via the Bobbers menu in the":"是一种装饰，可以在","Equipment Bag":"装备包",". They are attached to the player's waist and are visible after casting any":"的浮漂菜单里更换。浮漂平时挂在腰间，使用任意","Fishing Rod":"鱼竿",". Most bobbers change to match the primary and secondary colors of the player's equipped fishing rod, while some even emit particles when a fish is reeled.":"抛线后就能看到。大多数浮漂会随鱼竿配色变化，部分浮漂还会在收线时产生粒子特效。"},"20":{"Titles":"称号","are used to recognize player achievements, milestones and participation in":"可以用来展示成就、纪念里程碑，或记录你参加过的","Events":"活动","or":"和","quests":"任务",". Some titles may come from miscellaneous sources such as gamepasses or handouts from game staff; the latter of which are generally not listed, unless it is also obtainable through normal gameplay.":"。有些称号来自游戏通行证或工作人员赠送。仅由工作人员发放的称号通常不列在本页。"},"21":{"Lanterns":"提灯","are cosmetic light source items that can be bought via the":"是挂在腰间的照明装饰。你可以向","Lantern Keeper":"提灯守护者",", the":"购买，也可以在","Robux Shop":"Robux 商店",", through participating in certain in-game":"购买，或通过参加特定","events":"活动",", or are rewards from":"、提升","Rod Mastery":"鱼竿熟练度",". They go around the player's waist when equipped.":"获得。"},"22":{"Skins":"皮肤","offer a way to change the appearance of player belongings.":"可以改变物品的外观。"},"23":{"Emotes":"表情动作","can be used by typing /e emote, emote emote, /dance emote in the chat, or by using the Emote Wheel by holding B on PC.":"可以通过聊天指令 /e emote、emote emote 或 /dance emote 触发。将 emote 换成动作名称即可。在电脑上也可以按住 B 键打开动作轮盘。"}}
+const cnIntro={"0":{"Fish":"鱼类","are the core item and primary objective of":"是","Fisch":"Fisch",", mainly caught through":"的核心收集目标，主要通过","Fishing":"钓鱼",". Each":"获得。每个","location":"地点","and its sublocations host a variety of fish that players can catch and sell to any":"及其下属区域都有不同的鱼种。把鱼卖给任意一位","Merchant":"商人","for":"，就能获得","C$":"C$","- the game's main currency.":"（游戏中的主要货币）。"},"1":{"Fishing Rods":"鱼竿","are the main tools used for catching":"是捕捉","Fish":"鱼类",". There are currently":"的主要工具。本页共列出","286":"286","fishing rods in":"支鱼竿。在","Fisch":"Fisch","- each with their own benefits and drawbacks, making no particular rod objectively better than the others. Owned rods are stored in the":"中，各种鱼竿各有优劣，没有一支适合所有情况。已拥有的鱼竿存放在","Equipment Bag":"装备包",".":"里。"},"2":{"Bait":"鱼饵","is widely used to attract":"可以吸引","Fish":"鱼类",". While it is not required to initiate":"。即使不用鱼饵也能","fishing":"钓鱼",", using bait can greatly increase the chance of catching certain fish, cut down on time spent luring, or make a particularly strong fish easier to catch. Bait can be equipped in the":"，但选对鱼饵能提高特定鱼种的上钩概率、缩短等待时间，或让难钓的鱼更容易上岸。你可以在","Equipment Bag":"装备包",".":"里装上鱼饵。"},"3":{"This article is intended to give players advice on how to progress through the game.":"这篇攻略会介绍各个阶段的玩法，帮你决定下一步去哪儿、该准备什么装备。"},"4":{"Mutations":"突变","can modify the sell value of a":"会影响","Fish":"鱼类",", in addition to altering its appearance.":"的售价，也可能改变鱼的外观。"},"5":{"Spears":"鱼叉","are the main tool used for":"是进行","Spear Fishing":"刺鱼",". There are currently":"的主要工具。目前有","13":"13","spears in":"种鱼叉可供","Fisch -":"Fisch","each with their own benefits and drawbacks. Owned spears are stored in the":"玩家选择，各有优劣。已拥有的鱼叉存放在","Equipment Bag":"装备包",".":"里。"},"6":{"Harpoon Guns":"鱼叉枪","are a type of item specifically used in the catching of":"专门用来捕捉","Roaming Fish":"游荡鱼类",". There are currently":"。目前有","15":"15","Harpoon Guns in":"种鱼叉枪可供","Fisch -":"Fisch","each with their own benefits and drawbacks. Owned Harpoon Guns are stored in the":"玩家选择，各有优劣。已拥有的鱼叉枪存放在","Equipment Bag":"装备包",".":"里。"},"7":{"Locations":"地点","are explorable areas in":"指的是","Fisch":"Fisch","that players can visit throughout the game. They range from large islands and regions to smaller sub-locations, each offering unique NPCs, fish, quests, merchants, and points of interest. New players start their journey at":"中可以探索的各个区域，从大型岛屿到隐秘的小角落都有。每个区域都有独特的角色、鱼种、任务、商人和景点。新玩家从","Moosewood":"穆斯伍德","and can travel between locations by boat to access different content and progression paths.":"出发，可以乘船前往其他地区，解锁新玩法。"},"8":{"Boats":"船只","are the primary means by which the":"是穿越","Ocean":"海洋","between":"、往返各座","islands":"岛屿","is traversed. While crossing the ocean without using boats is possible, they offer a far more convenient and faster means of accomplishing this.":"的主要交通工具。不坐船也能渡海，但乘船更快、更方便。"},"9":{"Weather Conditions":"天气","are various occurrences that may affect fish spawn rates and/or reveal exclusive gameplay mechanics.":"会影响某些鱼的出现概率。部分玩法只在特定天气下开放。"},"10":{"Events":"活动","are temporary gameplay occurrences in":"会暂时改变","Fisch":"Fisch","that can affect fishing conditions, spawn special fish, alter specific locations, or introduce limited-time opportunities for players. Events can vary in scale, with some being large update-based events that introduce limited-time content, while others appear naturally in specific regions during regular gameplay.":"中的垂钓条件或地形，也可能带来特殊鱼种和限时奖励。有些大型活动随版本更新开放，有些则会在特定区域自然触发。"},"11":{"NPCs":"非玩家角色（NPC）","are non-player characters in":"会在","Fisch":"Fisch","that provide services or give quests to players. Most NPCs can be talked to, while others are supporting characters with no dialogue. The latter are not included on this page.":"中提供服务或发布任务。本页仅列出可以对话的角色。"},"12":{"The":"在","Shop":"商店","is where limited products, gamepasses, and credits can be purchased.":"里，你可以买到限时商品、游戏通行证和点数。"},"13":{"Items":"物品","are stored in the player's Inventory and can be 'favorited' (with right-click, or a double tap on mobile.) and moved around in the Backpack (openable by pressing `, ~ or G).":"存放在背包中。右键单击物品即可收藏，手机上则是双击。按反引号、波浪号或 G 键可以打开背包并整理物品。"},"14":{"Codes":"兑换码","are handed out by developers, usually after major updates or as compensation for prolonged maintenance. They are announced in the official Discord server for":"通常由开发团队在大型更新后发放，有时也用作长时间维护的补偿。你可以在","Fisch":"Fisch","or on their official Twitter (X) account.":"的官方 Discord 服务器或 X（原推特）账号上查看公告。"},"15":{"Enchanting":"附魔","is a mechanic that can modify the abilities of":"可以改变","Fishing Rods":"鱼竿",",":"、","Spears":"鱼叉",", and":"和","Harpoon Guns":"鱼叉枪",". If a fishing tool is enchanted, it will have a colored prefix when viewed in the player's inventory. Details pertaining to the enchantment are displayed above the hotbar when the enchanted fishing rod, spear, or harpoon gun is equipped.":"的能力。附魔后的工具在背包中会显示彩色前缀。装备工具后，可以在快捷栏上方查看附魔效果。"},"16":{"Badges":"徽章","are granted to players upon reaching certain milestones or completing":"可通过达成里程碑、完成","quests":"任务","or bestiary requirements. Some badges unlock cosmetics, such as":"或满足图鉴收集要求获得。部分徽章还能解锁","Titles":"称号","and":"和","Bobbers":"浮漂",". There are":"等装饰。本页收录了","94":"94","badges in":"枚","Fisch":"Fisch",".":"徽章。"},"17":{"Companions":"伙伴","are collectible entities found throughout":"散布在","Fisch":"Fisch","which give various boosts, such as finding":"的各个地区，能帮你寻找","Fish":"鱼类","or":"或","Bait":"鱼饵",". Owned companions are stored in the":"等。已获得的伙伴会收进","Companion Satchel":"伙伴背包","(openable by pressing C), which is unlocked after reaching":"（按 C 键打开）。背包的解锁","Level":"等级","30. Some companions have a passive ability that may aid in":"为 30 级。部分伙伴的被动技能可以辅助","Fishing":"钓鱼","or apply a certain":"，或让鱼获得特定的","Mutation":"突变",".":"。"},"18":{"Status Effects":"状态效果","are temporary or conditional effects applied to players through various":"通常有时限或触发条件，可能来自","Items":"物品",",":"、","Fishing Rods":"鱼竿","Companions":"伙伴","NPCs":"非玩家角色",", and other game mechanics. They can provide beneficial effects, impose penalties, or otherwise alter how certain mechanics function.":"或其他游戏机制。它们可能提供增益、带来负面影响，或改变某些玩法。"},"19":{"Bobbers":"浮漂","are cosmetics that can be applied via the Bobbers menu in the":"是一种装饰，可以在","Equipment Bag":"装备包",". They are attached to the player's waist and are visible after casting any":"的浮漂菜单里更换。浮漂平时挂在腰间，使用任意","Fishing Rod":"鱼竿",". Most bobbers change to match the primary and secondary colors of the player's equipped fishing rod, while some even emit particles when a fish is reeled.":"抛线后就能看到。大多数浮漂会随鱼竿配色变化，部分浮漂还会在收线时产生粒子特效。"},"20":{"Titles":"称号","are used to recognize player achievements, milestones and participation in":"可以用来展示成就、纪念里程碑，或记录你参加过的","Events":"活动","or":"和","quests":"任务",". Some titles may come from miscellaneous sources such as gamepasses or handouts from game staff; the latter of which are generally not listed, unless it is also obtainable through normal gameplay.":"。有些称号来自游戏通行证或工作人员赠送。仅由工作人员发放的称号通常不列在本页。"},"21":{"Lanterns":"提灯","are cosmetic light source items that can be bought via the":"是挂在腰间的照明装饰。你可以向","Lantern Keeper":"提灯守护者",", the":"购买，也可以在","Robux Shop":"Robux 商店",", through participating in certain in-game":"购买，或通过参加特定","events":"活动",", or are rewards from":"、提升","Rod Mastery":"鱼竿熟练度",". They go around the player's waist when equipped.":"获得。"},"22":{"Skins":"皮肤","offer a way to change the appearance of player belongings.":"可以改变物品的外观。"},"23":{"Emotes":"表情动作","can be used by typing /e emote, emote emote, /dance emote in the chat, or by using the Emote Wheel by holding B on PC.":"可以通过聊天指令 /e emote、emote emote 或 /dance emote 触发。将 emote 换成动作名称即可。在电脑上也可以按住 B 键打开动作轮盘。"}}
 function translateDom(root,isAlive,idx){
  const paragraphs=L===1&&root&&cnIntro[idx]?Array.from(root.querySelectorAll("p")).slice(0,idx===4?10:1):[]
  const chosen=new Map(paragraphs.map((el,j)=>[el,j?cnMutIntro[j]:cnIntro[idx]]))
@@ -266,7 +266,22 @@ function renderFishFilter(){
   '<div class="fRow fSearchRow"><span class="fLbl">'+ui('搜尋：','搜索：','Search:')+'</span><input id="fSearch" type="search" value="'+E(q.value)+'" placeholder="'+ui('輸入魚名、地點或條件篩選…','输入鱼名、地点或条件筛选…','Type to search...')+'"></div>'
  if(activeEl){const inp=document.getElementById('fSearch');if(inp){inp.focus();if(selPos!==null)inp.setSelectionRange(selPos,selPos)}}
 }
-let gAnim;function reset(i,back=null,stat=0){overviewBack=back;if(i===1)rodState={t:stat};fGrp='perm';fRar='';fTime='';fWea='';fSea='';if(detail.open)detail.close();closeMutation(false);reading=false;tab=i;q.value=place.value=bait.value='';render();gAnim?.cancel();if(!globalThis.matchMedia?.("(prefers-reduced-motion: reduce)").matches)gAnim=grid.animate?.([{opacity:.4},{opacity:1}],160);globalThis.scrollTo?.(0,0)}
+function fwReducedMotion(){return !!globalThis.matchMedia?.('(prefers-reduced-motion: reduce)').matches}
+function fwPulseNavBar(){
+ if(fwReducedMotion()||!document.body)return
+ let bar=document.getElementById('fwNavBar')
+ if(!bar){bar=document.createElement('div');bar.id='fwNavBar';bar.setAttribute('aria-hidden','true');document.body.appendChild(bar)}
+ bar.classList.remove('fw-run');void bar.offsetWidth;bar.classList.add('fw-run')
+}
+function fwTriggerEnter(el,cls='fw-enter'){
+ if(!el||fwReducedMotion())return
+ el.classList.remove(cls);void el.offsetWidth;el.classList.add(cls)
+ clearTimeout(el._fwEndT)
+ const onEnd=e=>{if(e.target===el){el.classList.remove(cls);el.removeEventListener('animationend',onEnd);clearTimeout(el._fwEndT)}}
+ el.addEventListener('animationend',onEnd)
+ el._fwEndT=setTimeout(()=>{el.classList.remove(cls);el.removeEventListener('animationend',onEnd)},520)
+}
+let gAnim;function reset(i,back=null,stat=0){rememberPage(i,back);overviewBack=back;if(i===1)rodState={t:stat};fGrp='perm';fRar='';fTime='';fWea='';fSea='';if(detail.open)detail.close();closeMutation(false);reading=false;tab=i;q.value=place.value=bait.value='';render();fwPulseNavBar();const art=document.querySelector('article');fwTriggerEnter(art,i===9?'fw-enter-home':'fw-enter-cat');if(i!==9)fwTriggerEnter(grid,'fw-enter-page');globalThis.scrollTo?.(0,0)}
 function fav(i){saved.has(i)?saved.delete(i):saved.add(i);persist('fischOfficialFav',JSON.stringify([...saved].map(k=>data[k][0])));render(true);if(!globalThis.matchMedia?.("(prefers-reduced-motion: reduce)").matches)grid.querySelector?.('button[onclick*="fav('+i+')"]')?.animate?.([{transform:"scale(.65)"},{transform:"scale(1.32)"},{transform:"scale(1)"}],320)}
 function nameOf(i){let r=data[i].map(escapeText);const rar=info[i][3][0];return '<h3>'+(L==2?r[0]:L?simp(r[1]):r[1])+'</h3>'+(rod(i)?'<span>'+t(46)+'</span>':'<span class="rTxt rTxt-'+rarKey(rar)+'">'+escapeText(rarLabel(rar))+'</span>')}
 let page=0
@@ -400,6 +415,7 @@ function rodCatalog(){
  count.textContent='';empty.hidden=true
  root.querySelector('#rpBody').innerHTML=a.map(({i,cols,xp,extra,loc})=>'<tr data-ri="'+i+'"><td><button type="button" title="'+E(data[i][0])+'">'+art(i)+'<span>'+E(cols[0])+'</span></button><button type="button" class="rpFav" data-star="'+i+'" aria-label="'+E(t(saved.has(i)?67:66))+'">'+(saved.has(i)?'★':'☆')+'</button></td><td>'+(places.has(loc.toLowerCase())?'<button class="rpLoc" data-loc="'+places.get(loc.toLowerCase())+'">'+E(cols[1])+'</button>':E(cols[1]))+'<small>'+E(xp)+'</small></td><td>'+E(cols[2])+extra.map(z=>'<small>'+E(z)+'</small>').join('')+'</td>'+cols.slice(3,8).map(s=>'<td>'+E(s==='infkg'?'∞':s)+'</td>').join('')+'<td class="'+(cols[8]==='✓'?'rpYes':'rpNo')+'">'+E(cols[8])+'</td></tr>').join('')||'<tr><td colspan="9">'+rt('沒有符合條件的魚竿，請重置篩選。','No matches. Reset the filters.')+'</td></tr>'
  }
+ cleanHistory(root)
  input.oninput=()=>{u.q=input.value;update()}
  root.onclick=e=>{
  const rv=e.target.closest('[data-rver]');if(rv){e.preventDefault();openVersion(rv.dataset.rver,true);return}
@@ -483,13 +499,14 @@ function renderFishCatHistory(){
  box.innerHTML='<h2>'+ui('更新歷史','更新历史','Change History')+'</h2>'+
   '<div class="fishHistHead"><span>'+ui('首次加入遊戲：','首次加入游戏：','Released in ')+'<button type="button" data-fver="1.0">'+ui('版本 1.0','版本 1.0','Version 1.0')+'</button></span><a href="https://fischipedia.org/wiki/Fish?action=history" target="_blank" rel="noopener">['+ui('編輯記錄','编辑记录','Edit History')+']</a></div>'+
   '<div class="fishHistBox">'+histRows+'</div>'
+ cleanHistory(box)
  box.onclick=e=>{
   const fv=e.target.closest('[data-fver]');if(fv){e.preventDefault();openVersion(fv.dataset.fver,true);return}
   const fd=e.target.closest('[data-fdata]');if(fd){e.preventDefault();openDataEntry(+fd.dataset.fdata,fd);return}
   const lw=e.target.closest('a[data-local-wiki]');if(lw){e.preventDefault();const t=resolveWikiLink({getAttribute:()=>lw.dataset.localWiki});if(t)openByTarget(t,lw)}
  }
 }
-function render(keep=false){
+function render(keep=false){syncBack();
 if(keep!==true)page=0
 const token=++sequence;
 shell()
@@ -560,7 +577,13 @@ function show(i){openDataEntry(i)}
 function normText(v){return simp(v.toLowerCase().trim())}
 function globalResults(){
 const v=normText(q.value),buttons=[]
-mutations.forEach((m,k)=>{if(normText(m.name+" "+mName(m)+" "+(mLex[m.name]||"")).includes(v))buttons.push('<button onclick="openMutation('+k+')">'+ico('dna')+local(names[4])+' · '+escapeText(mName(m))+'</button>')})
+if(v)forkData.forEach((r,i)=>{
+ if(normText(r.slice(0,3).join(' ')).includes(v)){
+ const idx=getPageItems(5).findIndex(x=>x.fork===i)
+ buttons.push('<button onclick="openPageEntry(5,'+idx+',this)">'+ico('spear')+local(names[5])+' · '+escapeText(forkUI().name(i))+'</button>')
+ }
+})
+mutations.forEach((m,k)=>{if(normText(m.name+" "+mName(m)+" "+(mLex[m.name]||"")).includes(v))buttons.push('<button onclick="openMutation('+k+')">'+ico('dna')+local(names[4])+' · '+wikiTint(k,escapeText(mName(m)))+'</button>')})
 $('h1').innerHTML=tabIcon(99)+ui('搜尋','搜索','Search');$('h1').insertAdjacentHTML('afterend','<div class="catLinks"><button type="button" class="catBack" onclick="reset(9)">← '+ui('返回首頁','返回首页','Home')+'</button><strong>'+ui('搜尋結果','搜索结果','Search Results')+'</strong><span></span></div>')
 names.forEach((s,k)=>{if(normText(s+' '+meta[k][2].concat(meta[k][2].map(tr)).join(' ')).includes(v))buttons.push(goBtn(jump(k),local(s)))})
 data.forEach(([x,z],k)=>{if(normText(x+' '+z+' '+data[k].slice(2,4).map(tr).join(' ')).includes(v))buttons.push('<button onclick="show('+k+')">'+tabIcon(rod(k)?1:0)+escapeText(L===2?x:L?simp(z):z)+'</button>')})
@@ -596,7 +619,7 @@ function overviewLinks(title){
   seen.add(n)
   const b=document.createElement('button')
   b.type='button';b.className='ovLocal';b.dataset.ov=n;b.textContent=m[0]
-  b.onclick=()=>{const back={i:curEntry.i,y:window.scrollY};reset(n===9?0:n===10?jump(15):1,back,n<8?n:0);window.scrollTo(0,0)}
+  b.onclick=()=>{const back=rememberRod();reset(n===9?0:n===10?jump(15):1,back,n<8?n:0);window.scrollTo(0,0)}
   p.append(text.slice(last,offset+m.index),b);last=offset+m.index+m[0].length
  }
  p.append(text.slice(last))
@@ -606,7 +629,15 @@ function backToOverview(){
  if(!b)return
  overviewBack=null
  document.querySelector('.backOverview')?.remove()
+ if(b.from!=null){
+  tab=b.from;reading=b.wasReading;rodState=b.filter;q.value=b.query;render()
+  const sc=grid.querySelector('.rpScroll')
+  if(sc){sc.scrollLeft=b.left;sc.scrollTop=b.top}
+  grid.querySelectorAll('#rpInfo details').forEach((x,i)=>x.open=!!b.opened[i])
+  detailStack.splice(0,detailStack.length,...b.stack)
+ }
  openDataEntry(b.i,null,false)
+ if(b.origin!=null)originScroll=b.origin
  window.scrollTo(0,b.y)
 }
 
@@ -1005,9 +1036,10 @@ function renderBaitWikiPage(token){
   }
   cntEl.textContent=ui('顯示 '+arr.length+' / '+baitItems.length+' 種魚餌','显示 '+arr.length+' / '+baitItems.length+' 种鱼饵','Showing '+arr.length+' of '+baitItems.length+' Baits.')
   tbody.innerHTML=buildFullBaitRows(arr)||'<tr><td colspan="9" style="padding:18px;color:#8fa3b8">'+ui('沒有符合條件的魚餌。','没有符合条件的鱼饵。','No matching baits.')+'</td></tr>'
+  baitRefs(tbody)
  }
  renderMain()
- const root=grid.querySelector('.bwPage')
+ const root=grid.querySelector('.bwPage');baitRefs(root)
  inp.addEventListener('input',()=>{st.q=inp.value;renderMain()})
  root.addEventListener('click',e=>{
   const ver=e.target.closest('[data-bwver]')
@@ -1243,12 +1275,13 @@ async function readPage(i,token){
  count.textContent=ui('讀取中…','读取中…','Loading…')
  grid.innerHTML=''
  try{
+ if(i===5){renderForks();return}
  if(i===2){renderBaitWikiPage(token);return}
  const html=await pageCopy(i)
  if(token!==sequence)return
  const imgs=catPreviewImgs(i)
  const prevH=imgs.length?'<div class="catPreview">'+imgs.map(s=>'<img src="'+E(s)+'" alt="" loading="lazy" decoding="async">').join('')+'</div>':'<div class="catPreview single">'+ico(pictos[i])+'</div>'
- const itemCnt=i===0?1657:i===1?287:i===4?mutations.length:getPageItems(i).length
+ const itemCnt=i===0?1657:i===1?292:i===4?mutations.length:getPageItems(i).length
  const tocH=heads.length?'<div class="catToc"><div class="catTocHdr"><b>'+ui('目錄','目录','Contents')+'</b><button type="button" onclick="toggleCatToc(this)">'+ui('隱藏','隐藏','hide')+'</button></div><ol>'+heads.map((s,j)=>'<li><button type="button" onclick="goSection('+j+')">'+E(translation(s))+'</button></li>').join('')+'</ol></div>':''
  const noteH=L===2?'':'<div class="plain">'+wording.notes[i][L]+'</div>'
  const heroH='<div class="catHero"><div class="catLead">'+noteH+tocH+'</div><div class="catAside"><h3>'+E(local(names[i]))+'</h3>'+prevH+'<small>'+E(local(names[i]))+'</small><dl>'+
@@ -1261,11 +1294,25 @@ async function readPage(i,token){
  for(const b of grid.querySelectorAll('.unavailable'))b.textContent=ui('原站缺檔','原站缺图','No file')
  for(const el of grid.querySelectorAll('.wikiBody h2,.wikiBody th,.wikiBody caption')){const o=el.textContent.trim(),v=translation(o);if(o!==v)el.replaceChildren(v)}
  if(i===14)for(const td of grid.querySelectorAll('.wikiBody tr td:first-child'))td.dataset.keep='code'
+ if(i===3)prepareGuide(grid.querySelector('.wikiBody'))
  if(i===2)styleBaitWikiPage()
- bindMutations(i);bindPageEntries(i);markMatches();sectionLinks(i,grid)
+ if(i===4){
+ for(const a of grid.querySelectorAll('.wikiBody a[href$="Weather#Mini-Events"]')){
+ const nm=a.textContent.trim()
+ if(['Shiny Mini Event','Sparkling Mini Event'].includes(nm))a.href=wikiPrefix+'Weather#'+nm.replaceAll(' ','_')
+ }
+ paintAttributeSources(grid.querySelector('.wikiBody'))
+ if(L!==2)for(const a of grid.querySelectorAll('a[href*="Weather#"][href$="_Mini_Event"]')){
+ const span=a.querySelector('.boostInk')
+ if(span){span.dataset.keep='mini';span.textContent=(a.href.includes('#Shiny_')?ui('閃亮','闪亮',''):ui('閃光','闪光',''))+ui('迷你活動','迷你活动','')}
+ }
+ }bindMutations(i);if(i!==3)bindPageEntries(i);markMatches();sectionLinks(i,grid)
+ if(i===4)for(const a of grid.querySelectorAll('a[data-mut]')){
+ if(a.textContent.trim()&&!a.querySelector('img,.wikiTint,.boostInk'))a.innerHTML=wikiTint(+a.dataset.mut,a.innerHTML)
+ }
  if(pendingJump&&pendingJump.i===i){const nm=pendingJump.n,nl=nm.toLowerCase(),sl=nm.replaceAll(' ','_').toLowerCase();pendingJump=null;const bd=grid.querySelector('.wikiBody');let el=null;if(bd)for(const a of bd.querySelectorAll('a')){const tx=(a.title||a.textContent||'').trim().toLowerCase(),hf=(a.getAttribute('href')||'').toLowerCase();if(tx===nl||tx.startsWith(nl+' (')||hf.endsWith('/'+sl)||hf.endsWith('#'+sl)){el=a.closest('tr')||a.closest('li')||a;break}}if(el){setTimeout(()=>{const st=el.closest('.scrollTable');if(st){const r1=el.getBoundingClientRect(),r2=st.getBoundingClientRect();st.scrollTop+=r1.top-r2.top-st.clientHeight/2+r1.height/2}el.scrollIntoView({behavior:'smooth',block:'center'});el.classList.add('jumpHit');setTimeout(()=>el.classList.remove('jumpHit'),3600)},60)}}
  if(L!==2)translateDom(grid.querySelector('.wikiBody'),()=>token===sequence,i)
- localContent(grid)
+ localContent(grid);optionalImages(grid);if(i===4)mutationCatalogue();fwTriggerEnter(grid,'fw-enter-page')
  }catch(e){if(token===sequence){count.textContent=ui('載入失敗，請開啟原頁','加载失败，请打开原页','Could not load. Open source above.');console.error(e)}}
 }
 function goSection(j){grid.querySelectorAll('.wikiBody h2')[j]?.scrollIntoView({block:'start'})}
@@ -1281,9 +1328,9 @@ grid.addEventListener('error',missingPicture,true)
 detail.addEventListener('error',missingPicture,true)
 lang.onchange=()=>{L=lang.selectedIndex;persist("fischLang",L);init();if(selected>=0)drawMutation();else if(curEntry)drawEntry()}
 place.onchange=bait.onchange=render
-q.oninput=()=>{if(selected>=0||curEntry){closeMutation(false);tab=99}if(tab===9||tab===99)tab=q.value.trim()?99:9;if((reading||tab>=10&&tab!==99)&&grid.querySelector('.wikiBody'))markMatches();else render()}
+q.oninput=()=>{if(tab===15&&!curEntry&&selected<0&&grid.querySelector('#spPage input')){const f=grid.querySelector('#spPage input');f.value=q.value;f.oninput();return}if(selected>=0||curEntry){closeMutation(false);tab=99}if(tab===9||tab===99)tab=q.value.trim()?99:9;if((reading||tab>=10&&tab!==99)&&grid.querySelector('.wikiBody'))markMatches();else render()}
 const mLex={
-'Mutations':'一般突變|普通突变','Attributes':'特殊屬性|特殊属性','Event Mutations':'活動突變|活动突变','Limited Mutations':'限時突變|限时突变','Admin Mutations':'管理員突變|管理员突变','Exclusive Mutations':'專屬突變|专属突变','Natural':'自然釣獲|自然钓获','Fishing Rods':'魚竿|鱼竿','Fishing Rod':'魚竿|鱼竿','Companions':'夥伴|伙伴','Harpoon Guns':'魚叉槍|鱼叉枪','Spears':'魚矛|鱼矛','Localized Events':'區域活動|区域活动','Admin Event':'管理員活動|管理员活动','Admin Events':'管理員活動|管理员活动','Weather':'天氣|天气','Bait':'魚餌|鱼饵','Baits':'魚餌|鱼饵','Codes':'兌換碼|兑换码','Status Effects':'狀態效果|状态效果','Appraisal':'鑑定|鉴定','Accessories':'配件|配件','Enchants':'附魔|附魔','Enchantment':'附魔|附魔','Enchantments':'附魔|附魔','Treasure Chests':'寶箱|宝箱','Abundances':'魚群密集區|鱼群密集区','NPCs':'遊戲角色|游戏角色','Yes':'是|是','No':'否|否','Aether':'以太|以太','Miraculous':'奇蹟|奇迹','Northstarry':'北極星光|北极星光','Ascended':'昇華|升华','Darkheart':'暗黑之心|暗黑之心','Sizes':'體型|体型','Unsellable':'不可出售|不可出售','Pancake':'薄餅|薄饼','Putrid':'腐臭|腐臭','Surreal':'超現實|超现实','Glitched':'故障|故障'}
+'Mutations':'一般突變|普通突变','Attributes':'特殊屬性|特殊属性','Event Mutations':'活動突變|活动突变','Limited Mutations':'限時突變|限时突变','Admin Mutations':'管理員突變|管理员突变','Exclusive Mutations':'專屬突變|专属突变','Natural':'自然釣獲|自然钓获','Fishing Rods':'魚竿|鱼竿','Fishing Rod':'魚竿|鱼竿','Companions':'夥伴|伙伴','Harpoon Guns':'魚叉槍|鱼叉枪','Spears':'魚叉|鱼叉','Localized Events':'區域活動|区域活动','Admin Event':'管理員活動|管理员活动','Admin Events':'管理員活動|管理员活动','Weather':'天氣|天气','Bait':'魚餌|鱼饵','Baits':'魚餌|鱼饵','Codes':'兌換碼|兑换码','Status Effects':'狀態效果|状态效果','Appraisal':'鑑定|鉴定','Accessories':'配件|配件','Enchants':'附魔|附魔','Enchantment':'附魔|附魔','Enchantments':'附魔|附魔','Treasure Chests':'寶箱|宝箱','Abundances':'魚群密集區|鱼群密集区','NPCs':'遊戲角色|游戏角色','Yes':'是|是','No':'否|否','Aether':'以太|以太','Miraculous':'奇蹟|奇迹','Northstarry':'北極星光|北极星光','Ascended':'昇華|升华','Darkheart':'暗黑之心|暗黑之心','Sizes':'體型|体型','Unsellable':'不可出售|不可出售','Pancake':'薄餅|薄饼','Putrid':'腐臭|腐臭','Surreal':'超現實|超现实','Glitched':'故障|故障'}
 const mutId=new Map(mutations.map((m,i)=>[m.url,i]))
 
 const view=document.createElement('div')
@@ -1321,7 +1368,7 @@ function bindMutations(i){
    if(!m.art)row.cells[0].innerHTML=bassPreview(idx)+'<small class="bassLabel">'+previewLabel(idx)+'</small>'
    row.dataset.mut=idx;row.classList.add('mutRow')
    const a=row.cells[1].querySelector('a')
-   if(a){a.textContent=mName(m);a.setAttribute('aria-label',mName(m));a.title=ui('查看突變詳情','查看突变详情','View details');a.setAttribute('role','button')}
+   if(a){a.innerHTML=wikiTint(idx,escapeText(mName(m)));a.setAttribute('aria-label',mName(m));a.title=ui('查看突變詳情','查看突变详情','View details');a.setAttribute('role','button')}
    row.cells[2].textContent=mx(m.fields.Type)
    if(m.fields.Source)row.cells[3].textContent=m.fields.Source.split(', ').map(mx).join(L===2?', ':'、')
    row.cells[0].querySelector('a')?.setAttribute('tabindex','-1')
@@ -1343,7 +1390,8 @@ function pushCur(){
 }
 function enterView(node){
  if(selected<0&&!curEntry){originScroll=window.scrollY;originLang=L;originRow=node?.closest?.('tr')?.cells[1]?.querySelector('a')||node||document.activeElement}
- $('article').dataset.mutation='yes'
+ $('article').dataset.mutation='yes';backButton.disabled=false
+ fwPulseNavBar();fwTriggerEnter(view,'fw-enter-view')
 }
 let entrySeq=0
 const _wCache=new Map()
@@ -1359,6 +1407,8 @@ function closeMutation(restore=true){
   }
   else if(prev.k==='w')openWikiSlug(prev.slug,prev.label,null,false)
   else if(prev.k==='log')openAppLog(false)
+  else if(prev.k==='forkmat')openForkMat(prev.id,false)
+  else if(prev.k==='baitref')openBaitRef(prev.key,prev.title,prev.ids,false)
   else if(prev.k==='rodsource')openRodSource(prev.url,prev.origin,false)
   else if(prev.k==='rodpatch')showRodPatch(prev.v,prev.origin,false)
   else if(prev.k==='vh')openVersionHistory(false)
@@ -1369,7 +1419,7 @@ function closeMutation(restore=true){
   return
  }
  document.getElementById('mutCategories')?.remove();selected=-1;curEntry=null;detailStack=[];delete $('article').dataset.mutation;view.replaceChildren()
- if(!restore)return
+ syncBack();if(!restore)return
  if(originLang!==L)init()
  window.scrollTo(0,originScroll)
  if(originRow?.isConnected)originRow.focus({preventScroll:true})
@@ -1428,7 +1478,7 @@ function openWikiSlug(slug,label,node,push=true){
 function openByTarget(t,node){
  if(!t)return false
  if(t.k==='home'){reset(9);return true}
- if(t.k==='cat'){reset(jump(t.pi),curEntry?.k==='d'&&rod(curEntry.i)?{i:curEntry.i,y:window.scrollY}:null);return true}
+ if(t.k==='cat'){reset(jump(t.pi),curEntry?.k==='d'&&rod(curEntry.i)?rememberRod():null);return true}
  if(t.k==='exact'){openPageEntry(t.pi,t.idx,node);return true}
  if(t.k==='m'){openMutation(t.i,node);return true}
  if(t.k==='d'){openDataEntry(t.i,node);return true}
@@ -1451,6 +1501,352 @@ function openByTarget(t,node){
  }
  return false
 }
+const forkData=[
+['Artisan Spear','工匠魚叉','工匠鱼叉',0,0,'30,000',14,26,24,'d65942'],
+['Barbed Spear','倒刺魚叉','倒刺鱼叉',1,1,'',6,10,30,'8987be'],
+['Bone Lance','骨製魚叉','骨制鱼叉',1,1,'',16,24,4,'ffc562'],
+['Chitin Piercer','甲殼穿刺者','甲壳穿刺者',1,1,'',9,19,16,'e4ffb9'],
+['Coral Spear','珊瑚魚叉','珊瑚鱼叉',2,2,'75,000',4,20,25,'d6acff'],
+['Flimsy Spear','簡易魚叉','简易鱼叉',1,0,'150',3,0,0,'9aaabe'],
+['Icicle Impaler','冰錐魚叉','冰锥鱼叉',3,0,'1,000',9,20,10,'ffffff'],
+['Mini Spear','迷你魚叉','迷你鱼叉',1,0,'9,000',4,0,20,'989da5'],
+['Poison-Tipped Spear','淬毒魚叉','淬毒鱼叉',1,1,'',10,30,5,'a38bdf'],
+["Poseidon's Spear",'波塞冬魚叉','波塞冬鱼叉',4,0,'13,000,000',7,23,12,'61b5ff'],
+['Prism Spear','稜鏡魚叉','棱镜鱼叉',1,1,'',12,32,32,'ffacd1'],
+['Royal Spear','皇家魚叉','皇家鱼叉',5,2,'3,750,000',11,23,30,'ffd277'],
+['Steady Spear','穩固魚叉','稳固鱼叉',1,0,'15,000',6,40,2.5,'bea583'],
+['Withered Spear','凋零魚叉','凋零鱼叉',6,2,'1,750,000',15,-10,3,'b59090']]
+const forkUpdates=[['2.14.0',[6]],['2.0',[0]],['1.96.0',[2,3,10]],['1.79.0',[9]],['1.67.0',[13,4,11,7]],['1.52.0',[5,12,8,1]]]
+function forkUI(){
+ const t=ui
+ const locations=['天冠島|天冠岛|Skycrest','失落叢林|失落丛林|Lost Jungle','珊瑚堡壘|珊瑚堡垒|Coral Bastion','北極|北极|North Pole',"波塞冬的洪水風暴|波塞冬的洪水风暴|Poseidon's Storm of Floods",'王冠遺跡|王冠遗迹|Crowned Ruins','潮落之地|潮落之地|Tidefall'].map(x=>local(x))
+ const sources=[t('購買','购买','Purchasing'),t('製作','制作','Crafting'),t('圖鑑','图鉴','Bestiary')]
+ const headers=['名稱|名称|Name','地點|地点|Location','來源|来源|Source','威力|威力|Power','操控性|操控性|Handling','穿透力|穿透力|Piercing','可取得|可获取|Obtainable'].map(x=>local(x))
+ const effects=['決定捕獲進度的增長速度。威力越高，進度增長越快。|决定捕获进度的增长速度。威力越高，进度增长越快。|Determines how quickly catch progress increases. Higher power gives faster progress.','決定捕獲進度流失的速度。|决定捕获进度流失的速度。|Determines how quickly progress is lost.','決定魚叉發動斬擊的頻率。|决定鱼叉发动斩击的频率。|Determines the frequency of spear slashes.'].map(x=>local(x))
+ const name=i=>forkData[i][[1,2,0][L]]
+ const source=i=>i===0?t('長者凱托','长者凯托','Elder Kaito'):(forkData[i][4]===2?(i===4?'75% ':'100% '):'')+sources[forkData[i][4]]
+ const price=i=>!forkData[i][5]?'':forkData[i][5]+(i===6?t(' 薄荷糖',' 薄荷糖',' Peppermints'):' C$')
+ const btn=(i,img=false)=>'<button class="spLink" data-sp="'+i+'" style="color:#'+forkData[i][9]+'" title="'+escapeText(forkData[i][0])+'">'+(img?'<img src="media/fork'+i+'.webp" alt="">':'')+name(i)+'</button>'
+ const ver=v=>'<button class="spLink" onclick="openVersion(\''+v+'\')">'+t('版本 ','版本 ','Version ')+v+'</button>'
+ return {locations,sources,headers,effects,name,source,price,btn,ver}
+}
+function forkIndex(items){
+ forkData.forEach((r,i)=>{
+ let it=items.find(x=>x.name===r[0])
+ if(!it){it={name:r[0],url:wikiPrefix+r[0].replaceAll(' ','_'),fields:[],section:'Spears',_idx:items.length};items.push(it)}
+ it.fork=i;it.img='media/fork'+i+'.webp'
+ })
+}
+const FORK_MATS={
+ bone_shard:{
+  en:'Bone Shard',tw:'骨頭碎片',cn:'骨头碎片',img:'media/ing_bone_shard.webp',leg:false,
+  rel:['ancient_bone','遠古骸骨|远古骸骨|Ancient Bone',true],
+  drops:[[286,'Gloomy Crevice','幽暗裂隙','50%'],[350,'Lower Deep','深海下層','50%'],[48,'Gloomy Crevice','幽暗裂隙','25%'],[98,'Gloomy Crevice','幽暗裂隙','25%']],
+  used:[[2,15],[3,7]]
+ },
+ ancient_bone:{
+  en:'Ancient Bone',tw:'遠古骸骨',cn:'远古骸骨',img:'media/ing_ancient_bone.webp',leg:true,
+  rel:['bone_shard','骨頭碎片|骨头碎片|Bone Shard',false],
+  drops:[[286,'Gloomy Crevice','幽暗裂隙','5%'],[350,'Lower Deep','深海下層','2.5%'],[48,'Gloomy Crevice','幽暗裂隙','2.5%'],[98,'Gloomy Crevice','幽暗裂隙','2.5%']],
+  used:[[10,3]]
+ },
+ chitin_plate:{
+  en:'Chitin Plate',tw:'甲殼板',cn:'甲壳板',img:'media/ing_chitin_plate.webp',leg:false,
+  rel:null,altLeg:['Hardened Chitin','硬化甲殼|硬化甲壳|Hardened Chitin'],
+  drops:[[752,'Gloomy Crevice','幽暗裂隙','50%'],[139,'Outer Deep','深海外緣','25%'],[117,'Outer Deep','深海外緣','25%']],
+  used:[[2,7],[3,15]]
+ },
+ salvage_scrap:{
+  en:'Salvage Scrap',tw:'打撈廢鐵',cn:'打捞废铁',img:'media/ing_salvage_scrap.webp',leg:false,
+  rel:null,altLeg:['Refined Scrap','精煉廢鐵|精炼废铁|Refined Scrap'],
+  drops:[[10,'Gloomy Crevice','幽暗裂隙','50%'],[6,'Outer Deep','深海外緣','25%'],[1,'Lower Deep','深海下層','25%']],
+  used:[[2,5],[3,5]]
+ },
+ radiant_prism_scale:{
+  en:'Radiant Prism Scale',tw:'輝光稜鏡鱗片',cn:'辉光棱镜鳞片',img:'media/ing_radiant_prism_scale.webp',leg:true,
+  rel:null,altBase:['Prism Scale','稜鏡鱗片|棱镜鳞片|Prism Scale'],
+  drops:[[383,'Outer Deep','深海外緣','5%'],[186,'Outer Deep','深海外緣','2.5%'],[290,'Outer Deep','深海外緣','2.5%']],
+  used:[[10,8]]
+ }
+}
+function openForkMat(id,push=true){
+ if(!FORK_MATS[id])return
+ entrySeq++
+ if(push&&(selected>=0||curEntry))pushCur()
+ enterView(null);selected=-1;curEntry={k:'forkmat',id}
+ drawEntry();window.scrollTo(0,0);view.querySelector('h1')?.focus({preventScroll:true})
+}
+function paintForkMat(cur){
+ const m=FORK_MATS[cur.id];if(!m)return
+ const t=ui,E=escapeText,nm=L===2?m.en:L===0?m.tw:m.cn
+ const deepIdx=getPageItems(7).findIndex(a=>a.name==='The Deep')
+ const deepBtn=deepIdx>=0?'<button type="button" class="spLink" onclick="openPageEntry(7,'+deepIdx+',this)">'+t('深海','深海','The Deep')+'</button>':t('深海','深海','The Deep')
+ const fact=(k,v)=>'<div><dt>'+k+'</dt><dd>'+v+'</dd></div>'
+ const kindLabel=m.leg?t('傳說材料','传说材料','Legendary Ingredient'):t('製作材料','制作材料','Crafting Ingredient')
+ const relRow=m.rel?fact(m.rel[2]?t('傳說變體','传说变体','Legendary Variant'):t('基礎材料','基础材料','Base Material'),'<button type="button" class="spLink" onclick="openForkMat(\''+m.rel[0]+'\')">'+local(m.rel[1])+'</button>'):(m.altLeg?fact(t('傳說變體','传说变体','Legendary Variant'),local(m.altLeg[1])):(m.altBase?fact(t('基礎材料','基础材料','Base Material'),local(m.altBase[1])):''))
+ const aside='<div class="mutAside"><h3>'+E(nm)+'</h3><img class="mutPic forkMatPic" src="'+m.img+'" alt="'+E(nm)+'"><h3>'+t('基本資訊','基本信息','Information')+'</h3><dl>'+fact(t('類型','类型','Type'),kindLabel)+fact(t('區域','区域','Location'),deepBtn)+relRow+fact(t('首次加入','首次加入','Released'),'<button type="button" class="spLink" onclick="openVersion(\'1.96.0\')">'+t('版本 1.96.0','版本 1.96.0','Version 1.96.0')+'</button>')+'</dl></div>'
+ const rows=m.drops.map(([fi,enLoc,zhLoc,ch])=>{
+  const f=data[fi],fn=f?(L===2?f[0]:L===0?f[1]:simp(f[1])):'Fish #'+fi
+  const loc=L===2?enLoc:(L===0?zhLoc:simp(zhLoc))
+  return '<tr><td><button type="button" class="forkMatFish" onclick="openDataEntry('+fi+',this)"><img src="catch/'+fi+'.webp" alt=""><span>'+E(fn)+'</span></button></td><td>'+E(loc)+'</td><td class="forkMatRate">'+ch+'</td></tr>'
+ }).join('')
+ const usedHtml=m.used.map(([spIdx,qty])=>{
+  const r=forkData[spIdx],sn=r[[1,2,0][L]]
+  const pIdx=getPageItems(5).findIndex(x=>x.fork===spIdx)
+  return '<li><button type="button" class="forkMatSpear" onclick="openPageEntry(5,'+pIdx+',this)" style="color:#'+r[9]+'"><img src="media/fork'+spIdx+'.webp" alt=""><span>'+E(sn)+'</span></button> <span class="forkRecQty">×'+qty+'</span></li>'
+ }).join('')
+ view.innerHTML='<div class="mutTop"><button onclick="closeMutation()">← '+t('返回','返回','Back')+'</button><button onclick="reset(15)">'+local(names[5])+'</button><span></span>'+(deepIdx>=0?'<button onclick="openPageEntry(7,'+deepIdx+',this)">'+t('深海','深海','The Deep')+'</button>':'')+'</div>'+
+ '<h1 tabindex="-1">'+E(nm)+'</h1><div class="forkArticle"><div class="mutLayout">'+aside+'<div class="mutCopy">'+
+ '<p><b>'+E(nm)+'</b> '+t('是在 ','是在 ','is a crafting ingredient obtained from catching specific fish in ')+deepBtn+(L===2?'.':t(' 釣獲特定魚類時機率掉落的材料。',' 钓获特定鱼类时概率掉落的材料。',''))+'</p>'+
+ '<div class="forkMatNote">'+t('完美釣獲會使掉落機率<b>加倍</b>；「拾荒（Scavenging）」屬性以一半效果影響掉落率。當機率超過 <b>100%</b> 時可能一次獲得多個。','完美钓获会使掉落概率<b>加倍</b>；「拾荒（Scavenging）」属性以一半效果影响掉落率。当概率超过 <b>100%</b> 时可能一次获得多个。','Rates are <b>doubled</b> on perfect catches, and modified by <b>Scavenging</b> at half effectiveness. Exceeding <b>100%</b> can award multiple ingredients.')+'</div>'+
+ '<h2>'+t('掉落來源','掉落来源','Obtainment')+'</h2><table class="forkMatTbl"><thead><tr><th>'+t('魚類','鱼类','Fish')+'</th><th>'+t('子區域','子区域','Sublocation')+'</th><th>'+t('機率','概率','Chance')+'</th></tr></thead><tbody>'+rows+'</tbody></table>'+
+ '<h2>'+t('用於製作','用于制作','Used in Crafting')+'</h2><ul class="forkMatUsed">'+usedHtml+'</ul></div></div></div>'
+}
+function forkDetail(it){
+ const {locations,sources,headers,name,source,price,ver}=forkUI(),i=it.fork,r=forkData[i],v=forkUpdates.find(x=>x[1].includes(i))[0],t=ui
+ const go=j=>getPageItems(5).findIndex(x=>x.fork===(j+14)%14)
+ const label=name(i),mono=i===5
+ const link=(pi,key,text)=>{
+ const idx=getPageItems(pi).findIndex(a=>a.name===key)
+ return idx<0?text:'<button class="spLink" onclick="openPageEntry('+pi+','+idx+',this)">'+text+'</button>'
+ }
+ const placeName=['Skycrest','Lost Jungle','Coral Bastion','North Pole',"Poseidon's Storm of Floods",'Crowned Ruins','Tidefall'][r[3]]
+ const placeLink=link(7,placeName,locations[r[3]])
+ const money='<span class="forkGold">'+price(i)+'</span>'
+ const color=({7:'535353',8:'7550be',13:'2d1b1b'})[i]||r[9]
+ const hexToRgb=hx=>[parseInt(hx.slice(0,2),16),parseInt(hx.slice(2,4),16),parseInt(hx.slice(4,6),16)]
+ const fact=(k,v)=>'<div><dt>'+k+'</dt><dd>'+v+'</dd></div>'
+ const panel='<div class="mutAside"><h3>'+label+'</h3><img class="mutPic" src="'+(mono?'media/forkflimsy.webp':it.img)+'" alt="'+label+'"><h3>'+t('基本資訊','基本信息','Information')+'</h3><dl>'+fact(headers[1],placeLink)+fact(headers[2],source(i))+(price(i)?fact(t('價格','价格','Price'),money):'')+'</dl><h3>'+t('屬性','属性','Stats')+'</h3><dl>'+r.slice(6,9).map((n,j)=>fact(headers[j+3],'<span style="color:'+(n<0?'#ff7979':n===0?'#9da6b2':'inherit')+'">'+n+'</span>')).join('')+'</dl><h3>'+t('配色','配色','Colors')+'</h3><dl>'+fact(t('選單','菜单','Menu'),'<i style="background:#'+color+'"></i> #'+color)+'</dl></div>'
+ const trivInfo=({5:['Flimsy Rod',t('簡易釣竿','简易钓竿','Flimsy Rod')],12:['Steady Rod',t('穩固釣竿','稳固钓竿','Steady Rod')]})[i]
+ const hasTrivia=!!trivInfo
+ const mutBtn=(enMut)=>{
+  const mi=mutations.findIndex(x=>(x.name||'').toLowerCase()===enMut.toLowerCase())
+  if(mi<0)return escapeText(enMut)
+  const val=mutations[mi].fields?.Value||''
+  const lbl=L===2?enMut:mName(mutations[mi])
+  return '<button type="button" class="forkMutLink" onclick="openMutation('+mi+')">'+mutStyled(mi,escapeText(lbl))+'</button>'+(val?' <span class="forkMutVal">('+escapeText(val)+')</span>':'')
+ }
+ const forkOv={
+  0:{desc:['手工打磨至工匠滿意為止，並因此獲得祝福。','手工打磨至工匠满意为止，并因此获得祝福。','Balanced by hand until the craftsman was satisfied, and blessed for the trouble.'],paras:[]},
+  1:{desc:null,paras:[
+   ['倒刺魚叉是相當不錯的刺魚選擇，擁有良好的操控性、全遊戲最高的穿透力以及不錯的威力。','倒刺鱼叉是相当不错的刺鱼选择，拥有良好的操控性、全游戏最高的穿透力以及不错的威力。','The Barbed Spear is a great choice for spear fishing; featuring good Handling, the best Piercing of any spear, and good Power.'],
+   ['高穿透力搭配不錯的操控性與威力，讓玩家比使用初期魚叉更容易累積捕獲進度。','高穿透力搭配不错的操控性与威力，让玩家比使用初期鱼叉更容易累积捕获进度。','Its high Piercing allows the player to have an easier time catching than other spears, and its good Handling and Power ratio make increasing progress easier.'],
+   ['總體而言，倒刺魚叉非常適合用來取代低階魚叉。','总体而言，倒刺鱼叉非常适合用来取代低阶鱼叉。','Overall, the Barbed Spear is a great piece of equipment for players to use while spear fishing, offering easier catching than lower stage spears.']
+  ]},
+  2:{desc:['以深淵骸骨碎片製成的異常長矛，能輕鬆貫穿強韌的魚類，並為漁獲賦予原始骨髓之力。','以深渊骸骨碎片制成的异常长矛，能轻松贯穿强韧的鱼类，并为渔获赋予原始骨髓之力。','An unusually long spear fashioned from abyssal bone fragments, piercing through resilient fish with ease while imbuing catches with primal marrow.'],paras:[]},
+  3:{desc:['由堅硬深海甲殼鍛造，強化尖端可穿透厚重鱗甲，面對大型目標時威力更強。','由坚硬深海甲壳锻造，强化尖端可穿透厚重鳞甲，面对大型目标时威力更强。','Crafted from hardened deep-sea chitin, its reinforced tip penetrates tough ocean hides, surging in power when facing larger targets.'],paras:[]},
+  4:{desc:['...','...','...'],paras:[
+   ['珊瑚魚叉是相當不錯的刺魚選擇，擁有極佳的穿透力、高操控性以及不錯的威力。','珊瑚鱼叉是相当不错的刺鱼选择，拥有极佳的穿透力、高操控性以及不错的威力。','The Coral Spear is a great choice for spear fishing; its incredible Piercing, high Handling and good Power.'],
+   ['高穿透力、高操控性與不錯的威力讓玩家能以持續斬擊輕鬆且極快地捕獲魚類；此外它附帶一個售價倍率偏低的突變（1.8×）。','高穿透力、高操控性与不错的威力让玩家能以持续斩击轻松且极快地捕获鱼类；此外它附带一个售价倍率偏低的突变（1.8×）。','Its high Piercing, high Handling, and good Power allows the player to catch fish easy and extremely fast with constant slashes. Additionally, it features a very poor mutation at a 1.8× value multiplier.'],
+   ['總體而言，珊瑚魚叉能讓你又快又穩地刺魚，缺點是金幣收益偏低。','总体而言，珊瑚鱼叉能让你又快又稳地刺鱼，缺点是金币收益偏低。','Overall, the Coral Spear is a good piece of equipment for players to use while spear fishing. Allowing players to catch fish easy and fast, offset by its very poor C$ gains.']
+  ]},
+  5:{desc:['...','...','...'],paras:[
+   ['簡易魚叉是預設入門魚叉，各項屬性皆為最低，沒有操控性與穿透力，威力也非常低，很快就會被失落叢林中販售的其他魚叉取代。','简易鱼叉是默认入门鱼叉，各项属性皆为最低，没有操控性与穿透力，威力也非常低，很快就会被失落丛林中贩售的其他鱼叉取代。','The Flimsy Spear is the default spear. It has the lowest stats across all categories, featuring no Handling, Piercing, and very low Power. It is quickly replaced by one of the other spears for sale in the Lost Jungle.'],
+   ['總體而言，它是一款簡單的入門裝備，用來讓玩家先熟悉刺魚玩法，再升級至更強的魚叉。','总体而言，它是一款简单的入门装备，用来让玩家先熟悉刺鱼玩法，再升级至更强的鱼叉。','Overall, the Flimsy Spear is a simple and introductory piece of equipment designed to introduce players to spear fishing before moving on to stronger, more capable spears.']
+  ]},
+  6:{desc:['僅限 Fischmas 3 期間取得；從北極最長的冰柱折斷而成。每次刺擊都會震動頭頂冰柱，直到冰柱墜落帶來爆發進度。所有魚類皆有 25% 機率獲得 Icicled 突變。','仅限 Fischmas 3 期间获得；从北极最长的冰柱折断而成。每次刺击都会震动头顶冰柱，直到冰柱坠落带来爆发进度。所有鱼类皆有 25% 概率获得 Icicled 突变。','Only obtainable during Fischmas 3; Snapped from the longest icicle at the North Pole. Every jab rattles the icicles overhead until one crashes down for a burst of progress. All fish have a 25% chance to be Icicled.'],paras:[
+   ['冰錐魚叉屬於入門魚叉，屬性適中，但被動技能可讓玩家更容易捕獲體型較大的魚。','冰锥鱼叉属于入门鱼叉，属性适中，但被动技能可让玩家更容易捕获体型较大的鱼。',"The Icicle Impaler is a beginner spear, offering modest stats. Additionally, its ability allows catching larger fish more easily."]
+  ]},
+  7:{desc:['...','...','...'],paras:[
+   ['迷你魚叉是簡易魚叉的小幅升級，沒有操控性、威力偏低，但穿透力極高，很快會被失落叢林裡的其他魚叉取代。','迷你鱼叉是简易鱼叉的小幅升级，没有操控性、威力偏低，但穿透力极高，很快会被失落丛林里的其他鱼叉取代。','The Mini Spear is a small upgrade from Flimsy Spear. It has okay stats across most categories, featuring no Handling, very low Power, but an extremely high piercing stat. It is quickly replaced by one of the other spears for sale in the Lost Jungle.'],
+   ['總體而言，它同樣屬於幫助新手適應刺魚節奏的入門裝備。','总体而言，它同样属于帮助新手适应刺鱼节奏的入门装备。','Overall, the Mini Spear is a simple and introductory piece of equipment designed to introduce players to spear fishing before moving on to stronger, more capable spears.']
+  ]},
+  8:{desc:['...','...','...'],paras:[
+   ['淬毒魚叉是相當不錯的刺魚選擇，擁有中高操控性、不錯的穿透力與相當出色的威力。','淬毒鱼叉是相当不错的刺鱼选择，拥有中高操控性、不错的穿透力与相当出色的威力。','The Poison-Tipped Spear is a great choice for spear fishing; featuring moderately high Handling, decent Piercing, and amazing Power.'],
+   ['高威力搭配中高操控性與穿透力，讓進度提升比其他同級魚叉更加輕鬆快速。','高威力搭配中高操控性与穿透力，让进度提升比其他同级鱼叉更加轻松快速。','Its high Power allows the player to increase progress speed easier than other Spears, aided by its moderately high Handling and Piercing.'],
+   ['總體而言，它在同等級魚叉中提供更省力且更快速的捕獲體驗。','总体而言，它在同等级鱼叉中提供更省力且更快速的捕获体验。','Overall, the Poison-Tipped Spear is a great piece of equipment for players to use while spear fishing, offering easier and faster catching for its level.']
+  ]},
+  9:{desc:['...','...','...'],paras:[
+   ['波塞冬魚叉是極具實力的刺魚選擇，擁有極高穿透力、優異操控性、強大威力以及良好的金幣收益。','波塞冬鱼叉是极具实力的刺鱼选择，拥有极高穿透力、优异操控性、强大威力以及良好的金币收益。',"The Poseidon's Spear is a remarkable choice for spear fishing. It has incredible Piercing, excellent Handling, great Power, and good C$ gains."],
+   ['持續斬擊能極快捕獲魚類，並附帶高達 8.5× 倍率的突變。','持续斩击能极快捕获鱼类，并附带高达 8.5× 倍率的突变。','Its high Piercing, high Handling, and good Power allows the player to catch fish easy and exceedingly fast with constant slashes. Additionally, it features a high mutation at an 8.5× value multiplier.'],
+   ['總體而言，它是兼具效率與金幣收益的頂級魚叉之一。','总体而言，它是兼具效率与金币收益的顶级鱼叉之一。',"Overall, the Poseidon's Spear is a good piece of equipment for players to use while spear fishing, allowing players to catch fish easy and fast with solid C$ gains."]
+  ]},
+  10:{desc:['以輝光稜鏡鱗片鍛造，這把絢麗的魚叉將迅捷斬擊化為強大動能，並帶來亮眼收益。','以辉光棱镜鳞片锻造，这把绚丽的鱼叉将迅捷斩击化为强大动能，并带来亮眼收益。','Forged with radiant prism scales, this vibrant spear channels rapid striking speed into devastating kinetic force while bestowing brilliant yields.'],paras:[]},
+  11:{desc:['...','...','...'],paras:[
+   ['皇家魚叉擁有高穿透力、高操控性以及適中的威力。','皇家鱼叉拥有高穿透力、高操控性以及适中的威力。','The Royal Spear is a Spear featuring high Piercing, Handling, and moderate Power.'],
+   ['出色的綜合屬性讓捕獲十分輕鬆，同時具備 <b>35%</b> 機率皇家突變（9.4×）與 <b>35%</b> 機率邁達斯突變（2.5×），擁有極佳的收益上限。','出色的综合属性让捕获十分轻松，同时具备 <b>35%</b> 概率皇家突变（9.4×）与 <b>35%</b> 概率迈达斯突变（2.5×），拥有极佳的收益上限。','Its strong set of stats allows the player to catch fish with ease. Additionally, it features a <b>35%</b> chance for Royal (9.4×) and a <b>35%</b> chance for Midas (2.5×), possessing great value-maximization potential.'],
+   ['總體而言，皇家魚叉是相當可靠的刺魚裝備。','总体而言，皇家鱼叉是相当可靠的刺鱼装备。','Overall, the Royal Spear is a reliable Spear for players to use while spear fishing.']
+  ]},
+  12:{desc:['...','...','...'],paras:[
+   ['穩固魚叉是簡易魚叉的直接升級版，擁有全魚叉中最高的操控性、中等穿透力與良好的威力。','稳固鱼叉是简易鱼叉的直接升级版，拥有全鱼叉中最高的操控性、中等穿透力与良好的威力。','The Steady Spear is a direct upgrade to the Flimsy Spear with superior stats; featuring the highest Handling of any spear, moderate Piercing, and good Power.'],
+   ['由於入手門檻低且屬性紮實，在製作更高階魚叉之前，它被普遍視為最佳新手魚叉。','由于入手门槛低且属性扎实，在制作更高阶鱼叉之前，它被普遍视为最佳新手鱼叉。','Overall, the Steady Spear is widely considered the best beginner spear due to its ease of obtainment and good stats before crafting stronger spears.']
+  ]},
+  13:{desc:['...','...','...'],paras:[
+   ['凋零魚叉是非常強力的刺魚選擇，儘管操控性極低，但擁有中等穿透力、極高威力以及極佳的金幣收益。','凋零鱼叉是非常强力的刺鱼选择，尽管操控性极低，但拥有中等穿透力、极高威力以及极佳的金币收益。','The Withered Spear is an amazing choice for spear fishing; while having very low Handling, it offers moderate Piercing, extremely high Power, and great C$ gains.'],
+   ['極高威力讓進度條飛速增長，同時附帶高達 9.5× 價值的凋零突變。','极高威力让进度条飞速增长，同时附带高达 9.5× 价值的凋零突变。','Its extremely high Power allows catching fish very fast by gaining progress quickly. Additionally, it features a very high mutation at a 9.5× value multiplier.'],
+   ['總體而言，它兼具極高效率與頂尖收益。','总体而言，它兼具极高效率与顶尖收益。','Overall, the Withered Spear is an incredible piece of equipment for players to use while spear fishing. Allowing players to catch fish easy and fast, with good C$ gains.']
+  ]}
+ }
+ const forkAbil={
+  0:[['mut',['<b>25%</b> '+t('機率獲得 ','概率获得 ','chance for ')+mutBtn("Kaito's Blessing")]]],
+  2:[['mut',['<b>20%</b> '+t('機率獲得 ','概率获得 ','chance for ')+mutBtn('Skeletal')]],['mech',[t('每捕獲 <b>3</b> 條魚，額外獲得 1 條當前魚池的魚：','每捕获 <b>3</b> 条鱼，额外获得 1 条当前鱼池的鱼：','Every <b>3</b> catches, gives an additional fish from the current pool:'),'sub:<b>100%</b> '+t('機率獲得 ','概率获得 ','chance for ')+mutBtn('Skeletal')]]],
+  3:[['mech',[t('魚體型越大，提供的威力越高。','鱼体型越大，提供的威力越高。','Larger sized fish give more Power.'),'sub:'+t('最高可獲得 <b>+10</b> 威力。','最高可获得 <b>+10</b> 威力。','Up to <b>+10</b> Power.')]]],
+  4:[['mut',['<b>100%</b> '+t('機率獲得 ','概率获得 ','chance for ')+mutBtn('Coral')]]],
+  6:[['mut',['<b>25%</b> '+t('機率獲得 ','概率获得 ','chance for ')+mutBtn('Icicled')]],['mech',[t('點擊 <b>6–8</b> 次後，頭頂冰柱會墜落並提供 <b>+17%</b> 進度，隨後進入 3 秒冷卻。','点击 <b>6–8</b> 次后，头顶冰柱会坠落并提供 <b>+17%</b> 进度，随后进入 3 秒冷却。','<b>After 6–8 clicks, an icicle breaks from the top, granting +17% progress. Afterwards, a 3 second cooldown begins.</b>'),'sub:'+t('每根冰柱需 1.5 秒重新生長。','每根冰柱需 1.5 秒重新生长。','An icicle takes 1.5 seconds to regrow.')]]],
+  9:[['mut',['<b>20%</b> '+t('機率獲得 ','概率获得 ','chance for ')+mutBtn('Tidal Surge')]],['uniq',[t("裝備時按下 <code>右鍵</code> / <code>L2</code> / <code>切換</code> 可變形為 <b>Poseidon's Lance</b> 釣竿。","装备时按下 <code>右键</code> / <code>L2</code> / <code>切换</code> 可变形为 <b>Poseidon's Lance</b> 钓竿。","Can be turned into a <b>Poseidon's Lance</b> Fishing Rod by pressing <code>RClick</code> / <code>L2</code> / <code>Switch</code>.")]]],
+  10:[['money',['<b>+30%</b> '+t('魚類重量','鱼类重量','Fish Weight')]],['mut',['<b>35%</b> '+t('機率獲得 ','概率获得 ','chance for ')+mutBtn('Prism')]],['mech',[t('觸發斬擊效果時：','触发斩击效果时：','When a slash effect is triggered:'),'sub:'+t('獲得 <b>+1%</b> 強制收線速度','获得 <b>+1%</b> 强制收线速度','Grants +1% Forced Progress Speed'),'sub:'+t('連續 1 秒未觸發斬擊後重置強制收線速度','连续 1 秒未触发斩击后重置强制收线速度','After 1s without slashes, Forced Progress Speed is reset')]]],
+  11:[['mut',['<b>35%</b> '+t('機率獲得 ','概率获得 ','chance for ')+mutBtn('Royal'),'<b>35%</b> '+t('機率獲得 ','概率获得 ','chance for ')+mutBtn('Midas')]]],
+  13:[['mut',['<b>25%</b> '+t('機率獲得 ','概率获得 ','chance for ')+mutBtn('Withered')]]]
+ }
+ const abilSecName={mut:t('突變','突变','Mutations'),money:t('收益','收益','Money'),mech:t('特殊機制','特殊机制','Mechanics'),uniq:t('專屬效果','专属效果','Unique')}
+ const hasAbil=!!forkAbil[i]
+ const li=L===2?2:L===0?0:1
+ const secs=[
+  ['ov',t('概述','概述','Overview')],
+  hasAbil?['ab',t('技能與被動','技能与被动','Ability')]:null,
+  ['ob',t('取得方式','获取方式','Obtainment')],
+  hasTrivia?['tr',t('趣聞','趣闻','Trivia')]:null,
+  ['ch',t('更新歷史','更新历史','Change History')],
+  ['nv',t('導覽','导航','Navigation')]
+ ].filter(Boolean)
+ const h=id=>'<h2 id="forkSec_'+id+'">'+secs.find(s=>s[0]===id)[1]+'</h2>'
+ const toc='<details open class="forkToc"><summary>'+t('目錄','目录','Contents')+'</summary><ol>'+secs.map(([id,tx])=>'<li><button class="spLink" onclick="document.getElementById(\'forkSec_'+id+'\').scrollIntoView()">'+tx+'</button></li>').join('')+'</ol></details>'
+ const intro='<b>'+label+'</b>'+t('可在','可在',' is available in ')+placeLink+(price(i)?t('取得，價格為 ','获得，价格为 ',' for ')+money:t('製作','制作',' through crafting'))+(L===2?'.':'。')
+ const ovData=forkOv[i]||{desc:null,paras:[]}
+ const ovHtml=(ovData.desc?'<div class="forkDescBox">'+escapeText(ovData.desc[li])+'</div>':'')+ovData.paras.map(p=>'<p>'+p[li]+'</p>').join('')+'<p class="forkStatSum">'+r.slice(6,9).map((n,j)=>headers[j+3]+' '+n).join(' · ')+'</p>'
+ let abilHtml=''
+ if(hasAbil){
+  const txAbil=color==='2d1b1b'||color==='535353'?'#d8b4b4':'#'+color
+  const groupsHtml=forkAbil[i].map(([gk,arr])=>{
+   let items=''
+   for(let k=0;k<arr.length;k++){
+    const line=arr[k]
+    if(line.startsWith('sub:'))continue
+    let subs=''
+    while(k+1<arr.length&&arr[k+1].startsWith('sub:')){k++;subs+='<li>'+arr[k].slice(4)+'</li>'}
+    items+='<li>'+line+(subs?'<ul>'+subs+'</ul>':'')+'</li>'
+   }
+   return '<div class="forkAbilGrp"><b>'+abilSecName[gk]+'</b><ul>'+items+'</ul></div>'
+  }).join('')
+  abilHtml=h('ab')+'<div class="forkAbilBox" style="--fa-col:'+txAbil+'"><div class="forkAbilHdr"><img src="'+(mono?'media/forkflimsy.webp':it.img)+'" alt=""><span>'+t(label+' 的技能',label+' 的技能',label+"'s Ability")+'</span></div><div class="forkAbilBody">'+groupsHtml+'</div></div>'
+ }
+ const explorer=link(11,'Explorer',t('探險家','探险家','Explorer'))
+ const kaito=link(11,'Elder Kaito',t('長者凱托','长者凯托','Elder Kaito'))
+ const teddy=link(11,'Diver Teddy',t('潛水員泰迪','潜水员泰迪','Diver Teddy'))
+ const locCap=t('購買位置','购买位置','Location Context')
+ const locFig=src=>'<figure class="forkLocFig"><img src="'+src+'" alt="'+locCap+'"><figcaption>'+locCap+'</figcaption></figure>'
+ const recipes={
+  1:{lvl:0,price:'0 C$',items:[[1,'Driftwood',t('浮木','浮木','Driftwood'),'Shrouded','media/14.webp',14,'fish'],[1,'Barbed Spearhead',t('倒刺矛頭','倒刺矛头','Barbed Spearhead'),'','media/ing_barbed_spearhead.webp',233,'p13']]},
+  2:{lvl:50,price:'0 C$',items:[[15,'Bone Shard',t('骨頭碎片','骨头碎片','Bone Shard'),'','media/ing_bone_shard.webp','bone_shard','mat'],[7,'Chitin Plate',t('甲殼板','甲壳板','Chitin Plate'),'','media/ing_chitin_plate.webp','chitin_plate','mat'],[5,'Salvage Scrap',t('打撈廢鐵','打捞废铁','Salvage Scrap'),'','media/ing_salvage_scrap.webp','salvage_scrap','mat']]},
+  3:{lvl:50,price:'0 C$',items:[[7,'Bone Shard',t('骨頭碎片','骨头碎片','Bone Shard'),'','media/ing_bone_shard.webp','bone_shard','mat'],[15,'Chitin Plate',t('甲殼板','甲壳板','Chitin Plate'),'','media/ing_chitin_plate.webp','chitin_plate','mat'],[5,'Salvage Scrap',t('打撈廢鐵','打捞废铁','Salvage Scrap'),'','media/ing_salvage_scrap.webp','salvage_scrap','mat']]},
+  8:{lvl:0,price:'0 C$',items:[[1,'Driftwood',t('浮木','浮木','Driftwood'),'Poisoned','media/14.webp',14,'fish'],[1,'Poisonous Spearhead',t('毒刺矛頭','毒刺矛头','Poisonous Spearhead'),'','media/2495.webp',237,'p13']]},
+  10:{lvl:120,price:'0 C$',items:[[3,'Ancient Bone',t('遠古骸骨','远古骸骨','Ancient Bone'),'','media/ing_ancient_bone.webp','ancient_bone','mat'],[8,'Radiant Prism Scale',t('輝光稜鏡鱗片','辉光棱镜鳞片','Radiant Prism Scale'),'','media/ing_radiant_prism_scale.webp','radiant_prism_scale','mat'],[1,'Bigfin Squid',t('大鰭魷魚','大鳍鱿鱼','Bigfin Squid'),'Luminous','catch/484.webp',484,'fish']]}
+ }
+ let how=''
+ if(i===5||i===7||i===12){
+  const fimg=i===5?'media/forklost.webp':i===7?'media/forkloc_mini.webp':'media/forkloc_steady.webp'
+  how='<p>'+t('可在 ','可在 ','The '+forkData[i][0]+' can be purchased next to the ')+(L===2?explorer+' at '+placeLink+' for '+money+'.':placeLink+t(' 的 ',' 的 ','')+explorer+t(' 旁花費 ',' 旁花费 ','')+money+t(' 購買。',' 购买。',''))+'</p>'+locFig(fimg)
+ }else if(i===4){
+  how='<p>'+t('可在 ','可在 ','The Coral Spear can be purchased at the back of the ')+placeLink+(L===2?' for '+money+'. It requires <b>75%</b> Coral Bastion Bestiary completion.':t(' 深處花費 ',' 深处花费 ','')+money+t(' 購買，需要完成 <b>75%</b> 珊瑚堡壘圖鑑。',' 购买，需要完成 <b>75%</b> 珊瑚堡垒图鉴。',''))+'</p>'+locFig('media/forkloc_coral.webp')
+ }else if(i===11){
+  how='<p>'+t('可在 ','可在 ','The Royal Spear can be purchased at the entrance of the ')+placeLink+(L===2?' for '+money+'. It requires <b>100%</b> Crowned Ruins Bestiary completion.':t(' 入口處花費 ',' 入口处花费 ','')+money+t(' 購買，需要完成 <b>100%</b> 王冠遺跡圖鑑。',' 购买，需要完成 <b>100%</b> 王冠遗迹图鉴。',''))+'</p>'+locFig('media/forkloc_royal.webp')
+ }else if(i===13){
+  how='<p>'+t('可在 ','可在 ','The Withered Spear can be purchased next to ')+(L===2?teddy+' at '+placeLink+' for '+money+'. It requires <b>100%</b> Tidefall Bestiary completion.':placeLink+' '+teddy+t(' 旁花費 ',' 旁花费 ','')+money+t(' 購買，需要完成 <b>100%</b> 潮落之地圖鑑。',' 购买，需要完成 <b>100%</b> 潮落之地图鉴。',''))+'</p>'+locFig('media/forkloc_withered.webp')
+ }else if(i===0){
+  how='<p>'+t('可在 ','可在 ','The Artisan Spear can be purchased at ')+placeLink+(L===2?' from '+kaito+' for '+money+'.':t(' 城內的 ',' 城内的 ','')+kaito+t(' 處花費 ',' 处花费 ','')+money+t(' 購買。',' 购买。',''))+'</p>'
+ }else if(i===6){
+  how='<p>'+t('可在 ','可在 ','Purchased at the ')+placeLink+(L===2?' for '+money+', at GPS <code>16960, 144, -14484</code>.':t('（GPS <code>16960, 144, -14484</code>）花費 ','（GPS <code>16960, 144, -14484</code>）花费 ','')+money+t(' 購買。',' 购买。',''))+'</p>'
+ }else if(i===9){
+  how='<p>'+t("裝備 <b>Poseidon's Lance</b> 後按下右鍵 / L2 / 切換鍵即可切換為魚叉形態。","装备 <b>Poseidon's Lance</b> 后按下右键 / L2 / 切换键即可切换为鱼叉形态。","Obtained by switching <b>Poseidon's Lance</b> into a spear by pressing <code>RClick</code> / <code>L2</code> / <code>Switch</code> while equipped.")+'</p>'
+ }else if(recipes[i]){
+  const rc=recipes[i]
+  const mutTag=enM=>{
+   if(!enM)return ''
+   const mi=mutations.findIndex(x=>(x.name||'').toLowerCase()===enM.toLowerCase())
+   if(mi<0)return escapeText(enM)+' '
+   const lbl=L===2?enM:mName(mutations[mi])
+   return '<button type="button" class="forkMutLink" onclick="openMutation('+mi+')">'+mutStyled(mi,escapeText(lbl))+'</button> '
+  }
+  const ingIcon=(en,imgSrc,kind)=>kind==='fish'?'catch/'+(en==='Driftwood'?14:484)+'.webp':imgSrc
+  const rows=rc.items.map(([n,enNm,nm,mut,imgSrc,di,kind])=>{
+   const ic='<img class="forkRecIco" src="'+ingIcon(enNm,imgSrc,kind)+'" alt="">'
+   const nameEl=kind==='fish'&&di>=0
+    ?'<button type="button" class="spLink forkRecFish" onclick="openDataEntry('+di+',this)">'+nm+'</button>'
+    :kind==='p13'&&di>=0
+     ?'<button type="button" class="spLink forkRecItemBtn" onclick="openPageEntry(13,'+di+',this)">'+nm+'</button>'
+     :kind==='mat'
+      ?'<button type="button" class="spLink forkRecItemBtn" onclick="openForkMat(\''+di+'\')">'+nm+'</button>'
+      :'<span class="forkRecItem">'+nm+'</span>'
+   return '<li>'+ic+mutTag(mut)+nameEl+' <span class="forkRecQty">×'+n+'</span></li>'
+  }).join('')
+  const lvlVal=rc.lvl?('<b>'+rc.lvl+'</b>'):('<b>'+t('無','无','None')+'</b>')
+  const lvlRow='<div class="forkRecLvl"><span class="forkRecLbl">'+t('等級','等级','Level')+'</span>'+t('需求：','需求：',' Requirement: ')+lvlVal+'</div>'
+  const priceRow='<div class="forkRecPrice">'+t('價格：','价格：','Price: ')+'<span>'+rc.price+'</span></div>'
+  const cCap=t('鍛造台位置','锻造台位置','Anvil Location')
+  how='<p>'+t('可在 ','可在 ','The '+forkData[i][0]+' can be crafted by using the Spear Crafting anvil located in ')+placeLink+(L===2?':':t(' 的魚叉鍛造台製作：',' 的鱼叉锻造台制作：',''))+'</p><div class="forkRecipe">'+lvlRow+'<div class="forkRecSec"><b>'+t('製作材料：','制作材料：','Ingredients:')+'</b><ul>'+rows+'</ul></div>'+priceRow+'</div><figure class="forkLocFig"><img src="media/forkloc_craft.webp" alt="'+cCap+'"><figcaption>'+cCap+'</figcaption></figure>'
+ }else{
+  how='<p>'+placeLink+' · '+source(i)+(price(i)?' · '+money:'')+'</p>'
+ }
+ let trivia=''
+ if(hasTrivia){
+  const rodIdx=data.findIndex((x,j)=>rod(j)&&x[0]===trivInfo[0])
+  const rodBtn=rodIdx>=0?'<button class="spLink" onclick="openDataEntry('+rodIdx+',this)">'+trivInfo[1]+'</button>':trivInfo[1]
+  trivia=h('tr')+'<ul class="forkTrivia"><li>'+t(label+' 的設計與名稱直接靈感源自 ',label+' 的设计与名称直接灵感源自 ','The design and name of the '+forkData[i][0]+' is directly inspired by the ')+rodBtn+(L===2?'.':'。')+'</li></ul>'
+ }
+ const group=j=>j===0||j===6?3:forkData[j][4]
+ const cardBtn=j=>{
+  const hx=forkData[j][9],[rr,gg,bb]=hexToRgb(hx)
+  const bg='rgba('+rr+','+gg+','+bb+',0.16)',bd='rgba('+rr+','+gg+','+bb+',0.38)'
+  const active=j===i?' is-active':''
+  const txCol=(j===7)?'#b0b6be':'#'+hx
+  return '<button type="button" class="forkNavCard'+active+'" data-sp="'+j+'"'+(j===i?' disabled':'')+' style="--fc-bg:'+bg+';--fc-bd:'+bd+';--fc-tx:'+txCol+'" title="'+escapeText(forkData[j][0])+'"><img src="media/fork'+j+'.webp" alt=""><span>'+name(j)+'</span></button>'
+ }
+ const navRows=[
+  [2,t('圖鑑','图鉴','Bestiary')],
+  [1,t('製作','制作','Crafting')],
+  [0,t('購買','购买','Purchasable')],
+  [3,t('其他','其他','Misc')]
+ ].map(([k,lb])=>'<details class="forkNavSec"'+(group(i)===k?' open':'')+'><summary><span>'+lb+'</span></summary><div class="forkNavGrid">'+forkData.map((_,j)=>group(j)===k?cardBtn(j):'').join('')+'</div></details>').join('')
+ const nav='<details open class="forkNav"><summary class="forkNavMaster"><span>'+local(names[5])+'</span></summary><div class="forkNavBody">'+navRows+'</div></details>'
+ view.innerHTML='<div class="mutTop"><button onclick="closeMutation()">← '+t('返回','返回','Back')+'</button><button onclick="reset(15)">'+local(names[5])+'</button><span></span><button onclick="openPageEntry(5,'+go(i-1)+',this,false)">‹ '+t('上一支','上一支','Prev')+'</button><button onclick="openPageEntry(5,'+go(i+1)+',this,false)">'+t('下一支','下一支','Next')+' ›</button></div><h1 tabindex="-1">'+label+'</h1><div class="forkArticle"><div class="mutLayout">'+panel+'<div class="mutCopy"><p>'+intro+'</p>'+toc+h('ov')+ovHtml+abilHtml+h('ob')+how+'</div></div>'+trivia+h('ch')+'<p class="forkHistLine">'+t('首次加入於 ','首次加入于 ','Released in ')+ver(v)+'</p>'+h('nv')+nav+'</div>'
+ const box=view.querySelector('.forkNav')
+ box.onclick=e=>{const b=e.target.closest('[data-sp]');if(b&&!b.disabled)openPageEntry(5,go(+b.dataset.sp),b)}
+}
+function renderForks(){
+ const {locations,sources,headers,effects,name,source,price,btn,ver}=forkUI(),t=ui
+ const sections=['魚叉屬性|鱼叉属性|Spear Stats','魚叉一覽|鱼叉一览|List of Spears','更新歷史|更新历史|Change History','導覽|导航|Navigation'].map(x=>local(x))
+ const h=j=>'<h2 id="spHead'+j+'">'+sections[j]+'</h2>'
+ const all=t('全部','全部','All'),yes=t('是','是','Yes'),no=t('否','否','No')
+ const group=(k,j,opts)=>'<div><b>'+headers[j]+'</b>'+opts.map((x,n)=>'<button data-g="'+k+'" data-opt="'+(n-1)+'">'+x+'</button>').join('')+'</div>'
+ const stat=t('屬性','属性','Stats')
+ const th=(x,j)=>'<th><button data-order="'+j+'">'+x+'</button></th>'
+ const nav=[[19,20,21,22],[8,7],[2,13,18],[17,0,1,6,5]]
+ grid.innerHTML='<div id="spPage" data-keep="forks"><aside><b>'+local(names[5])+'</b><img src="media/forkhero.webp" alt=""><b>'+t('基本資訊','基本信息','Information')+'</b><p>'+t('類型　捕魚裝備','类型　捕鱼装备','Type · Fishing equipment')+'</p></aside><p>'+t('魚叉是用來刺魚的主要工具。遊戲中共有 14 支魚叉，各有優缺點。取得後可在裝備包中找到。','鱼叉是用来刺鱼的主要工具。游戏中共有 14 支鱼叉，各有优缺点。获得后可在装备包里找到。','Spears are used for spear fishing. There are 14 spears, each with different strengths. Find your spears in the Equipment Bag.')+'</p><details open class="spToc"><summary>'+t('目錄','目录','Contents')+'</summary><ol>'+sections.map((x,i)=>'<li><button data-head="'+i+'">'+x+'</button></li>').join('')+'</ol></details>'+h(0)+'<details open class="spInfo"><summary>'+t('刺魚屬性說明','刺鱼属性说明','Spear Fishing Stats')+'</summary><table><thead><tr>'+th(stat,0)+th(t('作用','作用','Function'),1)+'</tr></thead><tbody>'+effects.map((x,i)=>'<tr><td><b>'+headers[i+3]+'</b></td><td>'+x+'</td></tr>').join('')+'</tbody></table></details>'+h(1)+'<div class="mutFilters"><button data-reset>'+t('重設全部','重置全部','Reset all')+'</button>'+group(0,1,[all,...locations])+group(1,2,[all,...sources])+group(2,6,['',yes,no]).replace(/<button data-g="2" data-opt="-1"><\/button>/,'')+'<label>'+t('搜尋','搜索','Search')+' <input type="search" placeholder="'+t('輸入魚叉名稱','输入鱼叉名称','Type to search…')+'"></label><output aria-live="polite"></output></div><div class="spScroll"><table class="spList"><thead><tr><th colspan="3">'+local(names[5])+'</th><th colspan="4">'+stat+'<button id="spFold" aria-expanded="true">▼</button></th></tr><tr>'+headers.map(th).join('')+'</tr></thead><tbody></tbody></table></div>'+h(2)+'<div>'+t('首次加入於 ','首次加入于 ','Released in ')+ver('1.52.0')+'</div><div class="spHistory" tabindex="0">'+forkUpdates.map(([v,ids])=>'<div class="spPatch">'+ver(v)+'<ul><li>'+t('新增 '+ids.length+' 支'+(v==='2.14.0'?'限時':'')+'魚叉','新增 '+ids.length+' 支'+(v==='2.14.0'?'限时':'')+'鱼叉','Added '+ids.length+(v==='2.14.0'?' limited-time':'')+' spear'+(ids.length>1?'s':''))+'<ul>'+ids.map(i=>'<li>'+btn(i,true)+'</li>').join('')+'</ul></li></ul></div>').join('')+'</div>'+h(3)+'<details open class="spNav"><summary>'+t('物品類型','物品类型','Item Types')+'</summary>'+nav.map((a,i)=>'<div><b>'+local(['外觀|外观|Cosmetic','出行|出行|Traversal','消耗品|消耗品|Consumable','其他|其他|Other'][i])+'</b>'+a.map(j=>j===5?local(names[j]):goBtn(jump(j),local(names[j]))).join(' · ')+'</div>').join('')+'</details></div>'
+ const root=grid.firstElementChild,qry=root.querySelector('input'),tbody=root.querySelector('.spList tbody')
+ let active=[-1,-1,-1],sort=-1,dir=1
+ function draw(){
+ const term=normText(qry.value.trim())
+ const ids=forkData.map((_,i)=>i).filter(i=>active.every((v,j)=>v<0||v===(j===2?0:forkData[i][j+3]))&&normText(forkData[i].slice(0,3).join(' ')).includes(term))
+ const value=i=>[name(i),locations[forkData[i][3]],source(i),...forkData[i].slice(6,9),1][sort]
+ if(sort>=0)ids.sort((a,b)=>dir*(typeof value(a)==='number'?value(a)-value(b):value(a).localeCompare(value(b))))
+ for(const b of root.querySelectorAll('[data-g]'))b.setAttribute('aria-pressed',+b.dataset.opt===active[b.dataset.g])
+ root.querySelector('output').textContent=t('顯示 ','显示 ','Showing ')+ids.length+' / 14 '+local(names[5])
+ tbody.innerHTML=ids.map(i=>{
+ const r=forkData[i],loc=locations[r[3]],idx=getPageItems(7).findIndex(x=>x.name===['Skycrest','Lost Jungle','Coral Bastion','North Pole',"Poseidon's Storm of Floods",'Crowned Ruins','Tidefall'][r[3]])
+ return '<tr><td>'+btn(i,true)+'</td><td>'+(idx<0?loc:'<button class="spLink" onclick="openPageEntry(7,'+idx+',this)">'+loc+'</button>')+'</td><td>'+source(i)+'<small>'+price(i)+'</small></td>'+r.slice(6,9).map(n=>'<td style="color:'+(n<0?'#ff7575':n===0?'#939eae':'inherit')+'">'+n+'</td>').join('')+'<td class="spYes">✓</td></tr>'
+ }).join('')||'<tr><td colspan="7">'+t('沒有符合的魚叉','没有符合的鱼叉','No matching spears')+'</td></tr>'
+ }
+ root.onclick=e=>{
+ const b=e.target.closest('button');if(!b)return
+ const a=b.dataset
+ if(a.sp!=null){openPageEntry(5,getPageItems(5).findIndex(x=>x.fork===+a.sp),b);return}
+ if(a.head!=null){root.querySelector('#spHead'+a.head).scrollIntoView({block:'start'});return}
+ if(b.id==='spFold'){tbody.hidden=!tbody.hidden;b.textContent=tbody.hidden?'▶':'▼';b.setAttribute('aria-expanded',!tbody.hidden);return}
+ if(a.reset!=null){q.value='';active.fill(-1);sort=-1;qry.value='';tbody.hidden=false;root.querySelector('#spFold').textContent='▼';root.querySelector('#spFold').setAttribute('aria-expanded','true')}
+ else if(a.g!=null)active[a.g]=active[a.g]===+a.opt?-1:+a.opt
+ else if(a.order!=null){
+ const table=b.closest('table'),j=+a.order,asc=b.parentNode.getAttribute('aria-sort')!=='ascending'
+ table.querySelectorAll('[aria-sort]').forEach(x=>x.removeAttribute('aria-sort'))
+ b.parentNode.setAttribute('aria-sort',asc?'ascending':'descending')
+ if(table!==tbody.closest('table')){const tb=table.tBodies[0];tb.append(...[...tb.rows].sort((a,c)=>(asc?1:-1)*a.cells[j].textContent.localeCompare(c.cells[j].textContent)));return}
+ dir=asc?1:-1;sort=j
+ }else return
+ if(sort<0)root.querySelectorAll('.spList [aria-sort]').forEach(x=>x.removeAttribute('aria-sort'))
+ draw()
+ }
+ qry.value=q.value;qry.oninput=()=>{q.value='';draw()};draw();count.textContent=''
+}
+
 function getPageItems(pi){
  if(_pCache.has(pi))return _pCache.get(pi)
  const items=[],byKey=new Map(),tmp=document.createElement('div')
@@ -1508,7 +1904,7 @@ function getPageItems(pi){
     items.push(it);byKey.set(k,it)
    }
   }
-  _pCache.set(pi,items);return items
+  if(pi===5)forkIndex(items);indexBoosts(pi,items);_pCache.set(pi,items);return items
  }
  const add=(it)=>{
   const k=it.name.toLowerCase()
@@ -1605,7 +2001,7 @@ function getPageItems(pi){
    if(notes&&clean(notes.textContent))it.fields.push(['Notes',clean(notes.textContent),notes.innerHTML])
   }
  }
- _pCache.set(pi,items);return items
+ if(pi===5)forkIndex(items);indexBoosts(pi,items);_pCache.set(pi,items);return items
 }
 function bindPageEntries(pi){
  if(!DETAIL_CATS.has(pi)||pi===4)return
@@ -1725,6 +2121,14 @@ for(const [key,t] of [...exactPages])if(t.k==='exact'&&t.pi===2&&!key.includes('
 function resolveWikiLink(a){
  const key=wikiKey(a.dataset?.localWiki||a.getAttribute('href')||'')
  if(!key)return null
+ if(['Shiny_Surge','Night_of_the_Luminous','Day/Night_of_the_Luminous','Alpha_Anomaly','Moonlit_Mirage','Weather#Shiny_Mini_Event','Weather#Sparkling_Mini_Event'].includes(key)){
+ const idx=getPageItems(9).findIndex(it=>it.name===(key.includes('Luminous')?'Day/Night of the Luminous':key.split('#').pop().replaceAll('_',' ')))
+ if(idx>=0)return {k:'exact',pi:9,idx}
+ }
+ if(key.endsWith('#Mastery')||key.endsWith('#tabber-Living')){
+ const target=exactPages.get(key.split('#')[0])
+ if(target?.k==='d')return target
+ }
  if(key==='Version_History')return {k:'vh'}
  const [base,fragment='']=key.split('#')
  const parent=base.replace(/^Version_/,'')
@@ -1733,6 +2137,8 @@ function resolveWikiLink(a){
  if(/^\d+(\.\d+)+$/.test(ver)&&FISCH_VERSIONS.some(v=>v[0]===ver||v[4]?.some?.(z=>z[0]===ver)))return {k:'ver',v:ver}
  if(key==='Fisch_Wiki')return {k:'home'}
  if(key.startsWith('Enchanting#')){
+  const affix=getPageItems(15).findIndex(it=>it.boost&&wikiKey(it.url)===key)
+  if(affix>=0)return {k:'exact',pi:15,idx:affix}
   const name=key.slice(11).replace(/_Affix$/i,'').replaceAll('_',' ').toLowerCase()
   const idx=getPageItems(15).findIndex(x=>x.name.toLowerCase()===name)
   if(idx>=0)return {k:'exact',pi:15,idx}
@@ -1760,6 +2166,7 @@ function localContent(root){
   const t=resolveWikiLink(a)
   if(!t){
    if(a.hasAttribute('data-mut')){a.removeAttribute('href');a.removeAttribute('target');continue}
+   if(a.hasAttribute('data-ver-ext'))continue
    a.replaceWith(...a.childNodes)
    continue
   }
@@ -1767,6 +2174,92 @@ function localContent(root){
   a.setAttribute('href','#');a.dataset.localWiki=href
  }
 }
+const baitTerms={
+ Merch:['周边商品','部分鱼饵与游戏周边商品相关。具体奖励以对应商品的说明为准。'],
+ Bait_Catching:['捕捉鱼饵','鱼饵也可以通过捕捉获得。下方列出了本地图鉴中与这种方式相关的记录。'],
+ XP:['经验值','经验值用于提升玩家等级。这里的经验加成会影响钓鱼获得的经验。'],
+ Rod_Mastery:['鱼竿精通','完成指定鱼竿的精通目标可以解锁相应奖励。'],
+ 'Harpoon_Guns#Stats':['鱼叉枪属性','威力是鱼叉枪的属性之一，可以在鱼叉枪图鉴中比较不同装备。'],
+ Personal_Aquarium:['个人水族箱','个人水族箱用于展示收集到的鱼类。'],
+ AFK_Rewards:['挂机奖励','挂机期间可获得的奖励。'],
+ 'AFK_Rewards#AFK_Rewards_Bait':['挂机奖励鱼饵','下方列出本地图鉴中与挂机奖励相关的鱼饵。'],
+ 'Bait#Obtainment':['鱼饵获取方式','可以通过鱼饵箱、活动和任务等途径获得鱼饵。'],
+ Code:['兑换码','在游戏设置的兑换码输入框中输入有效代码，领取对应奖励。'],
+ Event:['活动','部分鱼饵仅在特定活动期间开放获取。']
+}
+function openBaitRef(key,title,ids,push=true){
+ if(push&&(selected>=0||curEntry))pushCur()
+ enterView(document.activeElement);entrySeq++;selected=-1;curEntry={k:'baitref',key,title,ids};drawEntry();window.scrollTo(0,0)
+}
+function paintBaitRef({key,title,ids}){
+ const E=escapeText,pair=baitTerms[key],en=key.replaceAll('_',' ').replace('#',' · '),items=getPageItems(2)
+ const nm=L===2?en:pair?.[0]||title||en
+ const refs=ids.map(i=>items[i]?'<li><button type="button" class="howLink" data-bait-ref="'+i+'">'+E(L===2?items[i].name:tr(items[i].name))+'</button></li>':'').join('')
+ document.getElementById('mutCategories')?.remove()
+ view.innerHTML='<div class="mutTop"><button onclick="closeMutation()">← '+ui('返回','返回','Back')+'</button></div><h1 tabindex="-1">'+E(nm)+'</h1><div class="mutNote">'+E(L===1&&pair?pair[1]:ui('魚餌圖鑑中的相關記錄','鱼饵图鉴中的相关记录','Related records in the bait catalog'))+'</div><p>'+E(en)+'</p>'+(refs?'<h2>'+ui('相關魚餌','相关鱼饵','Related bait')+'</h2><ul>'+refs+'</ul>':'')+'<div class="mutLinks"><a href="'+escapeText(wikiUrl(key))+'" target="_blank" rel="noopener">'+ui('查看原文','查看原文','Source')+' ↗</a></div>'
+}
+view.addEventListener('click',e=>{const b=e.target.closest('[data-bait-ref]');if(b)openPageEntry(2,+b.dataset.baitRef,b)})
+function baitRefs(root){
+ const groups=new Map()
+ for(const a of root.querySelectorAll('a[data-local-wiki],a[href*="fischipedia.org/wiki/"]')){
+  if(resolveWikiLink(a)||a.closest('.source,.catLinks,.mutLinks'))continue
+  const key=wikiKey(a.dataset.localWiki||a.getAttribute('href'))
+  if(!key||!a.textContent.trim()){a.replaceWith(...a.childNodes);continue}
+  if(!groups.has(key))groups.set(key,[])
+  groups.get(key).push(a)
+ }
+ for(const [key,as] of groups){
+  const ids=new Set()
+  for(const it of getPageItems(2))if([it.obtHtml,it.abilityHtml,it.bodyHtml].some(h=>h&&h.includes('/wiki/'+key+'"')))ids.add(it._idx)
+  for(const a of as){
+   const row=a.closest('tr[data-bp]');if(row)ids.add(+row.dataset.bp)
+  }
+  for(const a of as){
+   const name=a.textContent.trim()
+   if(!ids.size&&!baitTerms[key]){a.replaceWith(...a.childNodes);continue}
+   a.removeAttribute('data-local-wiki');a.removeAttribute('target');a.href='#';a.dataset.baitGloss=key
+   a.onclick=e=>{e.preventDefault();e.stopPropagation();openBaitRef(key,name,[...ids])}
+  }
+ }
+}
+function cleanHistory(root){
+ for(const a of root.querySelectorAll('a[href*="redlink=1"],a[href*="action=edit"]'))a.replaceWith(...a.childNodes)
+}
+function rememberRod(){
+ const scroll=grid.querySelector('.rpScroll')
+ return {i:curEntry.i,y:window.scrollY,from:tab,wasReading:reading,filter:{...rodState},query:q.value,left:scroll?.scrollLeft||0,top:scroll?.scrollTop||0,origin:originScroll,stack:detailStack.slice(),opened:[...grid.querySelectorAll('#rpInfo details')].map(x=>x.open)}
+}
+
+function optionalImages(box){
+ const imgs=[...box.querySelectorAll('img[data-wikithumb]')]
+ if(!imgs.length)return
+ const b=document.createElement('button')
+ b.className='howLink'
+ b.type='button'
+ b.textContent=ui('部分原圖未收錄，點此聯網載入 ↗','部分原图未收录，点此联网加载 ↗','Load missing images online ↗')
+ b.onclick=()=>{
+  b.remove()
+  for(const img of imgs){
+   const src=img.dataset.wikithumb
+   if(!src.startsWith('https://static.wikitide.net/fischwiki/'))continue
+   const old=img.getAttribute('src')
+   img.dataset.tryOnline='1'
+   img.referrerPolicy='no-referrer'
+   img.addEventListener('load',()=>{delete img.dataset.tryOnline;if(img.src===src)img.title=img.alt||''},{once:true})
+   img.src=src
+   img.dataset.iconPath=old
+  }
+ }
+ box.prepend(b)
+}
+document.addEventListener('error',e=>{
+ const im=e.target
+ if(im.dataset?.tryOnline&&im.dataset.iconPath){
+  e.stopImmediatePropagation()
+  delete im.dataset.tryOnline;im.src=im.dataset.iconPath
+ }
+},true)
+
 function localFollow(e){
  const a=e.target.closest?.('a[data-local-wiki]')
  if(!a)return
@@ -1796,11 +2289,26 @@ function addWikiRefs(){
   for(const w of aliases)put(w,k)
   let localName=''
   if(L!==2){
-   if(dest?.k==='d')localName=L?simp(data[dest.i][1]):data[dest.i][1]
-   else if(dest?.k==='m')localName=mName(mutations[dest.i])
-   else if(dest?.k==='cat')localName=local(names[dest.pi])
-   else if(Object.hasOwn(wording.dict,en))localName=tr(en)
-   if(localName&&localName!==en)put(localName,k)
+   const addZh=z=>{if(z&&z!==en)put(z,k)}
+   if(dest?.k==='d'){localName=L?simp(data[dest.i][1]):data[dest.i][1];addZh(localName)}
+   else if(dest?.k==='m'){localName=mName(mutations[dest.i]);addZh(localName)}
+   else if(dest?.k==='cat'){localName=local(names[dest.pi]);addZh(localName)}
+   else if(Object.hasOwn(wording.dict,en)){localName=tr(en);addZh(localName)}
+   else if(Object.hasOwn(mLex,en)){localName=mLex[en].split('|')[L];addZh(localName)}
+   if(L===1){
+    const cr=cnRead(en)
+    if(cr&&cr!==en){if(!localName)localName=cr;addZh(cr)}
+    const crc=cnRead(en.replaceAll("'","’"))
+    if(crc&&crc!==en)addZh(crc)
+   }
+   const trVal=tr(en)
+   if(trVal&&trVal!==en){if(!localName)localName=trVal;addZh(trVal)}
+   for(const al of aliases){
+    const ml=Object.hasOwn(mLex,al)?mLex[al].split('|')[L]:''
+    if(ml)addZh(ml)
+    const ta=tr(al);if(ta&&ta!==al)addZh(ta)
+    if(L===1){const ca=cnRead(al);if(ca&&ca!==al)addZh(ca)}
+   }
   }
   if(resolveWikiLink({getAttribute:()=>wikiUrl(k)}))entries.push([k,localName&&localName!==en?localName+' · '+en:en])
  }
@@ -1811,7 +2319,7 @@ function addWikiRefs(){
   const walk=document.createTreeWalker(view,NodeFilter.SHOW_TEXT),nodes=[]
   while(walk.nextNode()){
    const el=walk.currentNode.parentElement
-   if(el.closest('.mutAside dd,.mutNote,.mutHistory,.rodP'))continue
+   if(el.closest('.mutAside dd,.mutNote,.mutHistory,.rodP,.baitCost'))continue
    if(el.closest('a,button,summary,script,style,svg,[onclick],.mutLinks,.rodToc,.mutTop,.paletteOnly,.mutHistory b'))continue
    if(el.closest('.mutCopy p,.mutCopy li,.mutIntro,.mutAside dd,.mutNote,.rodBoxBody,.mutCopy details,.mutHistory'))nodes.push(walk.currentNode)
   }
@@ -1872,20 +2380,82 @@ function sectionLinks(i,container){
  })
 }
 
-function mtLink(s){
-initEntities()
-const raw=L===1?cnRead(s):L===2?s:mutTranslations[s]?.[L]??s
-let out='',last=0,m;_eRx.lastIndex=0
-while((m=_eRx.exec(raw))){
-out+=escapeText(raw.slice(last,m.index))
-const base=m[1].replace(/’/g,"'"),ent=_eMap.get(base)
-if(ent){
-const icoHtml=ent[2]?'<img class="howIco" src="'+escapeText(ent[2])+'" alt="" loading="lazy" decoding="async">':''
-out+='<button type="button" class="howLink" data-ent="'+escapeText(base)+'">'+icoHtml+escapeText(m[0])+'</button>'
-}else out+=escapeText(m[0])
-last=m.index+m[0].length
+function _entZhCands(base,ent){
+ const set=new Set([base,base.replace(/'/g,'’')])
+ const stem=base.replace(/['’]s$/i,'')
+ if(stem!==base)set.add(stem)
+ const add=v=>{if(v&&typeof v==='string'&&v.trim().length>=2)set.add(v.trim())}
+ if(ent&&ent[0]===1&&data[ent[1]]){
+  const zh=L===1?simp(data[ent[1]][1]):data[ent[1]][1]
+  add(zh)
+  if(cnFish[base])add(cnFish[base])
+ }
+ if(Object.hasOwn(mLex,base))add(mLex[base].split('|')[L])
+ add(tr(base))
+ if(L===1){add(cnRead(base));add(cnRead(base.replace(/'/g,'’')))}
+ if(Object.hasOwn(wording.dict,base))add(tr(base))
+ // Partial key match for companion/event suffixes like "Rudolph the Reindeer" -> "Rudolph"
+ if(/ the /i.test(base)){const sh=base.split(/ the /i)[0].trim();if(sh.length>=4)add(sh)}
+ return [...set].filter(x=>x.length>=2).sort((a,b)=>b.length-a.length)
 }
-return out+escapeText(raw.slice(last))
+function _mkEntBtn(base,ent,label){
+ const icoHtml=ent[2]?'<img class="howIco" src="'+escapeText(ent[2])+'" alt="" loading="lazy" decoding="async">':''
+ return '<button type="button" class="howLink" data-ent="'+escapeText(base)+'">'+icoHtml+escapeText(label)+'</button>'
+}
+function mtLink(s){
+ initEntities()
+ if(L===2){
+  let out='',last=0,m;_eRx.lastIndex=0
+  while((m=_eRx.exec(s))){
+   out+=escapeText(s.slice(last,m.index))
+   const base=m[1].replace(/’/g,"'"),ent=_eMap.get(base)
+   out+=ent?_mkEntBtn(base,ent,m[0]):escapeText(m[0])
+   last=m.index+m[0].length
+  }
+  return out+escapeText(s.slice(last))
+ }
+ const raw=L===1?cnRead(s):(mutTranslations[s]?.[L]??s)
+ // Step 1: collect all entities from original English string
+ const ents=[],seen=new Set()
+ _eRx.lastIndex=0;let m
+ while((m=_eRx.exec(s))){
+  const base=m[1].replace(/’/g,"'"),ent=_eMap.get(base)
+  if(ent&&!seen.has(base)){seen.add(base);ents.push([base,ent])}
+ }
+ if(!ents.length)return escapeText(raw)
+ // Step 2: replace matched English/Chinese entity names inline inside translated string
+ const tokens=[],matched=new Set()
+ let work=raw
+ const pairs=[]
+ for(const [base,ent] of ents){
+  for(const cand of _entZhCands(base,ent))pairs.push([cand,base,ent])
+ }
+ pairs.sort((a,b)=>b[0].length-a[0].length)
+ for(const [cand,base,ent] of pairs){
+  if(matched.has(base))continue
+  const idx=work.indexOf(cand)
+  if(idx<0)continue
+  // Avoid partial ASCII word split (allow CJK neighbors freely)
+  const before=idx>0?work[idx-1]:'',after=idx+cand.length<work.length?work[idx+cand.length]:''
+  if(/[A-Za-z0-9]/.test(cand[0])&&/[A-Za-z0-9_]/.test(before))continue
+  if(/[A-Za-z0-9]/.test(cand[cand.length-1])&&/[A-Za-z0-9_]/.test(after))continue
+  const tok='\uE000'+tokens.length+'\uE001'
+  tokens.push(_mkEntBtn(base,ent,cand))
+  work=work.slice(0,idx)+tok+work.slice(idx+cand.length)
+  matched.add(base)
+ }
+ let html=escapeText(work).replace(/\uE000(\d+)\uE001/g,(_,i)=>tokens[+i])
+ // Step 3: append any entities whose names were altered/dropped by translation
+ const missing=ents.filter(([base])=>!matched.has(base))
+ if(missing.length){
+  const chips=missing.map(([base,ent])=>{
+   const disp=(ent[0]===1&&data[ent[1]])?(L===1?simp(data[ent[1]][1]):data[ent[1]][1]):base
+   const trDisp=(disp&&disp!==base)?disp:((L===1&&cnRead(base)!==base)?cnRead(base):(tr(base)!==base?tr(base):base))
+   return _mkEntBtn(base,ent,trDisp)
+  }).join('')
+  html+=' <span class="mtMissLinks" data-keep="1">'+chips+'</span>'
+ }
+ return html
 }
 view.addEventListener('click',e=>{
 const rs=e.target.closest('[data-rsec]')
@@ -2050,18 +2620,63 @@ function mutStyled(idx,txt){
 }
 const ENCH_COLORS={
  'Starforged Spirit':'linear-gradient(90deg,#f7d4e2,#ffe9a8)',
+ 'Menacing Spirit':'linear-gradient(90deg,#e879f9,#f43f5e)',
  'Sanctified':'#66c7ff',
  'Twisted':'#a678ff',
+ 'Crested':'#fbbf24',
  'Greed':'#ffd452',
  'Sea Prince':'#74b3ff',
  'Sea Overlord':'linear-gradient(90deg,#62c5d8,#e0bd5e)',
  'Sea King':'#5588e8',
  'Twisted Relic':'#b58aff',
+ 'Exalted Relic':'#fde68a',
+ 'Cosmic Relic':'#c4b5fd',
  'Hasty':'#fbbf24',
- 'Controlled':'#60a5fa',
+ 'Controlled':'#b8d4ff',
  'Resilient':'#4ade80',
- 'Unbreakable':'#cbd5e1',
+ 'Unbreakable':'#f0a8ff',
  'Clever':'#f472b6',
+ 'Wise':'#f9a8d4',
+ 'Divine':'#93c5fd',
+ 'Herculean':'#ffdf85',
+ 'Momentum':'#60a5fa',
+ 'Breezed':'#7dd3fc',
+ 'Mutated':'#a3e635',
+ 'Swift':'#bae6fd',
+ 'Anomalous':'#c084fc',
+ 'Piercing':'#fca5a5',
+ 'Blessed Song':'#fde047',
+ 'Blessed':'#fef08a',
+ 'Glittered':'#f5d0fe',
+ 'Cryogenic':'#67e8f9',
+ 'Mystical':'#a78bfa',
+ 'Immortal':'#fbbf24',
+ 'Chronos':'#5eead4',
+ 'Scavenger':'#86efac',
+ 'Tryhard':'#f87171',
+ 'Rage':'#ef4444',
+ 'Empyrean':'#7dd3fc',
+ 'Overclocked':'#fb923c',
+ 'Ferocious':'#f97316',
+ 'Vicious':'#f43f5e',
+ 'Glimmering Crown':'#fde047',
+ 'Storming':'#818cf8',
+ 'Noir':'#cbd5e1',
+ 'Quantum':'#22d3ee',
+ 'Putrid':'#a3e635',
+ 'Swift Might':'#fda4af',
+ 'Magnitude Might':'#fca5a5',
+ 'Dune':'#fcd34d',
+ 'Invincible':'#fde68a',
+ 'Wormhole':'#a78bfa',
+ 'Abyssal':'#38bdf8',
+ 'Sacrificial':'#fb7185',
+ 'Tenacity':'#93c5fd',
+ 'Fractured':'#d8b4fe',
+ 'Scrapper':'#cbd5e1',
+ 'Long':'#93c5fd',
+ 'Sub-Zero':'#67e8f9',
+ 'Spooky':'#d291ff',
  'Tropical Squall':'#76c4d4',
  'Raging Squall':'#8694db'
 }
@@ -2175,7 +2790,7 @@ function rodSrcLinks(raw){
  const mkEnt=nm=>{
   const k=nm.trim()
   if(!k)return ''
-  const disp=L===2?k:tr(k)
+  const disp=(k==='RoRed'||L===2)?k:tr(k)
   const locList=getPageItems(7)
   if(locList.some(x=>x.name.toLowerCase()===k.toLowerCase()))return '<button type="button" class="howLink" data-jump="7|'+E(k)+'">'+ico('map-pin')+E(disp)+'</button>'
   const ent=_eMap.get(k)
@@ -2194,10 +2809,10 @@ function rodSrcLinks(raw){
   const parts=rodSources[data[curEntry.i][0]]||[]
   let out='',last=0
   const chunks=parts.map(([word,url])=>[s.indexOf(word),word,url]).filter(x=>x[0]>=0).sort((a,b)=>a[0]-b[0])
-  const plain=x=>x.trim()?E(L===2?x:tr(x)):x
+  const plain=x=>x.trim()?E((x.trim()==='RoRed'||L===2)?x:tr(x)):x
   for(const [pos,word,url] of chunks){
    if(pos<last)continue
-   out+=plain(s.slice(last,pos))+rodSourceLink(word,url)
+   out+=plain(s.slice(last,pos))+(word==='RoRed'?mkEnt('RoRed'):rodSourceLink(word,url))
    last=pos+word.length
   }
   out+=plain(s.slice(last))
@@ -2208,6 +2823,52 @@ function rodSrcLinks(raw){
  if(lv)extras.push(ui('需要達到 ','需要达到 ','Level ')+E(lv[1])+ui(' 級',' 级',''))
  return [mainHtml,...extras].filter(Boolean).join(' · ')
 }
+Object.assign(ROD_EXTRA,{"Tryhard Rod":{
+ line:"150m",
+ accent:"#ee0004",
+ colors:{menu:["#ee0004"],bobber:["#ff0000","#272727"]},
+ visuals:{eff:0,anim:0,abil:0,ui:1},
+ quote:[
+  "每一次抛竿都是挑战，每一次上钩都是胜利。 -RoReddo [需搭配受控 / 大力士附魔]",
+  "每一次拋竿都是挑戰，每一次上鉤都是勝利。 -RoReddo [需搭配受控 / 大力士附魔]",
+  "Every cast is a challenge. Every catch, a victory. -RoReddo [Controlled/Herculean Enchant REQUIRED]"
+ ],
+ overview:[
+  "硬核鱼竿（Tryhard Rod）是一支拥有极高幸运值与超大承重上限的终局鱼竿。它具备较高的上钩速度，但控制力极低且韧性为负，没有附魔辅助时极难操控；它专为追求极致效率与收益的高等级玩家设计，配合合适附魔即可发挥顶级的钓获表现。",
+  "硬核魚竿（Tryhard Rod）是一支擁有極高幸運值與超大承重上限的終局魚竿。它具備較高的上鉤速度，但控制力極低且韌性為負，沒有附魔輔助時極難操控；它專為追求極致效率與收益的高等級玩家設計，配合合適附魔即可發揮頂級的釣獲表現。",
+  "The Tryhard Rod is a Fishing Rod with extreme Luck and massive Weight. It has high Lure Speed but very low Control and negative Resilience, making it challenging to handle without assistance. Overall, it is an endgame rod built for speed and high-value catches—proper enchantments make it extremely effective."
+ ],
+ hint:[
+  "可从 RoRed 处获得。",
+  "可從 RoRed 處獲得。",
+  "Obtainable from RoRed."
+ ],
+ ctrlBars:[
+  {pct:3,label:['搭配 <button type="button" class="howLink" data-jump="15|Unbreakable"><span style="color:#f0a8ff;font-weight:700">无法断裂</span></button> 或 <button type="button" class="howLink" data-jump="15|Spooky"><span style="color:#d291ff;font-weight:700">诡异</span></button> 附魔后，控制值为 <b>-0.27</b>（-27%），控制条宽度为 <b>3%</b>：','搭配 <button type="button" class="howLink" data-jump="15|Unbreakable"><span style="color:#f0a8ff;font-weight:700">無法斷裂</span></button> 或 <button type="button" class="howLink" data-jump="15|Spooky"><span style="color:#d291ff;font-weight:700">詭異</span></button> 附魔後，控制值為 <b>-0.27</b>（-27%），控制條寬度為 <b>3%</b>：','With the <button type="button" class="howLink" data-jump="15|Unbreakable"><span style="color:#f0a8ff;font-weight:700">Unbreakable</span></button> or <button type="button" class="howLink" data-jump="15|Spooky"><span style="color:#d291ff;font-weight:700">Spooky</span></button> Enchant, the Tryhard Rod has <b>-0.27</b> control (-27%), resulting in a bar <b>3%</b> of the reeling minigame:'],text:['3%','3%','3%']},
+  {pct:8,label:['搭配 <button type="button" class="howLink" data-jump="15|Controlled"><span style="color:#b8d4ff;font-weight:700">受控</span></button> 附魔后，控制值为 <b>-0.22</b>（-22%），控制条宽度为 <b>8%</b>：','搭配 <button type="button" class="howLink" data-jump="15|Controlled"><span style="color:#b8d4ff;font-weight:700">受控</span></button> 附魔後，控制值為 <b>-0.22</b>（-22%），控制條寬度為 <b>8%</b>：','With the <button type="button" class="howLink" data-jump="15|Controlled"><span style="color:#b8d4ff;font-weight:700">Controlled</span></button> Enchant, the Tryhard Rod has <b>-0.22</b> control (-22%), resulting in a bar <b>8%</b> of the reeling minigame:'],text:['8%','8%','8%']},
+  {pct:13,label:['搭配 <button type="button" class="howLink" data-jump="15|Herculean"><span style="color:#ffdf85;font-weight:700">大力士</span></button> 附魔后，控制值为 <b>-0.17</b>（-17%），控制条宽度为 <b>13%</b>：','搭配 <button type="button" class="howLink" data-jump="15|Herculean"><span style="color:#ffdf85;font-weight:700">大力士</span></button> 附魔後，控制值為 <b>-0.17</b>（-17%），控制條寬度為 <b>13%</b>：','With the <button type="button" class="howLink" data-jump="15|Herculean"><span style="color:#ffdf85;font-weight:700">Herculean</span></button> Enchant, the Tryhard Rod has <b>-0.17</b> control (-17%), resulting in a bar <b>13%</b> of the reeling minigame:'],text:['13% 宽度','13% 寬度','13% Width']},
+  {pct:17,label:['搭配 <button type="button" class="howLink" data-jump="15|Magnitude Might"><span style="color:#fca5a5;font-weight:700">巨幅之力</span></button> 附魔后，控制值为 <b>-0.13</b>（-13%），控制条宽度为 <b>17%</b>：','搭配 <button type="button" class="howLink" data-jump="15|Magnitude Might"><span style="color:#fca5a5;font-weight:700">巨幅之力</span></button> 附魔後，控制值為 <b>-0.13</b>（-13%），控制條寬度為 <b>17%</b>：','With <button type="button" class="howLink" data-jump="15|Magnitude Might"><span style="color:#fca5a5;font-weight:700">Magnitude Might</span></button> Enchant, the Tryhard Rod has <b>-0.13</b> control (-13%), resulting in a bar <b>17%</b> of the reeling minigame:'],text:['17% 宽度','17% 寬度','17% Width']}
+ ],
+ enchVer:"2.03.0",
+ enchNote:[
+  "若无增加控制力的附魔或效果，此鱼竿无法正常使用。",
+  "若無增加控制力的附魔或效果，此魚竿無法正常使用。",
+  "This rod cannot function without Control increasing enchantments or effects."
+ ],
+ enchHtml:[
+  '<h4>Keeperbound 附魔组合</h4><ul><li><button type="button" class="howLink" data-jump="15|Magnitude Might"><span style="color:#fca5a5;font-weight:700">Magnitude Might</span></button> + <button type="button" class="howLink" data-jump="15|Sanctified"><span style="color:#72c9ff;font-weight:700">Sanctified</span></button> + <button type="button" class="howLink" data-jump="15|Crested"><span style="color:#fbbf24;font-weight:700">Crested</span></button>：减缓鱼类移动并提升重量、收线速度、真实收线速度与控制力。</li></ul><h4>刷钱 / 刷级推荐</h4><ul><li><button type="button" class="howLink" data-jump="15|Herculean"><span style="color:#ffdf85;font-weight:700">Herculean</span></button> + <button type="button" class="howLink" data-jump="15|Cryogenic"><span style="color:#67e8f9;font-weight:700">Cryogenic</span></button>：概率完全冻结鱼类移动，并提高控制力与收线速度。<br><small class="rodMuted">若没有 Exalted Relic，可用 <button type="button" class="howLink" data-jump="15|Controlled"><span style="color:#b8d4ff;font-weight:700">Controlled</span></button> 替代。</small></li></ul><h4>综合 / 其他用途</h4><ul><li><button type="button" class="howLink" data-jump="15|Herculean"><span style="color:#ffdf85;font-weight:700">Herculean</span></button> + <button type="button" class="howLink" data-jump="15|Sea Prince"><span style="color:#60a5fa;font-weight:700">Sea Prince</span></button>：提升控制力、收线速度与鱼类重量。<br><small class="rodMuted">若没有 Exalted Relic，可用 <button type="button" class="howLink" data-jump="15|Controlled"><span style="color:#b8d4ff;font-weight:700">Controlled</span></button> 替代。</small></li></ul>',
+  '<h4>Keeperbound 附魔組合</h4><ul><li><button type="button" class="howLink" data-jump="15|Magnitude Might"><span style="color:#fca5a5;font-weight:700">Magnitude Might</span></button> + <button type="button" class="howLink" data-jump="15|Sanctified"><span style="color:#72c9ff;font-weight:700">Sanctified</span></button> + <button type="button" class="howLink" data-jump="15|Crested"><span style="color:#fbbf24;font-weight:700">Crested</span></button>：減緩魚類移動並提升重量、收線速度、真實收線速度與控制力。</li></ul><h4>刷錢 / 刷級推薦</h4><ul><li><button type="button" class="howLink" data-jump="15|Herculean"><span style="color:#ffdf85;font-weight:700">Herculean</span></button> + <button type="button" class="howLink" data-jump="15|Cryogenic"><span style="color:#67e8f9;font-weight:700">Cryogenic</span></button>：機率完全凍結魚類移動，並提高控制力與收線速度。<br><small class="rodMuted">若沒有 Exalted Relic，可用 <button type="button" class="howLink" data-jump="15|Controlled"><span style="color:#b8d4ff;font-weight:700">Controlled</span></button> 替代。</small></li></ul><h4>綜合 / 其他用途</h4><ul><li><button type="button" class="howLink" data-jump="15|Herculean"><span style="color:#ffdf85;font-weight:700">Herculean</span></button> + <button type="button" class="howLink" data-jump="15|Sea Prince"><span style="color:#60a5fa;font-weight:700">Sea Prince</span></button>：提升控制力、收線速度與魚類重量。<br><small class="rodMuted">若沒有 Exalted Relic，可用 <button type="button" class="howLink" data-jump="15|Controlled"><span style="color:#b8d4ff;font-weight:700">Controlled</span></button> 替代。</small></li></ul>',
+  '<h4>For Keeperbound Enchantment</h4><ul><li><button type="button" class="howLink" data-jump="15|Magnitude Might"><span style="color:#fca5a5;font-weight:700">Magnitude Might</span></button> + <button type="button" class="howLink" data-jump="15|Sanctified"><span style="color:#72c9ff;font-weight:700">Sanctified</span></button> + <button type="button" class="howLink" data-jump="15|Crested"><span style="color:#fbbf24;font-weight:700">Crested</span></button> to slow down fish movement and to increase Fish Weight, Progress Speed, True Progress Speed, and Control.</li></ul><h4>For Optimal Grinding</h4><ul><li><button type="button" class="howLink" data-jump="15|Herculean"><span style="color:#ffdf85;font-weight:700">Herculean</span></button> + <button type="button" class="howLink" data-jump="15|Cryogenic"><span style="color:#67e8f9;font-weight:700">Cryogenic</span></button> for a chance to completely stop fish movement and to increase Control and Progress Speed.<br><small class="rodMuted"><button type="button" class="howLink" data-jump="15|Controlled"><span style="color:#b8d4ff;font-weight:700">Controlled</span></button> if Exalted Relic is not available.</small></li></ul><h4>For Miscellaneous Uses</h4><ul><li><button type="button" class="howLink" data-jump="15|Herculean"><span style="color:#ffdf85;font-weight:700">Herculean</span></button> + <button type="button" class="howLink" data-jump="15|Sea Prince"><span style="color:#60a5fa;font-weight:700">Sea Prince</span></button> to increase Control, Progress Speed, and Fish Weight.<br><small class="rodMuted"><button type="button" class="howLink" data-jump="15|Controlled"><span style="color:#b8d4ff;font-weight:700">Controlled</span></button> if Exalted Relic is not available.</small></li></ul>'
+ ],
+ gameplayNotes:[
+  ["硬核鱼竿的控制力拥有硬性上限 <b>-0.13</b>，任何加成均无法将其提升至超过该数值。", "硬核魚竿的控制力擁有硬性上限 <b>-0.13</b>，任何加成均無法將其提升至超過該數值。", "Tryhard Rod's Control Stat has a hard limit of <b>-0.13</b>. Any stat increase will not boost the stat beyond that point."],
+  ["来自外部来源（如附魔）的斩击仅赋予其原本 <b>25%</b> 的进度，且无法使鱼类眩晕。", "來自外部來源（如附魔）的斬擊僅賦予其原本 <b>25%</b> 的進度，且無法使魚類暈眩。", "Slashes from external sources such as Enchantments grant <b>25%</b> of the Progress they normally grant and cannot stun the Fish."]
+ ],
+ trivia:[
+  ["在版本 1.27.0 正式面向所有玩家开放之前，硬核鱼竿仅限官方 Fisch 内容创作者与开发者拥有。", "在版本 1.27.0 正式面向所有玩家開放之前，硬核魚竿僅限官方 Fisch 內容創作者與開發者擁有。", "Before its full release to the public in Version 1.27.0, the Tryhard Rod was available exclusively to various Official Fisch Content Creators and developers."]
+ ]
+}});
+/* V215_ROD_EXTRA_INJECTED */Object.assign(ROD_EXTRA,{"Fairylight Line":{"line":"75m","visuals":{"eff":1,"anim":0,"abil":1,"ui":0},"quote":["仅在钓鱼圣诞节 3 期间可获取；由点灯人亲手在竿身缠绕了一串五彩圣诞灯饰的鱼竿。","僅在釣魚聖誕節 3 期間可取得；由點燈人親手在竿身纏繞了一串五彩聖誕燈飾的魚竿。","Only obtainable during Fischmas 3; A rod wrapped tip to handle in a strand of multicolored Christmas lights, strung by the Lamplighter himself."],"overview":["仙灯钓线是一支圣诞节 3 活动限定鱼竿，拥有出色的上钩速度（85%）、幸运值（140%）以及均衡的控制力与韧性，可在完成欢灯草甸图鉴后用 6,000 薄荷糖购买。","仙燈釣線是一支聖誕節 3 活動限定魚竿，擁有出色的上鉤速度（85%）、幸運值（140%）以及均衡的控制力與韌性，可在完成歡燈草甸圖鑑後用 6,000 薄荷糖購買。","The Fairylight Line is a Fischmas 3 limited Fishing Rod with strong Lure Speed (85%), Luck (140%), and balanced Control/Resilience, purchasable for 6,000 Peppermints after completing the Merrylight Meadow Bestiary."],"hint":["发现欢灯草甸的所有鱼类后，可在点灯人小屋以 6,000 薄荷糖购买。","發現歡燈草甸的所有魚類後，可在點燈人小屋以 6,000 薄荷糖購買。","Purchasable for 6,000 Peppermints at the Lamplighter's Cottage after discovering every fish in Merrylight Meadow."]},"Fallen Divinity":{"dur":"777","durNote":["可在岩浆池、毒液池与卤水池中垂钓","可在岩漿池、毒液池與滷水池中垂釣","Can fish in Lava, Noxious Fluid, and Brine pools"],"line":"777m","colors":{"menu":["#ffd146"],"bobber":["#ffffff","#000000"]},"visuals":{"eff":1,"anim":1,"abil":1,"ui":0},"quote":["仅在钓鱼圣诞节 3 期间可获取；Sno 的鱼竿，在光环与双角之间徘徊。天使模式降下羽毛并带来额外渔获，恶魔模式以暗影束缚鱼类并放大重量。","僅在釣魚聖誕節 3 期間可取得；Sno 的魚竿，在光環與雙角之間徘徊。天使模式降下羽毛並帶來額外漁獲，惡魔模式以暗影束縛魚類並放大重量。","Only obtainable during Fischmas 3; Sno's rod, torn between a halo and a pair of horns. Angel mode rains feathers and brings extra fish, Devil mode holds fish in shadow and makes them bigger."],"overview":["堕落神性是一支双形态终局限定鱼竿，拥有 339% 幸运、111% 上钩速度、无限承重、777 耐久度与 777m 抛线距离，支持在「天使的祝福」与「恶魔的诱惑」两种模式间切换并为周围 64 格玩家提供增益。","墮落神性是一支雙形態終局限定魚竿，擁有 339% 幸運、111% 上鉤速度、無限承重、777 耐久度與 777m 拋線距離，支援在「天使的祝福」與「惡魔的誘惑」兩種模式間切換並為周圍 64 格玩家提供增益。","Fallen Divinity is a dual-mode endgame Fischmas 3 rod with 339% Luck, 111% Lure Speed, infinite weight, 777 Durability, and 777m Line Distance, switching between Angel's Blessing and Devil's Temptation modes."],"hint":["完成雪冠岛上 Sno 的堕落神性任务线后获得。","完成雪冠島上 Sno 的墮落神性任務線後取得。","Rewarded by Sno on Snowcap Island for completing the Fallen Divinity questline."]},"Gemstone Rod":{"dur":"50","line":"300m","colors":{"menu":["#c478ff"],"bobber":["#e2beff","#461e6e"]},"visuals":{"eff":0,"anim":0,"abil":0,"ui":0},"quote":["由霜生铁匠用从熔炉壁上撬下的宝石锻造而成。触发眩目突变时有概率额外获得一颗宝石。","由霜生鐵匠用從熔爐壁上撬下的寶石鍛造而成。觸發眩目突變時有機率額外獲得一顆寶石。","Forged by the Frost-Born Smith from gems pried out of the Furnace walls. Bedazzled catches can bring up a gemstone alongside them."],"overview":["宝石鱼竿是一支中期制作鱼竿，拥有无限承重、300m 抛线距离和 108% 幸运，但上钩速度、韧性与控制力较低。注意：该鱼竿无法附魔。","寶石魚竿是一支中期製作魚竿，擁有無限承重、300m 拋線距離和 108% 幸運，但上鉤速度、韌性與控制力較低。注意：該魚竿無法附魔。","The Gemstone Rod is a mid-tier crafted rod with infinite weight capacity, 300m Line Distance, and 108% Luck, balanced by lower Lure Speed, Control, and Resilience. Note: this rod cannot be enchanted."],"hint":["帮助霜生铁匠（Frost-Born Smith）完成第 3 个任务后，在古代档案馆或冰封熔炉制作。","幫助霜生鐵匠（Frost-Born Smith）完成第 3 個任務後，在古代檔案館或冰封熔爐製作。","Crafted at Ancient Archives or Frozen Furnace after helping the Frost-Born Smith."],"craftAt":"Ancient Archives","enchHtml":["<p><b>宝石鱼竿无法进行附魔。</b></p>","<p><b>寶石魚竿無法進行附魔。</b></p>","<p><b>The Gemstone Rod cannot be enchanted.</b></p>"]},"Miku's Melody":{"line":"3939m","visuals":{"eff":1,"anim":0,"abil":1,"ui":0},"quote":["蓝发蓝领带，藏在你的 Wi-Fi 里！[For @.const]","藍髮藍領帶，藏在你的 Wi-Fi 裡！[For @.const]","Blue hair, blue tie, hiding in your wifi! [For @.const]"],"overview":["初音旋律（Miku's Melody）是一支兑换码限定鱼竿（兑换码：SuperSecretMikuCode249，需等级 25），拥有夸张的 3939 主题数值（3939% 上钩速度、3939% 韧性、3939m 抛线距离），控制力硬上限为 0.6，并有 20% 概率触发 Idol 突变。","初音旋律（Miku's Melody）是一支兌換碼限定魚竿（兌換碼：SuperSecretMikuCode249，需等級 25），擁有誇張的 3939 主題數值（3939% 上鉤速度、3939% 韌性、3939m 拋線距離），控制力硬上限為 0.6，並有 20% 機率觸發 Idol 突變。","Miku's Melody is a code-exclusive Fishing Rod (code: SuperSecretMikuCode249, Level 25) featuring themed 39/3939 stats, a 0.6 hard cap on Control, and a 20% chance for the Idol mutation."],"hint":["输入兑换码 SuperSecretMikuCode249 领取（需要 25 级）。","輸入兌換碼 SuperSecretMikuCode249 領取（需要 25 級）。","Obtained by redeeming the code SuperSecretMikuCode249 (Level 25)."]},"Nevermoor":{"dur":"200","durNote":["可在岩浆池、毒液池与卤水池中垂钓","可在岩漿池、毒液池與滷水池中垂釣","Can fish in Lava, Noxious Fluid, and Brine pools"],"line":"300m","colors":{"menu":["#ffd146"],"bobber":["#ffd15c","#3d2f0f"]},"visuals":{"eff":1,"anim":1,"abil":1,"ui":1},"quote":["可怜的 Yorick。一支永不停止冰冷的鱼竿；冰柱倾泻而下将鱼冻结，冬季来临时更为强悍。","可憐的 Yorick。一支永不停止冰冷的魚竿；冰柱傾瀉而下將魚凍結，冬季來臨時更為強悍。","Alas, poor Yorick. A rod that never stops being cold; icicles rain down on the hooked fish, freezing it in place, and it only grows stronger as winter sets in."],"overview":["永夜沼泽（Nevermoor）是一支高阶制作鱼竿，拥有 280% 幸运、120% 上钩速度、200 耐久度、300m 抛线距离和 12,232,008kg 承重上限。尽管基础韧性为 -6,552,254%，但配合冰柱冻结机制与 Sub-Zero 附魔在后期刷钱表现极强。","永夜沼澤（Nevermoor）是一支高階製作魚竿，擁有 280% 幸運、120% 上鉤速度、200 耐久度、300m 拋線距離和 12,232,008kg 承重上限。儘管基礎韌性為 -6,552,254%，但配合冰柱凍結機制與 Sub-Zero 附魔在後期刷錢表現極強。","The Nevermoor is a high-tier crafted rod with 280% Luck, 120% Lure Speed, 200 Durability, 300m Line Distance, and 12,232,008 kg capacity, especially strong when paired with the Sub-Zero Enchantment."],"hint":["协助 Yorick 后，使用 Nevermoor Cloak、Skull of Nevermoor 与 FrostFormed Spinal-cord 在 Nevermoor 制作。","協助 Yorick 後，使用 Nevermoor Cloak、Skull of Nevermoor 與 FrostFormed Spinal-cord 在 Nevermoor 製作。","Crafted after helping Yorick, from the Nevermoor Cloak, Skull of Nevermoor and FrostFormed Spinal-cord."],"enchVer":"2.15.2","enchHtml":["<h4>推荐组合</h4><ul><li><b>Sub-Zero + Sanctified + Twisted</b>：激活专属强化，大幅提高鱼获重量、进度速度与真实进度速度。</li><li><b>刷钱 / 刷重</b>：推荐 <b>Greed + Sea Prince</b>（无 Twisted Relic 时可选 Sea Overlord 或 Sea King）。</li></ul>","<h4>推薦組合</h4><ul><li><b>Sub-Zero + Sanctified + Twisted</b>：啟用專屬強化，大幅提高魚獲重量、進度速度與真實進度速度。</li><li><b>刷錢 / 刷重</b>：推薦 <b>Greed + Sea Prince</b>（無 Twisted Relic 時可選 Sea Overlord 或 Sea King）。</li></ul>","<h4>Recommended</h4><ul><li><b>Sub-Zero + Sanctified + Twisted</b> to synergize with icicle passives and maximize Fish Weight and Progress Speed.</li><li><b>Optimal Money:</b> <b>Greed + Sea Prince</b> (or Sea Overlord / Sea King without Twisted Relic).</li></ul>"]}});
 const rodHead={
 'Mutations':['突變機率','突变概率'],'Special Mechanics':['特殊機制','特殊机制'],'Progress Speed Passives':['收線速度','收线速度'],'Progress Bar Boosts':['進度條加成','进度条加成'],'Slash Passives':['斬擊效果','斩击效果'],'Mastery':['精通強化（需解鎖）','精通强化（需解锁）'],'Conditional Effects':['觸發條件與效果','触发条件与效果'],'Weight and XP Boosts':['重量與經驗加成','重量与经验加成'],'Notes':['補充說明','补充说明'],'Unique Effects':['專屬效果','专属效果'],'Miscellaneous Effects':['其他效果','其他效果'],'Control Effects':['控制效果','控制效果'],'Fishing Location':['釣魚地點','钓鱼地点'],'Stat Boosts':['屬性加成','属性加成']}
 const wikiMut=new Map(mutations.map((m,k)=>[m.name.toLowerCase(),k]))
@@ -2256,6 +2917,17 @@ function rodSkills(name,url){
  function line(t){
   let m=t.match(/^([+~]?[\d.]+%) (?:chance )?for (.+?) \(([\d.,]+×)\)\.?$/i)
   if(m)return chip(m[2],t)+' · '+E(m[1])+' <small>('+ui('售價 ','售价 ','Value ')+E(m[3])+')</small>'
+  // Plain "X% chance for MutationName" (without trailing "(N×)" multiplier), e.g., Miku's Melody (Idol), SOULREAPER (Shiny/Sparkling), v2.15 new mutations
+  m=t.match(/^([+~]?[\d.]+%) (?:chance )?for ([A-Za-z][A-Za-z0-9' -]*?)(?: mutation)?\.?$/i)
+  if(m){
+   const nm=m[2].trim(),low=nm.toLowerCase()
+   if(wikiMut.has(low))return chip(nm,t)+' · '+E(m[1])
+   if(exactPages.has(nm.replaceAll(' ','_')))return wikiButton(nm.replaceAll(' ','_'),nm).outerHTML+' · '+E(m[1])
+   if(/^(Merrylit|Angelic|Demonic|Bedazzled|Black Ice|Blue Ice|Dry Ice)$/i.test(nm)){
+    const el=wikiButton(nm.replaceAll(' ','_'),nm);el.dataset.verExt='1'
+    return el.outerHTML+' · '+E(m[1])+' <small class="rodMuted">('+ui('新版本突變','新版本突变','v2.15 Mutation')+')</small>'
+   }
+  }
   // Seasons Rod seasonal multipliers
   m=t.match(/^(Spring|Summer|Autumn|Winter):\s*([\d.,]+×)\s+value\.?$/i)
   if(m){
@@ -2316,8 +2988,78 @@ function changeText(t){
  return L===1?cnRead(t):t
 }
 const skinKeys={"forager's twig":"Forager's_Twig","resourceful rod":"Resourceful_Rod","polar":"Polar","magnet rod":"Magnet_Rod","sage's staff":"Sage's_Staff","wisdom rod":"Wisdom_Rod","archer's mark":"Archer's_Mark","precision rod":"Precision_Rod","celestial aurora":"Celestial_Aurora","aurora rod":"Aurora_Rod","emberlight":"Emberlight","mythical rod":"Mythical_Rod","crowned glory":"Crowned_Glory","kings rod":"Kings_Rod","nebula (skin)":"Nebula_(Skin)","abyssal wreck":"Abyssal_Wreck","sunken rod":"Sunken_Rod","fallen angel":"Fallen_Angel","destiny rod":"Destiny_Rod","ocean monarch":"Ocean_Monarch","stormbreaker trident":"Stormbreaker_Trident","trident rod":"Trident_Rod","driftwood voyager":"Driftwood_Voyager","voyager rod":"Voyager_Rod","tempest":"Tempest","riptide rod":"Riptide_Rod","lunar halo":"Lunar_Halo","celestial rod":"Celestial_Rod","the lost relic":"The_Lost_Relic","the lost rod":"The_Lost_Rod","dark monarch":"Dark_Monarch","rod of the eternal king":"Rod_Of_The_Eternal_King","abyssal trenchkeeper":"Abyssal_Trenchkeeper","rod of the depths":"Rod_Of_The_Depths","cursed fang":"Cursed_Fang","rod of the forgotten fang":"Rod_Of_The_Forgotten_Fang","sunken relic":"Sunken_Relic","depthseeker rod":"Depthseeker_Rod","coral champion":"Coral_Champion","champions rod":"Champions_Rod","depth's darkness":"Depth's_Darkness","abyssal specter rod":"Abyssal_Specter_Rod","phantom ghoul":"Phantom_Ghoul","tempest rod":"Tempest_Rod","nessie's revelation":"Nessie's_Revelation","kraken rod":"Kraken_Rod","neptune's demand":"Neptune's_Demand","poseidon rod":"Poseidon_Rod","stormbringer":"Stormbringer","zeus rod":"Zeus_Rod","volcano's maw":"Volcano's_Maw","volcanic rod":"Volcanic_Rod","frostledge":"Frostledge","challenger's rod":"Challenger's_Rod","silent zenith":"Silent_Zenith","rod of the zenith":"Rod_Of_The_Zenith","crimson crystal":"Crimson_Crystal","ethereal prism rod":"Ethereal_Prism_Rod","soul of scylla":"Soul_of_Scylla","leviathan's fang rod":"Leviathan's_Fang_Rod","pathfinders grip":"Pathfinders_Grip","adventurer's rod":"Adventurer's_Rod","glowtail branch":"Glowtail_Branch","firefly rod":"Firefly_Rod","petalwork stem":"Petalwork_Stem","wildflower rod":"Wildflower_Rod","lumpy boghopper":"Lumpy_Boghopper","frog rod":"Frog_Rod","driftwind weave":"Driftwind_Weave","free spirit rod":"Free_Spirit_Rod","thornspike branch":"Thornspike_Branch","verdant shear rod":"Verdant_Shear_Rod","monsleeper rod":"Monsleeper_Rod","great dreamer rod":"Great_Dreamer_Rod","red carbon":"Red_Carbon","carbon rod":"Carbon_Rod","mighty magma":"Mighty_Magma","magma rod":"Magma_Rod","eternal marlin":"Eternal_Marlin","challenger of marlin":"Challenger_of_Marlin","marlin zenith":"Marlin_Zenith","gemfly rod":"Gemfly_Rod","midas lagoon":"Midas_Lagoon","azure of lagoon":"Azure_Of_Lagoon","midas shears":"Midas_Shears","rod of the gemmer":"Rod_of_the_Gemmer","midas spirit":"Midas_Spirit","eternal ghoul":"Eternal_Ghoul","spirit seeker":"Spirit_Seeker","spirit of the depths":"Spirit_of_the_Depths","celestial ghoul":"Celestial_Ghoul","spirit of the eclipse":"Spirit_of_the_Eclipse","fang of the eclipse":"Fang_of_the_Eclipse","purple clover":"Purple_Clover","lucky rod":"Lucky_Rod","long violet":"Long_Violet","long rod":"Long_Rod","violetfly":"Violetfly","violet kraken":"Violet_Kraken","no violet rod":"No_Violet_Rod","no-life rod":"No-Life_Rod","twig of triumph":"Twig_Of_Triumph","flimsy rod":"Flimsy_Rod","titan's spine":"Titan's_Spine","reinforced rod":"Reinforced_Rod","abyssal constrictor":"Abyssal_Constrictor","frostbite piercer":"Frostbite_Piercer","arctic rod":"Arctic_Rod","voidcaller":"Voidcaller","divine ascension":"Divine_Ascension","heaven's rod":"Heaven's_Rod","cult follower":"Cult_Follower","cursed frog":"Cursed_Frog","lagoon tidebreaker":"Lagoon_Tidebreaker","reverse emberreach":"Reverse_Emberreach","blazebringer rod":"Blazebringer_Rod","flame shears":"Flame_Shears","cthulu's revenge":"Cthulu's_Revenge","whispering tentacles":"Whispering_Tentacles","anchor of the sleeper":"Anchor_of_the_Sleeper","steady rod":"Steady_Rod","eldritch sovereign":"Eldritch_Sovereign","leviathan's trident":"Leviathan's_Trident","abyssal conduit":"Abyssal_Conduit","voided flimsy rod":"Voided_Flimsy_Rod","voided rod of the depths":"Voided_Rod_Of_The_Depths","voided destiny rod":"Voided_Destiny_Rod","voided rod of the forgotten fang":"Voided_Rod_Of_The_Forgotten_Fang","voided elder mossripper":"Voided_Elder_Mossripper","elder mossripper":"Elder_Mossripper","voided seraphic rod":"Voided_Seraphic_Rod","seraphic rod":"Seraphic_Rod","voided ruinous oath":"Voided_Ruinous_Oath","ruinous oath":"Ruinous_Oath","voided fabulous rod":"Voided_Fabulous_Rod","fabulous rod":"Fabulous_Rod","voided tryhard rod":"Voided_Tryhard_Rod","tryhard rod":"Tryhard_Rod","voided onirifalx":"Voided_Onirifalx","onirifalx":"Onirifalx","arctic coral":"Arctic_Coral","coral specter":"Coral_Specter","heavenly coral":"Heavenly_Coral","core of the lagoon":"Core_of_the_Lagoon","coralhook":"Coralhook","astralhook rod":"Astralhook_Rod","plush pleco party":"Plush_Pleco_Party","hammyshork":"Hammyshork","hook of the lamb":"Hook_of_the_Lamb","oppressor":"Oppressor","mukagen overdrive":"Mukagen_Overdrive","olympian godbreaker":"Olympian_Godbreaker","glacia's whisper":"Glacia's_Whisper","halibut harpoon":"Halibut_Harpoon","frostfang":"Frostfang","polar abyss":"Polar_Abyss","frostmourner":"Frostmourner","frostpiercer":"Frostpiercer","abyssal sovereign":"Abyssal_Sovereign","abyssal vortex":"Abyssal_Vortex","depth growler":"Depth_Growler","heaven's savior":"Heaven's_Savior","hellbringer":"Hellbringer","megaladon's tooth":"Megaladon's_Tooth","poseidon's wrath":"Poseidon's_Wrath","snake charmer":"Snake_Charmer","sunken beauty":"Sunken_Beauty","dionysus's chalice":"Dionysus's_Chalice","orca's demise":"Orca's_Demise","deepened ink":"Deepened_Ink","love specter":"Love_Specter","heartless":"Heartless","heaven's love":"Heaven's_Love","bombastic carbon":"Bombastic_Carbon","tundra strike":"Tundra_Strike","forgotten doomspire":"Forgotten_Doomspire","dead trident":"Dead_Trident","scylla's shadow":"Scylla's_Shadow","skeletal death":"Skeletal_Death","blue trainer":"Blue_Trainer","training rod":"Training_Rod","royal scepter":"Royal_Scepter","slimebound":"Slimebound","celestial relic":"Celestial_Relic","celestial ascension":"Celestial_Ascension","rod of the exalted one":"Rod_Of_The_Exalted_One","banana rod":"Banana_Rod","lucky tinkerer":"Lucky_Tinkerer","rainbows blessing":"Rainbows_Blessing","seraphic rainbow":"Seraphic_Rainbow","cosmic eruption":"Cosmic_Eruption","thunderbolt":"Thunderbolt","arcane elegance":"Arcane_Elegance","abyssal fang":"Abyssal_Fang","rainbow revolution":"Rainbow_Revolution","cyanic demonride":"Cyanic_Demonride","golden roar":"Golden_Roar","silverback dreamer":"Silverback_Dreamer","celestial prismheart":"Celestial_Prismheart","forgotten serpent":"Forgotten_Serpent","celestial colonist":"Celestial_Colonist","eternal shears":"Eternal_Shears","fyregem":"Fyregem","phantom spectre":"Phantom_Spectre","hand of slime":"Hand_of_Slime","feather finder rod":"Feather_Finder_Rod","emerald lagoon":"Emerald_Lagoon","victors grace":"Victors_Grace","glitchseeker":"Glitchseeker","doodle king":"Doodle_King","banana of the depths":"Banana_of_the_Depths","devil's trident":"Devil's_Trident","forgotten doodle":"Forgotten_Doodle","galactic tentacles":"Galactic_Tentacles","midas avalanche":"Midas_Avalanche","calvin's revenge":"Calvin's_Revenge","great rod of oscar":"Great_Rod_of_Oscar","pineapple play":"Pineapple_Play","carrot rod":"Carrot_Rod","fallen king":"Fallen_King","crystallized dagger":"Crystallized_Dagger","obsidian key":"Obsidian_Key","flame leviathan":"Flame_Leviathan","nessie rod":"Nessie_Rod","shiny nessie":"Shiny_Nessie","pirate trident":"Pirate_Trident","starry tempest":"Starry_Tempest","lunar prism":"Lunar_Prism","archaelogist rod":"Archaelogist_Rod","rod of the dino fang":"Rod_of_the_Dino_Fang","rainbow spirit":"Rainbow_Spirit","bonecaller's spire":"Bonecaller's_Spire","summit rod":"Summit_Rod","stellarweaver":"Stellarweaver","viridbane":"Viridbane","aetherwrath":"Aetherwrath","wings of ruin":"Wings_of_Ruin","sapphire blossom":"Sapphire_Blossom","sundawn":"Sundawn","halberd of reverence":"Halberd_of_Reverence","black opal":"Black_Opal","wrath of zeus":"Wrath_of_Zeus","grandmaster key":"Grandmaster_Key","arcspine":"Arcspine","seraphs judgment":"Seraphs_Judgment","blightwing":"Blightwing","lucid dreamer":"Lucid_Dreamer","phantom gripper":"Phantom_Gripper","pond splasher":"Pond_Splasher","chicken leg":"Chicken_Leg","petalstrike":"Petalstrike","rainbow cluster rod":"Rainbow_Cluster_Rod","aurelia's grace":"Aurelia's_Grace","waffle rod":"Waffle_Rod","draconic champion":"Draconic_Champion","raijin's wrath":"Raijin's_Wrath","gilded heart":"Gilded_Heart","silkbane":"Silkbane","dreamline":"Dreamline","soulflayer":"Soulflayer","spiritbinder":"Spiritbinder","meteor blade":"Meteor_Blade","fuchsia fidelity":"Fuchsia_Fidelity","chromatic cascade":"Chromatic_Cascade","abyssal goliath (skin)":"Abyssal_Goliath_(Skin)","scarwing":"Scarwing","duskwire":"Duskwire","majesty's wand":"Majesty's_Wand","cyber shooter":"Cyber_Shooter","the reaper":"The_Reaper","luminol calamity":"Luminol_Calamity","tanuki trinket":"Tanuki_Trinket","raven's hush":"Raven's_Hush","vulcan's blaze":"Vulcan's_Blaze","monarch charm":"Monarch_Charm","celestial cadence":"Celestial_Cadence","devil's delicacy":"Devil's_Delicacy","evil pitchfork":"Evil_Pitchfork","nightly blossom":"Nightly_Blossom","somber oath":"Somber_Oath","spooky swirl":"Spooky_Swirl","vampiric fang":"Vampiric_Fang","cerulean fang rod":"Cerulean_Fang_Rod","soulful omen":"Soulful_Omen","sweet scratches":"Sweet_Scratches","sinister gates":"Sinister_Gates","witchy ember":"Witchy_Ember","prismatic lightkeeper":"Prismatic_Lightkeeper","spinal spectrum":"Spinal_Spectrum","runeflare":"Runeflare","sunken seabunny":"Sunken_Seabunny","no melody":"No_Melody","meowtastic tower":"Meowtastic_Tower","magician's cluster":"Magician's_Cluster","frosted oscar":"Frosted_Oscar","crypted ivory":"Crypted_Ivory","sugarspike":"Sugarspike","velvet's jelly":"Velvet's_Jelly","sanzu's embrace":"Sanzu's_Embrace","dragon's vigilance":"Dragon's_Vigilance","icedagger":"Icedagger","umbral vengeance":"Umbral_Vengeance","dreambreaker":"Dreambreaker","staff of the phoenix":"Staff_of_the_Phoenix","krampus fang":"Krampus_Fang","heavyblade of glory":"Heavyblade_of_Glory","unfortunate present":"Unfortunate_Present","peppermint purrs":"Peppermint_Purrs","evergreene":"Evergreene","soft stocking":"Soft_Stocking","blade of glorp":"Blade_Of_Glorp","pineslicer":"Pineslicer","sickle of krampus":"Sickle_of_Krampus","mistletoe prism":"Mistletoe_Prism","cryo cerulean":"Cryo_Cerulean","icedolon":"Icedolon","eidolon rod":"Eidolon_Rod","timeless steel":"Timeless_Steel","evil claws":"Evil_Claws","clock's locket":"Clock's_Locket","gothic archer":"Gothic_Archer","maelstrom":"Maelstrom","mighty leek":"Mighty_Leek","cherub's chill":"Cherub's_Chill","stygian winter":"Stygian_Winter","wind elemental":"Wind_Elemental","akagiri":"Akagiri","jaded spire":"Jaded_Spire","purr of rebellion":"Purr_of_Rebellion","astraeus serenade":"Astraeus_Serenade","dango paradise":"Dango_Paradise","bubblegum ripper":"Bubblegum_Ripper","decadent cutlass":"Decadent_Cutlass","keeper of regalia":"Keeper_of_Regalia","crimson solace":"Crimson_Solace","imperial mauve":"Imperial_Mauve","wisteria petals":"Wisteria_Petals","pixel passion":"Pixel_Passion","cupid's cut":"Cupid's_Cut","heartseeker bat":"Heartseeker_Bat","regal harmony":"Regal_Harmony","sweetheart scissors":"Sweetheart_Scissors","orion's trace":"Orion's_Trace","stellar labrys":"Stellar_Labrys","requiem":"Requiem","starcrusher":"Starcrusher","tidemourner":"Tidemourner","rosebud rod":"Rosebud_Rod","wildflower spectra":"Wildflower_Spectra","bloom of delicacy":"Bloom_of_Delicacy","stereo catness":"Stereo_Catness","grand symphony":"Grand_Symphony","masterline rod":"Masterline_Rod","shadowfell's reckoning":"Shadowfell's_Reckoning","aquabriar":"Aquabriar","luckysaurus":"Luckysaurus","toxinburst rod":"Toxinburst_Rod","malevolence":"Malevolence","plaguereaver":"Plaguereaver","seabun scepter":"Seabun_Scepter","neon beats":"Neon_Beats","cobalt crusader":"Cobalt_Crusader","scarlet saber":"Scarlet_Saber","lagoon's shard":"Lagoon's_Shard","radiant executioner":"Radiant_Executioner","fruitshido":"Fruitshido","verdant oath":"Verdant_Oath","luvly bunny wand":"Luvly_Bunny_Wand","bunblade":"Bunblade","signal 02":"Signal_02","neptune's edge":"Neptune's_Edge","melodii":"Melodii","migurod":"MiguRod","sealphone":"Sealphone","galactic virge":"Galactic_Virge","pinion's aria":"Pinion's_Aria","bubbly benediction":"Bubbly_Benediction","caelum lullaby":"Caelum_Lullaby","apollo's sunshot":"Apollo's_Sunshot","hades' servitude":"Hades'_Servitude","hades' soul-scythe":"Hades'_Soul-Scythe","dutchman's penance":"Dutchman's_Penance","spade of sorrow":"Spade_of_Sorrow","random rod":"Random_Rod","twilight's wildcard":"Twilight's_Wildcard","pyre of mercy":"Pyre_of_Mercy","bellona's waraxe":"Bellona's_Waraxe","vespera's dream":"Vespera's_Dream","appl cider":"Appl_Cider","echolocator":"Echolocator","castbound":"Castbound","drac-u-cutie":"Drac-u-Cutie","lavenescence":"Lavenescence","soulreaper":"SOULREAPER","seastrum":"Seastrum","lullaby":"Lullaby","pretty painter":"Pretty_Painter","pegasus":"Pegasus","celestiana":"Celestiana","magenta mayhem":"Magenta_Mayhem","acidgrinder":"Acidgrinder","porcelain chord":"Porcelain_Chord","critslasher":"CritSlasher","pearsicle":"Pearsicle","wisteria scythe":"Wisteria_Scythe","platinum menace":"Platinum_Menace","requne grape":"Requne_Grape","froggy snips":"Froggy_Snips","final census":"Final_Census","ulemon":"ULemon","fishi citrus":"Fishi_Citrus","noiseform":"Noiseform","meanie dog":"Meanie_Dog","nekobura":"Nekobura","archangelite":"Archangelite","surgeon's sword":"Surgeon's_Sword","poltergeist (skin)":"Poltergeist_(Skin)","ecosync":"Ecosync","hollowed harp":"Hollowed_Harp","cherry boom":"Cherry_Boom","remembrance":"Remembrance","pow-nom":"Pow-Nom","martyr's battleaxe":"Martyr's_Battleaxe","shrimply delicious":"Shrimply_Delicious","malisteel":"Malisteel","infrared tunes":"Infrared_Tunes","luxcutter":"Luxcutter","onslaught":"Onslaught","amouria":"Amouria","sterling parasol":"Sterling_Parasol","fishcake snack":"Fishcake_Snack","tranquility rod":"Tranquility_Rod","gloombear":"Gloombear","lemonade serenade":"Lemonade_Serenade","joyous lollipop":"Joyous_Lollipop","crowbar":"Crowbar","angel's minigame":"Angel's_Minigame","chromancer":"Chromancer","brutal redemption":"Brutal_Redemption","bandit squid":"Bandit_Squid","exclamatorius":"Exclamatorius","rawrboard":"Rawrboard","crest of galactica":"Crest_of_Galactica","dovepoint":"Dovepoint","lemeownade":"Lemeownade","triple fishstaff":"Triple_Fishstaff","party puffer":"Party_Puffer","mighty pencil":"Mighty_Pencil","fierce sushi":"Fierce_Sushi","kitty keys":"Kitty_Keys","stellarwave melody":"Stellarwave_Melody","antimatter":"AntiMatter","bubblecrest sceptre":"Bubblecrest_Sceptre","rod of the singularity":"Rod_of_the_Singularity","burgerbound":"Burgerbound","talismania":"Talismania","stars highways":"Stars_Highways","nameless illuminator":"Nameless_Illuminator","salty sardines":"Salty_Sardines","solstice partners":"Solstice_Partners","petrichor":"Petrichor","time reaper":"Time_Reaper","whalesong orcarina":"Whalesong_Orcarina","centicutie":"Centicutie","chasm-stalker":"Chasm-Stalker","caelinfernum":"Caelinfernum","fishymotion":"Fishymotion","zombygdala":"Zombygdala","ominous ouija":"Ominous_Ouija","crimson excision":"Crimson_Excision","plushreaver batty":"Plushreaver_Batty","plushreaver ghosty":"Plushreaver_Ghosty","gruuther":"Gruuther","weeping mumster":"Weeping_Mumster","john reaper":"John_Reaper","ghouly orange":"Ghouly_Orange","ghouly pink":"Ghouly_Pink","dead man's rod":"Dead_Man's_Rod","toothly interstellar":"Toothly_Interstellar","never after":"Never_After","nates blade":"Nates_Blade","prismatic parasite":"Prismatic_Parasite","spinal scythia":"Spinal_Scythia","undead ruin":"Undead_Ruin","pawsome ghoulfestation":"Pawsome_Ghoulfestation","omniscient spinecaster":"Omniscient_Spinecaster","specimen of the skeleton":"Specimen_of_the_Skeleton","doomsekkar rod":"Doomsekkar_Rod","fangtearer":"Fangtearer","webweaver rod":"Webweaver_Rod","blackout crusher":"Blackout_Crusher","crew rod":"Crew_Rod","petrified pumpkin":"Petrified_Pumpkin","whiteout maul":"Whiteout_Maul","fine offering":"Fine_Offering","trickordool":"Trickordool","crucifix":"Crucifix","nessiegg":"Nessiegg","zanshin zen":"Zanshin_Zen","black fairy":"Black_Fairy","n.i.c.o.":"N.I.C.O.","d.r.e.d.":"D.R.E.D.","soapy pibble":"Soapy_Pibble","deceptive shears":"Deceptive_Shears","kurohane":"Kurohane","meispear":"Meispear","queasy cloud":"Queasy_Cloud","tokyo fury":"Tokyo_Fury","sabre of elegance":"Sabre_of_Elegance","bitter bass":"Bitter_Bass","sweet symphony":"Sweet_Symphony","glorpybrella":"Glorpybrella","royal butterfly":"Royal_Butterfly","seriphanji":"Seriphanji","metro beat":"Metro_Beat","record breaker":"Record_Breaker","puff of heaven":"Puff_of_Heaven","pufferfish plushie":"Pufferfish_Plushie","inkling overseer":"Inkling_Overseer","fisch hoodie - roslit (black)":"Fisch_Hoodie_-_Roslit_(Black)","roslit leviathan":"Roslit_Leviathan","fisch hoodie - squid (black)":"Fisch_Hoodie_-_Squid_(Black)","ethereal kraken":"Ethereal_Kraken","tidepiercer":"Tidepiercer","phatmojo fisch 4 inch blind collectible plush":"PhatMojo_Fisch_4_Inch_Blind_Collectible_Plush","dusekkar":"Dusekkar","ghostdeeri":"Ghostdeeri","pancaked flimsy rod":"Pancaked_Flimsy_Rod","retraxx":"Retraxx","xl meteoric rod":"XL_Meteoric_Rod","meteoric rod":"Meteoric_Rod","chaotic crasher":"Chaotic_Crasher","crystal crasher":"Crystal_Crasher","mericaaa":"MERICAAA","chromatic noiseform":"Chromatic_Noiseform","longurt":"Longurt","dave rod":"Dave_Rod","silver crew rod":"Silver_Crew_Rod","shadyreaper":"SHADYREAPER","neongrinder":"Neongrinder","weird chainsaw rod":"Weird_chainsaw_rod","folk":"Folk","bigger part":"Bigger_Part","part":"Part","chroma migurod":"Chroma_MiguRod","baguette":"Baguette","bassanjo":"Bassanjo","hades' rose-scythe":"Hades'_Rose-Scythe","violet dusk":"Violet_Dusk","zeus's frostbolt":"Zeus's_Frostbolt","zeus's thundermaul":"Zeus's_Thundermaul","evilwire":"Evilwire","dragon slayer":"Dragon_Slayer","driftwood (skin)":"Driftwood_(Skin)","splitbranch twig":"Splitbranch_Twig","monochrome pitchfork":"Monochrome_Pitchfork","second years scythe":"Second_Years_Scythe","piercer":"Piercer","frigid beauty":"Frigid_Beauty","long pike (skin)":"Long_Pike_(Skin)","lucille":"Lucille","noctone":"Noctone","forestwing":"Forestwing","chroma blade of glorp":"Chroma_Blade_Of_Glorp","cyanbreaker":"Cyanbreaker","daybreaker rod":"Daybreaker_Rod","lunar new years rocket":"Lunar_New_Years_Rocket","bow of the skies":"Bow_of_the_Skies","cupid's bow":"Cupid's_Bow","amorifalx":"Amorifalx","requiem aeternum":"Requiem_Aeternum","ruina thalassae":"Ruina_Thalassae","thalassar's ruin":"Thalassar's_Ruin","lamentum maris":"Lamentum_Maris","flamemourner":"Flamemourner","tiny fabulous rod":"Tiny_Fabulous_Rod","lilaclash":"Lilaclash","cryolash":"Cryolash","shadow pole":"Shadow_Pole","north pole":"North_Pole","minimalstrom":"Minimalstrom","red blade of glorp":"Red_Blade_Of_Glorp","blade of the eclipse":"Blade_of_the_Eclipse","scarlet":"Scarlet","snowy christmas":"Snowy_Christmas","christmas tree rod":"Christmas_Tree_Rod","crimsonwing":"Crimsonwing","wingripper":"Wingripper","domodrum":"Domodrum","eardrum":"Eardrum","meowing melody":"Meowing_Melody","polaris serenade":"Polaris_Serenade","illumina":"Illumina","fallen snowblade":"Fallen_Snowblade","tideglass rod":"Tideglass_Rod","last dance":"Last_Dance","sanguine spire":"Sanguine_Spire","lime silly time":"Lime_Silly_Time","silly fun happy rod":"Silly_Fun_Happy_Rod","eidolight":"Eidolight","garnetbreaker":"Garnetbreaker","golden staff":"Golden_Staff","minty fab":"Minty_Fab","acidic dusekkar":"Acidic_Dusekkar","dusekkar rod":"Dusekkar_Rod","blue overgrowth":"Blue_Overgrowth","vineweaver rod":"Vineweaver_Rod","cyan oath":"Cyan_Oath","silver onirifalx":"Silver_Onirifalx","the bomb ball":"The_Bomb_Ball","the boom ball":"The_Boom_Ball","tiny flimsy rod":"Tiny_Flimsy_Rod","tiny no-life rod":"Tiny_No-Life_Rod","tiny seraphic rod":"Tiny_Seraphic_Rod","celestial canvas":"Celestial_Canvas","paper fan rod":"Paper_Fan_Rod","popsicle rod":"Popsicle_Rod","sanguisfalx":"Sanguisfalx","summer beachblade":"Summer_Beachblade","classic no-life rod":"Classic_No-Life_Rod","poisonbinder":"Poisonbinder","stone cluster rod":"Stone_Cluster_Rod","darkheart (skin)":"Darkheart_(Skin)","severed voyager":"Severed_Voyager","azure phoenix":"Azure_Phoenix","phoenix rod":"Phoenix_Rod","trenchborn":"Trenchborn","aquatic curse":"Aquatic_Curse","scurvy rod":"Scurvy_Rod","the longest one":"The_Longest_One","lunarhook":"Lunarhook","fang of the moon":"Fang_of_the_Moon","purple carrot":"Purple_Carrot","mortisfalx":"Mortisfalx","golden abyssal specter rod":"Golden_Abyssal_Specter_Rod","golden aurora rod":"Golden_Aurora_Rod","glorply blade":"Glorply_Blade","copperbound":"Copperbound","mastered crew rod":"Mastered_Crew_Rod","golden depthseeker rod":"Golden_Depthseeker_Rod","dark destiny":"Dark_Destiny","golden destiny rod":"Golden_Destiny_Rod","dreamshredder":"Dreamshredder","crosslink":"Crosslink","elder spirit":"Elder_Spirit","golden elder mossripper":"Golden_Elder_Mossripper","golden ethereal prism rod":"Golden_Ethereal_Prism_Rod","voidpiercer":"Voidpiercer","golden evil pitchfork":"Golden_Evil_Pitchfork","golden fabulous rod":"Golden_Fabulous_Rod","golden flimsy rod":"Golden_Flimsy_Rod","flak krakenling":"Flak_Krakenling","heavenly breeze":"Heavenly_Breeze","golden heaven's rod":"Golden_Heaven's_Rod","xl kings rod":"XL_Kings_Rod","golden kings rod":"Golden_Kings_Rod","bananade serenade":"Bananade_Serenade","berrynade serenade":"Berrynade_Serenade","limeade serenade":"Limeade_Serenade","serenity (skin)":"Serenity_(Skin)","golden magnet rod":"Golden_Magnet_Rod","masterscepter":"Masterscepter","golden midas rod":"Golden_Midas_Rod","midas rod":"Midas_Rod","mankind's demise":"Mankind's_Demise","golden mythical rod":"Golden_Mythical_Rod","golden nico's yarncaster":"Golden_Nico's_Yarncaster","nico's yarncaster":"Nico's_Yarncaster","golden no-life rod":"Golden_No-Life_Rod","ravereign":"Ravereign","olympian ascension":"Olympian_Ascension","xl onirifalx":"XL_Onirifalx","floppinator":"Floppinator","golden onirifalx":"Golden_Onirifalx","golden part (skin)":"Golden_Part_(Skin)","golden pinion's aria":"Golden_Pinion's_Aria","plaguecleaver":"Plaguecleaver","golden poseidon rod":"Golden_Poseidon_Rod","the butterfly's wake":"The_Butterfly's_Wake","ethereal requiem":"Ethereal_Requiem","golden rod of the forgotten fang":"Golden_Rod_Of_The_Forgotten_Fang","golden rod of the depths":"Golden_Rod_Of_The_Depths","golden rod of the exalted one":"Golden_Rod_Of_The_Exalted_One","platinum reverie":"Platinum_Reverie","golden rod of the zenith":"Golden_Rod_Of_The_Zenith","golden ruinous oath":"Golden_Ruinous_Oath","biblically accurate seraphic rod":"Biblically_Accurate_Seraphic_Rod","golden spiritbinder":"Golden_Spiritbinder","golden steady rod":"Golden_Steady_Rod","nullwave":"Nullwave","golden summit rod":"Golden_Summit_Rod","golden sunken rod":"Golden_Sunken_Rod","golden tempest rod":"Golden_Tempest_Rod","golden the boom ball":"Golden_The_Boom_Ball","golden trident rod":"Golden_Trident_Rod","golden tryhard rod":"Golden_Tryhard_Rod","golden wisdom rod":"Golden_Wisdom_Rod","silver bolt":"Silver_Bolt","golden zeus rod":"Golden_Zeus_Rod","golden lurker of the loch":"Golden_Lurker_of_the_Loch","igneous rupturer":"Igneous_Rupturer","silver lurker of the loch":"Silver_Lurker_of_the_Loch","bronze lurker of the loch":"Bronze_Lurker_of_the_Loch","lurker of the loch":"Lurker_of_the_Loch","nates ultimate legendary find":"Nates_Ultimate_Legendary_Find","caeruleus reliquiarium":"Caeruleus_Reliquiarium","capella vitrea":"Capella_Vitrea","cathedra requiei":"Cathedra_Requiei","ruptor derelictus":"Ruptor_Derelictus","sanctuarium lucis seraphim":"Sanctuarium_Lucis_Seraphim","hypermourner":"Hypermourner","golden crew mast":"Golden_Crew_Mast","silver crew mast":"Silver_Crew_Mast","bronze crew mast":"Bronze_Crew_Mast","crew mast":"Crew_Mast","abyssal godseeker":"ABYSSAL_GODSEEKER","tidal omen":"TIDAL_OMEN","dread ascendant":"DREAD_ASCENDANT","deepwater warden":"DEEPWATER_WARDEN","golden veilsplitter":"Golden_Veilsplitter","silver veilsplitter":"Silver_Veilsplitter","bronze veilsplitter":"Bronze_Veilsplitter","veilsplitter":"Veilsplitter","gurt":"Gurt","stinky gurt":"Stinky_Gurt","emo gurt":"Emo_Gurt","girlypop gurt":"Girlypop_Gurt","makhroing":"Makhroing","boukar":"Boukar","skeleton scythe":"Skeleton_Scythe","cobalt rupturer":"Cobalt_Rupturer","tryhard chroma":"Tryhard_Chroma","xmas chrysalis":"XMAS_Chrysalis","chrysalis":"Chrysalis","xmas haunted rod":"XMAS_Haunted_Rod","haunted rod":"Haunted_Rod","xmas astralhook rod":"XMAS_Astralhook_Rod","xmas polaris serenade":"XMAS_Polaris_Serenade","xmas fabulous rod":"XMAS_Fabulous_Rod","xmas wingripper":"XMAS_Wingripper","xmas tryhard rod":"XMAS_Tryhard_Rod","white blade":"White_Blade","gilded staff":"Gilded_Staff","merlin's staff":"Merlin's_Staff","devstring":"Devstring","cinderstring":"Cinderstring","great ascended immortal venerable sage of heaven's equal wiki staff":"Great_Ascended_Immortal_Venerable_Sage_of_Heaven's_Equal_Wiki_Staff","pufferfish harpoon":"Pufferfish_Harpoon","stellar vengeance":"Stellar_Vengeance","elongated rubber ducky":"Elongated_Rubber_Ducky","big knife":"Big_Knife","slasher's spatula":"Slasher's_Spatula","eldritch effigy":"Eldritch_Effigy","eldritch rod":"Eldritch_Rod","rave rod":"Rave_Rod","blueberry serenade":"Blueberry_Serenade","lavender serenade":"Lavender_Serenade","boukaloid":"Boukaloid","rubber ducky floatie":"Rubber_Ducky_Floatie","floatie rod":"Floatie_Rod","snowshell rod":"Snowshell_Rod","starshell rod":"Starshell_Rod","wave rod":"Wave_Rod","lucky cloverblade":"Lucky_Cloverblade","shamrock rainbow":"Shamrock_Rainbow","leprechaun line":"Leprechaun_Line","sacred embrace":"Sacred_Embrace","cupid's embrace":"Cupid's_Embrace","dove rod":"Dove_Rod","balloon doggy":"Balloon_Doggy","etherium":"Etherium","memories of gold":"Memories_Of_Gold","eidolon's mistletoe":"Eidolon's_Mistletoe","candy cane serenade":"Candy_Cane_Serenade","glacial blade":"Glacial_Blade","fabulous gift":"Fabulous_Gift","solstice striver":"Solstice_Striver","krampus's miracle":"Krampus's_Miracle","santa's miracle rod":"Santa's_Miracle_Rod","carbon meister":"Carbon_Meister"}
+let _pmRxEn=null,_pmMapEn=null,_pmRxAll=null,_pmMapAll=null
+function _initPm(){
+ if(_pmRxEn)return
+ const skip=new Set(['big','small','giant','tiny','normal','none','new','old','dark','light','blue','red','green','gold','silver','ice','fire','water','wind','moon','sun','star','night','day','wild','lost','free','pure','rare','common','lucky','sizes','heavy','soft','hard','warm','cold','sweet','sour','burnt','clear','cloudy','rain','foggy','windy','spring','summer','autumn','winter','toxic','corrupt','coral','sand','stone','wood','bone','lava','snow','glass','crystal','metal','spirit','ghost','shadow','dream','chaos','void','evil','good','holy','royal','prime','alpha','beta','mega','mini','super','hyper','ultra','part','test','code','shop','fish','bait','rod','sea','sky','air','ash','mud','web','oil','female','upside-down','rose','pink','yellow','lime','orange','amber','honey','lemon','mango','corn','candy','cookie','gravy','brick','cement','oak','sandy','dirty','mossy','vined','rooted','minty','cracked','chilled','frozen','sticky','spooky','lovely','merry','happy','quiet','awesome','brother','santa','witch','clown','smurf','pirate','mace','67'])
+ _pmMapEn=new Map();_pmMapAll=new Map()
+ mutations.forEach((m,i)=>{
+  const k=m.name.toLowerCase()
+  if(k.length>=4)_pmMapAll.set(k,i)
+  if(k.length>=4&&!skip.has(k))_pmMapEn.set(k,i)
+ })
+ const mkRx=mp=>new RegExp('(?<![A-Za-z0-9_])('+[...mp.keys()].sort((a,b)=>b.length-a.length).map(k=>k.replace(/[.*+?^${}()|[\]\\]/g,'\\$&').replace(/'/g,"['’]")).join('|')+')(?![A-Za-z0-9_])','gi')
+ _pmRxEn=mkRx(_pmMapEn)
+ _pmRxAll=mkRx(_pmMapAll)
+}
+function linkPatchMuts(rawEn,dispTx){
+ if(!dispTx)return ''
+ const sEn=String(rawEn||''),sTx=String(dispTx)
+ // Detect mutation-related changelog lines (incl. "rate changed", "(15% → 40%)", "Mythical (23%)", "Cracked not being obtainable", "X-mutated", etc.)
+ const strictRate=/\brate\s*(?:changed|adjusted|increased|decreased|boosted|lowered|reduced|nerfed|buffed)\b|(?:increased|decreased|adjusted|changed|lowered|raised|buffed|nerfed)\s+[A-Z][a-z'’ -]{2,26}\s+rate\b|\(\s*\d+(?:\.\d+)?%\s*→|not being obtainable|-mutated\b|\bduplicate caught fish with\s+[A-Z]/i.test(sEn)
+ const broad=/mutation|突变|突變|mutated|chance|概率|機率|\b倍率\b|×|\d+%.*(?:for|触发|觸發|获得|獲得|应用|應用|抓)|(?:Catch|Require|Requires)\b.*\b(?:fish|Driftwood)\b|when catching\s+[A-Z]/i.test(sEn+' '+sTx)
+ if(!strictRate&&!broad)return escapeText(sTx)
+ _initPm()
+ const rx=strictRate?_pmRxAll:_pmRxEn,mp=strictRate?_pmMapAll:_pmMapEn
+ const hits=[],seen=new Set()
+ rx.lastIndex=0;let m
+ while((m=_pmRxExec(rx,sEn))){
+  const rawMatch=m[1],key=rawMatch.replace(/’/g,"'").toLowerCase(),mi=mp.get(key)
+  if(mi===undefined||seen.has(mi))continue
+  // Skip lowercase prose words (e.g. "negative", "spirit", "honey") when mutation name is Title-Cased
+  if(rawMatch===rawMatch.toLowerCase()&&mutations[mi].name[0]!==mutations[mi].name[0].toLowerCase())continue
+  const bef=sEn.slice(Math.max(0,m.index-10),m.index),aft=sEn.slice(m.index+rawMatch.length,m.index+rawMatch.length+12)
+  // Skip non-mutation compound names (items, rods, passives)
+  if(/\bBeam of\s+$/i.test(bef))continue
+  if(/^\s+(?:Rod|Relic|Strike|Progress|Pool|Bestiary|Jungle|Isle|Grove|Garden|Weather|Status)\b/i.test(aft))continue
+  seen.add(mi);hits.push(mi)
+ }
+ if(!hits.length)return escapeText(sTx)
+ const pairs=[]
+ for(const mi of hits){
+  const mObj=mutations[mi],en=mObj.name
+  const cands=new Set([en,en.replace(/'/g,'’')])
+  const add=v=>{if(v&&typeof v==='string'&&v.trim().length>=2)cands.add(v.trim())}
+  if(L!==2){
+   add(mName(mObj))
+   if(L===1&&cnMut[en])add(cnMut[en])
+   if(Object.hasOwn(mLex,en))add(mLex[en].split('|')[L])
+   add(tr(en))
+   if(L===1)add(cnRead(en))
+  }
+  for(const c of cands)pairs.push([c,mi])
+ }
+ pairs.sort((a,b)=>b[0].length-a[0].length)
+ const tokens=[],used=new Set()
+ let work=sTx
+ for(const [cand,mi] of pairs){
+  if(used.has(mi))continue
+  const idx=L===2?work.toLowerCase().indexOf(cand.toLowerCase()):work.indexOf(cand)
+  if(idx<0)continue
+  const found=work.slice(idx,idx+cand.length)
+  const before=idx>0?work[idx-1]:'',after=idx+cand.length<work.length?work[idx+cand.length]:''
+  if(/[A-Za-z0-9]/.test(found[0])&&/[A-Za-z0-9_]/.test(before))continue
+  if(/[A-Za-z0-9]/.test(found[found.length-1])&&/[A-Za-z0-9_]/.test(after))continue
+  const tok='\uE000'+tokens.length+'\uE001'
+  tokens.push('<button type="button" class="howLink inlineMutation" data-mut="'+mi+'">'+mutStyled(mi,escapeText(found))+'</button>')
+  work=work.slice(0,idx)+tok+work.slice(idx+cand.length)
+  used.add(mi)
+ }
+ return escapeText(work).replace(/\uE000(\d+)\uE001/g,(_,i)=>tokens[+i])
+}
+function _pmRxExec(rx,s){return rx.exec(s)}
 function patchLines(ls){
- return '<ul>'+ls.map(([depth,t])=>'<li '+(depth&&Object.hasOwn(skinKeys,t.toLowerCase())?'data-skin="'+skinKeys[t.toLowerCase()]+'" ':'')+'style="margin-left:'+depth+'em">'+escapeText(changeText(t))+'</li>').join('')+'</ul>'
+ return '<ul>'+ls.map(([depth,t])=>'<li '+(depth&&Object.hasOwn(skinKeys,t.toLowerCase())?'data-skin="'+skinKeys[t.toLowerCase()]+'" ':'')+'style="margin-left:'+depth+'em">'+linkPatchMuts(t,changeText(t))+'</li>').join('')+'</ul>'
 }
 function rodTimeline(n){
  const [first,path,rows]=rodHistory[n]
@@ -2342,8 +3084,312 @@ view.addEventListener('click',e=>{
  const b=e.target.closest('[data-rodpatch]')
  if(b){e.preventDefault();openVersion(b.dataset.rodpatch,true,'r'+curEntry.i);return}
  const fb=e.target.closest('[data-fishpatch]')
- if(fb){e.preventDefault();openVersion(fb.dataset.fishpatch,true,'f'+curEntry.i)}
+ if(fb){e.preventDefault();openVersion(fb.dataset.fishpatch,true,'f'+curEntry.i);return}
+ const rmb=e.target.closest('[data-rmrod],[data-rmfish]')
+ if(rmb){
+  e.preventDefault()
+  const isRod=rmb.hasAttribute('data-rmrod')
+  const nm=(rmb.dataset.rmrod||rmb.dataset.rmfish||'').toLowerCase()
+  const idx=data.findIndex(x=>x[0].toLowerCase()===nm&&(isRod?rod(data.indexOf(x)):!rod(data.indexOf(x))))
+  if(idx>=0){openDataEntry(idx,rmb);return}
+  const any=data.findIndex(x=>x[0].toLowerCase()===nm)
+  if(any>=0)openDataEntry(any,rmb)
+ }
 })
+
+let _rmMap=null
+function getRodMastery(enName){
+ if(typeof ROD_MASTERY==='undefined'||!ROD_MASTERY)return null
+ if(ROD_MASTERY[enName])return ROD_MASTERY[enName]
+ if(!_rmMap){_rmMap=new Map();for(const [k,v] of Object.entries(ROD_MASTERY))_rmMap.set(k.toLowerCase(),v)}
+ return _rmMap.get(String(enName||'').toLowerCase())||null
+}
+function _rmSplitParams(inner){
+ const out=[];let d=0,cur=''
+ for(let i=0;i<inner.length;i++){
+  const c=inner[i],c2=inner[i+1]
+  if(c==='{'&&c2==='{'){d++;cur+='{{';i++;continue}
+  if(c==='}'&&c2==='}'){d=Math.max(0,d-1);cur+='}}';i++;continue}
+  if(c==='['&&c2==='['){d++;cur+='[[';i++;continue}
+  if(c===']'&&c2===']'){d=Math.max(0,d-1);cur+=']]';i++;continue}
+  if(c==='|'&&d===0){out.push(cur);cur='';continue}
+  cur+=c
+ }
+ out.push(cur)
+ return out
+}
+let _rmDataIdx=null
+function _rmFindData(name,wantRod){
+ if(!_rmDataIdx){
+  _rmDataIdx=new Map()
+  for(let k=0;k<data.length;k++){
+   const key=data[k][0].toLowerCase()
+   if(!_rmDataIdx.has(key))_rmDataIdx.set(key,[])
+   _rmDataIdx.get(key).push(k)
+  }
+ }
+ const list=_rmDataIdx.get(String(name||'').toLowerCase())
+ if(!list||!list.length)return -1
+ if(wantRod===true)return list.find(k=>rod(k))??list[0]
+ if(wantRod===false)return list.find(k=>!rod(k))??list[0]
+ return list[0]
+}
+function _rmRarityCls(r){
+ const k=String(r||'').toLowerCase().replace(/[^a-z]/g,'')
+ return 'rTxt rTxt-'+k
+}
+function _rmTextStyle(tx,cols){
+ const cs=String(cols||'').split(',').map(s=>s.trim()).filter(s=>/^#[0-9a-f]{3,8}$/i.test(s))
+ const E=escapeText
+ if(cs.length>=2)return '<span class="rmGrad" style="background-image:linear-gradient(90deg,'+cs.join(',')+')">'+E(tx)+'</span>'
+ if(cs.length===1)return '<span style="color:'+cs[0]+';font-weight:700">'+E(tx)+'</span>'
+ return E(tx)
+}
+function rmFmt(raw,isDesc){
+ const E=escapeText
+ let s=String(raw||'').replace(/&ndash;/g,'–').replace(/&rarr;/g,'→').replace(/&times;/g,'×').replace(/&nbsp;/g,' ').replace(/<div[^>]*>/gi,'').replace(/<\/div>/gi,'')
+ if(!s)return ''
+ const tokens=[]
+ const stash=h=>{tokens.push(h);return '\x00'+(tokens.length-1)+'\x00'}
+ // Replace templates innermost-first
+ for(let pass=0;pass<6;pass++){
+  let changed=false
+  s=s.replace(/\{\{([^{}]+)\}\}/g,(m,body)=>{
+   changed=true
+   const parts=_rmSplitParams(body)
+   const tpl=parts[0].trim().toLowerCase()
+   const pos=[],kv={}
+   for(let j=1;j<parts.length;j++){
+    const eq=parts[j].indexOf('=')
+    if(eq>=0)kv[parts[j].slice(0,eq).trim().toLowerCase()]=parts[j].slice(eq+1).trim()
+    else pos.push(parts[j].trim())
+   }
+   const nm=pos[0]||''
+   if(tpl==='mutation'){
+    const disp=kv.text||nm
+    const mi=wikiMut.get(nm.toLowerCase())
+    if(mi!==undefined)return stash('<button type="button" class="howLink inlineMutation rmMut" data-mut="'+mi+'">'+mutStyled(mi,E(L===2?disp:mName(mutations[mi])))+'</button>')
+    if(nm.includes(',')){
+     const parts=nm.split(/\s*,\s*/).filter(Boolean)
+     const rendered=parts.map(p=>{
+      const pj=wikiMut.get(p.toLowerCase())
+      return pj!==undefined
+       ?'<button type="button" class="howLink inlineMutation rmMut" data-mut="'+pj+'">'+mutStyled(pj,E(L===2?p:mName(mutations[pj])))+'</button>'
+       :'<span class="rmMutFallback">'+E(p)+'</span>'
+     })
+     if(parts.some(p=>wikiMut.has(p.toLowerCase())))return stash(rendered.join(L===2?', ':'、'))
+    }
+    return stash('<span class="rmMutFallback">'+E(disp)+'</span>')
+   }
+   if(tpl==='fish'){
+    const disp=kv.text||nm
+    const fi=_rmFindData(nm,false)
+    const lbl=fi>=0?(L===2?disp:(L?simp(data[fi][1]):data[fi][1])):disp
+    return stash(fi>=0?'<button type="button" class="rmLink rmFish" data-rmfish="'+E(nm)+'">'+E(lbl)+'</button>':'<span class="rmFish">'+E(lbl)+'</span>')
+   }
+   if(tpl==='rod'){
+    const disp=kv.text||nm
+    const ri=_rmFindData(nm,true)
+    const rc=ROD_EXTRA[nm]?.colors?.menu?.[0]||(typeof ROD_WIKI_ALL!=='undefined'&&ROD_WIKI_ALL[nm]?.c?.[0]?.[0])||''
+    const lbl=ri>=0?(L===2?disp:(L?simp(data[ri][1]):data[ri][1])):disp
+    const sty=rc?' style="color:'+rc+'"':''
+    return stash(ri>=0?'<button type="button" class="rmLink rmRod" data-rmrod="'+E(nm)+'"'+sty+'>'+E(lbl)+'</button>':'<span class="rmRod"'+sty+'>'+E(lbl)+'</span>')
+   }
+   if(tpl==='skin'){
+    const disp=kv.text||nm
+    return stash('<span class="rmSkin">'+E(disp)+'</span>')
+   }
+   if(tpl==='item'||tpl==='bobber'||tpl==='boat'||tpl==='harpoon'){
+    const disp=kv.text||nm
+    const extra=kv.x?' ×'+E(kv.x):''
+    return stash('<span class="rmItem">'+E(disp)+extra+'</span>')
+   }
+   if(tpl==='bait'){
+    const disp=kv.text||nm
+    const qty=kv.x?' ×'+E(kv.x):''
+    return stash('<span class="rmBait">'+E(disp)+qty+'</span>')
+   }
+   if(tpl==='c$'){
+    return stash('<span class="rmGold">'+E(nm)+' C$</span>')
+   }
+   if(tpl==='playertitle'){
+    return stash('<span class="rmTitleTag">'+E(nm)+'</span>')
+   }
+   if(tpl==='rarity'){
+    return stash('<span class="'+_rmRarityCls(nm)+'">'+E(L===2?nm:tr(nm))+'</span>')
+   }
+   if(tpl==='textstyle'){
+    return stash(_rmTextStyle(nm,pos[1]||''))
+   }
+   if(tpl==='weather'){
+    return stash('<button type="button" class="rmLink" data-jump="10|'+E(nm)+'">'+E(L===2?nm:tr(nm))+'</button>')
+   }
+   if(tpl==='effect'){
+    return stash('<button type="button" class="rmLink" data-jump="18|'+E(nm)+'">'+E(L===2?nm:tr(nm))+'</button>')
+   }
+   if(tpl==='enchantment'){
+    return stash('<button type="button" class="rmLink" data-jump="15|'+E(nm)+'">'+E(L===2?nm:tr(nm))+'</button>')
+   }
+   if(tpl==='stat'){
+    const neg=/^-/.test(nm)
+    return stash('<span class="'+(neg?'stNeg':'stPos')+'">'+E(nm)+'</span>')
+   }
+   if(tpl==='ref'){
+    return stash(' <small class="rmRef">('+E(nm.replace(/\[\[([^|\]]+)\|?([^\]]*)\]\]/g,(_,a,b)=>b||a))+')</small>')
+   }
+   if(tpl==='passiveblock'){
+    return stash(' <small class="rmRef">['+E(ui('被動限制 ','被动限制 ','Passive-Block ')+nm)+']</small>')
+   }
+   if(tpl==='bait increments table mastery'){
+    return stash(E(ui('（依魚餌稀有度提供不同精通加成）','（按鱼饵稀有度提供不同精通加成）','(Bait Mastery increments vary by bait rarity.)')))
+   }
+   if(tpl==='verify')return ''
+   return stash(E(kv.text||nm))
+  })
+  if(!changed)break
+ }
+ // Handle [[Page|Label]] wiki links
+ s=s.replace(/\[\[([^|\]]+)(?:\|([^\]]+))?\]\]/g,(_,pg,lb)=>{
+  const txt=(lb||pg).trim()
+  return stash('<span class="rmWikiTxt">'+E(txt)+'</span>')
+ })
+ // Escape remaining text safely, preserving <br>
+ const parts=s.split(/<br\s*\/?>/gi).map(seg=>{
+  let h=E(seg)
+  h=h.replace(/'''([\s\S]+?)'''/g,'<b>$1</b>')
+  h=h.replace(/''([\s\S]+?)''/g,'<i>$1</i>')
+  return h
+ })
+ let html=parts.join('<br>')
+ // Restore stashed tokens (multiple passes for nested tokens)
+ for(let p=0;p<6;p++){
+  if(!/\x00\d+\x00/.test(html))break
+  html=html.replace(/\x00(\d+)\x00/g,(_,idx)=>tokens[Number(idx)]??'')
+ }
+ // Light Chinese translation of common quest phrasing (preserving styled tokens)
+ if(L!==2&&isDesc){
+  html=html.replace(/^Complete all quests for this prize!$/i,ui('完成所有任務即可獲得此獎勵！','完成所有任务即可获得此奖励！',''))
+  html=html.replace(/^Perfect Catch (\d+) /i,ui('完美釣獲 $1 條 ','完美钓获 $1 条 ',''))
+  html=html.replace(/^Catch (\d+) /i,ui('釣獲 $1 條 ','钓获 $1 条 ',''))
+  html=html.replace(/^Sell (\d+) fish\b/i,ui('出售 $1 條魚','出售 $1 条鱼',''))
+  html=html.replace(/^Own /i,ui('擁有 ','拥有 ',''))
+  html=html.replace(/ with the /g,ui('（使用 ','（使用 ',''))
+  html=html.replace(/ with /g,ui('（使用 ','（使用 ',''))
+  html=html.replace(/ fish$/i,ui(' 魚類',' 鱼类',''))
+  if(/（使用 /.test(html)&&!html.includes('）',html.lastIndexOf('（使用 ')))html+='）'
+ }
+ return html
+}
+function rmNoteHtml(note){
+ const lines=String(note||'').split('\n').map(l=>l.trim()).filter(Boolean)
+ if(!lines.length)return ''
+ let out='',inUl=false,inSub=false
+ const close=()=>{if(inSub){out+='</ul>';inSub=false}if(inUl){out+='</ul>';inUl=false}}
+ for(const ln of lines){
+  if(ln.startsWith('**')){
+   if(!inUl){out+='<ul>';inUl=true}
+   if(!inSub){out+='<ul>';inSub=true}
+   out+='<li>'+rmFmt(ln.slice(2).trim(),false)+'</li>'
+  }else if(ln.startsWith('*')){
+   if(inSub){out+='</ul>';inSub=false}
+   if(!inUl){out+='<ul>';inUl=true}
+   out+='<li>'+rmFmt(ln.slice(1).trim(),false)+'</li>'
+  }else{
+   close()
+   out+='<p>'+rmFmt(ln,false)+'</p>'
+  }
+ }
+ close()
+ return '<details class="rmNote"><summary>'+ui('詳細說明','详细说明','Details')+'</summary><div class="rmNoteBody">'+out+'</div></details>'
+}
+function buildRodMasteryHtml(enName){
+ const m=getRodMastery(enName)
+ if(!m)return ''
+ const E=escapeText
+ const rewLbl=ui('獎勵：','奖励：','Reward: ')
+ const mkCard=(title,desc,rew,img,note,isGrand)=>{
+  const imgTag=img?'<div class="rmImg"><img src="media/'+E(img)+'" alt="" loading="lazy"></div>':''
+  const noteTag=note?rmNoteHtml(note):''
+  return '<div class="rmCard'+(isGrand?' rmGrand':'')+'"><div class="rmBody">'+
+   '<div class="rmTitle">'+E(title)+'</div>'+
+   '<div class="rmDesc">'+desc+'</div>'+
+   (rew?'<div class="rmRew"><span>'+rewLbl+'</span>'+rmFmt(rew,false)+'</div>':'')+
+   noteTag+
+   '</div>'+imgTag+'</div>'
+ }
+ const cards=[]
+ if(m.g&&(m.g.r||m.g.i||m.g.n)){
+  const gTitle=ui('GRAND REWARD（終極大獎）','GRAND REWARD（终极大奖）','GRAND REWARD')
+  const gDesc=ui('完成所有任務即可獲得此獎勵！','完成所有任务即可获得此奖励！','Complete all quests for this prize!')
+  cards.push(mkCard(gTitle,E(gDesc),m.g.r||'',m.g.i||'',m.g.n||'',true))
+ }
+ for(const q of (m.q||[])){
+  cards.push(mkCard(q.t||'',rmFmt(q.d||'',true),q.r||'',q.i||'',q.n||'',false))
+ }
+ if(!cards.length)return ''
+ return '<h2 id="rod-ms">'+ui('魚竿精通','鱼竿精通','Mastery')+'</h2>'+
+  '<div class="rmHat" data-keep="1">'+ui('主條目：','主条目：','Main article: ')+'<a target="_blank" rel="noopener" href="https://fischipedia.org/wiki/Rod_Mastery">'+ui('魚竿精通','鱼竿精通','Rod Mastery')+' ↗</a></div>'+
+  (m.lv?'<p class="rmLvl" data-keep="1">'+ui('起始等級要求：','起始等级要求：','Starting Level Requirement: ')+'<b>'+E(m.lv)+'</b></p>':'')+
+  '<div class="rmList" data-keep="1">'+cards.join('')+'</div>'
+}
+
+function _enchChip(k){
+ const nm=String(k||'').trim()
+ if(!nm)return ''
+ return '<button type="button" class="howLink" data-jump="15|'+escapeText(nm)+'">'+styledTerm(nm,nm)+'</button>'
+}
+function _linkEnchText(raw){
+ const E=escapeText,s=String(raw||'')
+ const keys=Object.keys(ENCH_COLORS).filter(k=>!k.endsWith('Squall')&&k!=='Twisted Relic'&&k!=='Exalted Relic'&&k!=='Cosmic Relic').sort((a,b)=>b.length-a.length)
+ if(!keys.length)return E(s)
+ const rx=new RegExp('(?<![A-Za-z0-9_])('+keys.map(k=>k.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('|')+')(?![A-Za-z0-9_])','g')
+ let out='',last=0
+ for(const m of s.matchAll(rx)){
+  out+=E(s.slice(last,m.index))+_enchChip(m[1])
+  last=m.index+m[0].length
+ }
+ return out+E(s.slice(last))
+}
+function _linkEnchNote(raw){
+ const E=escapeText,s=String(raw||'')
+ const keys=Object.keys(ENCH_COLORS).filter(k=>!k.endsWith('Squall')).sort((a,b)=>b.length-a.length)
+ if(!keys.length)return E(s)
+ const rx=new RegExp('(?<![A-Za-z0-9_])('+keys.map(k=>k.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('|')+')(?![A-Za-z0-9_])','g')
+ let out='',last=0
+ for(const m of s.matchAll(rx)){
+  const k=m[1]
+  out+=E(s.slice(last,m.index))+(k.endsWith('Relic')?'<button type="button" class="howLink" data-anchor="13|'+E(k)+'">'+styledTerm(k,k)+'</button>':_enchChip(k))
+  last=m.index+m[0].length
+ }
+ return out+E(s.slice(last))
+}
+function renderWikiEnch(rows){
+ if(!Array.isArray(rows)||!rows.length)return ''
+ const grpTitle={
+  k:ui('Keeperbound 附魔組合','Keeperbound 附魔组合','For Keeperbound Enchantment'),
+  o:ui('最佳刷錢 / 刷級推薦','最佳刷钱 / 刷级推荐','For Optimal Grinding'),
+  m:ui('其他用途','其他用途','For Miscellaneous Uses')
+ }
+ const groups=new Map()
+ for(const row of rows){
+  if(!Array.isArray(row)||!row[1])continue
+  const g=(row[0]||'m')[0]
+  if(!groups.has(g))groups.set(g,[])
+  groups.get(g).push(row)
+ }
+ let html=''
+ for(const g of ['k','o','m']){
+  const list=groups.get(g);if(!list?.length)continue
+  html+='<h4>'+escapeText(grpTitle[g]||grpTitle.m)+'</h4><ul>'
+  for(const [,names,rest,note] of list){
+   const combo=String(names||'').split('+').map(x=>_enchChip(x)).filter(Boolean).join(' + ')
+   const desc=String(rest||'').replace(/^\s*\+\s*/,'').trim()
+   html+='<li>'+combo+(desc?' '+escapeText(desc):'')+(note?'<br><small class="rodMuted">'+_linkEnchNote(note)+'</small>':'')+'</li>'
+  }
+  html+='</ul>'
+ }
+ return html
+}
 
 function drawRodEntry(i){
  const E=escapeText,r=data[i],det=info[i],enName=r[0],zhName=L?simp(r[1]):r[1],title=L===2?enName:zhName
@@ -2351,13 +3397,43 @@ function drawRodEntry(i){
  const pos=pool.indexOf(i),prevI=pool[(pos+pool.length-1)%pool.length],nextI=pool[(pos+1)%pool.length]
  const heading=local(names[1]),url=det[2]||'https://fischipedia.org/wiki/'+encodeURIComponent(enName.replaceAll(' ','_'))
  const external=(u,tx)=>'<a target="_blank" rel="noopener" href="'+E(u)+'">'+tx+' ↗</a>'
- const ex=ROD_EXTRA[enName]||null
+ const rawEx=ROD_EXTRA[enName]||null
+ const w=(typeof ROD_WIKI_ALL!=='undefined'&&ROD_WIKI_ALL[enName])||null
+ const wMenu=w?.c&&Array.isArray(w.c[0])&&w.c[0].length?w.c[0]:undefined
+ const wBob=w?.c&&Array.isArray(w.c[1])&&w.c[1].length?w.c[1]:undefined
+ const wColors=(wMenu||wBob)?{menu:wMenu,bobber:wBob}:undefined
+ const wCtrlBars=w?.b?.length?w.b.map(([cv,pct,subj])=>{
+  const pNum=Number(pct),dNum=Number(cv),dStr=isNaN(dNum)?'':((dNum>=0?'+':'')+Math.round(dNum*100)+'%')
+  const lbEn=subj?_linkEnchText(subj)+' has <b>'+E(String(cv))+'</b> control ('+E(dStr)+'), resulting in a bar <b>'+E(String(pNum))+'%</b> of the reeling minigame:'
+   :E(title)+' has <b>'+E(String(cv))+'</b> control ('+E(dStr)+'), resulting in a bar <b>'+E(String(pNum))+'%</b>:'
+  const lbZh=subj?_linkEnchText(subj)+'：'+ui('控制值 ','控制值 ','')+'<b>'+E(String(cv))+'</b>（'+E(dStr)+'）→ '+ui('控制條寬度 ','控制条宽度 ','')+'<b>'+E(String(pNum))+'%</b>：'
+   :E(title)+' '+ui('擁有 ','拥有 ','')+'<b>'+E(String(cv))+'</b> '+ui('控制值（','控制值（','')+E(dStr)+ui('），在收線小遊戲中控制條寬度佔總長度的 ','），在收线小游戏中控制条宽度占总长度的 ','')+'<b>'+E(String(pNum))+'%</b>：'
+  const tx=pNum<=10?[pNum+'%',pNum+'%',pNum+'%']:[pNum+'% 宽度',pNum+'% 寬度',pNum+'% Width']
+  return {pct:pNum,label:[lbZh,lbZh,lbEn],text:tx}
+ }):undefined
+ const wEnchHtml=w?.e?.[1]?.length?renderWikiEnch(w.e[1]):''
+ const ex=(rawEx||w)?{
+  ...(rawEx||{}),
+  line:rawEx?.line||w?.l||'',
+  colors:rawEx?.colors||wColors,
+  accent:rawEx?.accent||wMenu?.[0]||'',
+  visuals:rawEx?.visuals||(w?.v?{eff:w.v[0],anim:w.v[1],abil:w.v[2],ui:w.v[3]}:undefined),
+  quote:rawEx?.quote||(w?.q?[w.q,w.q,w.q]:undefined),
+  overview:rawEx?.overview||(w?.o?[w.o,w.o,w.o]:undefined),
+  hint:rawEx?.hint||(w?.h?[w.h,w.h,w.h]:undefined),
+  ctrlBars:rawEx?.ctrlBars||wCtrlBars,
+  enchVer:rawEx?.enchVer||w?.e?.[0]||'',
+  enchNote:rawEx?.enchNote||(w?.e?.[2]?[w.e[2],w.e[2],w.e[2]]:undefined),
+  enchHtml:rawEx?.enchHtml||(wEnchHtml?[wEnchHtml,wEnchHtml,wEnchHtml]:undefined),
+  gameplayNotes:rawEx?.gameplayNotes||(w?.g?.length?w.g.map(x=>{const h=E(x);return [h,h,h]}):undefined),
+  trivia:rawEx?.trivia||(w?.t?.length?w.t.map(x=>{const h=E(x);return [h,h,h]}):undefined)
+ }:null
  const li=L===2?2:L===0?1:0
  const rawSrc=r[2]||''
  const lvM=rawSrc.match(/Level ([\d,]+)/),costM=rawSrc.match(/([\d,]+)\s*(C\$|Peppermints|Candy|Sunshells|Chocolates)/)
  const srcCore=rawSrc.replace(/^File:.*?\.png\s*/,'').replace(/Level [\d,]+/,'').replace(/([\d,]+)\s*(C\$|Peppermints|Candy|Sunshells|Chocolates)/,'').trim()
  const jRaw=det[3][0]||'',jM=jRaw.match(/^(.*?)\s*\(([\d,]+)\s*XP\s*\)$/)
- const jLoc=jM?jM[1].trim():jRaw,jXp=jM?jM[2]:''
+ const jLoc=jM?jM[1].trim():jRaw,jXp=(jM?jM[2]:'')||(w?.x||'')
  const obtOk=det[3][1]==='✓'
  const lureVal=parseFloat(r[3]),luckVal=parseFloat(r[4]),ctrlVal=parseFloat(r[5]),resVal=parseFloat(r[6])
  const ctrlPct=isNaN(ctrlVal)?30:Math.max(4,Math.min(100,Math.round((0.3+ctrlVal)*100)))
@@ -2373,8 +3449,8 @@ function drawRodEntry(i){
  const hasLoc=jLoc&&jLoc!=='Regionless'&&jLoc!=='Limited'&&getPageItems(7).some(x=>x.name.toLowerCase()===jLoc.toLowerCase())
  const jLocHtml=hasLoc?'<button type="button" class="howLink" data-jump="7|'+E(jLoc)+'">'+ico('map-pin')+E(L===2?jLoc:tr(jLoc))+'</button>':E(L===2?jLoc:tr(jLoc))
  const infoRows=
-  ibRow(ui('所屬圖鑑','所属图鉴','Journal'),jLocHtml+(jXp?' <small>('+jXp+' '+ui('經驗','经验','XP')+')</small>':''))+
-  ibRow(ui('獲取途徑','获取途径','Source'),rodSrcLinks(srcCore||rawSrc))+
+  ibRow(ui('所屬圖鑑','所属图鉴','Journal'),jLocHtml+(jXp?' <small>('+E(jXp)+' '+ui('經驗','经验','XP')+')</small>':''))+
+  ibRow(ui('獲取途徑','获取途径','Source'),'<span data-keep="1">'+rodSrcLinks(srcCore||rawSrc)+'</span>')+
   (costM?ibRow(ui('價格','价格','Price'),E(costM[1]+' '+tr(costM[2]))):'')+
   (lvM?ibRow(ui('等級要求','等级要求','Level'),E(lvM[1]+ui(' 級',' 级',''))):'')+
   ibRow(ui('能否獲得','能否获得','Obtainable'),'<span class="'+(obtOk?'tagOk':'tagNo')+'">'+E(readable(i,det[3][1],7))+'</span>')
@@ -2385,23 +3461,27 @@ function drawRodEntry(i){
   ibRow(t(59),E(r[5]))+
   ibRow(t(60),E(r[6]))+
   ibRow(t(61),E(readable(i,r[7],5)))+
-  (ex?.dur?ibRow(ui('耐久度','耐久度','Durability'),'<span class="durVal">'+E(ex.dur)+(Number(ex.dur)>=200?durIconsHtml():'')+'</span>'+(ex.durNote?'<div class="ibSub">'+E(ex.durNote[li])+'</div>':'')):'')+
+  (ex?.dur?ibRow(ui('耐久度','耐久度','Durability'),'<span class="durVal">'+E(ex.dur)+(Number(ex.dur)>=200?durIconsHtml():'')+'</span>'+(ex.durNote?'<div class="ibSub" data-keep="1">'+E(ex.durNote[li])+'</div>':'')):'')+
   (ex?.line?ibRow(ui('拋線距離','抛线距离','Line Dist.'),E(ex.line)):'')
- const sw=arr=>arr.map(c=>'<span class="ibSw"><i style="background:'+c+'"></i>'+c+'</span>').join(' ')
- const colorGrp=ex?.colors?'<div class="ibGrp"><h4>'+ui('配色','配色','Colors')+'</h4><dl>'+
-  ibRow(ui('選單','菜单','Menu'),sw(ex.colors.menu))+
-  ibRow(ui('浮標','浮标','Bobber'),sw(ex.colors.bobber))+'</dl></div>':''
+ const sw=arr=>(arr||[]).map(c=>'<span class="ibSw"><i style="background:'+E(c)+'"></i>'+E(c)+'</span>').join(' ')
+ const colorGrp=ex?.colors&&((ex.colors.menu?.length)||(ex.colors.bobber?.length))?'<div class="ibGrp"><h4>'+ui('配色','配色','Colors')+'</h4><dl>'+
+  (ex.colors.menu?.length?ibRow(ui('選單','菜单','Menu'),sw(ex.colors.menu)):'')+
+  (ex.colors.bobber?.length?ibRow(ui('浮標','浮标','Bobber'),sw(ex.colors.bobber)):'')+'</dl></div>':''
  const yn=v=>v?ui('是','是','Yes'):ui('否','否','No')
  const visGrp=ex?.visuals?'<div class="ibGrp"><h4>'+ui('視覺特效','视觉特效','Visuals')+'</h4><dl>'+
   ibRow(ui('特效','特效','Effect'),yn(ex.visuals.eff))+
   ibRow(ui('動畫','动画','Animation'),yn(ex.visuals.anim))+
   ibRow(ui('自訂技能','自定义技能','Custom Ability'),yn(ex.visuals.abil))+
   ibRow(ui('自訂介面','自定义界面','Custom UI'),yn(ex.visuals.ui))+'</dl></div>':''
+ const msHtml=buildRodMasteryHtml(enName)
  const tocHtml='<div class="rodToc"><b>'+ui('目錄','目录','Contents')+'</b><ol>'+
   '<li><button type="button" data-rsec="rod-ov">'+ui('概覽','概览','Overview')+'</button><ol><li><button type="button" data-rsec="rod-ctrl">'+ui('控制條預覽','控制条预览','Control Preview')+'</button></li></ol></li>'+
   '<li><button type="button" data-rsec="rod-ab">'+ui('技能與被動','技能与被动','Ability')+'</button></li>'+
   '<li><button type="button" data-rsec="rod-ob">'+ui('獲取方式','获取方式','Obtainment')+'</button></li>'+
   '<li><button type="button" data-rsec="rod-en">'+ui('推薦附魔','推荐附魔','Enchanting')+'</button></li>'+
+  (msHtml?'<li><button type="button" data-rsec="rod-ms">'+ui('魚竿精通','鱼竿精通','Mastery')+'</button></li>':'')+
+  (ex?.gameplayNotes?'<li><button type="button" data-rsec="rod-gn">'+ui('玩法說明','玩法说明','Gameplay Notes')+'</button></li>':'')+
+  (ex?.trivia?'<li><button type="button" data-rsec="rod-tr">'+ui('趣聞','趣闻','Trivia')+'</button></li>':'')+
   '<li><button type="button" data-rsec="rod-hi">'+ui('更新歷史','更新历史','Change History')+'</button></li>'+
   '</ol></div>'
  const autoOv=()=>{
@@ -2412,14 +3492,17 @@ function drawRodEntry(i){
   const capTxt=r[7]==='infkg'?ui('無限承重，可無限制釣起遊戲中任何重量的魚類。','无限承重，可无限制钓起游戏中任何重量的鱼类。','Infinite weight capacity allows catching any fish without restriction.'):ui('最大承重為 ','最大承重为 ','Maximum weight capacity is ')+readable(i,r[7],5)+'。'
   return E(title)+' '+ui('是一支透過 ','是一支通过 ','is a Fishing Rod obtained via ')+E(L===2?(srcCore||rawSrc):tr(srcCore||rawSrc))+' '+ui('取得的魚竿，具備 ','获取的鱼竿，具备 ','featuring ')+parts.join(L===2?', ':'、')+'。'+capTxt+(obtOk?'':ui(' 本版資料顯示目前已經絕版。',' 本版资料显示目前已绝版。',' Currently unobtainable.'))
  }
+ const ovParas=ex?.overview?String(ex.overview[li]||'').split('\n').map(p=>p.trim()).filter(Boolean).map(p=>'<p class="rodP" data-keep="1">'+E(p)+'</p>').join(''):'<p class="rodP" data-keep="1">'+autoOv()+'</p>'
  const ovHtml='<h2 id="rod-ov">'+ui('概覽','概览','Overview')+'</h2>'+
-  (ex?.quote?'<blockquote class="rodQuote">'+E(ex.quote[li])+'</blockquote>':'')+
-  '<p class="rodP">'+(ex?.overview?E(ex.overview[li]):autoOv())+'</p>'
- const ctrlHtml='<h3 id="rod-ctrl">'+ui('控制條預覽','控制条预览','Control Preview')+'</h3>'+
-  '<p class="rodP">'+E(title)+' '+ui('擁有 ','拥有 ','has ')+'<b>'+E(r[5])+'</b> '+ui('控制值（','控制值（','control (')+E(ctrlDelta)+ui('），在收線小遊戲中控制條寬度佔總長度的 ','），在收线小游戏中控制条宽度占总长度的 ',' ), resulting in a bar ')+'<b>'+ctrlPct+'%</b>：</p>'+
-  '<div class="ctrlTrack"><div class="ctrlBar" style="width:'+ctrlPct+'%"><span>'+ctrlPct+'% '+ui('寬度','宽度','Width')+'</span></div></div>'
+  (ex?.quote?'<blockquote class="rodQuote" data-keep="1">'+E(ex.quote[li])+'</blockquote>':'')+
+  ovParas
+ const ctrlHtml='<div class="ctrlHdrRow"><h3 id="rod-ctrl">'+ui('控制條預覽','控制条预览','Control Preview')+'</h3><button type="button" class="ctrlReplayBtn" onclick="replayCtrlBar(this)" title="'+ui('重播控制條展開動畫','重播控制条展开动画','Replay expansion animation')+'"><span class="ctrlRico" aria-hidden="true">↻</span> '+ui('重播動畫','重播动画','Replay')+'</button></div>'+
+  (ex?.ctrlBars
+   ?ex.ctrlBars.map(cb=>{const pw=Math.max(2,Math.min(100,Number(cb.pct)||0));return '<p class="rodP" data-keep="1">'+cb.label[li]+'</p><div class="ctrlRow"><span class="ctrlArrow" aria-hidden="true">▶</span><div class="ctrlTrack"><div class="ctrlBar fw-go'+(pw<=10?' ctrlTiny':'')+'" style="width:'+pw+'%"><span>'+E(cb.text[li])+'</span></div></div><span class="ctrlArrow" aria-hidden="true">◀</span></div>'}).join('')
+   :'<p class="rodP">'+E(title)+' '+ui('擁有 ','拥有 ','has ')+'<b>'+E(r[5])+'</b> '+ui('控制值（','控制值（','control (')+E(ctrlDelta)+ui('），在收線小遊戲中控制條寬度佔總長度的 ','），在收线小游戏中控制条宽度占总长度的 ',' ), resulting in a bar ')+'<b>'+ctrlPct+'%</b>：</p>'+
+    '<div class="ctrlRow"><span class="ctrlArrow" aria-hidden="true">▶</span><div class="ctrlTrack"><div class="ctrlBar fw-go'+(ctrlPct<=10?' ctrlTiny':'')+'" style="width:'+ctrlPct+'%"><span>'+ctrlPct+'% '+ui('寬度','宽度','Width')+'</span></div></div><span class="ctrlArrow" aria-hidden="true">◀</span></div>')
  const abInner=rodSkills(enName,url)
- const abHtml='<h2 id="rod-ab">'+ui('技能與被動','技能与被动','Ability')+'</h2><div class="rodBox rodGrid"><div class="rodBoxHdr">'+E(title)+ui(' 的技能',' 的技能',"'s Ability")+'</div><div class="rodBoxBody">'+abInner+'</div></div>'
+ const abHtml='<h2 id="rod-ab">'+ui('技能與被動','技能与被动','Ability')+'</h2><div class="rodBox rodGrid"'+(ex?.accent?' style="--rod-box-acc:'+E(ex.accent)+'"':'')+'><div class="rodBoxHdr">'+E(title)+ui(' 的技能',' 的技能',"'s Ability")+'</div><div class="rodBoxBody">'+abInner+'</div></div>'
  const mkIng=ing=>{
   if(ing.mut!==undefined&&ing.data!==undefined){
    const d=data[ing.data],dn=L===2?d[0]:(L?simp(d[1]):d[1]),did=info[ing.data][0],dsrc=did>=0?'img/'+did+'.webp':'catch/'+ing.data+'.webp'
@@ -2440,9 +3523,9 @@ function drawRodEntry(i){
  const ingHtml=ex?.ingredients?'<div class="rodSub"><b>'+ui('製作材料：','制作材料：','Ingredients:')+'</b><ul>'+ex.ingredients.map(mkIng).join('')+'</ul></div>':''
  const craftAtHtml=ex?.craftAt?ui('在 ','在 ','at ')+'<button type="button" class="howLink" data-jump="7|'+E(ex.craftAt)+'">'+ico('map-pin')+E(L===2?ex.craftAt:tr(ex.craftAt))+'</button>':''
  const obHtml='<h2 id="rod-ob">'+ui('獲取方式','获取方式','Obtainment')+'</h2>'+
-  (ex?.hint?'<blockquote class="rodQuote">'+E(ex.hint[li])+'<small>'+ui('圖鑑提示','图鉴提示','Journal Hint')+'</small></blockquote>':'')+
+  (ex?.hint?'<blockquote class="rodQuote" data-keep="1">'+E(ex.hint[li])+'<small>'+ui('圖鑑提示','图鉴提示','Journal Hint')+'</small></blockquote>':'')+
   '<div class="rodBox rodGrid"><div class="rodBoxHdr">'+ui('取得條件與配方','获取条件与配方','Obtainment Details')+'</div><div class="rodBoxBody">'+
-  '<p><b>'+ui('方式：','方式：','Method: ')+'</b>'+rodSrcLinks(rawSrc)+(craftAtHtml?' · '+craftAtHtml:'')+'</p>'+
+  '<p><b>'+ui('方式：','方式：','Method: ')+'</b><span data-keep="1">'+rodSrcLinks(rawSrc)+(craftAtHtml?' · '+craftAtHtml:'')+'</span></p>'+
   (lvM?'<p><b>'+ui('等級要求：','等级要求：','Level Requirement: ')+'</b>'+E(lvM[1])+ui(' 級',' 级','')+'</p>':'')+
   ingHtml+
   (costM?'<p><b>'+ui('價格：','价格：','Price: ')+'</b>'+E(costM[1]+' '+tr(costM[2]))+'</p>':'')+
@@ -2460,20 +3543,31 @@ function drawRodEntry(i){
   return '<h4>'+ui('依屬性自動推薦','按属性自动推荐','Stat-Based Recommendations')+'</h4><ul>'+recs.map(x=>'<li>'+x+'</li>').join('')+'</ul>'
  }
  const enchHtml='<h2 id="rod-en">'+ui('推薦附魔','推荐附魔','Enchanting')+'</h2>'+
-  '<div class="rodWarn">'+ui('本區包含主觀推薦資訊','本区包含主观推荐信息','This section contains subjective recommendations')+(ex?.enchVer?'（'+ui('更新至版本 ','更新至版本 ','updated for Version ')+ex.enchVer+'）':'')+'。</div>'+
-  '<div class="rodBox rodGrid"><div class="rodBoxHdr">'+ui('推薦附魔方案','推荐附魔方案','Recommended Enchantments')+'</div><div class="rodBoxBody">'+(ex?.enchHtml?ex.enchHtml[li]:autoEnch())+'</div></div>'
+  '<div class="rodWarn">'+(L===2?'This section contains subjective information'+(ex?.enchVer?' that was last updated for Version '+E(ex.enchVer):'')+'.':ui('本區包含主觀推薦資訊','本区包含主观推荐信息','')+(ex?.enchVer?'（'+ui('最後更新至版本 ','最后更新至版本 ','')+E(ex.enchVer)+'）':'')+'。')+'</div>'+
+  (ex?.enchNote?'<p class="rodP" data-keep="1"><b>'+E(ex.enchNote[li])+'</b></p>':'')+
+  '<div class="rodBox rodGrid"><div class="rodBoxHdr">'+ui('推薦附魔方案','推荐附魔方案','Recommended Enchantments')+'</div><div class="rodBoxBody" data-keep="1">'+(ex?.enchHtml?ex.enchHtml[li]:autoEnch())+'</div></div>'
+ const gnHtml=ex?.gameplayNotes?'<h2 id="rod-gn">'+ui('玩法說明','玩法说明','Gameplay Notes')+'</h2><ul class="rodNotes" data-keep="1">'+ex.gameplayNotes.map(x=>'<li>'+x[li]+'</li>').join('')+'</ul>':''
+ const trHtml=ex?.trivia?'<h2 id="rod-tr">'+ui('趣聞','趣闻','Trivia')+'</h2><ul class="rodNotes" data-keep="1">'+ex.trivia.map(x=>'<li>'+x[li]+'</li>').join('')+'</ul>':''
  const hiRows=rodTimeline(enName)
  const hiHtml='<h2 id="rod-hi">'+ui('更新歷史','更新历史','Change History')+'</h2><div class="mutHistory">'+hiRows+'</div>'
  document.getElementById('mutCategories')?.remove()
  $('#right').insertAdjacentHTML('afterbegin','<div class="panel" id="mutCategories"><b>'+ui('分類','分类','Categories')+'</b><button onclick="reset(1)">'+E(heading)+'</button>'+(hasLoc?'<button type="button" data-jump="7|'+E(jLoc)+'">'+ico('map-pin')+E(L===2?jLoc:tr(jLoc))+'</button>':'')+(sameMut>=0?'<button type="button" data-mut="'+sameMut+'">'+ico('dna')+E(mName(mutations[sameMut]))+'</button>':'')+external(url,ui('查看原頁','查看原页','Source'))+'</div>')
  view.innerHTML='<div class="mutTop"><button onclick="closeMutation()">← '+ui('返回','返回','Back')+'</button><button onclick="reset(1)">'+E(heading)+'</button><button onclick="fav('+i+');drawEntry()">'+(saved.has(i)?'★ '+t(67):'☆ '+t(66))+'</button><span></span><button onclick="openDataEntry('+prevI+',null,false)">‹ '+ui('上一個','上一个','Prev')+'</button><button onclick="openDataEntry('+nextI+',null,false)">'+ui('下一個','下一个','Next')+' ›</button></div>'+
  '<h1 tabindex="-1">'+E(title)+'</h1><div class="mutLinks"><strong>'+ui('條目','条目','Page')+'</strong>'+external(url.replace('/wiki/','/wiki/Talk:'),ui('討論','讨论','Discussion'))+'<span></span>'+external(url,ui('查看原文','查看原文','Source'))+external(url+'?action=history',ui('編輯記錄','编辑记录','History'))+'</div>'+
- '<div class="mutNote">'+hatnote+'</div><div class="mutLayout"><div class="mutAside rodAside"><h3>'+E(title)+'</h3><img class="mutPic rodPic" src="'+E(src)+'" alt="'+E(title)+'"><small>'+E(title)+' '+ui('外觀圖','外观图','preview')+'</small>'+
+ '<div class="mutNote">'+hatnote+'</div><div class="mutLayout"><div class="mutAside rodAside"><h3>'+E(title)+'</h3><div class="rodPicWrap"><img class="mutPic rodPic" src="'+E(src)+'" alt="'+E(title)+'"></div><small>'+E(title)+' '+ui('外觀圖','外观图','preview')+'</small>'+
  '<div class="ibGrp"><h4>'+ui('基本資訊','基本信息','Information')+'</h4><dl>'+infoRows+'</dl></div>'+
  '<div class="ibGrp"><h4>'+ui('魚竿屬性','鱼竿属性','Stats')+'</h4><dl>'+statsRows+'</dl></div>'+colorGrp+visGrp+'</div>'+
- '<div class="mutCopy">'+tocHtml+ovHtml+ctrlHtml+abHtml+obHtml+enchHtml+hiHtml+'<div id="wikiLive"></div></div></div>'
+ '<div class="mutCopy">'+tocHtml+ovHtml+ctrlHtml+abHtml+obHtml+enchHtml+msHtml+gnHtml+trHtml+hiHtml+'<div id="wikiLive"></div></div></div>'
  overviewLinks(title)
  loadWikiLive(url)
+}
+function replayCtrlBar(btn){
+ const scope=btn?.closest('.mutCopy')||view
+ const bars=[...scope.querySelectorAll('.ctrlBar')]
+ if(btn){btn.classList.remove('is-spin');void btn.offsetWidth;btn.classList.add('is-spin')}
+ if(!bars.length)return
+ for(const bar of bars)bar.classList.remove('fw-go')
+ requestAnimationFrame(()=>requestAnimationFrame(()=>{for(const bar of bars)bar.classList.add('fw-go')}))
 }
 document.getElementById('right')?.addEventListener('click',e=>{
  const vb=e.target.closest('[data-ver]');if(vb){e.preventDefault();openVersion(vb.dataset.ver,true,selected>=0?'m'+selected:'');return}
@@ -2696,7 +3790,7 @@ function drawFishEntry(i){
  initEntities()
  const mkJump=(pi,nm,ic)=>{
   const k=(nm||'').trim();if(!k||k==='—'||k==='None'||k==='Any')return E(ui('無','无','None'))
-  const disp=L===2?k:tr(k)
+  const disp=(k==='RoRed'||L===2)?k:tr(k)
   const ent=_eMap.get(k)
   const icoH=ent&&ent[2]?'<img class="howIco" src="'+E(ent[2])+'" alt="">':(ic?ico(ic):'')
   return '<button type="button" class="howLink" data-jump="'+pi+'|'+E(k)+'">'+icoH+E(disp)+'</button>'
@@ -2846,7 +3940,7 @@ function colorGps(s){
 function drawLocationEntry(idx){
  const E=escapeText,list=getPageItems(7),it=list[idx];if(!it)return
  const prevIdx=(idx+list.length-1)%list.length,nextIdx=(idx+1)%list.length
- const heading=local(names[7]),enName=it.name,trNm=L===2?enName:tr(enName),title=L===2?enName:trNm
+ const placeKey=[0,1,2,3].find(k=>en[k]===it.name),heading=local(names[7]),enName=it.name,trNm=placeKey!==undefined?t(placeKey):L===2?enName:tr(enName),title=L===2?enName:trNm
  const url=it.url||'https://fischipedia.org/wiki/'+encodeURIComponent(enName.replaceAll(' ','_'))
  const external=(u,tx)=>'<a target="_blank" rel="noopener" href="'+E(u)+'">'+tx+' ↗</a>'
  const ex=LOC_EXTRA[enName]||null
@@ -3081,8 +4175,8 @@ function drawBaitEntry(idx){
    :'<p class="rodMuted">'+ui('目前圖鑑中沒有以此魚餌為偏好的魚類。','目前图鉴中没有以此鱼饵为偏好的鱼类。','No fish currently prefer this bait in local catalog.')+'</p>')
  // Section 3: Change History
  const histSec='<h2 id="bait-hist">'+ui('更新歷史','更新历史','Change History')+'</h2>'+
-  (ex?.rel?'<p class="rodP">'+ui('首次加入遊戲：','首次加入游戏：','Released in ')+external('https://fischipedia.org/wiki/Version_'+ex.rel,ui('版本 ','版本 ','Version ')+ex.rel)+'</p>':'')+
-  '<div class="mutHistory">'+(ex?.hist?ex.hist.map(([v,tx])=>'<div><b>'+ui('版本 ','版本 ','Version ')+E(v)+'</b><ul><li>'+E(tx[li])+'</li></ul></div>').join(''):'<div>'+ui('本機資料未收錄額外版本記錄。','本地数据未收录额外版本记录。','No additional change history in local data.')+'</div>')+'</div>'
+  (ex?.rel?'<p class="rodP">'+ui('首次加入遊戲：','首次加入游戏：','Released in ')+versionLink(ex.rel,ui('版本 ','版本 ','Version ')+ex.rel)+'</p>':'')+
+  '<div class="mutHistory">'+(ex?.hist?ex.hist.map(([v,tx])=>'<div><b>'+versionLink(v,ui('版本 ','版本 ','Version ')+v)+'</b><ul><li>'+E(tx[li])+'</li></ul></div>').join(''):'<div>'+ui('本機資料未收錄額外版本記錄。','本地数据未收录额外版本记录。','No additional change history in local data.')+'</div>')+'</div>'
  // Section 4: Navigation (exact Wiki Bait navbox: rarity-ordered, A-Z within tier, collapsible header, dense pills)
  const bOrder=['Trash','Common','Uncommon','Unusual','Rare','Legendary','Mythical','Exotic','Secret','Limited','Special']
  const sortedIdx=list.map((_,k)=>k).sort((a,b)=>{
@@ -3165,15 +4259,103 @@ function focusPatch(v,origin){
  }
  el=el||box
  view.querySelectorAll('.vFocus').forEach(x=>x.classList.remove('vFocus'))
- el.classList.add('vFocus');el.scrollIntoView({block:'start'})
+ el.classList.add('vFocus');el.scrollIntoView({behavior:'instant',block:'center'})
 }
 function openVersion(value,push=true,origin=''){
  const v=verKey(value),major=normMajorVer(v)
  if(!versions.has(major))return
  if(push&&(selected>=0||curEntry))pushCur()
  entrySeq++;enterView(document.activeElement);selected=-1;curEntry={k:'ver',v:major,sub:v,origin}
- drawEntry();window.scrollTo(0,0);view.querySelector('h1')?.focus({preventScroll:true})
+ drawEntry();window.scrollTo({top:0,behavior:'instant'});view.querySelector('h1')?.focus({preventScroll:true})
  if(origin||v!==major)focusPatch(v,origin)
+}
+let _verLkMap=null,_verLkRx=null
+const _VER_STOP=new Set(['fish','rods','item','items','shop','skin','skins','boat','boats','code','codes','bait','halo','menu','note','bug','mode','plus','rare','part','true','snow','gold','dark','deep','high','tide','star','stars','level','quest','admin','event','events','badge','badges','title','titles','effect','effects','update','version','random','normal','hidden','common','secret','exotic','mythic','legend','shadow','frozen_none','settings','dialogue','priority','duration','progress','distance','interval','crafting','enchant','control','weight','speed','chance','damage','bonus','buff','cap','new','all','the','and','for','with','from','into','more','less','none','both','each','only','also','time','line','list','name','type','data','info','page','wiki','fisch','scavenging','bestiary','minor','change','changes','reward','rewards','damage','boost','value','multiplier','starting','initial','final','extra','perfect','catch','catches','instant','check','minigame','player','owner','owners','unlock','unlocked','obtainable','unobtainable','returned','added','fixed','removed','modified','increased','decreased','adjusted','replaced','expanded','introduced','updated','display','guide','input','show','pop-up','don\'t','again','night','day','light','blue','red','green','black','white','big','small','giant','mini','tiny','huge','mega','super','ultra','great','good','best','first','last','next','prev','left','right','open','close','back','home','view','move','moving','swim','swimming','pull','pulling','drop','drops','rate','rates','size','sizes','price','prices','cost','costs','sell','selling','keep','kept','slot','slots','limit','limits','base','max','min','avg','xp','kg'])
+const _VER_215_WIKI={
+ "Miku's Melody":"Miku's_Melody","Fairylight Line":"Fairylight_Line","Fallen Divinity":"Fallen_Divinity",
+ "Gemstone Rod":"Gemstone_Rod","Nevermoor":"Nevermoor","Merrylight Meadow":"Merrylight_Meadow",
+ "Frozen Furnace":"Frozen_Furnace","Zero Pocket":"Zero_Pocket","Merrylit":"Merrylit",
+ "Permafrost Hydra Hunt":"Permafrost_Hydra_Hunt","Permafrost Hydra":"Permafrost_Hydra",
+ "Jollyfrost Hydra":"Jollyfrost_Hydra","Fischmas Dream":"Fischmas_Dream",
+ "Frigid Barnacles":"Frigid_Barnacles","Packed Ice":"Packed_Ice","Arctic Grayling":"Arctic_Grayling",
+ "Crappie":"Crappie","Channel Catfish":"Channel_Catfish","Brook Trout":"Brook_Trout",
+ "Brown Trout":"Brown_Trout","Dry Ice":"Dry_Ice","Eye of Zero":"Eye_of_Zero",
+ "Furred Salmon":"Furred_Salmon","Furred Trout":"Furred_Trout","Glacial Ice":"Glacial_Ice",
+ "Kokanee Salmon":"Kokanee_Salmon","Nevermoor Chunk":"Nevermoor_Chunk",
+ "Reliquia Caloris Vivi":"Reliquia_Caloris_Vivi","Silver Pike":"Silver_Pike","Sub-Zero Relic":"Sub-Zero_Relic",
+ "Calor Vitae":"Calor_Vitae","Sub-Zero":"Sub-Zero","Absolute Zero":"Absolute_Zero",
+ "Angel's Blessing":"Angel's_Blessing","Devil's Temptation":"Devil's_Temptation","Perfectly Balanced":"Perfectly_Balanced",
+ "Eternal Flame":"Eternal_Flame","Inferno Gloves":"Inferno_Gloves","Multi-Explorer Suit":"Multi-Explorer_Suit",
+ "Wings of Divinity":"Wings_of_Divinity","Frozen Larva":"Frozen_Larva","Ice Flakes":"Ice_Flakes",
+ "Angelic":"Angelic","Bedazzled":"Bedazzled","Black Ice":"Black_Ice","Blue Ice":"Blue_Ice","Demonic":"Demonic",
+ "Dr. Isbert":"Dr._Isbert","Frost-Born Smith":"Frost-Born_Smith","Horatio":"Horatio","Yorick":"Yorick",
+ "Lamplighter Elf":"Lamplighter_Elf","Lantern Glass":"Lantern_Glass","Lantern Handle":"Lantern_Handle","Lantern Wick":"Lantern_Wick",
+ "XMAS Castbound":"XMAS_Castbound","XMAS Halibut Harpoon":"XMAS_Halibut_Harpoon","XMAS Lullaby":"XMAS_Lullaby",
+ "XMAS Noiseform":"XMAS_Noiseform","XMAS Oppressor":"XMAS_Oppressor","XMAS Remembrance":"XMAS_Remembrance",
+ "Stardrop Astraea":"Stardrop_Astraea","Cloudelle Sled":"Cloudelle_Sled","Starcluster Bobber":"Starcluster_Bobber",
+ "Lamplighter's Lantern":"Lamplighter's_Lantern","Harpstar":"Harpstar","Vega Halo":"Vega_Halo","Nimbelle Wings":"Nimbelle_Wings",
+ "Dreamscape!":"Dreamscape!","Octornaments!":"Octornaments!","Corrugator":"Corrugator","Sheepaby":"Sheepaby",
+ "The Big Gift":"The_Big_Gift","Blue Octornament":"Blue_Octornament","Bygone":"Bygone",
+ "Green Octornament":"Green_Octornament","Red Octornament":"Red_Octornament",
+ "Chunk of Nevermoor":"Chunk_of_Nevermoor","Frozen Geyser":"Frozen_Geyser","Heart of Ice":"Heart_of_Ice",
+ "Halo of the Divine":"Halo_of_the_Divine","The Ice Skull of Nevermoor":"The_Ice_Skull_of_Nevermoor",
+ "Chess Table":"Chess_Table","Northern Expedition":"Northern_Expedition","Rare Finds":"Rare_Finds",
+ "Keeper Level":"Keeper_Level","Warmth Seeker":"Warmth_Seeker","The Fallen Divine":"The_Fallen_Divine",
+ "Sno":"Sno","Drill":"Drill","Bystander":"Bystander","Locked In":"Locked_In"
+}
+function _initVerLk(){
+ if(_verLkMap)return
+ _verLkMap=new Map()
+ const put=(name,info)=>{
+  const n=String(name||'').trim()
+  if(!n||n.length<3)return
+  const lc=n.toLowerCase()
+  if(_VER_STOP.has(lc))return
+  if(!n.includes(' ')&&n.length<4&&!/^(Sno)$/i.test(n))return
+  if(!_verLkMap.has(lc))_verLkMap.set(lc,info)
+ }
+ // 1. Rods first (highest priority for name clashes like "Cookie" or "MiguRod")
+ for(let i=0;i<data.length;i++)if(rod(i))put(data[i][0],{k:'d',i,label:data[i][0]})
+ // 2. Mutations (official colored chips!)
+ mutations.forEach((m,i)=>put(m.name,{k:'m',i,label:m.name}))
+ // 3. Local wiki pages (NPCs, locations, effects, enchantments, baits, items, boats, bobbers, events, harpoons)
+ for(const [key,val] of exactPages.entries()){
+  const nm=key.split('#')[0].replaceAll('_',' ')
+  if(val.k==='exact'&&nm.length>=4)put(nm,{k:'w',key,label:nm})
+ }
+ // 4. Non-rod data entries (fish/crates)
+ for(let i=0;i<data.length;i++)if(!rod(i))put(data[i][0],{k:'d',i,label:data[i][0]})
+ // 5. Explicit 2.15 Wiki slugs (external fallback if not local)
+ for(const [nm,slug] of Object.entries(_VER_215_WIKI)){
+  if(!_verLkMap.has(nm.toLowerCase()))put(nm,{k:'w',key:slug,label:nm})
+ }
+ const words=[..._verLkMap.values()].map(v=>v.label).sort((a,b)=>b.length-a.length)
+ _verLkRx=new RegExp('(?<![A-Za-z0-9_\'])('+words.map(w=>w.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('|')+')(?![A-Za-z0-9_\'])','gi')
+}
+function verLinkify(raw){
+ _initVerLk()
+ const E=escapeText,s=String(raw||'')
+ if(!_verLkRx||!s)return E(s)
+ _verLkRx.lastIndex=0
+ let out='',last=0
+ for(const m of s.matchAll(_verLkRx)){
+  const info=_verLkMap.get(m[0].toLowerCase())
+  if(!info)continue
+  out+=E(s.slice(last,m.index))
+  if(info.k==='d'){
+   out+='<button type="button" class="howLink" data-data="'+info.i+'">'+E(m[0])+'</button>'
+  }else if(info.k==='m'){
+   if(m[0].toLowerCase()==='santa'&&/皮肤[：:\s]*$/.test(s.slice(Math.max(0,m.index-8),m.index))){
+    const el=wikiButton('Santa_(Skin)',m[0]);el.dataset.verExt='1';out+=el.outerHTML
+   }else{
+    out+='<button type="button" class="howLink inlineMutation" data-mut="'+info.i+'">'+mutStyled(info.i,E(L===2?m[0]:mName(mutations[info.i])))+'</button>'
+   }
+  }else{
+   const el=wikiButton(info.key,m[0]);if(el.classList.contains('onlineRef'))el.dataset.verExt='1';out+=el.outerHTML
+  }
+  last=m.index+m[0].length
+ }
+ return out+E(s.slice(last))
 }
 function drawVersionEntry(id){
  const E=escapeText,v=versions.get(id),idx=FISCH_VERSIONS.indexOf(v)
@@ -3186,7 +4368,7 @@ function drawVersionEntry(id){
  let toc='<div class="catToc"><div class="catTocHdr"><b>'+ui('目錄','目录','Contents')+'</b><button onclick="toggleCatToc(this)">'+ui('隱藏','隐藏','hide')+'</button></div><ol><li>'+jumpBtn('v-changelogs',ch)+'<ol>'
  let body='<h2 id="v-changelogs">'+ch+'</h2>'
  const profile=(i,label)=>'<button class="howLink" data-data="'+i+'">'+E(label)+'</button>'
- const txt=(t)=>E(L===2?t:L?cnRead(t):zhAuto(t))
+ const txt=(t)=>verLinkify(t)
  const sublist=ls=>'<ul>'+ls.map(t=>'<li>'+txt(t)+'</li>').join('')+'</ul>'
  const first=ui('首次加入','首次加入','Introduced')
  const patches=[...patchIndex.values()].filter(p=>p.id===id).sort((a,b)=>vSort(a.number,b.number))
@@ -3223,17 +4405,22 @@ function drawVersionEntry(id){
     sections=[[fresh,group(additions)||missing],[balance,group(changes)||missing],[other,group(misc)||missing]]
    }
   }
-  toc+='<li>'+jumpBtn(key,p.number)+(sections.length?'<ol>'+sections.map(([label],j)=>'<li>'+jumpBtn(key+'-'+j,label)+'</li>').join('')+'</ol>':'')+'</li>'
-  body+='<div class="verPatch" id="'+key+'"><h3>'+p.number+'</h3><div class="verPatchMeta">'+E(p.number==='2.0.2.1'?'2026-09-08 · 07:05 UTC':p.meta)+'</div>'+sections.map(([label,h],j)=>'<h4 id="'+key+'-'+j+'">'+E(label)+'</h4>'+h).join('')+(sections.length?'':'<p class="rodMuted">'+ui('本地尚未收錄這次補丁的詳細說明。','本地尚未收录这次补丁的详细说明。','Patch details are not available offline.')+'</p>')+'</div>'
+  toc+='<li>'+jumpBtn(key,p.number)+(sections.length?'<ol>'+sections.map(([label],j)=>'<li>'+jumpBtn(key+'-s'+j,label)+'</li>').join('')+'</ol>':'')+'</li>'
+  body+='<div class="verPatch" id="'+key+'"><h3>'+p.number+'</h3><div class="verPatchMeta">'+E(p.number==='2.0.2.1'?'2026-09-08 · 07:05 UTC':p.meta)+'</div>'+sections.map(([label,h],j)=>'<h4 id="'+key+'-s'+j+'">'+E(label)+'</h4>'+h).join('')+(sections.length?'':'<p class="rodMuted">'+ui('本地尚未收錄這次補丁的詳細說明。','本地尚未收录这次补丁的详细说明。','Patch details are not available offline.')+'</p>')+'</div>'
  }
  toc+='</ol></li></ol></div>'
  document.getElementById('mutCategories')?.remove()
  $('#right').insertAdjacentHTML('afterbegin','<div class="panel" id="mutCategories"><b>'+ui('版本導覽','版本导航','Versions')+'</b><button onclick="openVersionHistory()">'+ui('全部版本','全部版本','All versions')+'</button>'+[prev,next].filter(Boolean).map(x=>versionLink(x[0])).join('')+'</div>')
- view.innerHTML='<div class="mutTop"><button onclick="closeMutation()">← '+ui('返回','返回','Back')+'</button><button onclick="openVersionHistory()">'+ui('版本歷史','版本历史','Version History')+'</button></div><h1 tabindex="-1">'+id+'</h1><div class="mutLinks"><strong>'+ui('條目','条目','Page')+'</strong><span></span><a target="_blank" rel="noopener" href="'+wikiPrefix+id+'">'+ui('查看原文','查看原文','Source')+' ↗</a></div><div class="mutLayout versionLayout">'+infoBox+'<div class="mutCopy"><p><b>'+vl+id+'</b> '+E(intro)+'</p>'+toc+'</div></div><div class="versionBody">'+body+'</div>'
+ view.innerHTML='<div class="mutTop"><button onclick="closeMutation()">← '+ui('返回','返回','Back')+'</button><button onclick="openVersionHistory()">'+ui('版本歷史','版本历史','Version History')+'</button></div><h1 tabindex="-1">'+id+'</h1><div class="mutLinks"><strong>'+ui('條目','条目','Page')+'</strong><span></span><a target="_blank" rel="noopener" href="'+wikiPrefix+id+'">'+ui('查看原文','查看原文','Source')+' ↗</a></div><div class="mutLayout versionLayout">'+infoBox+'<div class="mutCopy"><p data-keep="1"><b>'+vl+id+'</b> '+E(intro)+'</p>'+toc+'</div></div><div class="versionBody" data-keep="1">'+body+'</div>'
+ for(const p of patches){
+  if(p.rods.length||p.muts.length||p.cats.length||p.sections.length)continue
+  const el=view.querySelector('#patch-'+p.number.replaceAll('.','-'))
+  el.insertAdjacentHTML('beforeend','<div class="source"><a target="_blank" rel="noopener" href="'+wikiPrefix+id+'#'+p.number+'">'+ui('查看補丁原文','查看补丁原文','View patch online')+' '+p.number+' ↗</a></div>')
+ }
  for(const source of view.querySelectorAll('.versionSource'))translateDom(source,()=>true)
  addLogIcons()
 }
-const vImages={"Gobstopper":"media/516.webp","Boulder_(Bait)":"media/433.webp","Weird_Algae":"media/423.webp","Squid_(Bait)":"media/411.webp","Snail":"media/446.webp","Neuro_Slug":"media/453.webp","Singularity_(Bait)":"media/529.webp","Earthworm":"media/440.webp","Ant":"media/449.webp","Maggot":"media/403.webp","Truffle_Worm":"media/422.webp","Phosphor_Jelly":"media/427.webp","Garbage":"media/399.webp","Beetle_Grub":"media/441.webp","Toxic_Jelly_Core":"media/496.webp","Whale_Bait":"media/497.webp","Aurora_Bait":"media/455.webp","Hangman's_Hook":"media/483.webp","Shark_Head":"media/425.webp","Obsidian-Bone":"media/509.webp","Black_Licorice":"media/512.webp","Peppermint_Worm":"media/436.webp","Holly_Berry":"media/447.webp","Cupcakes":"media/460.webp","Corn":"media/432.webp","Chitin_Pellets":"media/396.webp","Firefly":"media/445.webp","Insect":"media/400.webp","Ember_Berries":"media/407.webp","Sapphire_Krill":"media/424.webp","Colossal_Ink_Bait":"media/486.webp","Hourglass_Bait":"media/485.webp","Small_Pebbles":"media/430.webp","Blackwater_Leech":"media/508.webp","Pumpkin_Pieces":"media/470.webp","Bread_Crumbs":"media/434.webp","Lushrooms":"media/401.webp","Flakes":"media/397.webp","Trench_Grubs":"media/405.webp","Cricket":"media/451.webp","Phantom_Leech":"media/462.webp","Fish_Head":"media/418.webp","Luminous_Larva":"media/426.webp","Gourd_Bites":"media/458.webp","Berry_Vine":"media/431.webp","Meteor":"media/438.webp","Icy_Fisch'n_Dots":"media/444.webp","Pumpkin_Pie_Bits":"media/457.webp","Crawlurion":"media/435.webp","Worm":"media/402.webp","Krill":"media/450.webp","Crustacean_Mix":"media/452.webp","Lagoon_Leech":"media/414.webp","Night_Shrimp_(Bait)":"media/421.webp","Golden_Shrimp_Bait":"media/484.webp","Glowworm":"media/513.webp","Thorn_Cluster":"media/522.webp","Fruitcake_Flakes":"media/480.webp","Seaweed_(Bait)":"media/410.webp","Coral":"media/406.webp","Centipede":"media/500.webp","Mist_Worms":"media/420.webp","Golden_Worm":"media/501.webp","Shady_Larva":"media/523.webp","Corvid_Algae":"media/521.webp","Gingerbread_Grub":"media/469.webp","Fischversation_Hearts":"media/503.webp","Acidic_Larva":"media/520.webp","Chocolate_Fish":"media/502.webp","Lucky":"media/504.webp","Stuffing_Pieces":"media/471.webp","Licorice":"media/472.webp","Mini_Pinecones":"media/488.webp","Nightmare_Larva":"media/466.webp","Dragonfly":"media/492.webp","Clover_Cluster":"media/506.webp","Candy_Cane_Cluster":"media/468.webp","Gale_Grub":"media/398.webp","Nectar":"media/524.webp","Glass_Beetle":"media/475.webp","Starlight_Worm":"media/514.webp","Hallow-Pop":"media/491.webp","Gummy_Fish":"media/478.webp","Rapid_Catcher":"media/415.webp","Blue_Ghost_Firefly":"media/481.webp","Stag_Beetle":"media/465.webp","Kraken_Tentacle":"media/456.webp","Taffy_Pieces":"media/495.webp","Frostnova_Bait":"media/467.webp","Marshmallow_Chicks":"media/518.webp","Cookie_Crumble":"media/519.webp","Loopy_Five_Firefly":"media/464.webp","Luminous_Flakes":"media/479.webp","Northstar_Bait":"media/459.webp","Sour_Jelly_Candy":"media/505.webp","Mistletoe_Cluster":"media/482.webp","Sour_Gummy_Worm":"media/499.webp","Barnacle_Cluster":"media/493.webp","Noctic_Larva":"media/515.webp","Coral_Pearl":"media/437.webp","Tryhard_Worm":"media/528.webp","Bio-Infused_Coral":"media/442.webp","Stud_Bait":"media/489.webp","Tropical_Fruit_Mix":"media/448.webp","Umbrella":"media/477.webp","Golden_Tentacle":"media/490.webp","Gurt_Flakes":"media/527.webp","Gombak_Bent-Winged_Firefly":"media/498.webp","Cacti_Pulp":"media/454.webp","Nullbit":"media/473.webp","Cranberry_Cluster":"media/443.webp","Moonhaze":"media/507.webp","Instant_Catcher":"media/419.webp","Candy_Corn_Cluster":"media/511.webp","UFO_(Bait)":"media/463.webp","Snare":"media/476.webp","Candy_Corn":"media/487.webp","Star_(Bait)":"media/474.webp","Astrolure":"media/494.webp","Beached_Pearl":"media/510.webp","Cotton_Candy_Pieces":"media/439.webp","Taco_(Bait)":"media/461.webp","Beach_Ball_(Bait)":"media/429.webp","Bagel":"media/395.webp","Shrimp_(Bait)":"media/404.webp","Coal":"media/412.webp","Minnow_(Bait)":"media/409.webp","Crystal_Bananas":"media/413.webp","Deep_Coral":"media/417.webp","Magnet":"media/408.webp","Super_Flakes":"media/416.webp","Golden_Coin_(Bait)":"media/517.webp","Carrot_Sticks":"media/525.webp","Glitched_Beetle":"media/526.webp","Magma_Rod":"catch/1803.webp","Volcanic_Rod":"catch/1932.webp","Polaris_Serenade":"catch/1846.webp","Astraeus_Serenade":"catch/1667.webp","Daybreaker_Rod":"catch/1729.webp","Wingkeeper":"catch/1938.webp","Starshell_Rod":"catch/1896.webp","Toxic_Spire_Rod":"catch/1918.webp","Verdant_Oath":"catch/1927.webp","Decayed_Rod":"catch/1731.webp","Plaguereaver":"catch/1844.webp","Toxinburst_Rod":"catch/1919.webp","Reinforced_Rod":"catch/1856.webp","Tryhard_Rod":"catch/1924.webp","Onirifalx":"catch/1832.webp","Pen_Rod":"catch/1840.webp","Electric_Guitar":"catch/1745.webp","Bone_Blade":"catch/1687.webp","Nates_Blade":"catch/1817.webp","Brine-Infused_Rod":"catch/1692.webp","Masterline_Rod":"catch/1806.webp","Igneous_Rupturer":"catch/1783.webp","Pinion's_Aria":"catch/1843.webp","Bloomspire:_Twisted_Toxins":"catch/1685.webp","MiguRod":"catch/1812.webp","Olympian_Godbreaker":"catch/1830.webp","Acidgrinder":"catch/1659.webp","SOULREAPER":"catch/1873.webp","Lullaby":"catch/1799.webp","Moonlit_Rod":"catch/1815.webp","Shady_Rod":"catch/1885.webp","Titanium_Rod":"catch/1917.webp","Scalding_Hook":"catch/1878.webp","Cusk_Purger":"catch/1725.webp","Darkheart":"catch/1727.webp","Halibut_Harpoon":"catch/1778.webp","Abaia's_Spite":"catch/1657.webp","Chasm-Stalker":"catch/1706.webp","Omniscient_Spinecaster":"catch/1831.webp","Black_Fairy":"catch/1679.webp","Xorcist":"catch/1941.webp","Oppressor":"catch/1833.webp","D.R.E.D.":"catch/1726.webp","Abyssal_Specter_Rod":"catch/1658.webp","Adventurer's_Rod":"catch/1660.webp","Anchor_n'_Chain":"catch/1661.webp","Ancient_Idol_Rod":"catch/1662.webp","Antler_Rod":"catch/1663.webp","Apollo's_Sunshot":"catch/1664.webp","Arctic_Rod":"catch/1665.webp","Artisan_Rod":"catch/1666.webp","Astral_Rod":"catch/1668.webp","Astralhook_Rod":"catch/1669.webp","Auric_Rod":"catch/1670.webp","Aurora_Rod":"catch/1671.webp","Avalanche_Rod":"catch/1672.webp","Axe_of_Rhoads":"catch/1673.webp","Azure_Of_Lagoon":"catch/1674.webp","Bat_Whisperer_Rod":"catch/1675.webp","Beach_Ball_Rod":"catch/1676.webp","Bellona's_Waraxe":"catch/1677.webp","Birthday_Candle_Rod":"catch/1678.webp","Blade_Of_Glorp":"catch/1680.webp","Blazebringer_Rod":"catch/1681.webp","Bloomspire":"catch/1682.webp","Bloomspire:_Blooming_Splendor":"catch/1683.webp","Bloomspire:_Slumbering_Elegance":"catch/1684.webp","Boglin_Branch":"catch/1686.webp","Boreal_Rod":"catch/1688.webp","Breeze_Caster":"catch/1689.webp","Brick_Built_Rod":"catch/1690.webp","Brick_Rod":"catch/1691.webp","Brother's_Rod":"catch/1693.webp","Buddy_Bond_Rod":"catch/1694.webp","Bunnybloom_Caster":"catch/1695.webp","Candy_Cane_Rod":"catch/1696.webp","Candy_Cane-Clobber":"catch/1697.webp","Carbon_Rod":"img/105.webp","Carrot_Rod":"catch/1699.webp","Castbound":"catch/1700.webp","Celestial_Rod":"catch/1701.webp","Cerebra":"catch/1702.webp","Cerulean_Fang_Rod":"catch/1703.webp","Challenger's_Rod":"catch/1704.webp","Champions_Rod":"catch/1705.webp","Cheeto_Rod":"catch/1707.webp","Christmas_Tree_Rod":"catch/1708.webp","Chrysalis":"catch/1709.webp","Cinder_Block_Rod":"catch/1710.webp","Cinderstring":"catch/1711.webp","Clickbait_Caster":"catch/1712.webp","Clover_Rod":"catch/1713.webp","Cookie_Caster":"catch/1714.webp","Coral_Rod":"catch/1715.webp","Cornucopia_Rod":"catch/1716.webp","Creamsicle_Rod":"catch/1717.webp","Crew_Rod":"catch/1718.webp","Crimsonwrath":"catch/1719.webp","Crowbar":"catch/1720.webp","Cryolash":"catch/1721.webp","Crystalized_Rod":"catch/1722.webp","Cupid's_Bow":"catch/1723.webp","Cupid's_Embrace":"catch/1724.webp","Dave_Rod":"catch/1728.webp","Dead_Man's_Rod":"catch/1730.webp","Demon-Slayer":"catch/1732.webp","Depthseeker_Rod":"catch/1733.webp","Destiny_Rod":"catch/1734.webp","Doomsekkar_Rod":"catch/1735.webp","Dreambreaker":"catch/1736.webp","Dusekkar_Rod":"catch/1737.webp","Duskwire":"catch/1738.webp","Dutchman's_Rod":"catch/1739.webp","Eardrum":"catch/1740.webp","Egg_Rod":"catch/1741.webp","Eidolon_Rod":"catch/1742.webp","Elder_Mossripper":"catch/1743.webp","Eldritch_Rod":"catch/1744.webp","Ethereal_Prism_Rod":"catch/1746.webp","Event_Horizon_Rod":"catch/1747.webp","Evil_Pitchfork":"catch/1748.webp","Experimental_Rod":"catch/1749.webp","Fabulous_Rod":"catch/1750.webp","Fallen_Rod":"catch/1751.webp","Fallen_Snowblade":"catch/1752.webp","Fang_of_the_Eclipse":"catch/1753.webp","Fangsplitter":"catch/1754.webp","Fast_Rod":"img/107.webp","Firefly_Rod":"catch/1756.webp","Firework_Rod":"catch/1757.webp","Fischer's_Rod":"catch/1758.webp","Fischmas_Rod":"catch/1759.webp","Fish_Photographer":"catch/1760.webp","Fixer's_Rod":"catch/1761.webp","Flimsy_Rod":"img/102.webp","Floatie_Rod":"catch/1763.webp","Fortune_Rod":"catch/1764.webp","Free_Spirit_Rod":"catch/1765.webp","Friendly_Rod":"catch/1766.webp","Frog_Rod":"catch/1767.webp","Frost_Warden_Rod":"catch/1768.webp","Frostbane_Rod":"catch/1769.webp","Frostfire_Rod":"catch/1770.webp","Fruitline":"catch/1771.webp","Fungal_Rod":"catch/1772.webp","Gardenkeeper_Rod":"catch/1773.webp","Gingerbread_Rod":"catch/1774.webp","Great_Dreamer_Rod":"catch/1775.webp","Great_Rod_of_Oscar":"catch/1776.webp","Hades'_Soul-Scythe":"catch/1777.webp","Hammyshork":"catch/1779.webp","Haunted_Rod":"catch/1780.webp","Heaven's_Rod":"catch/1781.webp","Ice_Warpers_Rod":"catch/1782.webp","Jack-o-Blazer":"catch/1784.webp","Jinglestar_Rod":"catch/1785.webp","Katana_Rod":"catch/1786.webp","Kings_Rod":"catch/1787.webp","Kraken_Rod":"catch/1788.webp","Krampus's_Rod":"catch/1789.webp","Krampus-Kutter":"catch/1790.webp","Lemonade_Serenade":"catch/1791.webp","Leprechaun_Line":"catch/1792.webp","Leviathan's_Fang_Rod":"catch/1793.webp","Liberty-Line":"catch/1794.webp","Lobster_Rod":"catch/1795.webp","Long_Rod":"img/106.webp","Lucid_Rod":"catch/1797.webp","Lucky_Rod":"img/108.webp","Luminescent_Oath":"catch/1800.webp","Luminous_Rod":"catch/1801.webp","Maelstrom":"catch/1802.webp","Magnet_Rod":"catch/1804.webp","Marrow_Rod":"catch/1805.webp","Merchant_Rod":"catch/1807.webp","Merlin's_Staff":"catch/1808.webp","Meteoric_Rod":"catch/1809.webp","Microphone_Rod":"catch/1810.webp","Midas_Rod":"catch/1811.webp","Milk_Rod":"catch/1813.webp","Mission_Specialist's_Rod":"catch/1814.webp","Mythical_Rod":"catch/1816.webp","Necrotic_Rod":"catch/1818.webp","New_Years_Rod":"catch/1819.webp","Nico's_Yarncaster":"catch/1820.webp","NilCaster":"catch/1821.webp","No-Life_Rod":"catch/1822.webp","Noctone":"catch/1823.webp","Nocturnal_Rod":"catch/1824.webp","Noiseform":"catch/1825.webp","North_Pole":"catch/1826.webp","North-Star_Rod":"catch/1827.webp","Northstar_Line":"catch/1828.webp","Nutcracker_Caster":"catch/1829.webp","Original_No-Life_Rod":"catch/1834.webp","Paintbrush":"catch/1835.webp","Paleontologist's_Rod":"catch/1836.webp","Paper_Fan_Rod":"catch/1837.webp","Part":"catch/1838.webp","Patriot_Rod":"catch/1839.webp","Peppermint_Rod":"catch/1841.webp","Phoenix_Rod":"catch/1842.webp","Plastic_Rod":"img/104.webp","Pool_Noodle_Rod":"catch/1847.webp","Popsicle_Rod":"catch/1848.webp","Poseidon_Rod":"catch/1849.webp","Poseidon's_Lance":"catch/1850.webp","Precision_Rod":"catch/1851.webp","Rainbow_Cluster_Rod":"catch/1852.webp","Random_Rod":"catch/1853.webp","Rapid_Rod":"catch/1854.webp","Record_Breaker":"catch/1855.webp","Relic_Rod":"catch/1857.webp","Remembrance":"catch/1858.webp","Requiem":"catch/1859.webp","Resourceful_Rod":"catch/1860.webp","Riptide_Rod":"catch/1861.webp","Rod_Of_The_Depths":"catch/1862.webp","Rod_Of_The_Eternal_King":"catch/1863.webp","Rod_Of_The_Exalted_One":"catch/1864.webp","Rod_Of_The_Forgotten_Fang":"catch/1865.webp","Rod_Of_The_Zenith":"catch/1866.webp","Rod_Of_Time":"catch/1867.webp","Rod_of_the_Cosmos":"catch/1868.webp","Rod_of_the_Singularity":"catch/1869.webp","Rose_Rend":"catch/1870.webp","Rose_Rod":"catch/1871.webp","Ruinous_Oath":"catch/1872.webp","Sand_Castle_Caster":"catch/1874.webp","Sanguine_Spire":"catch/1875.webp","Santa's_Miracle_Rod":"catch/1876.webp","Santa's_Wishkeeper":"catch/1877.webp","Scarlet_Ravager":"catch/1879.webp","Scarlet_Spincaster_Rod":"catch/1880.webp","Scavenger_Rod":"catch/1881.webp","Scurvy_Rod":"catch/1882.webp","Seasons_Rod":"catch/1883.webp","Seraphic_Rod":"catch/1884.webp","Shamrock_Rod":"catch/1886.webp","Silly_Fun_Happy_Rod":"catch/1887.webp","Smurf_Rod":"catch/1888.webp","Snowman_Rod":"catch/1889.webp","Soulseamed_Felina":"catch/1890.webp","Sovereign_Doombringer":"catch/1891.webp","Spirit_of_the_Forest":"catch/1892.webp","Spiritbinder":"catch/1893.webp","Splitbranch_Twig":"catch/1894.webp","Spooky_Rod":"catch/1895.webp","Steady_Rod":"catch/1897.webp","Steampunk_Rod":"catch/1898.webp","Stellarwave_Melody":"catch/1899.webp","Stone_Hammer":"catch/1900.webp","Stone_Rod":"catch/1901.webp","Summit_Rod":"catch/1902.webp","Sunken_Rod":"catch/1903.webp","Superstar_Rod":"catch/1904.webp","Sweet-Stinger":"catch/1905.webp","Sword_of_Darkness":"catch/1906.webp","Sword_of_Light":"catch/1907.webp","Tempest_Rod":"catch/1908.webp","Terrotrapper":"catch/1909.webp","Test_Rod":"catch/1910.webp","Thalassar's_Ruin":"catch/1911.webp","The_Boom_Ball":"catch/1912.webp","The_Lost_Rod":"catch/1913.webp","Tidal_Wave_Rod":"catch/1914.webp","Tidemourner":"catch/1915.webp","Tiki_Rod":"catch/1916.webp","Training_Rod":"img/103.webp","Tranquility_Rod":"catch/1921.webp","Treasure_Rod":"catch/1922.webp","Trident_Rod":"catch/1923.webp","Turkey-Leg_Line":"catch/1925.webp","Upside-Down_Rod":"catch/1926.webp","Verdant_Shear_Rod":"catch/1928.webp","View_Smasher":"catch/1929.webp","Vinefang_Rod":"catch/1930.webp","Vineweaver_Rod":"catch/1931.webp","Voyager_Rod":"catch/1933.webp","Webweaver_Rod":"catch/1934.webp","Wicked_Fang_Rod":"catch/1935.webp","Wildflower_Rod":"catch/1936.webp","Wind_Elemental":"catch/1937.webp","Wingripper":"catch/1939.webp","Wisdom_Rod":"catch/1940.webp","Zeus_Rod":"catch/1942.webp","Zeus's_Thundermaul":"catch/1943.webp","Common_Crate":"catch/228.webp","Bait_Crate":"catch/196.webp","Coral_Geode":"catch/366.webp","Quality_Bait_Crate":"catch/581.webp","Tropical_Bait_Crate":"catch/622.webp","Volcanic_Geode":"catch/629.webp","Metal_Strongbox":"catch/559.webp","Aquatic_Tackle_Box":"catch/346.webp","Deep_Tackle_Box":"catch/514.webp","Tropical_Toucan":"media/394.webp","Angler's_Glove":"media/428.webp","Part_(Bait)":"media/530.webp","Blue_Moon_(Effect)":"media/1831.webp","File:Mutation_Aether.gif":"media/0.gif","File:Mutation_Ascended.gif":"media/1.gif","File:Mutation_Darkheart.png":"media/2.webp","File:Mutation_Fury.gif":"media/3.gif","File:Mutation_Seamphonic.gif":"media/4.gif","File:Mutation_Oppressed.gif":"media/5.gif","File:Mutation_Purgatorial.gif":"media/6.gif","File:Mutation_Hades'_Curse.gif":"media/7.gif","File:Mutation_Golden_Part.gif":"media/8.gif","File:Mutation_Rhythmic.gif":"media/9.gif","File:Mutation_Hadal.gif":"media/10.gif","File:Mutation_Ocean's_Apex.gif":"media/11.gif","File:Mutation_Energy.gif":"media/12.gif","File:Mutation_Singularity.gif":"media/13.gif","File:Mutation_Omniscient.gif":"media/14.gif","File:Mutation_Abaia's_Spite.gif":"media/15.gif","File:Mutation_Departed.gif":"media/16.gif","File:Mutation_Ocean's_Ruin.gif":"media/17.gif","File:Mutation_Olympian.gif":"media/18.gif","File:Mutation_Northstar.gif":"media/19.gif","File:Mutation_Flora.gif":"media/20.gif","File:Mutation_Infernal.gif":"media/21.gif","File:Mutation_Myriapodic.gif":"media/22.gif","File:Mutation_Photical.gif":"media/23.gif","File:Mutation_Plagued.png":"media/24.webp","File:Mutation_Snowy.gif":"media/25.gif","File:Mutation_Super-Tanned.gif":"media/26.gif","File:Mutation_Tryhard.gif":"media/27.gif","File:Mutation_Gravitas.gif":"media/28.gif","File:Mutation_Requies.gif":"media/29.gif","File:Mutation_Wired.gif":"media/30.gif","File:Mutation_Astraeus.gif":"media/31.gif","File:Mutation_Fabulous.gif":"media/32.gif","File:Mutation_Poseidon's_Blessing.gif":"media/33.gif","File:Mutation_Jack-o'.gif":"media/34.gif","File:Mutation_Permafrost.gif":"media/35.gif","File:Mutation_Sanctified.gif":"media/36.gif","File:Mutation_Verdant.gif":"media/37.gif","File:Mutation_Withered.png":"media/38.webp","File:Mutation_Darkness.gif":"media/39.gif","File:Mutation_Royal.png":"media/40.webp","File:Mutation_Reality-Torn.gif":"media/41.gif","File:Mutation_Zeus's_Storm.gif":"media/42.gif","File:Mutation_Nebula.gif":"media/43.gif","File:Mutation_Embraced.png":"media/44.webp","File:Mutation_Contraband.gif":"media/45.gif","File:Mutation_Dutchman's_Curse.gif":"media/46.gif","File:Mutation_Empyrean.gif":"media/47.gif","File:Mutation_Frostbitten.gif":"media/48.gif","File:Mutation_Luminous.png":"media/49.webp","File:Mutation_Monstrous.png":"media/50.webp","File:Mutation_Nocturnal.gif":"media/51.gif","File:Mutation_Scalded.gif":"media/52.gif","File:Mutation_Split.gif":"media/53.gif","File:Mutation_Thalassic.gif":"media/54.gif","File:Mutation_Titanium.png":"media/55.webp","File:Mutation_Umbra.gif":"media/56.gif","File:Mutation_Despotism.gif":"media/57.gif","File:Mutation_Nightmare.gif":"media/58.gif","File:Mutation_Stitched.gif":"media/59.gif","File:Mutation_Synth.gif":"media/60.gif","File:Mutation_Mossy.gif":"media/61.gif","File:Mutation_Puritas.gif":"media/62.gif","File:Mutation_Igneous.gif":"media/63.gif","File:Mutation_Breezed.gif":"media/64.gif","File:Mutation_Ignited.gif":"media/65.gif","File:Mutation_Stormy.gif":"media/66.gif","File:Mutation_Terra.gif":"media/67.gif","File:Mutation_Cosmos.gif":"media/68.gif","File:Mutation_Noctic.gif":"media/69.gif","File:Mutation_Oblivion.gif":"media/70.gif","File:Mutation_Soultorn.gif":"media/71.gif","File:Mutation_Blessed.gif":"media/72.gif","File:Mutation_Distraught.gif":"media/73.gif","File:Mutation_Evil.gif":"media/74.gif","File:Mutation_Jack's_Curse.gif":"media/75.gif","File:Mutation_Santa.png":"media/76.webp","File:Mutation_Serene.gif":"media/77.gif","File:Mutation_Sovereign.gif":"media/78.gif","File:Mutation_Tidal_Surge.gif":"media/79.gif","File:Mutation_Floral.png":"media/80.webp","File:Mutation_Obsidian.png":"media/81.webp","File:Mutation_Melody.gif":"media/82.gif","File:Mutation_Popsicle.png":"media/83.webp","File:Mutation_Bouka.gif":"media/84.gif","File:Mutation_Idol.gif":"media/85.gif","File:Mutation_Supersonic.gif":"media/86.gif","File:Mutation_Counterfeit.gif":"media/87.gif","File:Mutation_Birthday.gif":"media/88.gif","File:Mutation_Birthday_Candle.gif":"media/89.gif","File:Mutation_Sour.gif":"media/90.gif","File:Mutation_Alien.gif":"media/91.gif","File:Mutation_Atomic.gif":"media/92.gif","File:Mutation_Chlorowoken.png":"media/93.webp","File:Mutation_Crimsonwrath.gif":"media/94.gif","File:Mutation_Doomsekkar.gif":"media/95.gif","File:Mutation_Fragmented.gif":"media/96.gif","File:Mutation_Frostnova.png":"media/97.webp","File:Mutation_Galaxy.gif":"media/98.gif","File:Mutation_Glacial.gif":"media/99.gif","File:Mutation_Gleebous.gif":"media/100.gif","File:Mutation_Glowy.gif":"media/101.gif","File:Mutation_Heartburst.gif":"media/102.gif","File:Mutation_Jingle_Bell.png":"media/103.webp","File:Mutation_Lovely.gif":"media/104.gif","File:Mutation_Madness.gif":"media/105.gif","File:Mutation_Mastered.gif":"media/106.gif","File:Mutation_Mayhem.gif":"media/107.gif","File:Mutation_Otherworldly.gif":"media/108.gif","File:Mutation_Paradise.gif":"media/109.gif","File:Mutation_Petrified.png":"media/110.webp","File:Mutation_Prism.png":"media/111.webp","File:Mutation_Radiant.gif":"media/112.gif","File:Mutation_Spectral.gif":"media/113.gif","File:Mutation_Spicy.gif":"media/114.gif","File:Mutation_Vitalic.png":"media/115.webp","File:Mutation_Tentacle_Surge.gif":"media/116.gif","File:Mutation_Jackpot.gif":"media/117.gif","File:Mutation_Wicked.gif":"media/118.gif","File:Mutation_Forest_Spirit_Spring.gif":"media/119.gif","File:Mutation_Gusty.gif":"media/120.gif","File:Mutation_Mourned.png":"media/121.webp","File:Mutation_Soultouched.gif":"media/122.gif","File:Mutation_Liberty.gif":"media/123.gif","File:Mutation_Feeding_Frenzy.gif":"media/124.gif","File:Mutation_Necrotic.gif":"media/125.gif","File:Mutation_Patriotic.gif":"media/126.gif","File:Mutation_Acidic.gif":"media/127.gif","File:Mutation_Light.gif":"media/128.gif","File:Mutation_Magical.gif":"media/129.gif","File:Mutation_Crystalline.gif":"media/130.gif","File:Mutation_Bathyal.gif":"media/131.gif","File:Mutation_Bellona's_Fury.gif":"media/132.gif","File:Mutation_Bliss.png":"media/133.webp","File:Mutation_Cragged.gif":"media/134.gif","File:Mutation_Diurnal.gif":"media/135.gif","File:Mutation_Eldritch.gif":"media/136.gif","File:Mutation_Fluttering.gif":"media/137.gif","File:Mutation_Holiday.png":"media/138.webp","File:Mutation_Lustrous.gif":"media/139.gif","File:Mutation_Mango.png":"media/140.webp","File:Mutation_Refracted.gif":"media/141.gif","File:Mutation_Sacratus.gif":"media/142.gif","File:Mutation_Shrouded.gif":"media/143.gif","File:Mutation_Starshell.gif":"media/144.gif","File:Mutation_Suppression.gif":"media/145.gif","File:Mutation_Sweet.png":"media/146.webp","File:Mutation_Tidal.png":"media/147.webp","File:Mutation_Tropical.gif":"media/148.gif","File:Mutation_Unstable.gif":"media/149.gif","File:Mutation_Veilfallen.gif":"media/150.gif","File:Mutation_xperimental.gif":"media/151.gif","File:Mutation_Sunlit.gif":"media/152.gif","File:Mutation_Fruit-Crowned.png":"media/153.webp","File:Mutation_Siren's_Spite.gif":"media/154.gif","File:Mutation_Tormented.gif":"media/155.gif","File:Mutation_Banana.gif":"media/156.gif","File:Mutation_Blueberry.gif":"media/157.gif","File:Mutation_Lavender.gif":"media/158.gif","File:Mutation_Lemon.gif":"media/159.gif","File:Mutation_Lime.gif":"media/160.gif","File:Mutation_Strawberry.gif":"media/161.gif","File:Mutation_Aurora.png":"media/162.webp","File:Mutation_Cursed_Touch.png":"media/163.webp","File:Mutation_Flowed.gif":"media/164.gif","File:Mutation_Luminescent.gif":"media/165.gif","File:Mutation_Prismatic.gif":"media/166.gif","File:Mutation_Prismize.png":"media/167.webp","File:Mutation_Refined.png":"media/168.webp","File:Mutation_Relic.png":"media/169.webp","File:Mutation_Tainted.png":"media/170.webp","File:Mutation_Venomous.png":"media/171.webp","File:Mutation_Oscar.png":"media/172.webp","File:Mutation_Subspace.gif":"media/173.gif","File:Mutation_Sunken.gif":"media/174.gif","File:Mutation_Chaotic.gif":"media/175.gif","File:Mutation_Summer.gif":"media/176.gif","File:Mutation_Lucky_Gold.gif":"media/177.gif","File:Mutation_Holly.png":"media/178.webp","File:Mutation_Beached.gif":"media/179.gif","File:Mutation_Bioluminescent.gif":"media/180.gif","File:Mutation_Bloom.png":"media/181.webp","File:Mutation_Boglin.png":"media/182.webp","File:Mutation_Chilled.gif":"media/183.gif","File:Mutation_Doomed.gif":"media/184.gif","File:Mutation_Dune.png":"media/185.webp","File:Mutation_Eerie.gif":"media/186.gif","File:Mutation_Fallen.png":"media/187.webp","File:Mutation_Fortune.gif":"media/188.gif","File:Mutation_Frightful.gif":"media/189.gif","File:Mutation_Frostbite.gif":"media/190.gif","File:Mutation_Gravy.gif":"media/191.gif","File:Mutation_Grim.gif":"media/192.gif","File:Mutation_Guiltbound.gif":"media/193.gif","File:Mutation_Haunted.gif":"media/194.gif","File:Mutation_Heavenly.gif":"media/195.gif","File:Mutation_Nova.gif":"media/196.gif","File:Mutation_Nuclear.gif":"media/197.gif","File:Mutation_Rainbow.png":"media/198.webp","File:Mutation_Sand_Castled.png":"media/199.webp","File:Mutation_Spooky.gif":"media/200.gif","File:Mutation_Squalled.gif":"media/201.gif","File:Mutation_Toxic.gif":"media/202.gif","File:Mutation_Vile.gif":"media/203.gif","File:Mutation_Anomalous.gif":"media/204.gif","File:Mutation_King's_Blessing.gif":"media/205.gif","File:Mutation_Abyssal.gif":"media/206.gif","File:Mutation_Mythical.gif":"media/207.gif","File:Mutation_Ribboned.png":"media/208.webp","File:Mutation_Wisp.gif":"media/209.gif","File:Mutation_Solar.gif":"media/210.gif","File:Mutation_Clockwork.gif":"media/211.gif","File:Mutation_Glyphed.gif":"media/212.gif","File:Mutation_Spirit.png":"media/213.webp","File:Mutation_Colossal_Ink.png":"media/214.webp","File:Mutation_Corvid.gif":"media/215.gif","File:Mutation_Galactic.gif":"media/216.gif","File:Mutation_Nullified.gif":"media/217.gif","File:Mutation_Cookie.png":"media/218.webp","File:Mutation_Lobster.png":"media/219.webp","File:Mutation_Ashen_Fortune.gif":"media/220.gif","File:Mutation_Barnacle.png":"media/221.webp","File:Mutation_Baubled.png":"media/222.webp","File:Mutation_Carrot.png":"media/223.webp","File:Mutation_Creamsicle.gif":"media/224.gif","File:Mutation_Electric_Shock.gif":"media/225.gif","File:Mutation_Emberflame.png":"media/226.webp","File:Mutation_Gemstone.png":"media/227.webp","File:Mutation_Gingerbread.png":"media/228.webp","File:Mutation_Greedy.gif":"media/229.gif","File:Mutation_Idol's_Spirit.gif":"media/230.gif","File:Mutation_Levitas.gif":"media/231.gif","File:Mutation_Merry.png":"media/232.webp","File:Mutation_Nico's_Nyantics.gif":"media/233.gif","File:Mutation_Nutty.gif":"media/234.gif","File:Mutation_Olympian_Infliction.gif":"media/235.gif","File:Mutation_Paranormal.gif":"media/236.gif","File:Mutation_Peppermint.png":"media/237.webp","File:Mutation_Rainbow_Cluster.gif":"media/238.gif","File:Mutation_Sandstormy.png":"media/239.webp","File:Mutation_Sanguine.gif":"media/240.gif","File:Mutation_Skeletal.png":"media/241.webp","File:Mutation_Terro.png":"media/242.webp","File:Mutation_Thankful.gif":"media/243.gif","File:Mutation_Electrified.gif":"media/244.gif","File:Mutation_Blossomed.png":"media/245.webp","File:Mutation_Blarney.png":"media/246.webp","File:Mutation_Clover.png":"media/247.webp","File:Mutation_Lost.png":"media/248.webp","File:Mutation_Rose.png":"media/249.webp","File:Mutation_Blackwater.png":"media/250.webp","File:Mutation_Bunny.png":"media/251.webp","File:Mutation_Phantom.gif":"media/252.gif","File:Mutation_Wrath.gif":"media/253.gif","File:Mutation_Harmonized.gif":"media/254.gif","File:Mutation_Doomsday.png":"media/255.webp","File:Mutation_Easter.gif":"media/256.gif","File:Mutation_Firework.gif":"media/257.gif","File:Mutation_Amped.gif":"media/258.gif","File:Mutation_Atlantean.gif":"media/259.gif","File:Mutation_Blue_Moon.png":"media/260.webp","File:Mutation_Boreal.png":"media/261.webp","File:Mutation_Bubblegum.png":"media/262.webp","File:Mutation_Celestial.gif":"media/263.gif","File:Mutation_Cracked.png":"media/264.webp","File:Mutation_Crimson.gif":"media/265.gif","File:Mutation_Cursed.png":"media/266.webp","File:Mutation_Entrenched.png":"media/267.webp","File:Mutation_Fungal.gif":"media/268.gif","File:Mutation_Hades'_Infliction.gif":"media/269.gif","File:Mutation_Lovestruck.gif":"media/270.gif","File:Mutation_Lumpy.gif":"media/271.gif","File:Mutation_Marrow.png":"media/272.webp","File:Mutation_Moon-Kissed.png":"media/273.webp","File:Mutation_Pumpkin.png":"media/274.webp","File:Mutation_Revitalized.png":"media/275.webp","File:Mutation_Rewind.gif":"media/276.gif","File:Mutation_Rockstar.gif":"media/277.gif","File:Mutation_Stardust.gif":"media/278.gif","File:Mutation_Tiki.png":"media/279.webp","File:Mutation_Zeus's_Infliction.gif":"media/280.gif","File:Mutation_Aureolin.gif":"media/281.gif","File:Mutation_Beach_Ball.gif":"media/282.gif","File:Mutation_Brined.gif":"media/283.gif","File:Mutation_Crystalized.png":"media/284.webp","File:Mutation_Dreaming.png":"media/285.webp","File:Mutation_Lucid.gif":"media/286.gif","File:Mutation_Poseidon's_Infliction.gif":"media/287.gif","File:Mutation_Solarblaze.gif":"media/288.gif","File:Mutation_Vined.gif":"media/289.gif","File:Mutation_Fossilized.gif":"media/290.gif","File:Mutation_Mesmerized.gif":"media/291.gif","File:Mutation_Minty.png":"media/292.webp","File:Mutation_Apollo's_Infliction.gif":"media/293.gif","File:Mutation_Awesome.png":"media/294.webp","File:Mutation_Brother.png":"media/295.webp","File:Mutation_Ghastly.gif":"media/296.gif","File:Mutation_Pirouette.gif":"media/297.gif","File:Mutation_Astral.gif":"media/298.gif","File:Mutation_Aurulent.gif":"media/299.gif","File:Mutation_Bellona's_Infliction.gif":"media/300.gif","File:Mutation_Blighted.png":"media/301.webp","File:Mutation_Brown_Wood.png":"media/302.webp","File:Mutation_Ember.png":"media/303.webp","File:Mutation_Floatie.png":"media/304.webp","File:Mutation_Green_Leaf.png":"media/305.webp","File:Mutation_Hexed.gif":"media/306.gif","File:Mutation_Mother_Nature.png":"media/307.webp","File:Mutation_Quiet.png":"media/308.webp","File:Mutation_Scavenged.gif":"media/309.gif","File:Mutation_Scorched.gif":"media/310.gif","File:Mutation_Sinister.gif":"media/311.gif","File:Mutation_Kaito's_Blessing.png":"media/312.webp","File:Mutation_New_Years.gif":"media/313.gif","File:Mutation_Honey.png":"media/314.webp","File:Mutation_Batty.gif":"media/315.gif","File:Mutation_Webbed.png":"media/316.webp","File:Mutation_Chocolate.png":"media/317.webp","File:Mutation_Alpha.gif":"media/318.gif","File:Mutation_Aureate.gif":"media/319.gif","File:Mutation_Botanic.png":"media/320.webp","File:Mutation_Lunar.gif":"media/321.gif","File:Mutation_Marshmallow.png":"media/322.webp","File:Mutation_Midas.png":"media/323.webp","File:Mutation_Purified.png":"media/324.webp","File:Mutation_Skrunkly.gif":"media/325.gif","File:Mutation_Splashed.gif":"media/326.gif","File:Mutation_Sludged.png":"media/327.webp","File:Mutation_Festive.png":"media/328.webp","File:Mutation_Sleet.png":"media/329.webp","File:Mutation_Oak.png":"media/330.webp","File:Mutation_Jolly.png":"media/331.webp","File:Mutation_Electric.gif":"media/332.gif","File:Mutation_Beachy.png":"media/333.webp","File:Mutation_Honked.png":"media/334.webp","File:Mutation_Smurf.png":"media/335.webp","File:Mutation_Aurelian.gif":"media/336.gif","File:Mutation_Candy.png":"media/337.webp","File:Mutation_Forgotten.png":"media/338.webp","File:Mutation_Golden.png":"media/339.webp","File:Mutation_Lightning.gif":"media/340.gif","File:Mutation_Mace.png":"media/341.webp","File:Mutation_Shady.png":"media/342.webp","File:Mutation_Shiny.png":"media/343.webp","File:Mutation_Sparkling.gif":"media/344.gif","File:Mutation_Coral.png":"media/345.webp","File:Mutation_Silver.png":"media/346.webp","File:Mutation_Studded.png":"media/347.webp","File:Mutation_Glossy.png":"media/348.webp","File:Mutation_Cement.png":"media/349.webp","File:Mutation_Albino.png":"media/350.webp","File:Mutation_Aurous.gif":"media/351.gif","File:Mutation_Darkened.png":"media/352.webp","File:Mutation_Frozen.png":"media/353.webp","File:Mutation_Mosaic.png":"media/354.webp","File:Mutation_Tanned.gif":"media/355.gif","File:Mutation_Negative.png":"media/356.webp","File:Mutation_Translucent.png":"media/357.webp","File:Mutation_Fixer.png":"media/358.webp","File:Mutation_Mission_Specialist.png":"media/359.webp","File:Mutation_Paleontologist.png":"media/360.webp","File:Mutation_Amber.png":"media/361.webp","File:Mutation_Sandy.png":"media/362.webp","File:Mutation_Stone.png":"media/363.webp","File:Mutation_Corn.png":"media/364.webp","File:Mutation_Lightened.png":"media/365.webp","File:Mutation_Fabricated.png":"media/366.webp","File:Mutation_Neon.png":"media/367.webp","File:Mutation_Blue.png":"media/368.webp","File:Mutation_Female.png":"media/369.webp","File:Mutation_Green.png":"media/370.webp","File:Mutation_Pink.png":"media/371.webp","File:Mutation_Red.png":"media/372.webp","File:Mutation_Upside-Down.png":"media/373.webp","File:Mutation_Yellow.png":"media/374.webp","File:Mutation_Seasonal_Spring.png":"media/375.webp","File:Mutation_Poisoned.png":"media/376.webp","File:Mutation_Rotting.png":"media/377.webp","File:Mutation_Rusty.png":"media/378.webp","File:Mutation_67.gif":"media/379.gif","File:Mutation_Rooted.png":"media/380.webp","File:Mutation_Soulless.gif":"media/381.gif","File:Mutation_Charred.png":"media/382.webp","File:Mutation_Unlucky.gif":"media/383.gif","File:GiantDumbo.png":"media/384.webp","File:Mutation_Decayed.png":"media/385.webp","File:Mutation_Noxious.gif":"media/386.gif","File:Mutation_Dirty.png":"media/387.webp","File:Mutation_Husk.png":"media/388.webp","File:Mutation_Exploded.png":"media/389.webp","File:Mutation_Part.png":"media/390.webp","File:Mutation_Pancake.png":"media/391.webp","File:Mutation_Surreal.gif":"media/392.gif","File:Mutation_Putrid.gif":"media/393.gif","Poison-Tipped_Spear":"media/1024.webp","Poseidon's_Spear":"catch/1850.webp","Fungal_Harpoon_Gun":"media/993.webp","Halibut_Harpoon#Mastery":"catch/1778.webp","Snowcap_Island":"media/1924.webp","Lushgrove#Carrot_Garden":"media/1946.webp","Wrath_of_Olympus#Olympian_Fissure":"media/1979.webp","Archaeological_Hunt#Archaeological_Site":"media/2012.webp","File:Opened_Present_Render.png":"media/531.webp","File:Sealyent_Knight_Render.png":"media/532.webp","File:Toy_Train_Render.png":"media/534.webp","File:Northstar-Ski_Render.png":"media/535.webp","File:Northstar_Express_Render.png":"media/536.webp","File:Cinnaro_Render.png":"media/537.webp","File:Turkey_Kayak_Render.png":"media/538.webp","File:Lullaray_Render.png":"media/539.webp","File:Porcelain_Charm_Render.png":"media/540.webp","File:Gloomy_Resurgence_Render.png":"media/541.webp","File:Hammerhead_Render.png":"media/542.webp","File:Ramenama_Render.png":"media/543.webp","File:Dutchman's_Haunt_Render.png":"media/544.webp","File:Stealing_Spirits_Render.png":"media/545.webp","File:Doomsekkar_Render.png":"media/546.webp","File:Vampmobile_Render.png":"media/547.webp","File:Oversized_Candy_Bucket_Render.png":"media/548.webp","File:Dutchman's_Curse_Render.png":"media/549.webp","File:Frightful_Broom_Render.png":"media/550.webp","File:Reaping_Dutchman_Render.png":"media/551.webp","File:Demonia_Surfblade_Render.png":"media/552.webp","File:Nate's_Car_Render.png":"media/553.webp","File:Battimobile_Render.png":"media/554.webp","File:Cake_Cruiser_Render.png":"media/555.webp","File:Paranormeow_Render.png":"media/556.webp","File:Giant_Fisch_Cake_Render.png":"media/557.webp","File:Primal_Airboat_Render.png":"media/558.webp","File:Glacier_Jetboat_Render.png":"media/559.webp","File:Crag-Catamaran_Render.png":"media/560.webp","File:Blacktide_Sailboat_Render.png":"media/561.webp","File:Lighthouse_Skiff_Render.png":"media/562.webp","File:Moneyheist_Render.png":"media/563.webp","File:KR_ROAR_Render.png":"media/564.webp","File:Plushy_Duomo_Render.png":"media/565.webp","File:Crested_Cloud_Render.png":"media/566.webp","File:Walrus_Render.png":"media/567.webp","File:Guardian_Angel_Render.png":"media/568.webp","File:Biggy_Bubble_Render.png":"media/569.webp","File:Banana_Boat_Render.png":"media/570.webp","File:Winged_Royalty_Render.png":"media/571.webp","File:Infrarana_Render.png":"media/572.webp","File:Little_Sei_Whale_Render.png":"media/573.webp","File:Xanthos_Render.png":"media/574.webp","File:Tree_Render.png":"media/575.webp","File:Pufferfish_(Boat)_Render.png":"media/576.webp","File:Koutetsu_Render.png":"media/577.webp","File:Stock_Car_Render.png":"media/578.webp","File:Silly_stone_guy_Render.png":"media/579.webp","File:Giant_Jetski_Render.png":"media/580.webp","File:Deep_City_Submarine_Render.png":"media/581.webp","File:Hydro-Skiff_Render.png":"media/582.webp","File:Onyxum_Render.png":"media/583.webp","File:Astropod_Render.png":"media/584.webp","File:Draconica_Render.png":"media/585.webp","File:Neon_Arrow_Render.png":"media/586.webp","File:Grandpa_Horseshoe_Crab_(Boat)_Render.png":"media/587.webp","File:Pufferfish_Floatie_(Boat)_Render.png":"media/588.webp","File:Crab_Floatie_(Boat)_Render.png":"media/589.webp","File:Dumbo_Octopus_Floatie_(Boat)_Render.png":"media/590.webp","File:Shiny_Dumbo_Octopus_Floatie_Render.png":"media/591.webp","File:Sunslasher_Popsicle_Floatie_Render.png":"media/592.webp","File:Summer-Ski_Render.png":"media/593.webp","File:Bluely_Whale_Render.png":"media/594.webp","File:Pinkly_Whale_Render.png":"media/595.webp","File:Transcendence_Render.png":"media/596.webp","File:Block_Render.png":"media/597.webp","File:Raingokart_Render.png":"media/598.webp","File:Lunar_Lullaby_Render.png":"media/599.webp","File:Crescent_Cradle_Render.png":"media/600.webp","File:Smudged_Titan_Render.png":"media/601.webp","File:Huge_Firework_Render.png":"media/602.webp","File:Fizzfin_Render.png":"media/603.webp","File:Sparkizzle_Render.png":"media/604.webp","File:Cactus_Render.png":"media/605.webp","File:Nevermore_Render.png":"media/606.webp","File:Ducky_Floatie_Render.png":"media/607.webp","File:Reef_Cutter_Render.png":"media/608.webp","File:Jelli_Melon_Render.png":"media/609.webp","File:Botanica_Render.png":"media/610.webp","File:Fischfest-Ski_Render.png":"media/611.webp","File:Vitalica_Render.png":"media/612.webp","File:Cutie_Sardines_Render.png":"media/613.webp","File:Reef_Slasher_Render.png":"media/614.webp","File:Nateboard_Render.png":"media/615.webp","File:Beach_Umbrella_(Boat)_Render.png":"media/616.webp","File:Glug_Render.png":"media/617.webp","File:Shinigami_Render.png":"media/618.webp","File:Crew-ser_Render.png":"media/619.webp","File:Milku_Strawberry_Render.png":"media/620.webp","File:Milku_Banana_Render.png":"media/621.webp","File:Milku_Original_Render.png":"media/622.webp","File:Wavestrummer_Render.png":"media/623.webp","File:Zephyrmantis_Render.png":"media/624.webp","File:Trade_Plaza_Traveler's_Rowboat_Render.png":"media/625.webp","File:Lady_Unicorn_Render.png":"media/626.webp","File:Nightfaller_Render.png":"media/627.webp","File:Jet_of_the_Exalted_Render.png":"media/628.webp","File:Crazy_Naynay_Render.png":"media/629.webp","File:Mechanexus_Render.png":"media/630.webp","File:Cardistry_Bun_Render.png":"media/631.webp","File:Diablo_Render.png":"media/632.webp","File:Rivet's_Motorcycle_Render.png":"media/633.webp","File:Giant_Driftwood_Render.png":"media/634.webp","File:Phoenix_Skate_Render.png":"media/635.webp","File:Nekoflip_Render.png":"media/636.webp","File:Velocitide_Render.png":"media/637.webp","File:Log_(Boat)_Render.png":"media/638.webp","File:Digital_Core_Render.png":"media/639.webp","File:Spiritflutter_Render.png":"media/640.webp","File:Jettling_Render.png":"media/641.webp","File:Basketback_Tortoise_(Boat)_Render.png":"media/642.webp","File:Easter_Egg_Nest_Render.png":"media/643.webp","File:Nico_(Boat)_Render.png":"media/644.webp","File:Baby_Chick_(Boat)_Render.png":"media/645.webp","File:Sunfyre_Render.png":"media/646.webp","File:Encore_Render.png":"media/647.webp","File:Bunvoyage_Render.png":"media/648.webp","File:Solid_Gold_Lucky_Pot_Render.png":"media/649.webp","File:Giant_Lucky_Pot_Render.png":"media/650.webp","File:Shamrock_Leviathan_(Boat)_Render.png":"media/651.webp","File:Shamrock_Express_(Boat)_Render.png":"media/652.webp","File:Rainbow_Boat_Render.png":"media/653.webp","File:Doze-y-odon_Render.png":"media/654.webp","File:Iridescence_Render.png":"media/655.webp","File:Toxic-Proof_Raft_Render.png":"media/656.webp","File:Pink_Rebel_Kitty_Render.png":"media/657.webp","File:Red_Riff_Kitty_Render.png":"media/658.webp","File:Mini_Rowboat_Render.png":"media/659.webp","File:Frutiger_Tunes_Render.png":"media/660.webp","File:Crag-Craboat_Render.png":"media/661.webp","File:Petal_Power_Render.png":"media/662.webp","File:Lily_of_Glacia_Render.png":"media/663.webp","File:Party_Boat_Render.png":"media/664.webp","File:Lumalee_Render.png":"media/665.webp","File:Starliner_Render.png":"media/666.webp","File:Streaming_Setup_Render.png":"media/667.webp","File:Lovely_Key_Render.png":"media/668.webp","File:Lovely_Locket_Render.png":"media/669.webp","File:Arteria_Render.png":"media/670.webp","File:Love_of_Fisch_Render.png":"media/671.webp","File:Heart_(Boat)_Render.png":"media/672.webp","File:Giant_Box_of_Chocolate_Render.png":"media/673.webp","File:Lovebyte_Render.png":"media/674.webp","File:Coquette_Render.png":"media/675.webp","File:Mourning_Bloom_Render.png":"media/676.webp","File:Arachne_Render.png":"media/677.webp","File:S'more_Speedster_Render.png":"media/678.webp","File:Angelic_Meows_Render.png":"media/679.webp","File:Evil_Meows_Render.png":"media/680.webp","File:Phantom_Pawster_Render.png":"media/681.webp","File:Mini_Pirate_Ship_Render.png":"media/682.webp","File:Burger_Buggy_Render.png":"media/683.webp","File:Razorella_Render.png":"media/684.webp","File:Elite_Chair_Render.png":"media/685.webp","File:Tubert_Beetle_Render.png":"media/686.webp","File:Thief_of_Time_Render.png":"media/687.webp","File:Firerocket_Racer_Render.png":"media/688.webp","File:Nullprawn_Render.png":"media/689.webp","File:Cozy_Sled_Render.png":"media/690.webp","File:Milk_Boat_Render.png":"media/691.webp","File:Gingerbread_Nessie_Boat_Render.png":"media/692.webp","File:Gingerpresent_Render.png":"media/693.webp","File:Krampus_Curse_Render.png":"media/694.webp","File:Frozen_Rowboat_Render.png":"media/695.webp","File:Turbo_Sleigh_Render.png":"media/696.webp","File:Pengu_Render.png":"media/697.webp","File:Frostbite_Render.png":"media/698.webp","File:Glorp's_Saucer_Render.png":"media/699.webp","File:Gleeb_9000_Render.png":"media/700.webp","File:Chilly_Cub_Render.png":"media/701.webp","File:Snowman_Render.png":"media/702.webp","File:Peppermint-Ski_Render.png":"media/703.webp","File:Clown_Car_Render.png":"media/704.webp","File:Mega_Seal_Render.png":"media/705.webp","File:Corruptor_Render.png":"media/706.webp","File:Roasted_Turkey_Render.png":"media/707.webp","File:Gravy_Boat_(Boat)_Render.png":"media/708.webp","File:Mr._Thankful_Render.png":"media/709.webp","File:Scorpferno_Render.png":"media/710.webp","File:Captain's_Goldfish_Render.png":"media/711.webp","File:Axofloatie_Render.png":"media/712.webp","File:Ivorous_Render.png":"media/713.webp","File:Lotus_Boat_Render.png":"media/714.webp","File:Riptide_Render.png":"media/715.webp","File:Nessie's_Skeleton_Render.png":"media/716.webp","File:Nemesis_Render.png":"media/717.webp","File:Mummy_Puppy_Render.png":"media/718.webp","File:Angler's_Raft_Render.png":"media/719.webp","File:Cardboard_Box_Render.png":"media/720.webp","File:Candy_Crawlie_Render.png":"media/721.webp","File:Gravedigger_Render.png":"media/722.webp","File:Witch's_Broom_Render.png":"media/723.webp","File:Ghosdeeri_Render.png":"media/724.webp","File:Classic_Pumpkin_Render.png":"media/725.webp","File:Reborn_Flying_Dutchman_Render.png":"media/726.webp","File:Witch's_Pot_Render.png":"media/727.webp","File:Dutchman's_Spirit_Render.png":"media/728.webp","File:Whale_Shark_Render.png":"media/729.webp","File:Widow's_Veil_Render.png":"media/730.webp","File:Little_Boo_Render.png":"media/731.webp","File:Sleepy_Bear_Render.png":"media/732.webp","File:Macabre_Mistress_Render.png":"media/733.webp","File:Chromatic_Titan_Render.png":"media/734.webp","File:Mossjaw_Render.png":"media/735.webp","File:A_Rock_Render.png":"media/736.webp","File:Mecha_Ray_Render.png":"media/737.webp","File:Sunflower_Render.png":"media/738.webp","File:Aquarium_Boat_Render.png":"media/739.webp","File:Jungle_Explorer_Boat_Render.png":"media/740.webp","File:Sharkie_Floatie_Render.png":"media/741.webp","File:Novaris_Render.png":"media/742.webp","File:Waffle_Render.png":"media/743.webp","File:Pantheress_Render.png":"media/744.webp","File:Mini_Jetski_Render.png":"media/745.webp","File:Violet_Viper_Render.png":"media/746.webp","File:Purrari_Render.png":"media/747.webp","File:Pastel_Impulse_Render.png":"media/748.webp","File:Fisch_Jet_Render.png":"media/749.webp","File:Ancient_Megalodon_(Boat)_Render.png":"media/750.webp","File:Mini_Crowned_Anglerfish_Render.png":"media/751.webp","File:Atlantean_Pontoon_Render.png":"media/752.webp","File:Magnet_(Boat)_Render.png":"media/753.webp","File:Meteor_(Boat)_Render.png":"media/754.webp","File:Carrot_Hopper_Render.png":"media/755.webp","File:Dreadmarrow_Render.png":"media/756.webp","File:Warp_Star_Render.png":"media/757.webp","File:Sandslasher_Boat_Render.png":"media/758.webp","File:Mosslurker_(Boat)_Render.png":"media/759.webp","File:Evangeline_Render.png":"media/760.webp","File:Crab_(Boat)_Render.png":"media/761.webp","File:Reef_Ripper_Render.png":"media/762.webp","File:Brick_Render.png":"media/763.webp","File:Sunny_Ducky_Render.png":"media/764.webp","File:Nocturne_Render.png":"media/765.webp","File:Cuddly_Claw_Render.png":"media/766.webp","File:Demonwake_Render.png":"media/767.webp","File:Scarlet_Pirate_Ship_Render.png":"media/768.webp","File:Black_Comet_Render.png":"media/769.webp","File:Driftblub_Render.png":"media/770.webp","File:Sushi-Rider_Render.png":"media/771.webp","File:Dreadcurrent_Render.png":"media/772.webp","File:Cobalt_Corsair_Render.png":"media/773.webp","File:Skygold_Sprinter_Render.png":"media/774.webp","File:Atlantean_Quacker_Render.png":"media/775.webp","File:Kraken_of_the_Void_Render.png":"media/776.webp","File:Meowmobile_Render.png":"media/777.webp","File:Inky_Pal_Render.png":"media/778.webp","File:Popsicle_Jetski_Render.png":"media/779.webp","File:Elysian_Jolt_Render.png":"media/780.webp","File:Banana_Cruiser_Render.png":"media/781.webp","File:Hoverslime_Render.png":"media/782.webp","File:Curse_IV_Render.png":"media/783.webp","File:Evil_Quacker_Render.png":"media/784.webp","File:Smurf_Boat_Render.png":"media/785.webp","File:Crimson_Jetski_Render.png":"media/786.webp","File:The_Essex_Boat_Render.png":"media/787.webp","File:Bloop_Boat_Render.png":"media/788.webp","File:Ghosts_Pirate_Ship_Render.png":"media/789.webp","File:Marauder_Ship_Render.png":"media/790.webp","File:Red_Marlins_Ship_Render.png":"media/791.webp","File:Orange_Unicycle_Render.png":"media/792.webp","File:Fish_Bowl_Render.png":"media/793.webp","File:Tri-Brick_Rider_Render.png":"media/794.webp","File:Vintage_Hatchboat_Render.png":"media/795.webp","File:Explorer_Diving_Boat_Render.png":"media/796.webp","File:Silent_Speeder_Render.png":"media/797.webp","File:Blue_Cat_Render.png":"media/798.webp","File:Airboat_Render.png":"media/799.webp","File:Cursed_Rider_Render.png":"media/800.webp","File:Windsurfer_Boast_Render.png":"media/801.webp","File:Whaleski_Render.png":"media/802.webp","File:Puffernaut_Render.png":"media/803.webp","File:Clawberus_Render.png":"media/804.webp","File:Huge_Utility_Boat_Render.png":"media/805.webp","File:Large_Utility_Boat_Render.png":"media/806.webp","File:Medium_Utility_Boat_Render.png":"media/807.webp","File:Small_Utility_Boat_Render.png":"media/808.webp","File:Nessie_Nomad_Render.png":"media/809.webp","File:Arctic_Explorer_Render.png":"media/810.webp","File:Easter_Basket_Render.png":"media/811.webp","File:Desolate_Dragon_Render.png":"media/812.webp","File:Bunny_Jetski_Render.png":"media/813.webp","File:King's_Throne_Render.png":"media/814.webp","File:S.S._Tuskhorn_Render.png":"media/815.webp","File:Lions_Fury_Render.png":"media/816.webp","File:Head_Of_Cthulu_Render.png":"media/817.webp","File:Cthulunaut_Render.png":"media/818.webp","File:Cthulhu_Boat_Render.png":"media/819.webp","File:Dreamers_Redemption_Render.png":"media/820.webp","File:Curse_III_Render.png":"media/821.webp","File:Cthulu's_Cranium_Render.png":"media/822.webp","File:Cursed_Rowboat_Render.png":"media/823.webp","File:Hourglass_Boat_Render.png":"media/824.webp","File:Cursed_Banner_Ship_Render.png":"media/825.webp","File:Irish_Jig_Render.png":"media/826.webp","File:Lucky_Racer_Render.png":"media/827.webp","File:Lucky_Pot_Render.png":"media/828.webp","File:Toro_Veloce_Render.png":"media/829.webp","File:Red_Racer_Render.png":"media/830.webp","File:The_Blubbernaut_Render.png":"media/831.webp","File:King_of_the_Kraken_Render.png":"media/832.webp","File:Flipper_Express_Render.png":"media/833.webp","File:Camera_Boat_Render.png":"media/834.webp","File:The_Mawrider_Render.png":"media/835.webp","File:Dead_Fish_Express_Render.png":"media/836.webp","File:Submarine_Render.png":"media/837.webp","File:Chair_Render.png":"media/838.webp","File:Volcanic_Research_Boat_Render.png":"media/839.webp","File:Molten_Jetski_Render.png":"media/840.webp","File:Volcanic_Speedboat_Render.png":"media/841.webp","File:Swan_Boat_Render.png":"media/842.webp","File:Love_Crasher_Render.png":"media/843.webp","File:Gondola_Render.png":"media/844.webp","File:Orca_Boat_Render.png":"media/845.webp","File:Serpent_Cruiser_Render.png":"media/846.webp","File:Guardian_of_Atlantis_Render.png":"media/847.webp","File:Atlantean_Jetski_Render.png":"media/848.webp","File:Fishscale_Waverider_Render.png":"media/849.webp","File:Loot_Rider_Render.png":"media/850.webp","File:Dr._Glimmerfin's_Boat_Render.png":"media/851.webp","File:Sea_Pegasus_Render.png":"media/852.webp","File:Pride_of_Fisch_Render.png":"media/853.webp","File:Celestial_Cruiser_Render.png":"media/854.webp","File:Midnight_Cruiser_Render.png":"media/855.webp","File:Dumbo_Render.png":"media/856.webp","File:Fischmas_Jetski_Render.png":"media/857.webp","File:Hollywave_Cruiser_Render.png":"media/858.webp","File:Santa's_Jetski_Render.png":"media/859.webp","File:Fischmas_Speedboat_Render.png":"media/860.webp","File:Holiday_Steampunk_Ship_Render.png":"media/861.webp","File:Reindeer_Cruiser_Render.png":"media/862.webp","File:Sleigh_Render.png":"media/863.webp","File:Snowmobile_Jetski_Render.png":"media/864.webp","File:Holiday_Themed_-_Speedboat_Render.png":"media/865.webp","File:Archaeological_Boat_Render.png":"media/866.webp","File:Coral_Cruiser_Boat_Render.png":"media/867.webp","File:The_Pearl_Render.png":"media/868.webp","File:Jetski_Render.png":"media/869.webp","File:Luxury_Speedboat_Render.png":"media/870.webp","File:Quack_Cruiser_Render.png":"media/871.webp","File:Titan_Render.png":"media/872.webp","File:Pirate_Ship_Render.png":"media/873.webp","File:Pontoon_Render.png":"media/874.webp","File:Fishing_Boat_Render.png":"media/875.webp","File:Speedboat_Render.png":"media/876.webp","File:Hovercraft_Render.png":"media/877.webp","File:Bass_Boat_Render.png":"media/878.webp","File:Surfboard_Render.png":"media/879.webp","File:Rowboat_Render.png":"media/880.webp","File:Flying_Dutchman_Render.png":"media/881.webp","Sealyent_Knight":"media/532.webp","Cinnaro":"media/537.webp","Lullaray":"media/539.webp","Turkey_Kayak":"media/538.webp","Porcelain_Charm":"media/540.webp","Gloomy_Resurgence":"media/541.webp","Hammerhead_(Boat)":"media/542.webp","Ramenama":"media/543.webp","Dutchman's_Haunt":"media/544.webp","Stealing_Spirits":"media/545.webp","Vampmobile":"media/547.webp","Doomsekkar_(Boat)":"media/546.webp","Dutchman's_Curse_(Boat)":"media/549.webp","Frightful_Broom":"media/550.webp","Oversized_Candy_Bucket":"media/548.webp","Reaping_Dutchman":"media/551.webp","Demonia_Surfblade":"media/552.webp","Nate's_Car":"media/553.webp","Battimobile":"media/554.webp","Giant_Fisch_Cake":"media/557.webp","Cake_Cruiser":"media/555.webp","Paranormeow":"media/556.webp","Blacktide_Sailboat":"media/561.webp","Crag-Catamaran":"media/560.webp","Glacier_Jetboat":"media/559.webp","Lighthouse_Skiff":"media/562.webp","Primal_Airboat":"media/558.webp","Moneyheist":"media/563.webp","KR_ROAR":"media/564.webp","Plushy_Duomo":"media/565.webp","Walrus_(Boat)":"media/567.webp","Guardian_Angel":"media/568.webp","Banana_Boat":"media/570.webp","Crested_Cloud":"media/566.webp","Biggy_Bubble":"media/569.webp","Winged_Royalty":"media/571.webp","Little_Sei_Whale":"media/573.webp","Infrarana":"media/572.webp","Xanthos":"media/574.webp","Giant_Jetski":"media/580.webp","Koutetsu":"media/577.webp","Silly_stone_guy":"media/579.webp","Stock_Car":"media/578.webp","Pufferfish_(Boat)":"media/576.webp","Onyxum":"media/583.webp","Astropod":"media/584.webp","Grandpa_Horseshoe_Crab_(Boat)":"media/587.webp","Draconica":"media/585.webp","Neon_Arrow":"media/586.webp","Crab_Floatie_(Boat)":"media/589.webp","Dumbo_Octopus_Floatie_(Boat)":"media/590.webp","Pufferfish_Floatie_(Boat)":"media/588.webp","Summer-Ski":"media/593.webp","Sunslasher_Popsicle_Floatie":"media/592.webp","Shiny_Dumbo_Octopus_Floatie":"media/591.webp","Bluely_Whale":"media/594.webp","Pinkly_Whale":"media/595.webp","Transcendence":"media/596.webp","Raingokart":"media/598.webp","Crescent_Cradle":"media/600.webp","Lunar_Lullaby":"media/599.webp","Smudged_Titan":"media/601.webp","Sparkizzle":"media/604.webp","Fizzfin":"media/603.webp","Nevermore":"media/606.webp","Cactus":"media/605.webp","Botanica":"media/610.webp","Jelli_Melon":"media/609.webp","Beach_Umbrella_(Boat)":"media/616.webp","Nateboard":"media/615.webp","Reef_Slasher":"media/614.webp","Reef_Cutter":"media/608.webp","Cutie_Sardines":"media/613.webp","Vitalica":"media/612.webp","Shinigami":"media/618.webp","Glug":"media/617.webp","Crew-ser":"media/619.webp","Wavestrummer":"media/623.webp","Milku_Original":"media/622.webp","Milku_Banana":"media/621.webp","Milku_Strawberry":"media/620.webp","Zephyrmantis":"media/624.webp","Trade_Plaza_Traveler's_Rowboat":"media/625.webp","Nightfaller":"media/627.webp","Lady_Unicorn":"media/626.webp","Jet_of_the_Exalted":"media/628.webp","Mechanexus":"media/630.webp","Crazy_Naynay":"media/629.webp","Diablo":"media/632.webp","Cardistry_Bun":"media/631.webp","Rivet's_Motorcycle":"media/633.webp","Giant_Driftwood":"media/634.webp","Phoenix_Skate":"media/635.webp","Velocitide":"media/637.webp","Nekoflip":"media/636.webp","Digital_Core":"media/639.webp","Spiritflutter":"media/640.webp","Log_(Boat)":"media/638.webp","Jettling":"media/641.webp","Easter_Egg_Nest":"media/643.webp","Basketback_Tortoise_(Boat)":"media/642.webp","Nico_(Boat)":"media/644.webp","Baby_Chick_(Boat)":"media/645.webp","Sunfyre":"media/646.webp","Bunvoyage":"media/648.webp","Encore":"media/647.webp","Iridescence":"media/655.webp","Doze-y-odon":"media/654.webp","Giant_Lucky_Pot":"media/650.webp","Rainbow_Boat":"media/653.webp","Shamrock_Express_(Boat)":"media/652.webp","Shamrock_Leviathan_(Boat)":"media/651.webp","Solid_Gold_Lucky_Pot":"media/649.webp","Toxic-Proof_Raft":"media/656.webp","Mini_Rowboat":"media/659.webp","Frutiger_Tunes":"media/660.webp","Red_Riff_Kitty":"media/658.webp","Pink_Rebel_Kitty":"media/657.webp","Lily_of_Glacia":"media/663.webp","Petal_Power":"media/662.webp","Starliner":"media/666.webp","Lumalee":"media/665.webp","Arteria":"media/670.webp","Lovely_Locket":"media/669.webp","Lovely_Key":"media/668.webp","Love_of_Fisch":"media/671.webp","Streaming_Setup":"media/667.webp","Coquette":"media/675.webp","Lovebyte":"media/674.webp","Giant_Box_of_Chocolate":"media/673.webp","Heart_(Boat)":"media/672.webp","Arachne":"media/677.webp","Mourning_Bloom":"media/676.webp","S'more_Speedster":"media/678.webp","Evil_Meows":"media/680.webp","Angelic_Meows":"media/679.webp","Phantom_Pawster":"media/681.webp","Burger_Buggy":"media/683.webp","Razorella":"media/684.webp","Mini_Pirate_Ship":"media/682.webp","Thief_of_Time":"media/687.webp","Tubert_Beetle":"media/686.webp","Elite_Chair":"media/685.webp","Firerocket_Racer":"media/688.webp","Nullprawn":"media/689.webp","Cozy_Sled":"media/690.webp","Gingerbread_Nessie_Boat":"media/692.webp","Milk_Boat":"media/691.webp","Krampus_Curse":"media/694.webp","Gingerpresent":"media/693.webp","Frostbite":"media/698.webp","Pengu":"media/697.webp","Turbo_Sleigh":"media/696.webp","Frozen_Rowboat":"media/695.webp","Gleeb_9000":"media/700.webp","Chilly_Cub":"media/701.webp","Glorp's_Saucer":"media/699.webp","Snowman_(Boat)":"media/702.webp","Peppermint-Ski":"media/703.webp","Mega_Seal":"media/705.webp","Corruptor":"media/706.webp","Clown_Car":"media/704.webp","Gravy_Boat_(Boat)":"media/708.webp","Roasted_Turkey":"media/707.webp","Scorpferno":"media/710.webp","Mr._Thankful":"media/709.webp","Ivorous":"media/713.webp","Axofloatie":"media/712.webp","Riptide":"media/715.webp","Lotus_Boat":"media/714.webp","Mummy_Puppy":"media/718.webp","Nemesis":"media/717.webp","Nessie's_Skeleton":"media/716.webp","Cardboard_Box":"media/720.webp","Candy_Crawlie":"media/721.webp","Gravedigger":"media/722.webp","Widow's_Veil":"media/730.webp","Little_Boo":"media/731.webp","Dutchman's_Spirit":"media/728.webp","Reborn_Flying_Dutchman":"media/726.webp","Witch's_Broom":"media/723.webp","Witch's_Pot":"media/727.webp","Whale_Shark_(Boat)":"media/729.webp","Macabre_Mistress":"media/733.webp","Sleepy_Bear":"media/732.webp","Chromatic_Titan":"media/734.webp","Brick":"media/763.webp","Mecha_Ray":"media/737.webp","Sunflower":"media/738.webp","A_Rock":"media/736.webp","Novaris":"media/742.webp","Sharkie_Floatie":"media/741.webp","Jungle_Explorer_Boat":"media/740.webp","Pantheress":"media/744.webp","Waffle":"media/743.webp","Block":"media/597.webp","Violet_Viper":"media/746.webp","Purrari":"media/747.webp","Mini_Jetski":"media/745.webp","Fisch_Jet":"media/749.webp","Pastel_Impulse":"media/748.webp","Dreadmarrow":"media/756.webp","Carrot_Hopper":"media/755.webp","Magnet_(Boat)":"media/753.webp","Mini_Crowned_Anglerfish":"media/751.webp","Atlantean_Pontoon":"media/752.webp","Ancient_Megalodon_(Boat)":"media/750.webp","Mosslurker_(Boat)":"media/759.webp","Evangeline":"media/760.webp","Sandslasher_Boat":"media/758.webp","Warp_Star":"media/757.webp","Sunny_Ducky":"media/764.webp","Nocturne":"media/765.webp","Reef_Ripper":"media/762.webp","Crab_(Boat)":"media/761.webp","Cuddly_Claw":"media/766.webp","Demonwake":"media/767.webp","Scarlet_Pirate_Ship":"media/768.webp","Sushi-Rider":"media/771.webp","Black_Comet":"media/769.webp","Driftblub":"media/770.webp","Kraken_of_the_Void":"media/776.webp","Meowmobile":"media/777.webp","Atlantean_Quacker":"media/775.webp","Captain's_Goldfish_(Boat)":"media/711.webp","Skygold_Sprinter":"media/774.webp","Cobalt_Corsair":"media/773.webp","Dreadcurrent":"media/772.webp","Banana_Cruiser":"media/781.webp","Curse_IV":"media/783.webp","Evil_Quacker":"media/784.webp","Inky_Pal":"media/778.webp","Elysian_Jolt":"media/780.webp","Crimson_Jetski":"media/786.webp","Smurf_Boat":"media/785.webp","Popsicle_Jetski":"media/779.webp","Hoverslime":"media/782.webp","Red_Marlins_Ship":"media/791.webp","Marauder_Ship":"media/790.webp","Ghosts_Pirate_Ship":"media/789.webp","Explorer_Diving_Boat":"media/796.webp","Bloop_Boat":"media/788.webp","Fish_Bowl":"media/793.webp","Tri-Brick_Rider":"media/794.webp","Vintage_Hatchboat":"media/795.webp","Blue_Cat":"media/798.webp","Silent_Speeder":"media/797.webp","Airboat":"media/799.webp","Cursed_Rider":"media/800.webp","Windsurfer_Boast":"media/801.webp","Whaleski":"media/802.webp","Small_Utility_Boat":"media/808.webp","Medium_Utility_Boat":"media/807.webp","Large_Utility_Boat":"media/806.webp","Huge_Utility_Boat":"media/805.webp","Clawberus":"media/804.webp","Puffernaut":"media/803.webp","Dumbo":"media/856.webp","Nessie_Nomad":"media/809.webp","Arctic_Explorer":"media/810.webp","Bunny_Jetski":"media/813.webp","Desolate_Dragon":"media/812.webp","King's_Throne":"media/814.webp","Lion's_Fury":"media/816.webp","S.S._Tuskhorn":"media/815.webp","Curse_III":"media/821.webp","Dreamers_Redemption":"media/820.webp","Cthulu's_Cranium":"media/822.webp","Cursed_Banner_Ship":"media/825.webp","Cursed_Rowboat":"media/823.webp","Hourglass_Boat":"media/824.webp","Irish_Jig":"media/826.webp","Lucky_Pot":"media/828.webp","Lucky_Racer":"media/827.webp","King_of_the_Kraken":"media/832.webp","The_Blubbernaut":"media/831.webp","Red_Racer":"media/830.webp","Toro_Veloce":"media/829.webp","Flipper_Express":"media/833.webp","Submarine":"media/837.webp","Dead_Fish_Express":"media/836.webp","The_Mawrider":"media/835.webp","Molten_Jetski":"media/840.webp","Volcanic_Speedboat":"media/841.webp","Volcanic_Research_Boat":"media/839.webp","Gondola":"media/844.webp","Love_Crasher":"media/843.webp","Swan_Boat":"media/842.webp","Orca_Boat":"media/845.webp","Atlantean_Jetski":"media/848.webp","Guardian_of_Atlantis":"media/847.webp","Serpent_Cruiser":"media/846.webp","Fishscale_Waverider":"media/849.webp","Loot_Rider":"media/850.webp","Sea_Pegasus":"media/852.webp","Dr._Glimmerfin's_Boat":"media/851.webp","Celestial_Cruiser":"media/854.webp","Pride_of_Fisch":"media/853.webp","Midnight_Cruiser":"media/855.webp","Fischmas_Jetski":"media/857.webp","Hollywave_Cruiser":"media/858.webp","Fischmas_Speedboat":"media/860.webp","Holiday_Steampunk_Ship":"media/861.webp","Santa's_Jetski":"media/859.webp","Reindeer_Cruiser":"media/862.webp","Sleigh":"media/863.webp","Snowmobile_Jetski":"media/864.webp","Holiday_Themed_-_Speedboat":"media/865.webp","Archaeological_Boat":"media/866.webp","Coral_Cruiser_Boat":"media/867.webp","The_Pearl":"media/868.webp","Pirate_Ship":"media/873.webp","Flying_Dutchman":"media/881.webp","Hovercraft":"media/877.webp","Bass_Boat":"media/878.webp","Jetski":"media/869.webp","Luxury_Speedboat":"media/870.webp","Pontoon":"media/874.webp","Quack_Cruiser":"media/871.webp","Rowboat":"media/880.webp","Speedboat":"media/876.webp","Surfboard":"media/879.webp","Titan":"media/872.webp","Windset_Totem":"media/1046.webp","File:Abyssal_Alignment.png":"media/1074.webp","Abyssal_Alignment":"media/1074.webp","Countdown_Events/1.25#Cursed_Seas_Countdown":"media/3092.webp","Sea_Leviathan_Hunt":"media/3133.webp","Storm_Flood":"media/3169.webp","Dragons!":"media/3207.webp","Original_No-Life_Rod_(Admin_Event)#Original_No-Life_Rod":"catch/1834.webp","SANDSTORM#SANDSTORM":"media/3250.webp","Super_Rockfall":"media/3264.webp","Supersizer":"media/3265.webp","Tacos":"media/3266.webp","SANDSTORM":"media/3250.webp","Shady_Alchemist":"media/1114.webp","Lost_Spirit":"media/1134.webp","Construction_Worker":"media/1176.webp","Sporey_Mom":"media/1213.webp","???_(Northern_Expedition)":"media/1233.webp","Tenebris_(The_Depths)":"media/1241.webp","The_Keeper":"media/1244.webp","Rhea":"media/1257.webp","Inspector_Halden":"media/1295.webp","Hunter_Dan":"media/1333.webp","Analyst_Archaeologist":"media/1338.webp","Paleontologist_Petri":"media/1339.webp","Todd":"media/1348.webp","Diver_Sonny":"media/1373.webp","Diver_Terry":"media/1403.webp","Carbon":"media/1410.webp","Tessael":"media/1411.webp","Fabulous_Deity":"media/1418.webp","Crazy_Cat_Lady":"media/1419.webp","RoRed":"media/1427.webp","Sand_Castle_Referee":"media/1448.webp","Drink_Server":"media/1449.webp","Sunshell_Merchant":"media/1450.webp","Valentine's_Merchant":"media/1457.webp","Randy_Elf":"media/1467.webp","Penny_Elf":"media/1468.webp","Taylor_Elf":"media/1469.webp","Kate_Elf":"media/1470.webp","Easter_Bunny_(NPC)":"media/1510.webp","Valentine's_Day_(NPC)":"media/1511.webp","Turkey_Tim":"media/1547.webp","Gumshoe_Gus":"media/1565.webp","Dentist_Dreadmore":"media/1568.webp","Sweet_Tooth_Sal":"media/1574.webp","Little_Timmy_Tombs":"media/1575.webp","Chef_Ghoulash":"media/1576.webp","Broomhilda":"media/1577.webp","Nanny_Nocturne":"media/1583.webp","Ethan_Brooks":"media/1610.webp","Alice_Sands":"media/1614.webp","Sandy_Scott":"media/1615.webp","Clover_Captain":"media/1623.webp","Seraphine":"media/1640.webp","Reef-Scout_Ryan":"media/1674.webp","Patchen":"media/1682.webp","Ghost_(NPC)":"media/1690.webp","Smurfette":"media/1710.webp","Fruit_Lover_Frank":"media/1729.webp","Polyhistor":"media/1732.webp","James_(Moosewood)":"media/1737.webp","Illusioned_Shadow":"media/1745.webp","Seraphel":"media/1747.webp","Makh":"media/1756.webp","Reliquary_Diver":"media/1765.webp","Lucas_(Fischfest_1)":"media/1780.webp","Axel_(Fischfest_1)":"media/1781.webp","Sno":"media/1789.webp","Challenges":"media/1790.webp","Kael":"media/1798.webp","Brother_Murk":"media/1806.webp","Brother_Squib":"media/1807.webp","Jeb":"media/1808.webp","Willow_(Cultist)":"media/1823.webp","Appraiser's_Luck":"media/3276.webp","Bobbers#Uggy_Witch":"media/3057.webp","Bobbers#Snowman":"media/2887.webp","Bobbers#Abyssal_Heart":"media/2932.webp","Bobbers#Tiger_Plush":"media/2972.webp","Sunken_Beauty":"media/3303.webp","Deepened_Ink":"media/3306.webp","Bombastic_Carbon":"media/3310.webp","Forgotten_Doomspire":"media/3312.webp","Scylla's_Shadow":"media/3314.webp","Celestial_Relic":"media/3319.webp","Rainbows_Blessing":"media/3323.webp","Obsidian_Key":"media/3354.webp","Meteor_Blade":"media/3391.webp","Frosted_Oscar":"media/3421.webp","Stellar_Labrys":"media/3464.webp","Lagoon's_Shard":"media/3479.webp","Gummy_Bam!":"media/3520.webp","Lemeownade":"media/3548.webp","Blackout_Crusher":"media/3583.webp","Miso_(Companion)":"media/902.webp","Summer_Gary":"media/912.webp","Gary_'Gator":"media/882.webp","Baby_Atlanti":"media/914.webp","Relic_Construct":"media/892.webp","Jelly_Sharkling":"media/917.webp","Mutated_Sharky":"media/889.webp","Dragonico":"media/921.webp","Nico_(Companion)":"media/883.webp","Coco_Capy":"media/922.webp","Ollie_Otter":"media/896.webp","Panko_Pup":"media/923.webp","Silly_Seal":"media/884.webp","Buttercup_Puppy":"media/924.webp","Little_Meg":"media/890.webp","Witchico":"media/925.webp","Orange_Unicycle":"media/792.webp","Magic_Mirror":"media/2340.webp","Crab_Cage":"media/2344.webp","Reinforced_Crab_Cage":"media/2349.webp","Luck_Potion":"media/2385.webp","Colossal_Dragon_Hunt_Totem":"media/2414.webp","Mushroom_Keystone":"media/2432.webp","The_Rough_Geode":"media/2459.webp","Driftwood":"catch/14.webp","Scrap_Metal":"catch/25.webp","Seaweed":"catch/26.webp","Mauve_Pearl":"catch/558.webp","Ancient_Wood":"catch/637.webp","Moon_Wood":"catch/705.webp","Void_Wood":"catch/743.webp","Inferno_Wood":"catch/809.webp","Golden_Sea_Pearl":"catch/899.webp","Amethyst":"catch/1015.webp","Lapis_Lazuli":"catch/1018.webp","Moonstone":"catch/1019.webp","Ruby":"catch/1022.webp","Opal":"catch/1020.webp","Poisonous_Spearhead":"media/2495.webp","Colossal_Blue_Dragon":"catch/890.webp","Elder_Mossjaw":"catch/960.webp","Oversized_Leaf":"catch/21.webp","Plesiosaur":"catch/921.webp","Awakened_Omnithal":"catch/951.webp","Meg's_Fang":"catch/817.webp","Meg's_Spine":"catch/818.webp","Terrosunder_Skull":"catch/858.webp","Photic_Terrosunder":"catch/973.webp","Bunch_of_Balloons":"media/2542.webp","Lagoon_Lemonade":"media/2582.webp","Wisp_(Item)":"media/2619.webp","Cupid's_Handle":"media/2655.webp","Twisted_Relic":"catch/1001.webp","Golden_Nessie_(Companion_Skin)":"media/953.webp","Him_(Companion)":"media/901.webp","Cleaned_Scrap-Bot":"media/919.webp","Shiny_Terroscuttler":"media/918.webp","Ducky_Floatie":"media/607.webp","WoozyNate":"media/915.webp","Shiny_Mosswaddler":"media/913.webp","Weird_chainsaw_rod":"media/3624.webp","Shiny_Flopping_Salmon":"media/911.webp","Snowy_Christmas":"media/3660.webp","Unique_Present":"catch/1483.webp","Enchant_Relic":"catch/995.webp","Crested_Relic":"catch/992.webp","Exalted_Relic":"catch/996.webp","Dune_Relic":"catch/993.webp","Invincible_Relic":"catch/998.webp","Song_of_the_Deep":"catch/999.webp","Cosmic_Relic":"catch/991.webp","Empyrean_Relic":"catch/994.webp","Sovereign_Relic":"catch/1000.webp","Cupid_Relic":"catch/1161.webp","Eerie_Relic":"catch/1179.webp","Festive_Relic":"catch/1190.webp","Frightful_Relic":"catch/1209.webp","Santa's_Relic":"catch/1394.webp","Spooky_Relic":"catch/1436.webp","Valentine's_Relic":"catch/1484.webp","Tropical_Relic":"catch/1479.webp","Paradise_Relic":"catch/1332.webp","Beached_Relic":"catch/1072.webp","File:BestiaryMushgrove.png":"media/2051.webp","Bobbers#Chilled_Spikes":"media/2085.webp","File:BestiaryVeiloftheForsaken.png":"media/2090.webp","File:RareHunter.png":"media/2113.webp","File:AbyssalEchoes.png":"media/2150.webp","Beak_Bill":"media/885.webp","Flopping_Salmon":"media/886.webp","Plunderbeak":"media/887.webp","Penguin_Pal":"media/888.webp","Smudge":"media/891.webp","Mosswaddler":"media/893.webp","Sunhat_Starfish":"media/894.webp","Terroscuttler":"media/895.webp","Scrap-Bot":"media/897.webp","Comet":"media/898.webp","Idol_Taiga":"media/899.webp","Budling":"media/900.webp","Witch_Kitty":"media/903.webp","Giddy_Ghost":"media/904.webp","Baby_Nessie_(Companion)":"media/905.webp","Gus_the_Gobbler":"media/906.webp","Hail_Husky":"media/907.webp","Rudolph_the_Reindeer":"media/908.webp","Sammy_Snowman":"media/909.webp","Sleepy":"media/910.webp","Sandy_Smudge":"media/916.webp","Large_Sleepy":"media/920.webp","Grumpy_Ghoul":"media/926.webp","Vanni_Kitty":"media/927.webp","Lea_Kitty":"media/928.webp","Marr_Kitty":"media/929.webp","Elsa":"media/930.webp","Plutoly_Kitty":"media/931.webp","Rick_Kitty":"media/932.webp","Purrfectus":"media/933.webp","Rammie":"media/934.webp","Milky":"media/935.webp","Myra":"media/936.webp","Pirate_Kitty":"media/937.webp","Cohen_Kitty":"media/938.webp","Baby_Plush_Nessie":"media/939.webp","Baby_Ghoul_Nessie":"media/940.webp","Baby_Zombie_Nessie":"media/941.webp","Tiny-Baby_Nessie":"media/942.webp","Baby_Skeletal_Nessie":"media/943.webp","Not-So-Baby_Nessie":"media/944.webp","Shiny_Baby_Plush_Nessie":"media/945.webp","Shiny_Baby_Ghoul_Nessie":"media/946.webp","Shiny_Baby_Zombie_Nessie":"media/947.webp","Shiny_Tiny-Baby_Nessie":"media/948.webp","Shiny_Baby_Skeletal_Nessie":"media/949.webp","Shiny_Not-So-Baby_Nessie":"media/950.webp","Glorpico":"media/951.webp","XL_Giddy_Ghost":"media/952.webp","File:Companion_Skin_Shiny_Mosswaddler.png":"media/913.webp","File:Companion_Skin_Summer_Gary.png":"media/912.webp","File:Companion_Skin_Shiny_Flopping_Salmon.png":"media/911.webp","File:Companion_Skin_Sleepy.png":"media/910.webp","File:Companion_Skin_Baby_Atlanti.png":"media/914.webp","File:Companion_Skin_WoozyNate.png":"media/915.webp","File:Companion_Skin_Sandy_Smudge.png":"media/916.webp","File:Companion_Skin_Jelly_Sharkling.png":"media/917.webp","File:Companion_Skin_Shiny_Terroscuttler.png":"media/918.webp","File:Companion_Skin_Cleaned_Scrap-Bot.png":"media/919.webp","File:Companion_Skin_Large_Sleepy.png":"media/920.webp","File:Companion_Skin_Dragonico.png":"media/921.webp","File:Companion_Skin_Coco_Capy.png":"media/922.webp","File:Companion_Skin_Panko_Pup.png":"media/923.webp","File:Companion_Skin_Buttercup_Puppy.png":"media/924.webp","File:Companion_Skin_Witchico.png":"media/925.webp","File:Companion_Skin_Grumpy_Ghoul.png":"media/926.webp","File:Companion_Skin_Vanni_Kitty.png":"media/927.webp","File:Companion_Skin_omojilea.png":"media/928.webp","File:Companion_Skin_Marr_Kitty.png":"media/929.webp","File:Companion_Skin_Elsa.png":"media/930.webp","File:Companion_Skin_Plutoly_Kitty.png":"media/931.webp","File:Companion_Skin_Rick_Kitty.png":"media/932.webp","File:Companion_Skin_Purrfectus.png":"media/933.webp","File:Companion_Skin_Rammie.png":"media/934.webp","File:Companion_Skin_Milky.png":"media/935.webp","File:Companion_Skin_Myra.png":"media/936.webp","File:Companion_Skin_Pirate_Kitty.png":"media/937.webp","File:Companion_Skin_Cohen_Kitty.png":"media/938.webp","File:Companion_Skin_Baby_Plush_Nessie.png":"media/939.webp","File:Companion_Skin_Baby_Ghoul_Nessie.png":"media/940.webp","File:Companion_Skin_Baby_Zombie_Nessie.png":"media/941.webp","File:Companion_Skin_Tiny-Baby_Nessie.png":"media/942.webp","File:Companion_Skin_Baby_Skeletal_Nessie.png":"media/943.webp","File:Companion_Skin_Not-So-Baby_Nessie.png":"media/944.webp","File:Companion_Skin_Shiny_Baby_Plush_Nessie.png":"media/945.webp","File:Companion_Skin_Shiny_Baby_Ghoul_Nessie.png":"media/946.webp","File:Companion_Skin_Shiny_Baby_Zombie_Nessie.png":"media/947.webp","File:Companion_Skin_Shiny_Tiny-Baby_Nessie.png":"media/948.webp","File:Companion_Skin_Shiny_Baby_Skeletal_Nessie.png":"media/949.webp","File:Companion_Skin_Shiny_Not-So-Baby_Nessie.png":"media/950.webp","File:Companion_Skin_Glorpico.png":"media/951.webp","File:Companion_Skin_XL_Giddy_Ghost.png":"media/952.webp","File:Companion_Skin_Golden_Nessie.png":"media/953.webp","Golden_Antlers":"media/964.webp","Blessed_(Effect)":"media/1830.webp","Dark_Heart":"media/1839.webp","Darkness_(Effect)":"media/1840.webp","Depth":"media/1841.webp","Divine_(Effect)":"media/1842.webp","Serenity":"media/1883.webp","Sunset_Smoothie_(Effect)":"media/1890.webp","Bobbers#Luminescent_Flower":"media/2703.webp","Bobbers#Event_Horizon":"media/2724.webp","Bloop_Cosmetic_Crate":"catch/954.webp","Bobbers#Lobster_Pal":"media/2761.webp","Bobbers#Fishing_Net":"media/2762.webp","Bobbers#Golden_Coin":"media/2805.webp","Bobbers#Silver_Heart-Lock":"media/2810.webp","Bobbers#Glimmer":"media/2849.webp","Bobbers#Bears_Got_Your_Fish":"media/3019.webp","🐟":"catch/986.webp","🦑":"catch/990.webp","🐡":"catch/987.webp","🐋":"catch/985.webp","🦈":"catch/988.webp","Lanterns#Paper":"media/2175.webp","Lanterns#Aurora_Light":"media/2182.webp","Lanterns#Sea_Star":"media/2201.webp","Lanterns#Dropley":"media/2231.webp","Lanterns#Pebble":"media/2232.webp","Lanterns#Velvet_Lamp":"media/2275.webp","Lanterns#Styx_Lantern":"media/2305.webp","Stormbreaker_Trident":"media/3793.webp","File:Skin_Stormbreaker_Trident.png":"media/3793.webp","Gemfly_Rod":"media/3825.webp","Midas_Spirit":"media/3829.webp","File:Skin_Gemfly_Rod.png":"media/3825.webp","File:Skin_Midas_Spirit.png":"media/3829.webp","Long_Violet":"media/3836.webp","Violet_Kraken":"media/3838.webp","No_Violet_Rod":"media/3839.webp","File:Skin_Long_Violet.png":"media/3836.webp","File:Skin_Violet_Kraken.png":"media/3838.webp","File:Skin_No_Violet_Rod.png":"media/3839.webp","Cursed_Frog":"media/3847.webp","File:Skin_Cursed_Frog.png":"media/3847.webp","Bitter_Bass":"media/3879.webp","File:Skin_Sunken_Beauty.png":"media/3303.webp","File:Skin_Deepened_Ink.png":"media/3306.webp","File:Skin_Bombastic_Carbon.png":"media/3310.webp","File:Skin_Forgotten_Doomspire.png":"media/3312.webp","File:Skin_Scylla's_Shadow.png":"media/3314.webp","File:Skin_Celestial_Relic.png":"media/3319.webp","File:Skin_Rainbows_Blessing.png":"media/3323.webp","File:Skin_Obsidian_Key.png":"media/3354.webp","File:Skin_Meteor_Blade.png":"media/3391.webp","File:Skin_Frosted_Oscar.png":"media/3421.webp","File:Skin_Stellar_Labrys.png":"media/3464.webp","File:Skin_Lagoon's_Shard.png":"media/3479.webp","File:Skin_Gummy_Bam.png":"media/3520.webp","File:Skin_Lemeownade.png":"media/3548.webp","File:Skin_Blackout_Crusher.png":"media/3583.webp","File:Skin_Weird_chainsaw_rod.png":"media/3624.webp","File:Skin_Snowy_Christmas.png":"media/3660.webp","XL_Onirifalx":"media/3923.webp","File:Skin_XL_Onirifalx.png":"media/3923.webp","Nates_Ultimate_Legendary_Find":"media/3956.webp","File:Skin_Nates_Ultimate_Legendary_Find.png":"media/3956.webp","Rave_Rod":"media/4000.webp","File:Skin_Rave_Rod.png":"media/4000.webp","File:CrownEmote.gif":"media/3702.webp","File:LineEmote.gif":"media/3749.webp"}
+const vImages={"Fairylight_Line":"catch/1944.webp","Fallen_Divinity":"catch/1945.webp","Gemstone_Rod":"catch/1946.webp","Miku's_Melody":"catch/1947.webp","Nevermoor":"catch/1948.webp","Gobstopper":"media/516.webp","Boulder_(Bait)":"media/433.webp","Weird_Algae":"media/423.webp","Squid_(Bait)":"media/411.webp","Snail":"media/446.webp","Neuro_Slug":"media/453.webp","Singularity_(Bait)":"media/529.webp","Earthworm":"media/440.webp","Ant":"media/449.webp","Maggot":"media/403.webp","Truffle_Worm":"media/422.webp","Phosphor_Jelly":"media/427.webp","Garbage":"media/399.webp","Beetle_Grub":"media/441.webp","Toxic_Jelly_Core":"media/496.webp","Whale_Bait":"media/497.webp","Aurora_Bait":"media/455.webp","Hangman's_Hook":"media/483.webp","Shark_Head":"media/425.webp","Obsidian-Bone":"media/509.webp","Black_Licorice":"media/512.webp","Peppermint_Worm":"media/436.webp","Holly_Berry":"media/447.webp","Cupcakes":"media/460.webp","Corn":"media/432.webp","Chitin_Pellets":"media/396.webp","Firefly":"media/445.webp","Insect":"media/400.webp","Ember_Berries":"media/407.webp","Sapphire_Krill":"media/424.webp","Colossal_Ink_Bait":"media/486.webp","Hourglass_Bait":"media/485.webp","Small_Pebbles":"media/430.webp","Blackwater_Leech":"media/508.webp","Pumpkin_Pieces":"media/470.webp","Bread_Crumbs":"media/434.webp","Lushrooms":"media/401.webp","Flakes":"media/397.webp","Trench_Grubs":"media/405.webp","Cricket":"media/451.webp","Phantom_Leech":"media/462.webp","Fish_Head":"media/418.webp","Luminous_Larva":"media/426.webp","Gourd_Bites":"media/458.webp","Berry_Vine":"media/431.webp","Meteor":"media/438.webp","Icy_Fisch'n_Dots":"media/444.webp","Pumpkin_Pie_Bits":"media/457.webp","Crawlurion":"media/435.webp","Worm":"media/402.webp","Krill":"media/450.webp","Crustacean_Mix":"media/452.webp","Lagoon_Leech":"media/414.webp","Night_Shrimp_(Bait)":"media/421.webp","Golden_Shrimp_Bait":"media/484.webp","Glowworm":"media/513.webp","Thorn_Cluster":"media/522.webp","Fruitcake_Flakes":"media/480.webp","Seaweed_(Bait)":"media/410.webp","Coral":"media/406.webp","Centipede":"media/500.webp","Mist_Worms":"media/420.webp","Golden_Worm":"media/501.webp","Shady_Larva":"media/523.webp","Corvid_Algae":"media/521.webp","Gingerbread_Grub":"media/469.webp","Fischversation_Hearts":"media/503.webp","Acidic_Larva":"media/520.webp","Chocolate_Fish":"media/502.webp","Lucky":"media/504.webp","Stuffing_Pieces":"media/471.webp","Licorice":"media/472.webp","Mini_Pinecones":"media/488.webp","Nightmare_Larva":"media/466.webp","Dragonfly":"media/492.webp","Clover_Cluster":"media/506.webp","Candy_Cane_Cluster":"media/468.webp","Gale_Grub":"media/398.webp","Nectar":"media/524.webp","Glass_Beetle":"media/475.webp","Starlight_Worm":"media/514.webp","Hallow-Pop":"media/491.webp","Gummy_Fish":"media/478.webp","Rapid_Catcher":"media/415.webp","Blue_Ghost_Firefly":"media/481.webp","Stag_Beetle":"media/465.webp","Kraken_Tentacle":"media/456.webp","Taffy_Pieces":"media/495.webp","Frostnova_Bait":"media/467.webp","Marshmallow_Chicks":"media/518.webp","Cookie_Crumble":"media/519.webp","Loopy_Five_Firefly":"media/464.webp","Luminous_Flakes":"media/479.webp","Northstar_Bait":"media/459.webp","Sour_Jelly_Candy":"media/505.webp","Mistletoe_Cluster":"media/482.webp","Sour_Gummy_Worm":"media/499.webp","Barnacle_Cluster":"media/493.webp","Noctic_Larva":"media/515.webp","Coral_Pearl":"media/437.webp","Tryhard_Worm":"media/528.webp","Bio-Infused_Coral":"media/442.webp","Stud_Bait":"media/489.webp","Tropical_Fruit_Mix":"media/448.webp","Umbrella":"media/477.webp","Golden_Tentacle":"media/490.webp","Gurt_Flakes":"media/527.webp","Gombak_Bent-Winged_Firefly":"media/498.webp","Cacti_Pulp":"media/454.webp","Nullbit":"media/473.webp","Cranberry_Cluster":"media/443.webp","Moonhaze":"media/507.webp","Instant_Catcher":"media/419.webp","Candy_Corn_Cluster":"media/511.webp","UFO_(Bait)":"media/463.webp","Snare":"media/476.webp","Candy_Corn":"media/487.webp","Star_(Bait)":"media/474.webp","Astrolure":"media/494.webp","Beached_Pearl":"media/510.webp","Cotton_Candy_Pieces":"media/439.webp","Taco_(Bait)":"media/461.webp","Beach_Ball_(Bait)":"media/429.webp","Bagel":"media/395.webp","Shrimp_(Bait)":"media/404.webp","Coal":"media/412.webp","Minnow_(Bait)":"media/409.webp","Crystal_Bananas":"media/413.webp","Deep_Coral":"media/417.webp","Magnet":"media/408.webp","Super_Flakes":"media/416.webp","Golden_Coin_(Bait)":"media/517.webp","Carrot_Sticks":"media/525.webp","Glitched_Beetle":"media/526.webp","Magma_Rod":"catch/1803.webp","Volcanic_Rod":"catch/1932.webp","Polaris_Serenade":"catch/1846.webp","Astraeus_Serenade":"catch/1667.webp","Daybreaker_Rod":"catch/1729.webp","Wingkeeper":"catch/1938.webp","Starshell_Rod":"catch/1896.webp","Toxic_Spire_Rod":"catch/1918.webp","Verdant_Oath":"catch/1927.webp","Decayed_Rod":"catch/1731.webp","Plaguereaver":"catch/1844.webp","Toxinburst_Rod":"catch/1919.webp","Reinforced_Rod":"catch/1856.webp","Tryhard_Rod":"catch/1924.webp","Onirifalx":"catch/1832.webp","Pen_Rod":"catch/1840.webp","Electric_Guitar":"catch/1745.webp","Bone_Blade":"catch/1687.webp","Nates_Blade":"catch/1817.webp","Brine-Infused_Rod":"catch/1692.webp","Masterline_Rod":"catch/1806.webp","Igneous_Rupturer":"catch/1783.webp","Pinion's_Aria":"catch/1843.webp","Bloomspire:_Twisted_Toxins":"catch/1685.webp","MiguRod":"catch/1812.webp","Olympian_Godbreaker":"catch/1830.webp","Acidgrinder":"catch/1659.webp","SOULREAPER":"catch/1873.webp","Lullaby":"catch/1799.webp","Moonlit_Rod":"catch/1815.webp","Shady_Rod":"catch/1885.webp","Titanium_Rod":"catch/1917.webp","Scalding_Hook":"catch/1878.webp","Cusk_Purger":"catch/1725.webp","Darkheart":"catch/1727.webp","Halibut_Harpoon":"catch/1778.webp","Abaia's_Spite":"catch/1657.webp","Chasm-Stalker":"catch/1706.webp","Omniscient_Spinecaster":"catch/1831.webp","Black_Fairy":"catch/1679.webp","Xorcist":"catch/1941.webp","Oppressor":"catch/1833.webp","D.R.E.D.":"catch/1726.webp","Abyssal_Specter_Rod":"catch/1658.webp","Adventurer's_Rod":"catch/1660.webp","Anchor_n'_Chain":"catch/1661.webp","Ancient_Idol_Rod":"catch/1662.webp","Antler_Rod":"catch/1663.webp","Apollo's_Sunshot":"catch/1664.webp","Arctic_Rod":"catch/1665.webp","Artisan_Rod":"catch/1666.webp","Astral_Rod":"catch/1668.webp","Astralhook_Rod":"catch/1669.webp","Auric_Rod":"catch/1670.webp","Aurora_Rod":"catch/1671.webp","Avalanche_Rod":"catch/1672.webp","Axe_of_Rhoads":"catch/1673.webp","Azure_Of_Lagoon":"catch/1674.webp","Bat_Whisperer_Rod":"catch/1675.webp","Beach_Ball_Rod":"catch/1676.webp","Bellona's_Waraxe":"catch/1677.webp","Birthday_Candle_Rod":"catch/1678.webp","Blade_Of_Glorp":"catch/1680.webp","Blazebringer_Rod":"catch/1681.webp","Bloomspire":"catch/1682.webp","Bloomspire:_Blooming_Splendor":"catch/1683.webp","Bloomspire:_Slumbering_Elegance":"catch/1684.webp","Boglin_Branch":"catch/1686.webp","Boreal_Rod":"catch/1688.webp","Breeze_Caster":"catch/1689.webp","Brick_Built_Rod":"catch/1690.webp","Brick_Rod":"catch/1691.webp","Brother's_Rod":"catch/1693.webp","Buddy_Bond_Rod":"catch/1694.webp","Bunnybloom_Caster":"catch/1695.webp","Candy_Cane_Rod":"catch/1696.webp","Candy_Cane-Clobber":"catch/1697.webp","Carbon_Rod":"img/105.webp","Carrot_Rod":"catch/1699.webp","Castbound":"catch/1700.webp","Celestial_Rod":"catch/1701.webp","Cerebra":"catch/1702.webp","Cerulean_Fang_Rod":"catch/1703.webp","Challenger's_Rod":"catch/1704.webp","Champions_Rod":"catch/1705.webp","Cheeto_Rod":"catch/1707.webp","Christmas_Tree_Rod":"catch/1708.webp","Chrysalis":"catch/1709.webp","Cinder_Block_Rod":"catch/1710.webp","Cinderstring":"catch/1711.webp","Clickbait_Caster":"catch/1712.webp","Clover_Rod":"catch/1713.webp","Cookie_Caster":"catch/1714.webp","Coral_Rod":"catch/1715.webp","Cornucopia_Rod":"catch/1716.webp","Creamsicle_Rod":"catch/1717.webp","Crew_Rod":"catch/1718.webp","Crimsonwrath":"catch/1719.webp","Crowbar":"catch/1720.webp","Cryolash":"catch/1721.webp","Crystalized_Rod":"catch/1722.webp","Cupid's_Bow":"catch/1723.webp","Cupid's_Embrace":"catch/1724.webp","Dave_Rod":"catch/1728.webp","Dead_Man's_Rod":"catch/1730.webp","Demon-Slayer":"catch/1732.webp","Depthseeker_Rod":"catch/1733.webp","Destiny_Rod":"catch/1734.webp","Doomsekkar_Rod":"catch/1735.webp","Dreambreaker":"catch/1736.webp","Dusekkar_Rod":"catch/1737.webp","Duskwire":"catch/1738.webp","Dutchman's_Rod":"catch/1739.webp","Eardrum":"catch/1740.webp","Egg_Rod":"catch/1741.webp","Eidolon_Rod":"catch/1742.webp","Elder_Mossripper":"catch/1743.webp","Eldritch_Rod":"catch/1744.webp","Ethereal_Prism_Rod":"catch/1746.webp","Event_Horizon_Rod":"catch/1747.webp","Evil_Pitchfork":"catch/1748.webp","Experimental_Rod":"catch/1749.webp","Fabulous_Rod":"catch/1750.webp","Fallen_Rod":"catch/1751.webp","Fallen_Snowblade":"catch/1752.webp","Fang_of_the_Eclipse":"catch/1753.webp","Fangsplitter":"catch/1754.webp","Fast_Rod":"img/107.webp","Firefly_Rod":"catch/1756.webp","Firework_Rod":"catch/1757.webp","Fischer's_Rod":"catch/1758.webp","Fischmas_Rod":"catch/1759.webp","Fish_Photographer":"catch/1760.webp","Fixer's_Rod":"catch/1761.webp","Flimsy_Rod":"img/102.webp","Floatie_Rod":"catch/1763.webp","Fortune_Rod":"catch/1764.webp","Free_Spirit_Rod":"catch/1765.webp","Friendly_Rod":"catch/1766.webp","Frog_Rod":"catch/1767.webp","Frost_Warden_Rod":"catch/1768.webp","Frostbane_Rod":"catch/1769.webp","Frostfire_Rod":"catch/1770.webp","Fruitline":"catch/1771.webp","Fungal_Rod":"catch/1772.webp","Gardenkeeper_Rod":"catch/1773.webp","Gingerbread_Rod":"catch/1774.webp","Great_Dreamer_Rod":"catch/1775.webp","Great_Rod_of_Oscar":"catch/1776.webp","Hades'_Soul-Scythe":"catch/1777.webp","Hammyshork":"catch/1779.webp","Haunted_Rod":"catch/1780.webp","Heaven's_Rod":"catch/1781.webp","Ice_Warpers_Rod":"catch/1782.webp","Jack-o-Blazer":"catch/1784.webp","Jinglestar_Rod":"catch/1785.webp","Katana_Rod":"catch/1786.webp","Kings_Rod":"catch/1787.webp","Kraken_Rod":"catch/1788.webp","Krampus's_Rod":"catch/1789.webp","Krampus-Kutter":"catch/1790.webp","Lemonade_Serenade":"catch/1791.webp","Leprechaun_Line":"catch/1792.webp","Leviathan's_Fang_Rod":"catch/1793.webp","Liberty-Line":"catch/1794.webp","Lobster_Rod":"catch/1795.webp","Long_Rod":"img/106.webp","Lucid_Rod":"catch/1797.webp","Lucky_Rod":"img/108.webp","Luminescent_Oath":"catch/1800.webp","Luminous_Rod":"catch/1801.webp","Maelstrom":"catch/1802.webp","Magnet_Rod":"catch/1804.webp","Marrow_Rod":"catch/1805.webp","Merchant_Rod":"catch/1807.webp","Merlin's_Staff":"catch/1808.webp","Meteoric_Rod":"catch/1809.webp","Microphone_Rod":"catch/1810.webp","Midas_Rod":"catch/1811.webp","Milk_Rod":"catch/1813.webp","Mission_Specialist's_Rod":"catch/1814.webp","Mythical_Rod":"catch/1816.webp","Necrotic_Rod":"catch/1818.webp","New_Years_Rod":"catch/1819.webp","Nico's_Yarncaster":"catch/1820.webp","NilCaster":"catch/1821.webp","No-Life_Rod":"catch/1822.webp","Noctone":"catch/1823.webp","Nocturnal_Rod":"catch/1824.webp","Noiseform":"catch/1825.webp","North_Pole":"catch/1826.webp","North-Star_Rod":"catch/1827.webp","Northstar_Line":"catch/1828.webp","Nutcracker_Caster":"catch/1829.webp","Original_No-Life_Rod":"catch/1834.webp","Paintbrush":"catch/1835.webp","Paleontologist's_Rod":"catch/1836.webp","Paper_Fan_Rod":"catch/1837.webp","Part":"catch/1838.webp","Patriot_Rod":"catch/1839.webp","Peppermint_Rod":"catch/1841.webp","Phoenix_Rod":"catch/1842.webp","Plastic_Rod":"img/104.webp","Pool_Noodle_Rod":"catch/1847.webp","Popsicle_Rod":"catch/1848.webp","Poseidon_Rod":"catch/1849.webp","Poseidon's_Lance":"catch/1850.webp","Precision_Rod":"catch/1851.webp","Rainbow_Cluster_Rod":"catch/1852.webp","Random_Rod":"catch/1853.webp","Rapid_Rod":"catch/1854.webp","Record_Breaker":"catch/1855.webp","Relic_Rod":"catch/1857.webp","Remembrance":"catch/1858.webp","Requiem":"catch/1859.webp","Resourceful_Rod":"catch/1860.webp","Riptide_Rod":"catch/1861.webp","Rod_Of_The_Depths":"catch/1862.webp","Rod_Of_The_Eternal_King":"catch/1863.webp","Rod_Of_The_Exalted_One":"catch/1864.webp","Rod_Of_The_Forgotten_Fang":"catch/1865.webp","Rod_Of_The_Zenith":"catch/1866.webp","Rod_Of_Time":"catch/1867.webp","Rod_of_the_Cosmos":"catch/1868.webp","Rod_of_the_Singularity":"catch/1869.webp","Rose_Rend":"catch/1870.webp","Rose_Rod":"catch/1871.webp","Ruinous_Oath":"catch/1872.webp","Sand_Castle_Caster":"catch/1874.webp","Sanguine_Spire":"catch/1875.webp","Santa's_Miracle_Rod":"catch/1876.webp","Santa's_Wishkeeper":"catch/1877.webp","Scarlet_Ravager":"catch/1879.webp","Scarlet_Spincaster_Rod":"catch/1880.webp","Scavenger_Rod":"catch/1881.webp","Scurvy_Rod":"catch/1882.webp","Seasons_Rod":"catch/1883.webp","Seraphic_Rod":"catch/1884.webp","Shamrock_Rod":"catch/1886.webp","Silly_Fun_Happy_Rod":"catch/1887.webp","Smurf_Rod":"catch/1888.webp","Snowman_Rod":"catch/1889.webp","Soulseamed_Felina":"catch/1890.webp","Sovereign_Doombringer":"catch/1891.webp","Spirit_of_the_Forest":"catch/1892.webp","Spiritbinder":"catch/1893.webp","Splitbranch_Twig":"catch/1894.webp","Spooky_Rod":"catch/1895.webp","Steady_Rod":"catch/1897.webp","Steampunk_Rod":"catch/1898.webp","Stellarwave_Melody":"catch/1899.webp","Stone_Hammer":"catch/1900.webp","Stone_Rod":"catch/1901.webp","Summit_Rod":"catch/1902.webp","Sunken_Rod":"catch/1903.webp","Superstar_Rod":"catch/1904.webp","Sweet-Stinger":"catch/1905.webp","Sword_of_Darkness":"catch/1906.webp","Sword_of_Light":"catch/1907.webp","Tempest_Rod":"catch/1908.webp","Terrotrapper":"catch/1909.webp","Test_Rod":"catch/1910.webp","Thalassar's_Ruin":"catch/1911.webp","The_Boom_Ball":"catch/1912.webp","The_Lost_Rod":"catch/1913.webp","Tidal_Wave_Rod":"catch/1914.webp","Tidemourner":"catch/1915.webp","Tiki_Rod":"catch/1916.webp","Training_Rod":"img/103.webp","Tranquility_Rod":"catch/1921.webp","Treasure_Rod":"catch/1922.webp","Trident_Rod":"catch/1923.webp","Turkey-Leg_Line":"catch/1925.webp","Upside-Down_Rod":"catch/1926.webp","Verdant_Shear_Rod":"catch/1928.webp","View_Smasher":"catch/1929.webp","Vinefang_Rod":"catch/1930.webp","Vineweaver_Rod":"catch/1931.webp","Voyager_Rod":"catch/1933.webp","Webweaver_Rod":"catch/1934.webp","Wicked_Fang_Rod":"catch/1935.webp","Wildflower_Rod":"catch/1936.webp","Wind_Elemental":"catch/1937.webp","Wingripper":"catch/1939.webp","Wisdom_Rod":"catch/1940.webp","Zeus_Rod":"catch/1942.webp","Zeus's_Thundermaul":"catch/1943.webp","Common_Crate":"catch/228.webp","Bait_Crate":"catch/196.webp","Coral_Geode":"catch/366.webp","Quality_Bait_Crate":"catch/581.webp","Tropical_Bait_Crate":"catch/622.webp","Volcanic_Geode":"catch/629.webp","Metal_Strongbox":"catch/559.webp","Aquatic_Tackle_Box":"catch/346.webp","Deep_Tackle_Box":"catch/514.webp","Tropical_Toucan":"media/394.webp","Angler's_Glove":"media/428.webp","Part_(Bait)":"media/530.webp","Blue_Moon_(Effect)":"media/1831.webp","File:Mutation_Aether.gif":"media/0.gif","File:Mutation_Ascended.gif":"media/1.gif","File:Mutation_Darkheart.png":"media/2.webp","File:Mutation_Fury.gif":"media/3.gif","File:Mutation_Seamphonic.gif":"media/4.gif","File:Mutation_Oppressed.gif":"media/5.gif","File:Mutation_Purgatorial.gif":"media/6.gif","File:Mutation_Hades'_Curse.gif":"media/7.gif","File:Mutation_Golden_Part.gif":"media/8.gif","File:Mutation_Rhythmic.gif":"media/9.gif","File:Mutation_Hadal.gif":"media/10.gif","File:Mutation_Ocean's_Apex.gif":"media/11.gif","File:Mutation_Energy.gif":"media/12.gif","File:Mutation_Singularity.gif":"media/13.gif","File:Mutation_Omniscient.gif":"media/14.gif","File:Mutation_Abaia's_Spite.gif":"media/15.gif","File:Mutation_Departed.gif":"media/16.gif","File:Mutation_Ocean's_Ruin.gif":"media/17.gif","File:Mutation_Olympian.gif":"media/18.gif","File:Mutation_Northstar.gif":"media/19.gif","File:Mutation_Flora.gif":"media/20.gif","File:Mutation_Infernal.gif":"media/21.gif","File:Mutation_Myriapodic.gif":"media/22.gif","File:Mutation_Photical.gif":"media/23.gif","File:Mutation_Plagued.png":"media/24.webp","File:Mutation_Snowy.gif":"media/25.gif","File:Mutation_Super-Tanned.gif":"media/26.gif","File:Mutation_Tryhard.gif":"media/27.gif","File:Mutation_Gravitas.gif":"media/28.gif","File:Mutation_Requies.gif":"media/29.gif","File:Mutation_Wired.gif":"media/30.gif","File:Mutation_Astraeus.gif":"media/31.gif","File:Mutation_Fabulous.gif":"media/32.gif","File:Mutation_Poseidon's_Blessing.gif":"media/33.gif","File:Mutation_Jack-o'.gif":"media/34.gif","File:Mutation_Permafrost.gif":"media/35.gif","File:Mutation_Sanctified.gif":"media/36.gif","File:Mutation_Verdant.gif":"media/37.gif","File:Mutation_Withered.png":"media/38.webp","File:Mutation_Darkness.gif":"media/39.gif","File:Mutation_Royal.png":"media/40.webp","File:Mutation_Reality-Torn.gif":"media/41.gif","File:Mutation_Zeus's_Storm.gif":"media/42.gif","File:Mutation_Nebula.gif":"media/43.gif","File:Mutation_Embraced.png":"media/44.webp","File:Mutation_Contraband.gif":"media/45.gif","File:Mutation_Dutchman's_Curse.gif":"media/46.gif","File:Mutation_Empyrean.gif":"media/47.gif","File:Mutation_Frostbitten.gif":"media/48.gif","File:Mutation_Luminous.png":"media/49.webp","File:Mutation_Monstrous.png":"media/50.webp","File:Mutation_Nocturnal.gif":"media/51.gif","File:Mutation_Scalded.gif":"media/52.gif","File:Mutation_Split.gif":"media/53.gif","File:Mutation_Thalassic.gif":"media/54.gif","File:Mutation_Titanium.png":"media/55.webp","File:Mutation_Umbra.gif":"media/56.gif","File:Mutation_Despotism.gif":"media/57.gif","File:Mutation_Nightmare.gif":"media/58.gif","File:Mutation_Stitched.gif":"media/59.gif","File:Mutation_Synth.gif":"media/60.gif","File:Mutation_Mossy.gif":"media/61.gif","File:Mutation_Puritas.gif":"media/62.gif","File:Mutation_Igneous.gif":"media/63.gif","File:Mutation_Breezed.gif":"media/64.gif","File:Mutation_Ignited.gif":"media/65.gif","File:Mutation_Stormy.gif":"media/66.gif","File:Mutation_Terra.gif":"media/67.gif","File:Mutation_Cosmos.gif":"media/68.gif","File:Mutation_Noctic.gif":"media/69.gif","File:Mutation_Oblivion.gif":"media/70.gif","File:Mutation_Soultorn.gif":"media/71.gif","File:Mutation_Blessed.gif":"media/72.gif","File:Mutation_Distraught.gif":"media/73.gif","File:Mutation_Evil.gif":"media/74.gif","File:Mutation_Jack's_Curse.gif":"media/75.gif","File:Mutation_Santa.png":"media/76.webp","File:Mutation_Serene.gif":"media/77.gif","File:Mutation_Sovereign.gif":"media/78.gif","File:Mutation_Tidal_Surge.gif":"media/79.gif","File:Mutation_Floral.png":"media/80.webp","File:Mutation_Obsidian.png":"media/81.webp","File:Mutation_Melody.gif":"media/82.gif","File:Mutation_Popsicle.png":"media/83.webp","File:Mutation_Bouka.gif":"media/84.gif","File:Mutation_Idol.gif":"media/85.gif","File:Mutation_Supersonic.gif":"media/86.gif","File:Mutation_Counterfeit.gif":"media/87.gif","File:Mutation_Birthday.gif":"media/88.gif","File:Mutation_Birthday_Candle.gif":"media/89.gif","File:Mutation_Sour.gif":"media/90.gif","File:Mutation_Alien.gif":"media/91.gif","File:Mutation_Atomic.gif":"media/92.gif","File:Mutation_Chlorowoken.png":"media/93.webp","File:Mutation_Crimsonwrath.gif":"media/94.gif","File:Mutation_Doomsekkar.gif":"media/95.gif","File:Mutation_Fragmented.gif":"media/96.gif","File:Mutation_Frostnova.png":"media/97.webp","File:Mutation_Galaxy.gif":"media/98.gif","File:Mutation_Glacial.gif":"media/99.gif","File:Mutation_Gleebous.gif":"media/100.gif","File:Mutation_Glowy.gif":"media/101.gif","File:Mutation_Heartburst.gif":"media/102.gif","File:Mutation_Jingle_Bell.png":"media/103.webp","File:Mutation_Lovely.gif":"media/104.gif","File:Mutation_Madness.gif":"media/105.gif","File:Mutation_Mastered.gif":"media/106.gif","File:Mutation_Mayhem.gif":"media/107.gif","File:Mutation_Otherworldly.gif":"media/108.gif","File:Mutation_Paradise.gif":"media/109.gif","File:Mutation_Petrified.png":"media/110.webp","File:Mutation_Prism.png":"media/111.webp","File:Mutation_Radiant.gif":"media/112.gif","File:Mutation_Spectral.gif":"media/113.gif","File:Mutation_Spicy.gif":"media/114.gif","File:Mutation_Vitalic.png":"media/115.webp","File:Mutation_Tentacle_Surge.gif":"media/116.gif","File:Mutation_Jackpot.gif":"media/117.gif","File:Mutation_Wicked.gif":"media/118.gif","File:Mutation_Forest_Spirit_Spring.gif":"media/119.gif","File:Mutation_Gusty.gif":"media/120.gif","File:Mutation_Mourned.png":"media/121.webp","File:Mutation_Soultouched.gif":"media/122.gif","File:Mutation_Liberty.gif":"media/123.gif","File:Mutation_Feeding_Frenzy.gif":"media/124.gif","File:Mutation_Necrotic.gif":"media/125.gif","File:Mutation_Patriotic.gif":"media/126.gif","File:Mutation_Acidic.gif":"media/127.gif","File:Mutation_Light.gif":"media/128.gif","File:Mutation_Magical.gif":"media/129.gif","File:Mutation_Crystalline.gif":"media/130.gif","File:Mutation_Bathyal.gif":"media/131.gif","File:Mutation_Bellona's_Fury.gif":"media/132.gif","File:Mutation_Bliss.png":"media/133.webp","File:Mutation_Cragged.gif":"media/134.gif","File:Mutation_Diurnal.gif":"media/135.gif","File:Mutation_Eldritch.gif":"media/136.gif","File:Mutation_Fluttering.gif":"media/137.gif","File:Mutation_Holiday.png":"media/138.webp","File:Mutation_Lustrous.gif":"media/139.gif","File:Mutation_Mango.png":"media/140.webp","File:Mutation_Refracted.gif":"media/141.gif","File:Mutation_Sacratus.gif":"media/142.gif","File:Mutation_Shrouded.gif":"media/143.gif","File:Mutation_Starshell.gif":"media/144.gif","File:Mutation_Suppression.gif":"media/145.gif","File:Mutation_Sweet.png":"media/146.webp","File:Mutation_Tidal.png":"media/147.webp","File:Mutation_Tropical.gif":"media/148.gif","File:Mutation_Unstable.gif":"media/149.gif","File:Mutation_Veilfallen.gif":"media/150.gif","File:Mutation_xperimental.gif":"media/151.gif","File:Mutation_Sunlit.gif":"media/152.gif","File:Mutation_Fruit-Crowned.png":"media/153.webp","File:Mutation_Siren's_Spite.gif":"media/154.gif","File:Mutation_Tormented.gif":"media/155.gif","File:Mutation_Banana.gif":"media/156.gif","File:Mutation_Blueberry.gif":"media/157.gif","File:Mutation_Lavender.gif":"media/158.gif","File:Mutation_Lemon.gif":"media/159.gif","File:Mutation_Lime.gif":"media/160.gif","File:Mutation_Strawberry.gif":"media/161.gif","File:Mutation_Aurora.png":"media/162.webp","File:Mutation_Cursed_Touch.png":"media/163.webp","File:Mutation_Flowed.gif":"media/164.gif","File:Mutation_Luminescent.gif":"media/165.gif","File:Mutation_Prismatic.gif":"media/166.gif","File:Mutation_Prismize.png":"media/167.webp","File:Mutation_Refined.png":"media/168.webp","File:Mutation_Relic.png":"media/169.webp","File:Mutation_Tainted.png":"media/170.webp","File:Mutation_Venomous.png":"media/171.webp","File:Mutation_Oscar.png":"media/172.webp","File:Mutation_Subspace.gif":"media/173.gif","File:Mutation_Sunken.gif":"media/174.gif","File:Mutation_Chaotic.gif":"media/175.gif","File:Mutation_Summer.gif":"media/176.gif","File:Mutation_Lucky_Gold.gif":"media/177.gif","File:Mutation_Holly.png":"media/178.webp","File:Mutation_Beached.gif":"media/179.gif","File:Mutation_Bioluminescent.gif":"media/180.gif","File:Mutation_Bloom.png":"media/181.webp","File:Mutation_Boglin.png":"media/182.webp","File:Mutation_Chilled.gif":"media/183.gif","File:Mutation_Doomed.gif":"media/184.gif","File:Mutation_Dune.png":"media/185.webp","File:Mutation_Eerie.gif":"media/186.gif","File:Mutation_Fallen.png":"media/187.webp","File:Mutation_Fortune.gif":"media/188.gif","File:Mutation_Frightful.gif":"media/189.gif","File:Mutation_Frostbite.gif":"media/190.gif","File:Mutation_Gravy.gif":"media/191.gif","File:Mutation_Grim.gif":"media/192.gif","File:Mutation_Guiltbound.gif":"media/193.gif","File:Mutation_Haunted.gif":"media/194.gif","File:Mutation_Heavenly.gif":"media/195.gif","File:Mutation_Nova.gif":"media/196.gif","File:Mutation_Nuclear.gif":"media/197.gif","File:Mutation_Rainbow.png":"media/198.webp","File:Mutation_Sand_Castled.png":"media/199.webp","File:Mutation_Spooky.gif":"media/200.gif","File:Mutation_Squalled.gif":"media/201.gif","File:Mutation_Toxic.gif":"media/202.gif","File:Mutation_Vile.gif":"media/203.gif","File:Mutation_Anomalous.gif":"media/204.gif","File:Mutation_King's_Blessing.gif":"media/205.gif","File:Mutation_Abyssal.gif":"media/206.gif","File:Mutation_Mythical.gif":"media/207.gif","File:Mutation_Ribboned.png":"media/208.webp","File:Mutation_Wisp.gif":"media/209.gif","File:Mutation_Solar.gif":"media/210.gif","File:Mutation_Clockwork.gif":"media/211.gif","File:Mutation_Glyphed.gif":"media/212.gif","File:Mutation_Spirit.png":"media/213.webp","File:Mutation_Colossal_Ink.png":"media/214.webp","File:Mutation_Corvid.gif":"media/215.gif","File:Mutation_Galactic.gif":"media/216.gif","File:Mutation_Nullified.gif":"media/217.gif","File:Mutation_Cookie.png":"media/218.webp","File:Mutation_Lobster.png":"media/219.webp","File:Mutation_Ashen_Fortune.gif":"media/220.gif","File:Mutation_Barnacle.png":"media/221.webp","File:Mutation_Baubled.png":"media/222.webp","File:Mutation_Carrot.png":"media/223.webp","File:Mutation_Creamsicle.gif":"media/224.gif","File:Mutation_Electric_Shock.gif":"media/225.gif","File:Mutation_Emberflame.png":"media/226.webp","File:Mutation_Gemstone.png":"media/227.webp","File:Mutation_Gingerbread.png":"media/228.webp","File:Mutation_Greedy.gif":"media/229.gif","File:Mutation_Idol's_Spirit.gif":"media/230.gif","File:Mutation_Levitas.gif":"media/231.gif","File:Mutation_Merry.png":"media/232.webp","File:Mutation_Nico's_Nyantics.gif":"media/233.gif","File:Mutation_Nutty.gif":"media/234.gif","File:Mutation_Olympian_Infliction.gif":"media/235.gif","File:Mutation_Paranormal.gif":"media/236.gif","File:Mutation_Peppermint.png":"media/237.webp","File:Mutation_Rainbow_Cluster.gif":"media/238.gif","File:Mutation_Sandstormy.png":"media/239.webp","File:Mutation_Sanguine.gif":"media/240.gif","File:Mutation_Skeletal.png":"media/241.webp","File:Mutation_Terro.png":"media/242.webp","File:Mutation_Thankful.gif":"media/243.gif","File:Mutation_Electrified.gif":"media/244.gif","File:Mutation_Blossomed.png":"media/245.webp","File:Mutation_Blarney.png":"media/246.webp","File:Mutation_Clover.png":"media/247.webp","File:Mutation_Lost.png":"media/248.webp","File:Mutation_Rose.png":"media/249.webp","File:Mutation_Blackwater.png":"media/250.webp","File:Mutation_Bunny.png":"media/251.webp","File:Mutation_Phantom.gif":"media/252.gif","File:Mutation_Wrath.gif":"media/253.gif","File:Mutation_Harmonized.gif":"media/254.gif","File:Mutation_Doomsday.png":"media/255.webp","File:Mutation_Easter.gif":"media/256.gif","File:Mutation_Firework.gif":"media/257.gif","File:Mutation_Amped.gif":"media/258.gif","File:Mutation_Atlantean.gif":"media/259.gif","File:Mutation_Blue_Moon.png":"media/260.webp","File:Mutation_Boreal.png":"media/261.webp","File:Mutation_Bubblegum.png":"media/262.webp","File:Mutation_Celestial.gif":"media/263.gif","File:Mutation_Cracked.png":"media/264.webp","File:Mutation_Crimson.gif":"media/265.gif","File:Mutation_Cursed.png":"media/266.webp","File:Mutation_Entrenched.png":"media/267.webp","File:Mutation_Fungal.gif":"media/268.gif","File:Mutation_Hades'_Infliction.gif":"media/269.gif","File:Mutation_Lovestruck.gif":"media/270.gif","File:Mutation_Lumpy.gif":"media/271.gif","File:Mutation_Marrow.png":"media/272.webp","File:Mutation_Moon-Kissed.png":"media/273.webp","File:Mutation_Pumpkin.png":"media/274.webp","File:Mutation_Revitalized.png":"media/275.webp","File:Mutation_Rewind.gif":"media/276.gif","File:Mutation_Rockstar.gif":"media/277.gif","File:Mutation_Stardust.gif":"media/278.gif","File:Mutation_Tiki.png":"media/279.webp","File:Mutation_Zeus's_Infliction.gif":"media/280.gif","File:Mutation_Aureolin.gif":"media/281.gif","File:Mutation_Beach_Ball.gif":"media/282.gif","File:Mutation_Brined.gif":"media/283.gif","File:Mutation_Crystalized.png":"media/284.webp","File:Mutation_Dreaming.png":"media/285.webp","File:Mutation_Lucid.gif":"media/286.gif","File:Mutation_Poseidon's_Infliction.gif":"media/287.gif","File:Mutation_Solarblaze.gif":"media/288.gif","File:Mutation_Vined.gif":"media/289.gif","File:Mutation_Fossilized.gif":"media/290.gif","File:Mutation_Mesmerized.gif":"media/291.gif","File:Mutation_Minty.png":"media/292.webp","File:Mutation_Apollo's_Infliction.gif":"media/293.gif","File:Mutation_Awesome.png":"media/294.webp","File:Mutation_Brother.png":"media/295.webp","File:Mutation_Ghastly.gif":"media/296.gif","File:Mutation_Pirouette.gif":"media/297.gif","File:Mutation_Astral.gif":"media/298.gif","File:Mutation_Aurulent.gif":"media/299.gif","File:Mutation_Bellona's_Infliction.gif":"media/300.gif","File:Mutation_Blighted.png":"media/301.webp","File:Mutation_Brown_Wood.png":"media/302.webp","File:Mutation_Ember.png":"media/303.webp","File:Mutation_Floatie.png":"media/304.webp","File:Mutation_Green_Leaf.png":"media/305.webp","File:Mutation_Hexed.gif":"media/306.gif","File:Mutation_Mother_Nature.png":"media/307.webp","File:Mutation_Quiet.png":"media/308.webp","File:Mutation_Scavenged.gif":"media/309.gif","File:Mutation_Scorched.gif":"media/310.gif","File:Mutation_Sinister.gif":"media/311.gif","File:Mutation_Kaito's_Blessing.png":"media/312.webp","File:Mutation_New_Years.gif":"media/313.gif","File:Mutation_Honey.png":"media/314.webp","File:Mutation_Batty.gif":"media/315.gif","File:Mutation_Webbed.png":"media/316.webp","File:Mutation_Chocolate.png":"media/317.webp","File:Mutation_Alpha.gif":"media/318.gif","File:Mutation_Aureate.gif":"media/319.gif","File:Mutation_Botanic.png":"media/320.webp","File:Mutation_Lunar.gif":"media/321.gif","File:Mutation_Marshmallow.png":"media/322.webp","File:Mutation_Midas.png":"media/323.webp","File:Mutation_Purified.png":"media/324.webp","File:Mutation_Skrunkly.gif":"media/325.gif","File:Mutation_Splashed.gif":"media/326.gif","File:Mutation_Sludged.png":"media/327.webp","File:Mutation_Festive.png":"media/328.webp","File:Mutation_Sleet.png":"media/329.webp","File:Mutation_Oak.png":"media/330.webp","File:Mutation_Jolly.png":"media/331.webp","File:Mutation_Electric.gif":"media/332.gif","File:Mutation_Beachy.png":"media/333.webp","File:Mutation_Honked.png":"media/334.webp","File:Mutation_Smurf.png":"media/335.webp","File:Mutation_Aurelian.gif":"media/336.gif","File:Mutation_Candy.png":"media/337.webp","File:Mutation_Forgotten.png":"media/338.webp","File:Mutation_Golden.png":"media/339.webp","File:Mutation_Lightning.gif":"media/340.gif","File:Mutation_Mace.png":"media/341.webp","File:Mutation_Shady.png":"media/342.webp","File:Mutation_Shiny.png":"media/343.webp","File:Mutation_Sparkling.gif":"media/344.gif","File:Mutation_Coral.png":"media/345.webp","File:Mutation_Silver.png":"media/346.webp","File:Mutation_Studded.png":"media/347.webp","File:Mutation_Glossy.png":"media/348.webp","File:Mutation_Cement.png":"media/349.webp","File:Mutation_Albino.png":"media/350.webp","File:Mutation_Aurous.gif":"media/351.gif","File:Mutation_Darkened.png":"media/352.webp","File:Mutation_Frozen.png":"media/353.webp","File:Mutation_Mosaic.png":"media/354.webp","File:Mutation_Tanned.gif":"media/355.gif","File:Mutation_Negative.png":"media/356.webp","File:Mutation_Translucent.png":"media/357.webp","File:Mutation_Fixer.png":"media/358.webp","File:Mutation_Mission_Specialist.png":"media/359.webp","File:Mutation_Paleontologist.png":"media/360.webp","File:Mutation_Amber.png":"media/361.webp","File:Mutation_Sandy.png":"media/362.webp","File:Mutation_Stone.png":"media/363.webp","File:Mutation_Corn.png":"media/364.webp","File:Mutation_Lightened.png":"media/365.webp","File:Mutation_Fabricated.png":"media/366.webp","File:Mutation_Neon.png":"media/367.webp","File:Mutation_Blue.png":"media/368.webp","File:Mutation_Female.png":"media/369.webp","File:Mutation_Green.png":"media/370.webp","File:Mutation_Pink.png":"media/371.webp","File:Mutation_Red.png":"media/372.webp","File:Mutation_Upside-Down.png":"media/373.webp","File:Mutation_Yellow.png":"media/374.webp","File:Mutation_Seasonal_Spring.png":"media/375.webp","File:Mutation_Poisoned.png":"media/376.webp","File:Mutation_Rotting.png":"media/377.webp","File:Mutation_Rusty.png":"media/378.webp","File:Mutation_67.gif":"media/379.gif","File:Mutation_Rooted.png":"media/380.webp","File:Mutation_Soulless.gif":"media/381.gif","File:Mutation_Charred.png":"media/382.webp","File:Mutation_Unlucky.gif":"media/383.gif","File:GiantDumbo.png":"media/384.webp","File:Mutation_Decayed.png":"media/385.webp","File:Mutation_Noxious.gif":"media/386.gif","File:Mutation_Dirty.png":"media/387.webp","File:Mutation_Husk.png":"media/388.webp","File:Mutation_Exploded.png":"media/389.webp","File:Mutation_Part.png":"media/390.webp","File:Mutation_Pancake.png":"media/391.webp","File:Mutation_Surreal.gif":"media/392.gif","File:Mutation_Putrid.gif":"media/393.gif","Poison-Tipped_Spear":"media/1024.webp","Poseidon's_Spear":"catch/1850.webp","Fungal_Harpoon_Gun":"media/993.webp","Halibut_Harpoon#Mastery":"catch/1778.webp","Snowcap_Island":"media/1924.webp","Lushgrove#Carrot_Garden":"media/1946.webp","Wrath_of_Olympus#Olympian_Fissure":"media/1979.webp","Archaeological_Hunt#Archaeological_Site":"media/2012.webp","File:Opened_Present_Render.png":"media/531.webp","File:Sealyent_Knight_Render.png":"media/532.webp","File:Toy_Train_Render.png":"media/534.webp","File:Northstar-Ski_Render.png":"media/535.webp","File:Northstar_Express_Render.png":"media/536.webp","File:Cinnaro_Render.png":"media/537.webp","File:Turkey_Kayak_Render.png":"media/538.webp","File:Lullaray_Render.png":"media/539.webp","File:Porcelain_Charm_Render.png":"media/540.webp","File:Gloomy_Resurgence_Render.png":"media/541.webp","File:Hammerhead_Render.png":"media/542.webp","File:Ramenama_Render.png":"media/543.webp","File:Dutchman's_Haunt_Render.png":"media/544.webp","File:Stealing_Spirits_Render.png":"media/545.webp","File:Doomsekkar_Render.png":"media/546.webp","File:Vampmobile_Render.png":"media/547.webp","File:Oversized_Candy_Bucket_Render.png":"media/548.webp","File:Dutchman's_Curse_Render.png":"media/549.webp","File:Frightful_Broom_Render.png":"media/550.webp","File:Reaping_Dutchman_Render.png":"media/551.webp","File:Demonia_Surfblade_Render.png":"media/552.webp","File:Nate's_Car_Render.png":"media/553.webp","File:Battimobile_Render.png":"media/554.webp","File:Cake_Cruiser_Render.png":"media/555.webp","File:Paranormeow_Render.png":"media/556.webp","File:Giant_Fisch_Cake_Render.png":"media/557.webp","File:Primal_Airboat_Render.png":"media/558.webp","File:Glacier_Jetboat_Render.png":"media/559.webp","File:Crag-Catamaran_Render.png":"media/560.webp","File:Blacktide_Sailboat_Render.png":"media/561.webp","File:Lighthouse_Skiff_Render.png":"media/562.webp","File:Moneyheist_Render.png":"media/563.webp","File:KR_ROAR_Render.png":"media/564.webp","File:Plushy_Duomo_Render.png":"media/565.webp","File:Crested_Cloud_Render.png":"media/566.webp","File:Walrus_Render.png":"media/567.webp","File:Guardian_Angel_Render.png":"media/568.webp","File:Biggy_Bubble_Render.png":"media/569.webp","File:Banana_Boat_Render.png":"media/570.webp","File:Winged_Royalty_Render.png":"media/571.webp","File:Infrarana_Render.png":"media/572.webp","File:Little_Sei_Whale_Render.png":"media/573.webp","File:Xanthos_Render.png":"media/574.webp","File:Tree_Render.png":"media/575.webp","File:Pufferfish_(Boat)_Render.png":"media/576.webp","File:Koutetsu_Render.png":"media/577.webp","File:Stock_Car_Render.png":"media/578.webp","File:Silly_stone_guy_Render.png":"media/579.webp","File:Giant_Jetski_Render.png":"media/580.webp","File:Deep_City_Submarine_Render.png":"media/581.webp","File:Hydro-Skiff_Render.png":"media/582.webp","File:Onyxum_Render.png":"media/583.webp","File:Astropod_Render.png":"media/584.webp","File:Draconica_Render.png":"media/585.webp","File:Neon_Arrow_Render.png":"media/586.webp","File:Grandpa_Horseshoe_Crab_(Boat)_Render.png":"media/587.webp","File:Pufferfish_Floatie_(Boat)_Render.png":"media/588.webp","File:Crab_Floatie_(Boat)_Render.png":"media/589.webp","File:Dumbo_Octopus_Floatie_(Boat)_Render.png":"media/590.webp","File:Shiny_Dumbo_Octopus_Floatie_Render.png":"media/591.webp","File:Sunslasher_Popsicle_Floatie_Render.png":"media/592.webp","File:Summer-Ski_Render.png":"media/593.webp","File:Bluely_Whale_Render.png":"media/594.webp","File:Pinkly_Whale_Render.png":"media/595.webp","File:Transcendence_Render.png":"media/596.webp","File:Block_Render.png":"media/597.webp","File:Raingokart_Render.png":"media/598.webp","File:Lunar_Lullaby_Render.png":"media/599.webp","File:Crescent_Cradle_Render.png":"media/600.webp","File:Smudged_Titan_Render.png":"media/601.webp","File:Huge_Firework_Render.png":"media/602.webp","File:Fizzfin_Render.png":"media/603.webp","File:Sparkizzle_Render.png":"media/604.webp","File:Cactus_Render.png":"media/605.webp","File:Nevermore_Render.png":"media/606.webp","File:Ducky_Floatie_Render.png":"media/607.webp","File:Reef_Cutter_Render.png":"media/608.webp","File:Jelli_Melon_Render.png":"media/609.webp","File:Botanica_Render.png":"media/610.webp","File:Fischfest-Ski_Render.png":"media/611.webp","File:Vitalica_Render.png":"media/612.webp","File:Cutie_Sardines_Render.png":"media/613.webp","File:Reef_Slasher_Render.png":"media/614.webp","File:Nateboard_Render.png":"media/615.webp","File:Beach_Umbrella_(Boat)_Render.png":"media/616.webp","File:Glug_Render.png":"media/617.webp","File:Shinigami_Render.png":"media/618.webp","File:Crew-ser_Render.png":"media/619.webp","File:Milku_Strawberry_Render.png":"media/620.webp","File:Milku_Banana_Render.png":"media/621.webp","File:Milku_Original_Render.png":"media/622.webp","File:Wavestrummer_Render.png":"media/623.webp","File:Zephyrmantis_Render.png":"media/624.webp","File:Trade_Plaza_Traveler's_Rowboat_Render.png":"media/625.webp","File:Lady_Unicorn_Render.png":"media/626.webp","File:Nightfaller_Render.png":"media/627.webp","File:Jet_of_the_Exalted_Render.png":"media/628.webp","File:Crazy_Naynay_Render.png":"media/629.webp","File:Mechanexus_Render.png":"media/630.webp","File:Cardistry_Bun_Render.png":"media/631.webp","File:Diablo_Render.png":"media/632.webp","File:Rivet's_Motorcycle_Render.png":"media/633.webp","File:Giant_Driftwood_Render.png":"media/634.webp","File:Phoenix_Skate_Render.png":"media/635.webp","File:Nekoflip_Render.png":"media/636.webp","File:Velocitide_Render.png":"media/637.webp","File:Log_(Boat)_Render.png":"media/638.webp","File:Digital_Core_Render.png":"media/639.webp","File:Spiritflutter_Render.png":"media/640.webp","File:Jettling_Render.png":"media/641.webp","File:Basketback_Tortoise_(Boat)_Render.png":"media/642.webp","File:Easter_Egg_Nest_Render.png":"media/643.webp","File:Nico_(Boat)_Render.png":"media/644.webp","File:Baby_Chick_(Boat)_Render.png":"media/645.webp","File:Sunfyre_Render.png":"media/646.webp","File:Encore_Render.png":"media/647.webp","File:Bunvoyage_Render.png":"media/648.webp","File:Solid_Gold_Lucky_Pot_Render.png":"media/649.webp","File:Giant_Lucky_Pot_Render.png":"media/650.webp","File:Shamrock_Leviathan_(Boat)_Render.png":"media/651.webp","File:Shamrock_Express_(Boat)_Render.png":"media/652.webp","File:Rainbow_Boat_Render.png":"media/653.webp","File:Doze-y-odon_Render.png":"media/654.webp","File:Iridescence_Render.png":"media/655.webp","File:Toxic-Proof_Raft_Render.png":"media/656.webp","File:Pink_Rebel_Kitty_Render.png":"media/657.webp","File:Red_Riff_Kitty_Render.png":"media/658.webp","File:Mini_Rowboat_Render.png":"media/659.webp","File:Frutiger_Tunes_Render.png":"media/660.webp","File:Crag-Craboat_Render.png":"media/661.webp","File:Petal_Power_Render.png":"media/662.webp","File:Lily_of_Glacia_Render.png":"media/663.webp","File:Party_Boat_Render.png":"media/664.webp","File:Lumalee_Render.png":"media/665.webp","File:Starliner_Render.png":"media/666.webp","File:Streaming_Setup_Render.png":"media/667.webp","File:Lovely_Key_Render.png":"media/668.webp","File:Lovely_Locket_Render.png":"media/669.webp","File:Arteria_Render.png":"media/670.webp","File:Love_of_Fisch_Render.png":"media/671.webp","File:Heart_(Boat)_Render.png":"media/672.webp","File:Giant_Box_of_Chocolate_Render.png":"media/673.webp","File:Lovebyte_Render.png":"media/674.webp","File:Coquette_Render.png":"media/675.webp","File:Mourning_Bloom_Render.png":"media/676.webp","File:Arachne_Render.png":"media/677.webp","File:S'more_Speedster_Render.png":"media/678.webp","File:Angelic_Meows_Render.png":"media/679.webp","File:Evil_Meows_Render.png":"media/680.webp","File:Phantom_Pawster_Render.png":"media/681.webp","File:Mini_Pirate_Ship_Render.png":"media/682.webp","File:Burger_Buggy_Render.png":"media/683.webp","File:Razorella_Render.png":"media/684.webp","File:Elite_Chair_Render.png":"media/685.webp","File:Tubert_Beetle_Render.png":"media/686.webp","File:Thief_of_Time_Render.png":"media/687.webp","File:Firerocket_Racer_Render.png":"media/688.webp","File:Nullprawn_Render.png":"media/689.webp","File:Cozy_Sled_Render.png":"media/690.webp","File:Milk_Boat_Render.png":"media/691.webp","File:Gingerbread_Nessie_Boat_Render.png":"media/692.webp","File:Gingerpresent_Render.png":"media/693.webp","File:Krampus_Curse_Render.png":"media/694.webp","File:Frozen_Rowboat_Render.png":"media/695.webp","File:Turbo_Sleigh_Render.png":"media/696.webp","File:Pengu_Render.png":"media/697.webp","File:Frostbite_Render.png":"media/698.webp","File:Glorp's_Saucer_Render.png":"media/699.webp","File:Gleeb_9000_Render.png":"media/700.webp","File:Chilly_Cub_Render.png":"media/701.webp","File:Snowman_Render.png":"media/702.webp","File:Peppermint-Ski_Render.png":"media/703.webp","File:Clown_Car_Render.png":"media/704.webp","File:Mega_Seal_Render.png":"media/705.webp","File:Corruptor_Render.png":"media/706.webp","File:Roasted_Turkey_Render.png":"media/707.webp","File:Gravy_Boat_(Boat)_Render.png":"media/708.webp","File:Mr._Thankful_Render.png":"media/709.webp","File:Scorpferno_Render.png":"media/710.webp","File:Captain's_Goldfish_Render.png":"media/711.webp","File:Axofloatie_Render.png":"media/712.webp","File:Ivorous_Render.png":"media/713.webp","File:Lotus_Boat_Render.png":"media/714.webp","File:Riptide_Render.png":"media/715.webp","File:Nessie's_Skeleton_Render.png":"media/716.webp","File:Nemesis_Render.png":"media/717.webp","File:Mummy_Puppy_Render.png":"media/718.webp","File:Angler's_Raft_Render.png":"media/719.webp","File:Cardboard_Box_Render.png":"media/720.webp","File:Candy_Crawlie_Render.png":"media/721.webp","File:Gravedigger_Render.png":"media/722.webp","File:Witch's_Broom_Render.png":"media/723.webp","File:Ghosdeeri_Render.png":"media/724.webp","File:Classic_Pumpkin_Render.png":"media/725.webp","File:Reborn_Flying_Dutchman_Render.png":"media/726.webp","File:Witch's_Pot_Render.png":"media/727.webp","File:Dutchman's_Spirit_Render.png":"media/728.webp","File:Whale_Shark_Render.png":"media/729.webp","File:Widow's_Veil_Render.png":"media/730.webp","File:Little_Boo_Render.png":"media/731.webp","File:Sleepy_Bear_Render.png":"media/732.webp","File:Macabre_Mistress_Render.png":"media/733.webp","File:Chromatic_Titan_Render.png":"media/734.webp","File:Mossjaw_Render.png":"media/735.webp","File:A_Rock_Render.png":"media/736.webp","File:Mecha_Ray_Render.png":"media/737.webp","File:Sunflower_Render.png":"media/738.webp","File:Aquarium_Boat_Render.png":"media/739.webp","File:Jungle_Explorer_Boat_Render.png":"media/740.webp","File:Sharkie_Floatie_Render.png":"media/741.webp","File:Novaris_Render.png":"media/742.webp","File:Waffle_Render.png":"media/743.webp","File:Pantheress_Render.png":"media/744.webp","File:Mini_Jetski_Render.png":"media/745.webp","File:Violet_Viper_Render.png":"media/746.webp","File:Purrari_Render.png":"media/747.webp","File:Pastel_Impulse_Render.png":"media/748.webp","File:Fisch_Jet_Render.png":"media/749.webp","File:Ancient_Megalodon_(Boat)_Render.png":"media/750.webp","File:Mini_Crowned_Anglerfish_Render.png":"media/751.webp","File:Atlantean_Pontoon_Render.png":"media/752.webp","File:Magnet_(Boat)_Render.png":"media/753.webp","File:Meteor_(Boat)_Render.png":"media/754.webp","File:Carrot_Hopper_Render.png":"media/755.webp","File:Dreadmarrow_Render.png":"media/756.webp","File:Warp_Star_Render.png":"media/757.webp","File:Sandslasher_Boat_Render.png":"media/758.webp","File:Mosslurker_(Boat)_Render.png":"media/759.webp","File:Evangeline_Render.png":"media/760.webp","File:Crab_(Boat)_Render.png":"media/761.webp","File:Reef_Ripper_Render.png":"media/762.webp","File:Brick_Render.png":"media/763.webp","File:Sunny_Ducky_Render.png":"media/764.webp","File:Nocturne_Render.png":"media/765.webp","File:Cuddly_Claw_Render.png":"media/766.webp","File:Demonwake_Render.png":"media/767.webp","File:Scarlet_Pirate_Ship_Render.png":"media/768.webp","File:Black_Comet_Render.png":"media/769.webp","File:Driftblub_Render.png":"media/770.webp","File:Sushi-Rider_Render.png":"media/771.webp","File:Dreadcurrent_Render.png":"media/772.webp","File:Cobalt_Corsair_Render.png":"media/773.webp","File:Skygold_Sprinter_Render.png":"media/774.webp","File:Atlantean_Quacker_Render.png":"media/775.webp","File:Kraken_of_the_Void_Render.png":"media/776.webp","File:Meowmobile_Render.png":"media/777.webp","File:Inky_Pal_Render.png":"media/778.webp","File:Popsicle_Jetski_Render.png":"media/779.webp","File:Elysian_Jolt_Render.png":"media/780.webp","File:Banana_Cruiser_Render.png":"media/781.webp","File:Hoverslime_Render.png":"media/782.webp","File:Curse_IV_Render.png":"media/783.webp","File:Evil_Quacker_Render.png":"media/784.webp","File:Smurf_Boat_Render.png":"media/785.webp","File:Crimson_Jetski_Render.png":"media/786.webp","File:The_Essex_Boat_Render.png":"media/787.webp","File:Bloop_Boat_Render.png":"media/788.webp","File:Ghosts_Pirate_Ship_Render.png":"media/789.webp","File:Marauder_Ship_Render.png":"media/790.webp","File:Red_Marlins_Ship_Render.png":"media/791.webp","File:Orange_Unicycle_Render.png":"media/792.webp","File:Fish_Bowl_Render.png":"media/793.webp","File:Tri-Brick_Rider_Render.png":"media/794.webp","File:Vintage_Hatchboat_Render.png":"media/795.webp","File:Explorer_Diving_Boat_Render.png":"media/796.webp","File:Silent_Speeder_Render.png":"media/797.webp","File:Blue_Cat_Render.png":"media/798.webp","File:Airboat_Render.png":"media/799.webp","File:Cursed_Rider_Render.png":"media/800.webp","File:Windsurfer_Boast_Render.png":"media/801.webp","File:Whaleski_Render.png":"media/802.webp","File:Puffernaut_Render.png":"media/803.webp","File:Clawberus_Render.png":"media/804.webp","File:Huge_Utility_Boat_Render.png":"media/805.webp","File:Large_Utility_Boat_Render.png":"media/806.webp","File:Medium_Utility_Boat_Render.png":"media/807.webp","File:Small_Utility_Boat_Render.png":"media/808.webp","File:Nessie_Nomad_Render.png":"media/809.webp","File:Arctic_Explorer_Render.png":"media/810.webp","File:Easter_Basket_Render.png":"media/811.webp","File:Desolate_Dragon_Render.png":"media/812.webp","File:Bunny_Jetski_Render.png":"media/813.webp","File:King's_Throne_Render.png":"media/814.webp","File:S.S._Tuskhorn_Render.png":"media/815.webp","File:Lions_Fury_Render.png":"media/816.webp","File:Head_Of_Cthulu_Render.png":"media/817.webp","File:Cthulunaut_Render.png":"media/818.webp","File:Cthulhu_Boat_Render.png":"media/819.webp","File:Dreamers_Redemption_Render.png":"media/820.webp","File:Curse_III_Render.png":"media/821.webp","File:Cthulu's_Cranium_Render.png":"media/822.webp","File:Cursed_Rowboat_Render.png":"media/823.webp","File:Hourglass_Boat_Render.png":"media/824.webp","File:Cursed_Banner_Ship_Render.png":"media/825.webp","File:Irish_Jig_Render.png":"media/826.webp","File:Lucky_Racer_Render.png":"media/827.webp","File:Lucky_Pot_Render.png":"media/828.webp","File:Toro_Veloce_Render.png":"media/829.webp","File:Red_Racer_Render.png":"media/830.webp","File:The_Blubbernaut_Render.png":"media/831.webp","File:King_of_the_Kraken_Render.png":"media/832.webp","File:Flipper_Express_Render.png":"media/833.webp","File:Camera_Boat_Render.png":"media/834.webp","File:The_Mawrider_Render.png":"media/835.webp","File:Dead_Fish_Express_Render.png":"media/836.webp","File:Submarine_Render.png":"media/837.webp","File:Chair_Render.png":"media/838.webp","File:Volcanic_Research_Boat_Render.png":"media/839.webp","File:Molten_Jetski_Render.png":"media/840.webp","File:Volcanic_Speedboat_Render.png":"media/841.webp","File:Swan_Boat_Render.png":"media/842.webp","File:Love_Crasher_Render.png":"media/843.webp","File:Gondola_Render.png":"media/844.webp","File:Orca_Boat_Render.png":"media/845.webp","File:Serpent_Cruiser_Render.png":"media/846.webp","File:Guardian_of_Atlantis_Render.png":"media/847.webp","File:Atlantean_Jetski_Render.png":"media/848.webp","File:Fishscale_Waverider_Render.png":"media/849.webp","File:Loot_Rider_Render.png":"media/850.webp","File:Dr._Glimmerfin's_Boat_Render.png":"media/851.webp","File:Sea_Pegasus_Render.png":"media/852.webp","File:Pride_of_Fisch_Render.png":"media/853.webp","File:Celestial_Cruiser_Render.png":"media/854.webp","File:Midnight_Cruiser_Render.png":"media/855.webp","File:Dumbo_Render.png":"media/856.webp","File:Fischmas_Jetski_Render.png":"media/857.webp","File:Hollywave_Cruiser_Render.png":"media/858.webp","File:Santa's_Jetski_Render.png":"media/859.webp","File:Fischmas_Speedboat_Render.png":"media/860.webp","File:Holiday_Steampunk_Ship_Render.png":"media/861.webp","File:Reindeer_Cruiser_Render.png":"media/862.webp","File:Sleigh_Render.png":"media/863.webp","File:Snowmobile_Jetski_Render.png":"media/864.webp","File:Holiday_Themed_-_Speedboat_Render.png":"media/865.webp","File:Archaeological_Boat_Render.png":"media/866.webp","File:Coral_Cruiser_Boat_Render.png":"media/867.webp","File:The_Pearl_Render.png":"media/868.webp","File:Jetski_Render.png":"media/869.webp","File:Luxury_Speedboat_Render.png":"media/870.webp","File:Quack_Cruiser_Render.png":"media/871.webp","File:Titan_Render.png":"media/872.webp","File:Pirate_Ship_Render.png":"media/873.webp","File:Pontoon_Render.png":"media/874.webp","File:Fishing_Boat_Render.png":"media/875.webp","File:Speedboat_Render.png":"media/876.webp","File:Hovercraft_Render.png":"media/877.webp","File:Bass_Boat_Render.png":"media/878.webp","File:Surfboard_Render.png":"media/879.webp","File:Rowboat_Render.png":"media/880.webp","File:Flying_Dutchman_Render.png":"media/881.webp","Sealyent_Knight":"media/532.webp","Cinnaro":"media/537.webp","Lullaray":"media/539.webp","Turkey_Kayak":"media/538.webp","Porcelain_Charm":"media/540.webp","Gloomy_Resurgence":"media/541.webp","Hammerhead_(Boat)":"media/542.webp","Ramenama":"media/543.webp","Dutchman's_Haunt":"media/544.webp","Stealing_Spirits":"media/545.webp","Vampmobile":"media/547.webp","Doomsekkar_(Boat)":"media/546.webp","Dutchman's_Curse_(Boat)":"media/549.webp","Frightful_Broom":"media/550.webp","Oversized_Candy_Bucket":"media/548.webp","Reaping_Dutchman":"media/551.webp","Demonia_Surfblade":"media/552.webp","Nate's_Car":"media/553.webp","Battimobile":"media/554.webp","Giant_Fisch_Cake":"media/557.webp","Cake_Cruiser":"media/555.webp","Paranormeow":"media/556.webp","Blacktide_Sailboat":"media/561.webp","Crag-Catamaran":"media/560.webp","Glacier_Jetboat":"media/559.webp","Lighthouse_Skiff":"media/562.webp","Primal_Airboat":"media/558.webp","Moneyheist":"media/563.webp","KR_ROAR":"media/564.webp","Plushy_Duomo":"media/565.webp","Walrus_(Boat)":"media/567.webp","Guardian_Angel":"media/568.webp","Banana_Boat":"media/570.webp","Crested_Cloud":"media/566.webp","Biggy_Bubble":"media/569.webp","Winged_Royalty":"media/571.webp","Little_Sei_Whale":"media/573.webp","Infrarana":"media/572.webp","Xanthos":"media/574.webp","Giant_Jetski":"media/580.webp","Koutetsu":"media/577.webp","Silly_stone_guy":"media/579.webp","Stock_Car":"media/578.webp","Pufferfish_(Boat)":"media/576.webp","Onyxum":"media/583.webp","Astropod":"media/584.webp","Grandpa_Horseshoe_Crab_(Boat)":"media/587.webp","Draconica":"media/585.webp","Neon_Arrow":"media/586.webp","Crab_Floatie_(Boat)":"media/589.webp","Dumbo_Octopus_Floatie_(Boat)":"media/590.webp","Pufferfish_Floatie_(Boat)":"media/588.webp","Summer-Ski":"media/593.webp","Sunslasher_Popsicle_Floatie":"media/592.webp","Shiny_Dumbo_Octopus_Floatie":"media/591.webp","Bluely_Whale":"media/594.webp","Pinkly_Whale":"media/595.webp","Transcendence":"media/596.webp","Raingokart":"media/598.webp","Crescent_Cradle":"media/600.webp","Lunar_Lullaby":"media/599.webp","Smudged_Titan":"media/601.webp","Sparkizzle":"media/604.webp","Fizzfin":"media/603.webp","Nevermore":"media/606.webp","Cactus":"media/605.webp","Botanica":"media/610.webp","Jelli_Melon":"media/609.webp","Beach_Umbrella_(Boat)":"media/616.webp","Nateboard":"media/615.webp","Reef_Slasher":"media/614.webp","Reef_Cutter":"media/608.webp","Cutie_Sardines":"media/613.webp","Vitalica":"media/612.webp","Shinigami":"media/618.webp","Glug":"media/617.webp","Crew-ser":"media/619.webp","Wavestrummer":"media/623.webp","Milku_Original":"media/622.webp","Milku_Banana":"media/621.webp","Milku_Strawberry":"media/620.webp","Zephyrmantis":"media/624.webp","Trade_Plaza_Traveler's_Rowboat":"media/625.webp","Nightfaller":"media/627.webp","Lady_Unicorn":"media/626.webp","Jet_of_the_Exalted":"media/628.webp","Mechanexus":"media/630.webp","Crazy_Naynay":"media/629.webp","Diablo":"media/632.webp","Cardistry_Bun":"media/631.webp","Rivet's_Motorcycle":"media/633.webp","Giant_Driftwood":"media/634.webp","Phoenix_Skate":"media/635.webp","Velocitide":"media/637.webp","Nekoflip":"media/636.webp","Digital_Core":"media/639.webp","Spiritflutter":"media/640.webp","Log_(Boat)":"media/638.webp","Jettling":"media/641.webp","Easter_Egg_Nest":"media/643.webp","Basketback_Tortoise_(Boat)":"media/642.webp","Nico_(Boat)":"media/644.webp","Baby_Chick_(Boat)":"media/645.webp","Sunfyre":"media/646.webp","Bunvoyage":"media/648.webp","Encore":"media/647.webp","Iridescence":"media/655.webp","Doze-y-odon":"media/654.webp","Giant_Lucky_Pot":"media/650.webp","Rainbow_Boat":"media/653.webp","Shamrock_Express_(Boat)":"media/652.webp","Shamrock_Leviathan_(Boat)":"media/651.webp","Solid_Gold_Lucky_Pot":"media/649.webp","Toxic-Proof_Raft":"media/656.webp","Mini_Rowboat":"media/659.webp","Frutiger_Tunes":"media/660.webp","Red_Riff_Kitty":"media/658.webp","Pink_Rebel_Kitty":"media/657.webp","Lily_of_Glacia":"media/663.webp","Petal_Power":"media/662.webp","Starliner":"media/666.webp","Lumalee":"media/665.webp","Arteria":"media/670.webp","Lovely_Locket":"media/669.webp","Lovely_Key":"media/668.webp","Love_of_Fisch":"media/671.webp","Streaming_Setup":"media/667.webp","Coquette":"media/675.webp","Lovebyte":"media/674.webp","Giant_Box_of_Chocolate":"media/673.webp","Heart_(Boat)":"media/672.webp","Arachne":"media/677.webp","Mourning_Bloom":"media/676.webp","S'more_Speedster":"media/678.webp","Evil_Meows":"media/680.webp","Angelic_Meows":"media/679.webp","Phantom_Pawster":"media/681.webp","Burger_Buggy":"media/683.webp","Razorella":"media/684.webp","Mini_Pirate_Ship":"media/682.webp","Thief_of_Time":"media/687.webp","Tubert_Beetle":"media/686.webp","Elite_Chair":"media/685.webp","Firerocket_Racer":"media/688.webp","Nullprawn":"media/689.webp","Cozy_Sled":"media/690.webp","Gingerbread_Nessie_Boat":"media/692.webp","Milk_Boat":"media/691.webp","Krampus_Curse":"media/694.webp","Gingerpresent":"media/693.webp","Frostbite":"media/698.webp","Pengu":"media/697.webp","Turbo_Sleigh":"media/696.webp","Frozen_Rowboat":"media/695.webp","Gleeb_9000":"media/700.webp","Chilly_Cub":"media/701.webp","Glorp's_Saucer":"media/699.webp","Snowman_(Boat)":"media/702.webp","Peppermint-Ski":"media/703.webp","Mega_Seal":"media/705.webp","Corruptor":"media/706.webp","Clown_Car":"media/704.webp","Gravy_Boat_(Boat)":"media/708.webp","Roasted_Turkey":"media/707.webp","Scorpferno":"media/710.webp","Mr._Thankful":"media/709.webp","Ivorous":"media/713.webp","Axofloatie":"media/712.webp","Riptide":"media/715.webp","Lotus_Boat":"media/714.webp","Mummy_Puppy":"media/718.webp","Nemesis":"media/717.webp","Nessie's_Skeleton":"media/716.webp","Cardboard_Box":"media/720.webp","Candy_Crawlie":"media/721.webp","Gravedigger":"media/722.webp","Widow's_Veil":"media/730.webp","Little_Boo":"media/731.webp","Dutchman's_Spirit":"media/728.webp","Reborn_Flying_Dutchman":"media/726.webp","Witch's_Broom":"media/723.webp","Witch's_Pot":"media/727.webp","Whale_Shark_(Boat)":"media/729.webp","Macabre_Mistress":"media/733.webp","Sleepy_Bear":"media/732.webp","Chromatic_Titan":"media/734.webp","Brick":"media/763.webp","Mecha_Ray":"media/737.webp","Sunflower":"media/738.webp","A_Rock":"media/736.webp","Novaris":"media/742.webp","Sharkie_Floatie":"media/741.webp","Jungle_Explorer_Boat":"media/740.webp","Pantheress":"media/744.webp","Waffle":"media/743.webp","Block":"media/597.webp","Violet_Viper":"media/746.webp","Purrari":"media/747.webp","Mini_Jetski":"media/745.webp","Fisch_Jet":"media/749.webp","Pastel_Impulse":"media/748.webp","Dreadmarrow":"media/756.webp","Carrot_Hopper":"media/755.webp","Magnet_(Boat)":"media/753.webp","Mini_Crowned_Anglerfish":"media/751.webp","Atlantean_Pontoon":"media/752.webp","Ancient_Megalodon_(Boat)":"media/750.webp","Mosslurker_(Boat)":"media/759.webp","Evangeline":"media/760.webp","Sandslasher_Boat":"media/758.webp","Warp_Star":"media/757.webp","Sunny_Ducky":"media/764.webp","Nocturne":"media/765.webp","Reef_Ripper":"media/762.webp","Crab_(Boat)":"media/761.webp","Cuddly_Claw":"media/766.webp","Demonwake":"media/767.webp","Scarlet_Pirate_Ship":"media/768.webp","Sushi-Rider":"media/771.webp","Black_Comet":"media/769.webp","Driftblub":"media/770.webp","Kraken_of_the_Void":"media/776.webp","Meowmobile":"media/777.webp","Atlantean_Quacker":"media/775.webp","Captain's_Goldfish_(Boat)":"media/711.webp","Skygold_Sprinter":"media/774.webp","Cobalt_Corsair":"media/773.webp","Dreadcurrent":"media/772.webp","Banana_Cruiser":"media/781.webp","Curse_IV":"media/783.webp","Evil_Quacker":"media/784.webp","Inky_Pal":"media/778.webp","Elysian_Jolt":"media/780.webp","Crimson_Jetski":"media/786.webp","Smurf_Boat":"media/785.webp","Popsicle_Jetski":"media/779.webp","Hoverslime":"media/782.webp","Red_Marlins_Ship":"media/791.webp","Marauder_Ship":"media/790.webp","Ghosts_Pirate_Ship":"media/789.webp","Explorer_Diving_Boat":"media/796.webp","Bloop_Boat":"media/788.webp","Fish_Bowl":"media/793.webp","Tri-Brick_Rider":"media/794.webp","Vintage_Hatchboat":"media/795.webp","Blue_Cat":"media/798.webp","Silent_Speeder":"media/797.webp","Airboat":"media/799.webp","Cursed_Rider":"media/800.webp","Windsurfer_Boast":"media/801.webp","Whaleski":"media/802.webp","Small_Utility_Boat":"media/808.webp","Medium_Utility_Boat":"media/807.webp","Large_Utility_Boat":"media/806.webp","Huge_Utility_Boat":"media/805.webp","Clawberus":"media/804.webp","Puffernaut":"media/803.webp","Dumbo":"media/856.webp","Nessie_Nomad":"media/809.webp","Arctic_Explorer":"media/810.webp","Bunny_Jetski":"media/813.webp","Desolate_Dragon":"media/812.webp","King's_Throne":"media/814.webp","Lion's_Fury":"media/816.webp","S.S._Tuskhorn":"media/815.webp","Curse_III":"media/821.webp","Dreamers_Redemption":"media/820.webp","Cthulu's_Cranium":"media/822.webp","Cursed_Banner_Ship":"media/825.webp","Cursed_Rowboat":"media/823.webp","Hourglass_Boat":"media/824.webp","Irish_Jig":"media/826.webp","Lucky_Pot":"media/828.webp","Lucky_Racer":"media/827.webp","King_of_the_Kraken":"media/832.webp","The_Blubbernaut":"media/831.webp","Red_Racer":"media/830.webp","Toro_Veloce":"media/829.webp","Flipper_Express":"media/833.webp","Submarine":"media/837.webp","Dead_Fish_Express":"media/836.webp","The_Mawrider":"media/835.webp","Molten_Jetski":"media/840.webp","Volcanic_Speedboat":"media/841.webp","Volcanic_Research_Boat":"media/839.webp","Gondola":"media/844.webp","Love_Crasher":"media/843.webp","Swan_Boat":"media/842.webp","Orca_Boat":"media/845.webp","Atlantean_Jetski":"media/848.webp","Guardian_of_Atlantis":"media/847.webp","Serpent_Cruiser":"media/846.webp","Fishscale_Waverider":"media/849.webp","Loot_Rider":"media/850.webp","Sea_Pegasus":"media/852.webp","Dr._Glimmerfin's_Boat":"media/851.webp","Celestial_Cruiser":"media/854.webp","Pride_of_Fisch":"media/853.webp","Midnight_Cruiser":"media/855.webp","Fischmas_Jetski":"media/857.webp","Hollywave_Cruiser":"media/858.webp","Fischmas_Speedboat":"media/860.webp","Holiday_Steampunk_Ship":"media/861.webp","Santa's_Jetski":"media/859.webp","Reindeer_Cruiser":"media/862.webp","Sleigh":"media/863.webp","Snowmobile_Jetski":"media/864.webp","Holiday_Themed_-_Speedboat":"media/865.webp","Archaeological_Boat":"media/866.webp","Coral_Cruiser_Boat":"media/867.webp","The_Pearl":"media/868.webp","Pirate_Ship":"media/873.webp","Flying_Dutchman":"media/881.webp","Hovercraft":"media/877.webp","Bass_Boat":"media/878.webp","Jetski":"media/869.webp","Luxury_Speedboat":"media/870.webp","Pontoon":"media/874.webp","Quack_Cruiser":"media/871.webp","Rowboat":"media/880.webp","Speedboat":"media/876.webp","Surfboard":"media/879.webp","Titan":"media/872.webp","Windset_Totem":"media/1046.webp","File:Abyssal_Alignment.png":"media/1074.webp","Abyssal_Alignment":"media/1074.webp","Countdown_Events/1.25#Cursed_Seas_Countdown":"media/3092.webp","Sea_Leviathan_Hunt":"media/3133.webp","Storm_Flood":"media/3169.webp","Dragons!":"media/3207.webp","Original_No-Life_Rod_(Admin_Event)#Original_No-Life_Rod":"catch/1834.webp","SANDSTORM#SANDSTORM":"media/3250.webp","Super_Rockfall":"media/3264.webp","Supersizer":"media/3265.webp","Tacos":"media/3266.webp","SANDSTORM":"media/3250.webp","Shady_Alchemist":"media/1114.webp","Lost_Spirit":"media/1134.webp","Construction_Worker":"media/1176.webp","Sporey_Mom":"media/1213.webp","???_(Northern_Expedition)":"media/1233.webp","Tenebris_(The_Depths)":"media/1241.webp","The_Keeper":"media/1244.webp","Rhea":"media/1257.webp","Inspector_Halden":"media/1295.webp","Hunter_Dan":"media/1333.webp","Analyst_Archaeologist":"media/1338.webp","Paleontologist_Petri":"media/1339.webp","Todd":"media/1348.webp","Diver_Sonny":"media/1373.webp","Diver_Terry":"media/1403.webp","Carbon":"media/1410.webp","Tessael":"media/1411.webp","Fabulous_Deity":"media/1418.webp","Crazy_Cat_Lady":"media/1419.webp","RoRed":"media/1427.webp","Sand_Castle_Referee":"media/1448.webp","Drink_Server":"media/1449.webp","Sunshell_Merchant":"media/1450.webp","Valentine's_Merchant":"media/1457.webp","Randy_Elf":"media/1467.webp","Penny_Elf":"media/1468.webp","Taylor_Elf":"media/1469.webp","Kate_Elf":"media/1470.webp","Easter_Bunny_(NPC)":"media/1510.webp","Valentine's_Day_(NPC)":"media/1511.webp","Turkey_Tim":"media/1547.webp","Gumshoe_Gus":"media/1565.webp","Dentist_Dreadmore":"media/1568.webp","Sweet_Tooth_Sal":"media/1574.webp","Little_Timmy_Tombs":"media/1575.webp","Chef_Ghoulash":"media/1576.webp","Broomhilda":"media/1577.webp","Nanny_Nocturne":"media/1583.webp","Ethan_Brooks":"media/1610.webp","Alice_Sands":"media/1614.webp","Sandy_Scott":"media/1615.webp","Clover_Captain":"media/1623.webp","Seraphine":"media/1640.webp","Reef-Scout_Ryan":"media/1674.webp","Patchen":"media/1682.webp","Ghost_(NPC)":"media/1690.webp","Smurfette":"media/1710.webp","Fruit_Lover_Frank":"media/1729.webp","Polyhistor":"media/1732.webp","James_(Moosewood)":"media/1737.webp","Illusioned_Shadow":"media/1745.webp","Seraphel":"media/1747.webp","Makh":"media/1756.webp","Reliquary_Diver":"media/1765.webp","Lucas_(Fischfest_1)":"media/1780.webp","Axel_(Fischfest_1)":"media/1781.webp","Sno":"media/1789.webp","Challenges":"media/1790.webp","Kael":"media/1798.webp","Brother_Murk":"media/1806.webp","Brother_Squib":"media/1807.webp","Jeb":"media/1808.webp","Willow_(Cultist)":"media/1823.webp","Appraiser's_Luck":"media/3276.webp","Bobbers#Uggy_Witch":"media/3057.webp","Bobbers#Snowman":"media/2887.webp","Bobbers#Abyssal_Heart":"media/2932.webp","Bobbers#Tiger_Plush":"media/2972.webp","Sunken_Beauty":"media/3303.webp","Deepened_Ink":"media/3306.webp","Bombastic_Carbon":"media/3310.webp","Forgotten_Doomspire":"media/3312.webp","Scylla's_Shadow":"media/3314.webp","Celestial_Relic":"media/3319.webp","Rainbows_Blessing":"media/3323.webp","Obsidian_Key":"media/3354.webp","Meteor_Blade":"media/3391.webp","Frosted_Oscar":"media/3421.webp","Stellar_Labrys":"media/3464.webp","Lagoon's_Shard":"media/3479.webp","Gummy_Bam!":"media/3520.webp","Lemeownade":"media/3548.webp","Blackout_Crusher":"media/3583.webp","Miso_(Companion)":"media/902.webp","Summer_Gary":"media/912.webp","Gary_'Gator":"media/882.webp","Baby_Atlanti":"media/914.webp","Relic_Construct":"media/892.webp","Jelly_Sharkling":"media/917.webp","Mutated_Sharky":"media/889.webp","Dragonico":"media/921.webp","Nico_(Companion)":"media/883.webp","Coco_Capy":"media/922.webp","Ollie_Otter":"media/896.webp","Panko_Pup":"media/923.webp","Silly_Seal":"media/884.webp","Buttercup_Puppy":"media/924.webp","Little_Meg":"media/890.webp","Witchico":"media/925.webp","Orange_Unicycle":"media/792.webp","Magic_Mirror":"media/2340.webp","Crab_Cage":"media/2344.webp","Reinforced_Crab_Cage":"media/2349.webp","Luck_Potion":"media/2385.webp","Colossal_Dragon_Hunt_Totem":"media/2414.webp","Mushroom_Keystone":"media/2432.webp","The_Rough_Geode":"media/2459.webp","Driftwood":"catch/14.webp","Scrap_Metal":"catch/25.webp","Seaweed":"catch/26.webp","Mauve_Pearl":"catch/558.webp","Ancient_Wood":"catch/637.webp","Moon_Wood":"catch/705.webp","Void_Wood":"catch/743.webp","Inferno_Wood":"catch/809.webp","Golden_Sea_Pearl":"catch/899.webp","Amethyst":"catch/1015.webp","Lapis_Lazuli":"catch/1018.webp","Moonstone":"catch/1019.webp","Ruby":"catch/1022.webp","Opal":"catch/1020.webp","Poisonous_Spearhead":"media/2495.webp","Colossal_Blue_Dragon":"catch/890.webp","Elder_Mossjaw":"catch/960.webp","Oversized_Leaf":"catch/21.webp","Plesiosaur":"catch/921.webp","Awakened_Omnithal":"catch/951.webp","Meg's_Fang":"catch/817.webp","Meg's_Spine":"catch/818.webp","Terrosunder_Skull":"catch/858.webp","Photic_Terrosunder":"catch/973.webp","Bunch_of_Balloons":"media/2542.webp","Lagoon_Lemonade":"media/2582.webp","Wisp_(Item)":"media/2619.webp","Cupid's_Handle":"media/2655.webp","Twisted_Relic":"catch/1001.webp","Golden_Nessie_(Companion_Skin)":"media/953.webp","Him_(Companion)":"media/901.webp","Cleaned_Scrap-Bot":"media/919.webp","Shiny_Terroscuttler":"media/918.webp","Ducky_Floatie":"media/607.webp","WoozyNate":"media/915.webp","Shiny_Mosswaddler":"media/913.webp","Weird_chainsaw_rod":"media/3624.webp","Shiny_Flopping_Salmon":"media/911.webp","Snowy_Christmas":"media/3660.webp","Unique_Present":"catch/1483.webp","Enchant_Relic":"catch/995.webp","Crested_Relic":"catch/992.webp","Exalted_Relic":"catch/996.webp","Dune_Relic":"catch/993.webp","Invincible_Relic":"catch/998.webp","Song_of_the_Deep":"catch/999.webp","Cosmic_Relic":"catch/991.webp","Empyrean_Relic":"catch/994.webp","Sovereign_Relic":"catch/1000.webp","Cupid_Relic":"catch/1161.webp","Eerie_Relic":"catch/1179.webp","Festive_Relic":"catch/1190.webp","Frightful_Relic":"catch/1209.webp","Santa's_Relic":"catch/1394.webp","Spooky_Relic":"catch/1436.webp","Valentine's_Relic":"catch/1484.webp","Tropical_Relic":"catch/1479.webp","Paradise_Relic":"catch/1332.webp","Beached_Relic":"catch/1072.webp","File:BestiaryMushgrove.png":"media/2051.webp","Bobbers#Chilled_Spikes":"media/2085.webp","File:BestiaryVeiloftheForsaken.png":"media/2090.webp","File:RareHunter.png":"media/2113.webp","File:AbyssalEchoes.png":"media/2150.webp","Beak_Bill":"media/885.webp","Flopping_Salmon":"media/886.webp","Plunderbeak":"media/887.webp","Penguin_Pal":"media/888.webp","Smudge":"media/891.webp","Mosswaddler":"media/893.webp","Sunhat_Starfish":"media/894.webp","Terroscuttler":"media/895.webp","Scrap-Bot":"media/897.webp","Comet":"media/898.webp","Idol_Taiga":"media/899.webp","Budling":"media/900.webp","Witch_Kitty":"media/903.webp","Giddy_Ghost":"media/904.webp","Baby_Nessie_(Companion)":"media/905.webp","Gus_the_Gobbler":"media/906.webp","Hail_Husky":"media/907.webp","Rudolph_the_Reindeer":"media/908.webp","Sammy_Snowman":"media/909.webp","Sleepy":"media/910.webp","Sandy_Smudge":"media/916.webp","Large_Sleepy":"media/920.webp","Grumpy_Ghoul":"media/926.webp","Vanni_Kitty":"media/927.webp","Lea_Kitty":"media/928.webp","Marr_Kitty":"media/929.webp","Elsa":"media/930.webp","Plutoly_Kitty":"media/931.webp","Rick_Kitty":"media/932.webp","Purrfectus":"media/933.webp","Rammie":"media/934.webp","Milky":"media/935.webp","Myra":"media/936.webp","Pirate_Kitty":"media/937.webp","Cohen_Kitty":"media/938.webp","Baby_Plush_Nessie":"media/939.webp","Baby_Ghoul_Nessie":"media/940.webp","Baby_Zombie_Nessie":"media/941.webp","Tiny-Baby_Nessie":"media/942.webp","Baby_Skeletal_Nessie":"media/943.webp","Not-So-Baby_Nessie":"media/944.webp","Shiny_Baby_Plush_Nessie":"media/945.webp","Shiny_Baby_Ghoul_Nessie":"media/946.webp","Shiny_Baby_Zombie_Nessie":"media/947.webp","Shiny_Tiny-Baby_Nessie":"media/948.webp","Shiny_Baby_Skeletal_Nessie":"media/949.webp","Shiny_Not-So-Baby_Nessie":"media/950.webp","Glorpico":"media/951.webp","XL_Giddy_Ghost":"media/952.webp","File:Companion_Skin_Shiny_Mosswaddler.png":"media/913.webp","File:Companion_Skin_Summer_Gary.png":"media/912.webp","File:Companion_Skin_Shiny_Flopping_Salmon.png":"media/911.webp","File:Companion_Skin_Sleepy.png":"media/910.webp","File:Companion_Skin_Baby_Atlanti.png":"media/914.webp","File:Companion_Skin_WoozyNate.png":"media/915.webp","File:Companion_Skin_Sandy_Smudge.png":"media/916.webp","File:Companion_Skin_Jelly_Sharkling.png":"media/917.webp","File:Companion_Skin_Shiny_Terroscuttler.png":"media/918.webp","File:Companion_Skin_Cleaned_Scrap-Bot.png":"media/919.webp","File:Companion_Skin_Large_Sleepy.png":"media/920.webp","File:Companion_Skin_Dragonico.png":"media/921.webp","File:Companion_Skin_Coco_Capy.png":"media/922.webp","File:Companion_Skin_Panko_Pup.png":"media/923.webp","File:Companion_Skin_Buttercup_Puppy.png":"media/924.webp","File:Companion_Skin_Witchico.png":"media/925.webp","File:Companion_Skin_Grumpy_Ghoul.png":"media/926.webp","File:Companion_Skin_Vanni_Kitty.png":"media/927.webp","File:Companion_Skin_omojilea.png":"media/928.webp","File:Companion_Skin_Marr_Kitty.png":"media/929.webp","File:Companion_Skin_Elsa.png":"media/930.webp","File:Companion_Skin_Plutoly_Kitty.png":"media/931.webp","File:Companion_Skin_Rick_Kitty.png":"media/932.webp","File:Companion_Skin_Purrfectus.png":"media/933.webp","File:Companion_Skin_Rammie.png":"media/934.webp","File:Companion_Skin_Milky.png":"media/935.webp","File:Companion_Skin_Myra.png":"media/936.webp","File:Companion_Skin_Pirate_Kitty.png":"media/937.webp","File:Companion_Skin_Cohen_Kitty.png":"media/938.webp","File:Companion_Skin_Baby_Plush_Nessie.png":"media/939.webp","File:Companion_Skin_Baby_Ghoul_Nessie.png":"media/940.webp","File:Companion_Skin_Baby_Zombie_Nessie.png":"media/941.webp","File:Companion_Skin_Tiny-Baby_Nessie.png":"media/942.webp","File:Companion_Skin_Baby_Skeletal_Nessie.png":"media/943.webp","File:Companion_Skin_Not-So-Baby_Nessie.png":"media/944.webp","File:Companion_Skin_Shiny_Baby_Plush_Nessie.png":"media/945.webp","File:Companion_Skin_Shiny_Baby_Ghoul_Nessie.png":"media/946.webp","File:Companion_Skin_Shiny_Baby_Zombie_Nessie.png":"media/947.webp","File:Companion_Skin_Shiny_Tiny-Baby_Nessie.png":"media/948.webp","File:Companion_Skin_Shiny_Baby_Skeletal_Nessie.png":"media/949.webp","File:Companion_Skin_Shiny_Not-So-Baby_Nessie.png":"media/950.webp","File:Companion_Skin_Glorpico.png":"media/951.webp","File:Companion_Skin_XL_Giddy_Ghost.png":"media/952.webp","File:Companion_Skin_Golden_Nessie.png":"media/953.webp","Golden_Antlers":"media/964.webp","Blessed_(Effect)":"media/1830.webp","Dark_Heart":"media/1839.webp","Darkness_(Effect)":"media/1840.webp","Depth":"media/1841.webp","Divine_(Effect)":"media/1842.webp","Serenity":"media/1883.webp","Sunset_Smoothie_(Effect)":"media/1890.webp","Bobbers#Luminescent_Flower":"media/2703.webp","Bobbers#Event_Horizon":"media/2724.webp","Bloop_Cosmetic_Crate":"catch/954.webp","Bobbers#Lobster_Pal":"media/2761.webp","Bobbers#Fishing_Net":"media/2762.webp","Bobbers#Golden_Coin":"media/2805.webp","Bobbers#Silver_Heart-Lock":"media/2810.webp","Bobbers#Glimmer":"media/2849.webp","Bobbers#Bears_Got_Your_Fish":"media/3019.webp","🐟":"catch/986.webp","🦑":"catch/990.webp","🐡":"catch/987.webp","🐋":"catch/985.webp","🦈":"catch/988.webp","Lanterns#Paper":"media/2175.webp","Lanterns#Aurora_Light":"media/2182.webp","Lanterns#Sea_Star":"media/2201.webp","Lanterns#Dropley":"media/2231.webp","Lanterns#Pebble":"media/2232.webp","Lanterns#Velvet_Lamp":"media/2275.webp","Lanterns#Styx_Lantern":"media/2305.webp","Stormbreaker_Trident":"media/3793.webp","File:Skin_Stormbreaker_Trident.png":"media/3793.webp","Gemfly_Rod":"media/3825.webp","Midas_Spirit":"media/3829.webp","File:Skin_Gemfly_Rod.png":"media/3825.webp","File:Skin_Midas_Spirit.png":"media/3829.webp","Long_Violet":"media/3836.webp","Violet_Kraken":"media/3838.webp","No_Violet_Rod":"media/3839.webp","File:Skin_Long_Violet.png":"media/3836.webp","File:Skin_Violet_Kraken.png":"media/3838.webp","File:Skin_No_Violet_Rod.png":"media/3839.webp","Cursed_Frog":"media/3847.webp","File:Skin_Cursed_Frog.png":"media/3847.webp","Bitter_Bass":"media/3879.webp","File:Skin_Sunken_Beauty.png":"media/3303.webp","File:Skin_Deepened_Ink.png":"media/3306.webp","File:Skin_Bombastic_Carbon.png":"media/3310.webp","File:Skin_Forgotten_Doomspire.png":"media/3312.webp","File:Skin_Scylla's_Shadow.png":"media/3314.webp","File:Skin_Celestial_Relic.png":"media/3319.webp","File:Skin_Rainbows_Blessing.png":"media/3323.webp","File:Skin_Obsidian_Key.png":"media/3354.webp","File:Skin_Meteor_Blade.png":"media/3391.webp","File:Skin_Frosted_Oscar.png":"media/3421.webp","File:Skin_Stellar_Labrys.png":"media/3464.webp","File:Skin_Lagoon's_Shard.png":"media/3479.webp","File:Skin_Gummy_Bam.png":"media/3520.webp","File:Skin_Lemeownade.png":"media/3548.webp","File:Skin_Blackout_Crusher.png":"media/3583.webp","File:Skin_Weird_chainsaw_rod.png":"media/3624.webp","File:Skin_Snowy_Christmas.png":"media/3660.webp","XL_Onirifalx":"media/3923.webp","File:Skin_XL_Onirifalx.png":"media/3923.webp","Nates_Ultimate_Legendary_Find":"media/3956.webp","File:Skin_Nates_Ultimate_Legendary_Find.png":"media/3956.webp","Rave_Rod":"media/4000.webp","File:Skin_Rave_Rod.png":"media/4000.webp","File:CrownEmote.gif":"media/3702.webp","File:LineEmote.gif":"media/3749.webp"}
 function logIcon(pi,src=''){
  const id=pictos[pi]||'history'
  return '<span class="a2Icon" aria-hidden="true">'+(src?'<img src="'+src+'" loading="lazy" decoding="async" alt="" onerror="this.remove()">':'')+ico(id)+'</span>'
@@ -3266,6 +4453,7 @@ function addLogIcons(){
   if(!url)continue
   const t=resolveWikiLink(a)
   const pi=Number(a.closest('.versionSource')?.dataset.category??-1)
+  if(a.classList.contains('onlineRef')&&a.hasAttribute('data-ver-ext'))continue
   if(t?.k==='d')decorate(a,rod(t.i)?1:0,imageFor(t.i))
   else if(t?.k==='m')decorate(a,4,mutations[t.i].art||'')
   else decorate(a,t?.pi??pi,vImages[url]||'')
@@ -3309,7 +4497,7 @@ function openVersionHistory(push=true){
  drawEntry();window.scrollTo(0,0);view.querySelector('h1')?.focus({preventScroll:true})
 }
 function drawVersionHistory(){
- const E=escapeText,title=ui('Fisch 遊戲版本歷史 (1.0 – 2.14)','Fisch 游戏版本历史 (1.0 – 2.14)','Fisch Version History (1.0 – 2.14)')
+ const E=escapeText,title=ui('Fisch 遊戲版本歷史 (1.0 – 2.15)','Fisch 游戏版本历史 (1.0 – 2.15)','Fisch Version History (1.0 – 2.15)')
  let list=FISCH_VERSIONS.slice()
  if(vhEra==='2x')list=list.filter(x=>x[0].startsWith('2.'))
  else if(vhEra==='15')list=list.filter(x=>{const n=parseFloat(x[0]);return n>=1.5&&n<2})
@@ -3327,14 +4515,14 @@ function drawVersionHistory(){
    '<td>'+subTags+'</td></tr>'
  }).join('')
  document.getElementById('mutCategories')?.remove()
- $('#right').insertAdjacentHTML('afterbegin','<div class="panel" id="mutCategories"><b>'+ui('版本導覽','版本导航','Versions')+'</b><button onclick="openVersion(\'2.14\')">'+ico('history')+ui('最新：版本 2.14','最新：版本 2.14','Latest: 2.14')+'</button><button onclick="openVersion(\'2.0\')">'+ico('history')+ui('版本 2.0 天冠島','版本 2.0 天冠岛','2.0 Skycrest')+'</button><button onclick="openVersion(\'1.0\')">'+ico('history')+ui('起點：版本 1.0','起点：版本 1.0','First: 1.0')+'</button><button onclick="reset(9)">'+ico('house')+ui('返回首頁','返回首页','Home')+'</button></div>')
+ $('#right').insertAdjacentHTML('afterbegin','<div class="panel" id="mutCategories"><b>'+ui('版本導覽','版本导航','Versions')+'</b><button onclick="openVersion(\'2.15\')">'+ico('history')+ui('最新：版本 2.15','最新：版本 2.15','Latest: 2.15')+'</button><button onclick="openVersion(\'2.0\')">'+ico('history')+ui('版本 2.0 天冠島','版本 2.0 天冠岛','2.0 Skycrest')+'</button><button onclick="openVersion(\'1.0\')">'+ico('history')+ui('起點：版本 1.0','起点：版本 1.0','First: 1.0')+'</button><button onclick="reset(9)">'+ico('house')+ui('返回首頁','返回首页','Home')+'</button></div>')
  const activeSearch=document.activeElement?.id==='vhSearch'
  const selP=activeSearch?document.activeElement.selectionStart:null
  view.innerHTML='<div class="mutTop"><button onclick="closeMutation()">← '+ui('返回','返回','Back')+'</button><button onclick="reset(9)">'+ui('首頁','首页','Home')+'</button><span></span><span class="logBadge">'+FISCH_VERSIONS.length+' '+ui('個大版本','个大版本','Major Versions')+'</span></div>'+
  '<h1 tabindex="-1">'+ico('history')+E(title)+'</h1>'+
- '<div class="mutNote">'+ui('完整收錄 Fisch 自 2024 年 10 月 5 日 1.0 正式發布以來至 2.14 的全部版本更新記錄，點擊任意版本即可查看詳細更新內容。','选择主版本查看更新概览，或点击补丁号直接定位。本页根据本地 Wiki 资料整理。','Complete Fisch version history from 1.0 (Oct 5, 2024) to 2.14. Click any version to view its full changelog.')+'</div>'+
+ '<div class="mutNote">'+ui('完整收錄 Fisch 自 2024 年 10 月 5 日 1.0 正式發布以來至 2.15 的全部版本更新記錄，點擊任意版本即可查看詳細更新內容。','选择主版本查看更新概览，或点击补丁号直接定位。本页根据本地 Wiki 资料整理（已更新至 2.15）。','Complete Fisch version history from 1.0 (Oct 5, 2024) to 2.15. Click any version to view its full changelog.')+'</div>'+
  '<div class="vhCtrl">'+
-  [['all',ui('全部 (1.0–2.14)','全部 (1.0–2.14)','All')],['2x','2.0 – 2.14'],['15','1.50 – 1.99'],['10','1.0 – 1.49']].map(([k,lb])=>'<button type="button" class="fPill'+(vhEra===k?' on':'')+'" data-vhera="'+k+'">'+lb+'</button>').join('')+
+  [['all',ui('全部 (1.0–2.15)','全部 (1.0–2.15)','All')],['2x','2.0 – 2.15'],['15','1.50 – 1.99'],['10','1.0 – 1.49']].map(([k,lb])=>'<button type="button" class="fPill'+(vhEra===k?' on':'')+'" data-vhera="'+k+'">'+lb+'</button>').join('')+
   '<button type="button" class="fPill'+(vhAsc?' on':'')+'" data-vhsort="1">'+(vhAsc?ui('↑ 從 1.0 開始（正序）','↑ 从 1.0 开始（正序）','↑ Oldest first (1.0+)'):ui('↓ 最新版本優先（倒序）','↓ 最新版本优先（倒序）','↓ Newest first'))+'</button>'+
   '<input id="vhSearch" type="search" value="'+E(vhQ)+'" placeholder="'+ui('搜尋版本號或更新名稱…','搜索版本号或更新名称…','Search versions...')+'">'+
  '</div>'+
@@ -3344,7 +4532,45 @@ function drawVersionHistory(){
 view.addEventListener('input',e=>{if(e.target.id==='vhSearch'){vhQ=e.target.value;drawVersionHistory()}})
 const fixes121=[['修正魚竿取得方式的同名誤跳，補充本地來源與條件。','修正鱼竿获取方式的同名误跳，补充本地来源与条件。','Corrected rod source links and added offline acquisition requirements.'],['魚竿概覽新增藍色連結，可在本機查看屬性、魚類和附魔。','鱼竿概览新增蓝色链接，可在本地查看属性、鱼类和附魔。','Rod overviews link to local stats, fish and enchantments.'],['魚竿一覽新增屬性切換、圖鑑與來源篩選及排序。','鱼竿一览新增属性切换、图鉴与来源筛选及排序。','Added rod stat tabs, journal and source filters, and sortable columns.'],['修正正文誤跳官網的問題，保留本地附魔與突變詳情。','修复正文误跳官网的问题，附魔、突变等已收录条目可在软件内查看。','Keep available enchantments and mutations in the app and remove unintended external links.'],['改善簡體中文翻譯，補齊圖鑑名稱、魚竿技能和更新記錄。','补齐简体中文图鉴名称，改进鱼竿被动、突变、更新历史和栏目正文的翻译。','Expanded Simplified Chinese translations for the catalog, rod abilities and update history.'],["依照 Wiki 原文逐句核對魚竿被動中的連結，移除普通文字誤加的連結。", "对照 Wiki 原文逐句核对鱼竿被动中的链接，移除普通文字上误加的链接。", "Matched links in rod abilities to the corresponding Wiki passages and removed unintended links from ordinary text."], ["魚竿被動中的突變連結沿用圖鑑的專屬顏色與漸層，點選名稱或倍率即可查看詳情。", "鱼竿被动中的突变链接沿用图鉴的专属颜色和渐变，点击名称或倍率即可查看详情。", "Mutation links in rod abilities now use the catalog colors and gradients. Select a linked name or multiplier to open its details."], ["修正魚竿概覽與控制條預覽的文字排版，避免段落被拆成多個窄欄。", "修复鱼竿概览和控制条预览中的异常换行，避免段落被拆成多个窄列。", "Fixed narrow columns and broken line wrapping in rod overviews and control bar previews."], ["修正魚竿屬性欄的標籤錯位，上鉤速度、幸運值、控制條寬度、控魚穩定性與最大承重現在對應正確數值。", "修复鱼竿属性栏的标签错位，上钩速度、幸运值、控制条宽度、控鱼稳定性和最大承重现在对应正确的数值。", "Corrected the labels for lure speed, luck, control, resilience and maximum weight in rod details."],['補齊 287 支魚竿的首次發布版本與 1,535 條更新記錄。點選版本號即可查看該版魚竿改動。','补齐 287 支鱼竿的首次发布版本和 1,535 条更新记录。点击版本号即可查看该版鱼竿改动。','Added release links for 287 rods and 1,535 change entries. Select a version to see its rod changes.'],["中文介面可用中英文名稱搜尋突變，點選結果即可開啟詳情。", "中文界面可用中英文名称搜索突变，点击结果即可打开详情。", "Search for mutations by Chinese or English name and open a match directly."], ["篩選收藏後，若取消收藏本頁最後一項，會自動返回有結果的頁面。", "筛选收藏后，若取消收藏本页最后一项，会自动返回有结果的页面。", "Removing the last filtered favorite on a page now returns you to a populated page."], ["補充寧靜護手等關聯條目的效果說明，修正部分魚名和裝備名稱中英文混雜的問題。", "补充宁静护手等关联条目的效果说明，修正部分鱼名和装备名称中英文混杂的问题。", "Added effect descriptions for linked entries such as Calm Gauntlets and improved Chinese fish and equipment names."], ["補齊 13 個突變的列表圖和詳情圖。奇蹟、北極星光等 9 項標為「效果示意」，其餘 4 項標為「外觀不變」。", "补齐 13 个突变的列表图和详情图。奇迹、北极星光等 9 项标为「效果示意」，其余 4 项标为「外观不变」。", "Added 13 missing mutation previews in lists and details. Nine are labeled as illustrations and four show unchanged appearances."], ["對照 Fischipedia 核對 287 支魚竿。268 支已同步被動資料，19 支標明原站未單列被動。精通強化與基礎效果分開顯示。", "对照 Fischipedia 核对 287 支鱼竿。268 支已同步被动资料，19 支标明原站未单列被动。精通强化与基础效果分开显示。", "Reviewed 287 rods against Fischipedia. Updated 268 ability records and marked 19 without a dedicated ability section. Mastery bonuses appear separately."], ["修正同名魚竿混用突變機率的問題。Acidgrinder 滿蓄力時，普通收線速度和強制收線速度各提高 35%。", "修正同名鱼竿混用突变概率的问题。Acidgrinder 满蓄力时，普通收线速度和强制收线速度各提高 35%。", "Separated mutation chances for similarly named rods. At full charge, Acidgrinder grants +35% progress speed and +35% forced progress speed."], ["魚竿被動說明中的突變名稱與倍率可直接開啟詳情，例如阿拜亞之怨（10.5×）。返回時保留閱讀位置及已展開的內容。", "鱼竿被动说明中的突变名称与倍率可直接打开详情，例如阿拜亚之怨（10.5×）。返回时保留阅读位置及已展开的内容。", "Open mutation details from linked names and multipliers in rod abilities, including Abaia’s Spite (10.5×). Going back restores your reading position and expanded sections."], ["新增「Wiki 相關連結」，修正同名條目跳錯及段落定位遺失的問題。標有 ↗ 的外部連結需連網，會在瀏覽器開啟。", "新增「Wiki 相关链接」，修正同名条目跳错及段落定位丢失的问题。标有 ↗ 的外部链接需联网，会在浏览器打开。", "Added related Wiki links and fixed incorrect destinations and lost section anchors. External links marked ↗ open in your browser and require internet access."]];
 const APP_CHANGELOG=[
+ ['v1.2.1 Alpha3','2026-12-25',[
+ ["全部 292 支魚竿圖示升級為本地官方高清透明 WebP（最高 520px）：替換原本僅 220px 的 280 支魚竿縮圖並自動裁切多餘透明邊緣，同時在資訊框改用 .rodPicWrap 置中容器避免小圖過度拉伸發糊，並正確擴展 EXE 資源區（.rsrc）實現 100% 離線高清顯示。", "全部 292 支鱼竿图标升级为本地官方高清透明 WebP（最高 520px）：替换原本仅 220px 的 280 支鱼竿缩略图并自动裁切多余透明边缘，同时在信息框改用 .rodPicWrap 居中容器避免小图过度拉伸发糊，并正确扩展 EXE 资源区（.rsrc）实现 100% 离线高清显示。", "Upgraded All 292 Fishing Rod Images to Local HD Transparent WebP (up to 520px): Replaced all 280 legacy 220px rod images with auto-trimmed official HD WebP assets, wrapped infobox previews in .rodPicWrap to prevent upscaling blur, and cleanly expanded the PE .rsrc section for 100% offline HD display."],
+ ["修復更新歷史中「倍率更改（rate changed）」等寫法的突變連結遺漏：補齊星神小夜曲（Astraeus Serenade）版本 1.64.7 的星神、天界、微風、新星以及 Lemonade Serenade、Summit Rod、Zeus Rod 等共 26 處可點擊著色突變連結（中文總計 159 → 185 處），並過濾稀有度與複合詞誤鏈。", "修复更新历史中「倍率更改（rate changed）」等写法的突变链接遗漏：补齐星神小夜曲（Astraeus Serenade）版本 1.64.7 的星神、天界、微风、新星以及 Lemonade Serenade、Summit Rod、Zeus Rod 等共 26 处可点击着色突变链接（中文总计 159 → 185 处），并过滤稀有度与复合词误链。", "Fixed Missing Mutation Links in Change Histories (rate changed, etc.): Restored 26 colored clickable mutation links—including Astraeus, Celestial, Breezed, and Nova on Astraeus Serenade v1.64.7 plus Lemonade Serenade, Summit Rod, and Zeus Rod (159 → 185 in Chinese)—while filtering rarity and compound-word false positives."],
+ ["UI 動畫與動效全面最佳化：移除詳情頁四層疊加淡入（消除開啟發暗與微卡頓），改為單層 GPU 合成雙欄入場（左側正文微升、右側資訊框輕滑入）；收緊首頁與清單錯峰延遲讓切換更俐落，補上折疊說明面板（details / 精通細節）平滑展開與精通卡片前 6 張輕量入場動畫；重播按鈕新增圖示旋轉回饋、控制條中心展開曲線更順滑、跳轉高亮新增兩拍脈衝提醒，並精簡全域 box-shadow 過渡降低重繪負擔（全程無 backdrop-filter / content-visibility / 懸停位移，完整相容 prefers-reduced-motion）。", "UI 动画与动效全面优化：移除详情页四层叠加淡入（消除打开发暗与微卡顿），改为单层 GPU 合成双栏入场（左侧正文微升、右侧信息框轻滑入）；收紧首页与列表错峰延迟让切换更利落，补上折叠说明面板（details / 精通细节）平滑展开与精通卡片前 6 张轻量入场动画；重播按钮新增图标旋转反馈、控制条中心展开曲线更顺滑、跳转高亮新增两拍脉冲提醒，并精简全局 box-shadow 过渡降低重绘负担（全程无 backdrop-filter / content-visibility / 悬停位移，完整兼容 prefers-reduced-motion）。", "UI Animation & Motion Overhaul: Removed 4-layer stacked opacity fades on detail pages (eliminating dim flash and stutter) and switched to a single-layer GPU-composited two-column settle (content lifts slightly while the infobox glides in). Tightened homepage/list stagger timings, added smooth reveals for expandable details & Mastery cards, added a spin pulse on the control-bar Replay icon, tuned the center-outward control bar spring curve, added a subtle 2-beat highlight pulse on jump targets, and trimmed heavy global box-shadow transitions (WebView2 hit-test safe, full prefers-reduced-motion support)."],
+ ["全部 292 支魚竿詳情頁 1:1 對齊官方 Wiki：新增離線資料包 rodWikiAll.js，以非破壞合併方式補齊全部 292 支魚竿的拋線距離（292/292）、選單/浮標配色（290/292）、視覺特效（203）、引語（292/292）、多段概覽、圖鑑提示（279）、多狀態控制條預覽（18 支，含 ▶ / ◀ 雙向箭頭與魚竿主色頂框 288 支）、帶版本號的分組著色推薦附魔（256 支，補回 11 處遺漏組合並統一保留官方附魔名避免機翻誤譯）、玩法說明（58）與趣聞（72）；同時修復 Tryhard Rod 取得方式處 RoRed 被誤翻為「紅色」，完整保留全部 59 支魚竿精通、5 支 v2.15 新竿與 292 支更新歷史。", "全部 292 支鱼竿详情页 1:1 对齐官方 Wiki：新增离线数据包 rodWikiAll.js，以非破坏合并方式补齐全部 292 支鱼竿的抛线距离（292/292）、菜单/浮标配色（290/292）、视觉特效（203）、引语（292/292）、多段概览、图鉴提示（279）、多状态控制条预览（18 支，含 ▶ / ◀ 双向箭头与鱼竿主色顶框 288 支）、带版本号的分组着色推荐附魔（256 支，补回 11 处遗漏组合并统一保留官方附魔名避免机翻误译）、玩法说明（58）与趣闻（72）；同时修复 Tryhard Rod 获取方式处 RoRed 被误翻为「红色」，完整保留全部 59 支鱼竿精通、5 支 v2.15 新竿与 292 支更新历史。", "All 292 Rod Detail Pages Aligned 1:1 with Official Wiki: Added offline bundle rodWikiAll.js merged non-destructively with hand-curated data—covering Line Dist. (292/292), Menu/Bobber colors (290/292), Visuals (203), Quotes (292/292), multi-paragraph Overviews, Journal Hints (279), multi-state Control Previews (18 rods with ▶/◀ arrows & 288 colored Ability borders), versioned grouped Enchanting combos (256 rods, restored 11 dropped combos & preserved official enchant names), Gameplay Notes (58), and Trivia (72). Fixed RoRed mistranslation in Obtainment while keeping all 59 Mastery cards, 5 v2.15 rods, and 292 Change Histories intact."],
+ ["新增 GitHub Releases 軟體更新檢查：支援在「軟體更新日誌」頁手動點擊「檢查更新」與啟動後每日靜默自動檢測（離線自動略過不打擾），更新彈窗支援版本對比、安全轉義更新說明、直鏈下載 .exe 附件與「跳過此版本」。改用無預檢簡單請求並加入主源重試及 ungh.cc 唯讀鏡像兜底（嚴格校驗官方 GitHub 下載位址），有效避免本機代理 HTTP/2 斷流與 API 限流。", "新增 GitHub Releases 软件更新检查：支持在「软件更新日志」页手动点击「检查更新」与启动后每日静默自动检测（离线自动略过不打扰），更新弹窗支持版本对比、安全转义更新说明、直链下载 .exe 附件与「跳过此版本」。改用无预检简单请求并加入主源重试及 ungh.cc 只读镜像兜底（严格校验官方 GitHub 下载地址），有效避免本地代理 HTTP/2 断流与 API 限流。", "Added GitHub Releases Update Checker: Supports manual checks on the App Changelog page plus silent daily startup checks (skips gracefully when offline). The update dialog shows version comparison, safely escaped release notes, direct .exe downloads, and a Skip version option. Uses preflight-free GET requests with retry and an ungh.cc read-only fallback (strictly validates official GitHub download URLs) to handle proxy HTTP/2 resets and rate limits."],
+ ["統一「設定」按鈕與彈窗：將頂欄的主題按鈕與語言下拉選單合併為單一 ⚙ 設定入口，彈窗頂部新增「介面語言（繁體中文 / 简体中文 / English）」即時切換膠囊，下方整合 8 套預設主題、自訂主題工作室與背景壁紙（含一鍵取色），緊湊排版可在 1280×860 一屏完整顯示。", "统一「设置」按钮与弹窗：将顶栏的主题按钮与语言下拉菜单合并为单一 ⚙ 设置入口，弹窗顶部新增「界面语言（繁體中文 / 简体中文 / English）」实时切换胶囊，下方整合 8 套预设主题、自定义主题工作室与背景壁纸（含一键取色），紧凑排版可在 1280×860 一屏完整显示。", "Unified Settings Button & Dialog: Merged the top-bar theme button and language dropdown into a single ⚙ Settings button. The dialog now puts instant TC / SC / English language pills on top above the 8 preset themes, Custom Theme Studio, and custom wallpaper controls, tightened to fit comfortably in 1280×860 without scrolling."],
+ ["修復中文介面下部分跳轉連結與圖示遺失：重寫突變獲取方式的 mtLink() 匹配邏輯，改為先從英文原文提取實體再回填至中文譯文，並為譯文中被改寫或遺漏的條目（如 SPOOKY CEMETERY、Crown of Bones、!VAMP CITY!、Shadeson 等）補上可點擊跳轉膠囊；同時補齊 addWikiRefs() 的中文別名來源並避免英文價格單位（/Bait）誤加連結。", "修复中文界面下部分跳转链接与图标丢失：重写突变获取方式的 mtLink() 匹配逻辑，改为先从英文原文提取实体再回填至中文译文，并为译文中被改写或遗漏的条目（如 SPOOKY CEMETERY、Crown of Bones、!VAMP CITY!、Shadeson 等）补上可点击跳转胶囊；同时补齐 addWikiRefs() 的中文别名来源并避免英文价格单位（/Bait）误加链接。", "Fixed Missing Jump Links & Icons in Chinese: Updated mtLink() to extract entities from the original English text first, map them back into translated Chinese text, and append clickable icon chips for renamed/omitted entries (e.g., SPOOKY CEMETERY, Crown of Bones, !VAMP CITY!, Shadeson). Expanded addWikiRefs() Chinese aliases and stopped English /Bait price units from being mistakenly linked."],
+ ["全站 UI 配色與主題一致性修復：補全資訊框、提示條、目錄連結、空狀態按鈕（如「清空篩選」）、表格與懸停高亮、導覽框、歷史框、新手攻略路線圖、魚叉製作框及季節彈窗的跟隨主題樣式，消除非藍色主題下殘留的藍灰區塊，同時保留遊戲官方稀有度、突變與季節配色。", "全站 UI 配色与主题一致性修复：补全信息框、提示条、目录链接、空状态按钮（如「清空筛选」）、表格与悬停高亮、导航框、历史框、新手攻略路线图、鱼叉制作框及季节弹窗的跟随主题样式，消除非蓝色主题下残留的蓝灰区块，同时保留游戏官方稀有度、突变与季节配色。", "Full-Surface Theme Parity Fixes: Unified infoboxes, callout bars, TOC & inline links, empty-state buttons, table headers/hovers, navboxes, history boxes, progression chart, spear crafting cards, and season dialogs under the active theme—eliminating stray blue blocks on non-blue themes while preserving official rarity, mutation, and season colors."],
+ ["更新遊戲版本 2.15（冰封熔爐）資料與封面：收錄 2.15.3.1 / 2.15.3 / 2.15.2 / 2.15.1 / 2.15.0 全部 5 個補丁（18 種新魚、4 個兌換碼、新地點/活動/附魔/突變/平衡調整），首頁版本卡片更新為 2.14（雪村）與 2.15（官方冰封熔爐封面），版本歷史範圍擴展至 1.0 – 2.15，並修復導語重複與機翻誤改。", "更新游戏版本 2.15（冰封熔炉）数据与封面：收录 2.15.3.1 / 2.15.3 / 2.15.2 / 2.15.1 / 2.15.0 全部 5 个补丁（18 种新鱼、4 个兑换码、新地点/活动/附魔/突变/平衡调整），首页版本卡片更新为 2.14（雪村）与 2.15（官方冰封熔炉封面），版本历史范围扩展至 1.0 – 2.15，并修复导语重复与机翻误改。", "Updated to Game Version 2.15 (The Frozen Furnace): Added all 5 sub-patches (2.15.3.1–2.15.0) including 18 new fish, 4 codes, new locations/events/enchantments/mutations, and balance changes. Updated home cards to 2.14 (Fischmas village) and 2.15 (Frozen Furnace banner), extended version history to 1.0–2.15, and fixed duplicate lead text & mistranslations."],
+ ["新增全部 5 支 v2.15 新魚竿離線詳情與高清圖示（魚竿總數 287 → 292）：完整收錄 Fairylight Line（仙燈釣線）、Fallen Divinity（墮落神性）、Gemstone Rod（寶石魚竿）、Miku's Melody（初音旋律）與 Nevermoor（永夜沼澤）的官方數值、高清透明 WebP 圖示、被動技能、獲取方式、附魔建議與更新歷史，並修復 Sno 被誤翻為「雪」的問題。", "新增全部 5 支 v2.15 新鱼竿离线详情与高清图标（鱼竿总数 287 → 292）：完整收录 Fairylight Line（仙灯钓线）、Fallen Divinity（堕落神性）、Gemstone Rod（宝石鱼竿）、Miku's Melody（初音旋律）与 Nevermoor（永夜沼泽）的官方数值、高清透明 WebP 图标、被动技能、获取方式、附魔建议与更新历史，并修复 Sno 被误翻为「雪」的问题。", "Added All 5 New v2.15 Fishing Rods Offline (287 → 292): Bundled HD transparent WebP icons, official stats, passives, obtainment, enchanting notes, and change history for Fairylight Line, Fallen Divinity, Gemstone Rod, Miku's Melody, and Nevermoor, and protected Sno from mistranslation."],
+ ["版本更新日誌支援自動跳轉連結（verLinkify）：升級 2.15、2.14、2.13 及 1.09–1.0 精選版本日誌——本地已收錄的魚竿、魚類、突變（含官方漸層與圖示）、NPC 與地點皆可站內離線直跳，尚未入庫的新條目標記 ↗ 直達官方 Wiki，並修正夥伴皮膚 Santa 誤跳至同名突變的問題。", "版本更新日志支持自动跳转链接（verLinkify）：升级 2.15、2.14、2.13 及 1.09–1.0 精选版本日志——本地已收录的鱼竿、鱼类、突变（含官方渐变与图标）、NPC 与地点均可站内离线直跳，尚未入库的新条目标记 ↗ 直达官方 Wiki，并修正伙伴皮肤 Santa 误跳至同名突变的问题。", "Clickable Links in Curated Changelogs (verLinkify): Upgraded 2.15, 2.14, 2.13, and 1.09–1.0 patch notes so local rods, fish, mutations (with official gradients/icons), NPCs, and locations open offline in-app, while brand-new unbundled items link externally with ↗. Fixed Santa companion skin colliding with the Santa mutation."],
+ ["魚竿詳情頁新增官方「魚竿精通 / Mastery」板塊：覆蓋全部 59 支含精通系統的魚竿與 126 張 96px 高清獎勵圖示（皮膚、提燈、浮標、魚餌等），1:1 還原深色棋盤格任務卡片、金色終極大獎、官方著色可跳轉的突變/魚類/魚竿與可折疊詳細說明；同時清理 readable.js 冗餘空白節省約 1.13 MB 空間，整體包體反而更小。", "鱼竿详情页新增官方「鱼竿精通 / Mastery」板块：覆盖全部 59 支含精通系统的鱼竿与 126 张 96px 高清奖励图标（皮肤、提灯、浮标、鱼饵等），1:1 还原深色棋盘格任务卡片、金色终极大奖、官方着色可跳转的突变/鱼类/鱼竿与可折叠详细说明；同时清理 readable.js 冗余空白节省约 1.13 MB 空间，整体包体反而更小。", "Added Official Rod Mastery Section: Covered all 59 Mastery rods and bundled 126 HD 96px reward icons (skins, lanterns, bobbers, baits, etc.) in wiki-accurate checkered cards with golden GRAND REWARD, colored clickable mutations/fish/rods, and expandable detail notes. Also trimmed 1.13 MB of unused whitespace from readable.js."],
+ ["主題按鈕全站一致性與介面修復：統一首頁 4 行矩陣、計算器欄、版本卡片、篩選標籤、下拉選單與主題工作室內部全部按鈕/輸入框配色；修復切換主題後魚竿表格名稱與收藏星標出現多餘邊框的問題；恢復版本卡片背景原圖並疊加主題遮罩，消除首頁右側「地點」與「當前季節」之間的空白；補充更平滑的全站主題切換與分層入場動畫。", "主题按钮全站一致性与界面修复：统一首页 4 行矩阵、计算器栏、版本卡片、筛选标签、下拉菜单与主题工作室内部全部按钮/输入框配色；修复切换主题后鱼竿表格名称与收藏星标出现多余边框的问题；恢复版本卡片背景原图并叠加主题遮罩，消除首页右侧「地点」与「当前季节」之间的空白；补充更平滑的全站主题切换与分层入场动画。", "Theme Button Consistency & UI Fixes: Unified all buttons, pills, tabs, dropdowns, matrix rows, and Theme Studio controls to follow the active theme; fixed unwanted borders on Fishing Rods table names and favorite stars; restored version card artwork beneath theme-tinted overlays; removed the blank gap on the homepage explore column; and added smoother theme-switch and staggered entrance animations."],
+ ["主題支援自訂背景圖與一鍵取色：在「主題與自訂配色」面板新增背景圖設定，支援選擇/拖曳本地圖片（IndexedDB 離線持久化保存，不受 localStorage 5MB 限制）或填入圖片網址；內建即時預覽、遮罩暗度（0–90%）、背景虛化（0–18px，非 backdrop-filter，確保 WebView2 點擊穩定）、鋪滿/適應/平鋪模式，以及「根據壁紙取色」自動提取和諧暗色主題配色，適用於全部 8 套預設與自訂主題。", "主题支持自定义背景图与一键取色：在「主题与自定义配色」面板新增背景图设置，支持选择/拖拽本地图片（IndexedDB 离线持久化保存，不受 localStorage 5MB 限制）或填入图片网址；内置实时预览、遮罩暗度（0–90%）、背景虚化（0–18px，非 backdrop-filter，确保 WebView2 点击稳定）、铺满/适应/平铺模式，以及「根据壁纸取色」自动提取和谐暗色主题配色，适用于全部 8 套预设与自定义主题。", "Custom Background Image & Auto-Color: Added background image controls in Theme Studio—pick or drag-and-drop local images (persisted offline via IndexedDB without the 5MB localStorage limit) or paste an image URL. Includes live preview, dim overlay (0–90%), blur slider (0–18px on the fixed background layer, WebView2-safe), Cover/Contain/Tile modes, and one-click Auto-color from Wallpaper across all 8 presets and Custom theme."],
+ ["主題系統升級（8 套預設 + 自訂主題工作室）：頂欄主題按鈕打開可視化編輯面板，內建「冬夜冰藍、深海極光、暮櫻暗夜、幽林翡翠、日落琥珀、星雲幻紫、極簡曜灰、緋紅烈焰」8 套精選暗色主題，並支援自訂強調色/背景色/面板色/頂欄色/文字色、圓角、字體大小與面板不透明度（支援即時預覽、載入當前預設微調、隨機配色與自動記憶），保持遊戲官方配色不變。", "主题系统升级（8 套预设 + 自定义主题工作室）：顶栏主题按钮打开可视化编辑面板，内置「冬夜冰蓝、深海极光、暮樱暗夜、幽林翡翠、日落琥珀、星云幻紫、极简曜灰、绯红烈焰」8 套精选暗色主题，并支持自定义强调色/背景色/面板色/顶栏色/文字色、圆角、字体大小与面板不透明度（支持实时预览、载入当前预设微调、随机配色与自动记忆），保持游戏官方配色不变。", "Upgraded Theme System (8 Presets + Custom Theme Studio): Top-bar theme button opens a visual editor with 8 curated dark themes (Winter, Ocean, Sakura, Forest, Sunset, Violet, Slate, Crimson) plus live custom controls for accent/background/surface/header/text colors, corner radius, font size, and panel opacity (preset cloning, random palette generator, auto-persist) while keeping official game colors intact."],
+ ["平滑打開欄目動畫與全站 UI 質感升級：修復非同步欄目（readPage）動畫提前結束問題，內容就緒後平滑淡入上移並聯動頂部進度光條 #fwNavBar；首頁矩陣 4 行錯峰入場，折疊面板、圖片與彈窗柔和過渡（無 backdrop-filter / content-visibility / 懸停位移，相容 prefers-reduced-motion）；統一最佳化頂欄、側欄、卡片層次、搜尋框聚焦光暈與圓潤暗色捲軸。", "平滑打开栏目动画与全站 UI 质感升级：修复异步栏目（readPage）动画提前结束问题，内容就绪后平滑淡入上移并联动顶部进度光条 #fwNavBar；首页矩阵 4 行错峰入场，折叠面板、图片与弹窗柔和过渡（无 backdrop-filter / content-visibility / 悬停位移，兼容 prefers-reduced-motion）；统一优化顶栏、侧栏、卡片层次、搜索框聚焦光晕与圆润暗色滚动条。", "Smooth Category Transitions & UI Polish: Fixed async category pages animating before content loaded, added a top navigation sheen bar (#fwNavBar), staggered home matrix entrance, and smooth reveals for collapsibles/images/dialogs (WebView2-safe, respects prefers-reduced-motion). Polished header, sidebars, card depth, input focus glow, and rounded dark scrollbars."],
+ ["魚叉製作配方框與材料全鏈路跳轉：5 支製作類魚叉改用官方棋盤格配方框（等級需求、離線材料圖示、突變著色前綴與 0 C$ 價格）；全部 9 種配方材料均可站內直跳（浮木與大鰭魷魚跳魚類詳情、倒刺/毒刺矛頭跳物品詳情，並新增骨頭碎片、甲殼板、打撈廢鐵、遠古骸骨、輝光稜鏡鱗片 5 個深海材料離線詳情頁，含 13 種掉落魚類機率表與魚叉反鏈）。","鱼叉制作配方框与材料全链路跳转：5 支制作类鱼叉改用官方棋盘格配方框（等级需求、离线材料图标、突变着色前缀与 0 C$ 价格）；全部 9 种配方材料均可站内直跳（浮木与大鳍鱿鱼跳鱼类详情、倒刺/毒刺矛头跳物品详情，并新增骨头碎片、甲壳板、打捞废铁、远古骸骨、辉光棱镜鳞片 5 个深海材料离线详情页，含 13 种掉落鱼类概率表与鱼叉反链）。","Spear Crafting Recipe Box & Material Links: Upgraded all 5 crafted spears to the official checkered recipe box (level requirement, offline ingredient icons, colored mutation prefixes, and 0 C$ price). All 9 ingredients link in-app—Driftwood and Bigfin Squid to fish details, Barbed/Poisonous Spearhead to item details, plus 5 new offline detail pages (Bone Shard, Chitin Plate, Salvage Scrap, Ancient Bone, Radiant Prism Scale) with 13 fish drop rates and spear back-links."],
+ ["魚叉詳情頁 1:1 還原官方板塊與配色：補齊棋盤格「概述」描述框與官方多段說明、全部 9 支有技能魚叉的「技能與被動」框（含官方突變配色直跳、收益與機制）；為 11/14 支魚叉補齊官方位置圖（購買/圖鑑 6 支 + 製作類鍛造台位置圖），補齊穩固魚叉趣聞，並重構底部 Spear Navbox 導覽欄（外層可折疊、菜單配色圓角卡片與單行 5 卡排布）。","鱼叉详情页 1:1 还原官方板块与配色：补齐棋盘格「概述」描述框与官方多段说明、全部 9 支有技能鱼叉的「技能与被动」框（含官方突变配色直跳、收益与机制）；为 11/14 支鱼叉补齐官方位置图（购买/图鉴 6 支 + 制作类锻造台位置图），补齐稳固鱼叉趣闻，并重构底部 Spear Navbox 导航栏（外层可折叠、菜单配色圆角卡片与单行 5 卡排布）。","Wiki-Style Spear Detail Sections & Navbox: Added the checkered Overview description box and official paragraphs, checkered Ability cards for all 9 spears with abilities (colored clickable mutations, money, mechanics, and unique effects), official Location Context images for 11/14 spears (6 purchase/bestiary + crafting anvil), Steady Spear trivia, and the official colored Spear Navbox (collapsible master header and 5-card single-row Crafting grid)."],
+ ["替換全部 17 張魚叉圖片為官方高清透明 WebP（fork0–13、forkflimsy、forkhero、forklost）：取代原本模糊帶暗底與偏右留白的 62–84×41–44 縮圖（如骨製魚叉 76×44 → 100×440），並最佳化資訊框豎向置中與陰影效果。","替换全部 17 张鱼叉图片为官方高清透明 WebP（fork0–13、forkflimsy、forkhero、forklost）：取代原本模糊带暗底与偏右留白的 62–84×41–44 缩略图（如骨制鱼叉 76×44 → 100×440），并优化信息框竖向居中与阴影效果。","Upgraded All 17 Spear Images to HD Transparent WebP: Replaced blurry dark-boxed 62–84×41–44 thumbnails (e.g., Bone Lance 76×44 → 100×440) along with forkflimsy, forkhero, and forklost, and refined infobox vertical centering and drop shadow."],
+ ["版本號升級至 v1.2.1 Alpha3：同步更新視窗標題列、頁面標題、更新日誌徽章與可執行檔版本資訊；並補齊深海材料詳情頁（forkmat）的返回歷史還原分支。", "版本号升级至 v1.2.1 Alpha3：同步更新窗口标题栏、页面标题、更新日志徽章与可执行文件版本信息；并补齐深海材料详情页（forkmat）的返回历史还原分支。", "Bumped Version to v1.2.1 Alpha3: Updated window title, page title, changelog badge, and executable version metadata, and fixed Back-history restoration for The Deep material pages (forkmat)."]
+ ]],
  ['v1.2.1 Alpha2','2026-12-19',[
+ ["「魚矛」更名為「魚叉」，與「魚叉槍」分開顯示。補上冰錐魚叉，共收錄 14 支。可依地點、來源和取得狀態篩選，按欄位排序或搜尋中英文名稱。", "“鱼矛”更名为“鱼叉”，与“鱼叉枪”分开显示。补上冰锥鱼叉，共收录 14 支。可按地点、来源和获取状态筛选，点击表头排序或搜索中英文名称。", "Renamed the Chinese Spears category and kept Harpoon Guns separate. Added Icicle Impaler for a total of 14 spears. Search in Chinese or English, filter by location, source or availability, and sort by column."],
+ ["魚叉詳情新增目錄、屬性、取得方式、配色及版本連結。可從底部分組切換魚叉。簡易魚叉另附購買位置圖及設計由來。", "鱼叉详情新增目录、属性、获取方式、配色和版本链接。可从底部分组切换鱼叉。简易鱼叉另附购买位置图和设计来历。", "Spear entries now include contents, stats, acquisition details, colors, release links and grouped navigation. Flimsy Spear also includes a location image and design trivia."],
+ ["頂部新增返回鍵，可逐層返回。修正首頁 8 個天氣與地點按鈕誤開魚類圖鑑的問題，並統一入口與詳情標題。", "顶部新增返回键，可逐层返回。修复首页 8 个天气和地点按钮误开鱼类图鉴的问题，并统一入口与详情标题。", "Added a Back button to the top bar. All eight home weather and location shortcuts now open the matching local entries with consistent titles."],
+ ["新手攻略新增 32 支魚竿的互動路線圖、6 個釣魚技巧頁籤、14 步進階指南及賺錢和練級釣點表。修正路線圖標題遮住搜尋欄的問題。", "新手攻略新增 32 支鱼竿的交互路线图、6 个钓鱼技巧页签、14 步进阶指南，以及赚钱和练级钓点表。修复路线图标题遮挡搜索栏的问题。", "The progression guide now includes an interactive 32-rod chart, six fishing tabs, 14 steps and spot recommendations for money and XP. Fixed the chart title overlapping the search bar."],
+ ["修正突變屬性表中 7 個附魔與天氣連結。「閃亮」和「閃光」迷你活動可分別查看機率，返回時保留表格位置。", "修复突变属性表中 7 个附魔和天气链接。“闪亮”和“闪光”迷你活动可分别查看概率，返回时保留表格位置。", "Fixed seven enchantment and weather links in the mutation table. Shiny and Sparkling mini-events have separate entries. Going back restores the table position."],
+ ["安卓版同步更新離線資料，調整小螢幕的頂欄、表格和魚叉詳情，系統返回鍵支援逐層返回。", "安卓版同步更新离线资料，调整小屏幕上的顶栏、表格和鱼叉详情，系统返回键支持逐层返回。", "Updated the Android offline content and adapted the toolbar, tables and spear pages for small screens. The system Back button now follows navigation history."],
+ ["突變頁的兩張屬性表補上 173 處文字配色。魚竿、附魔、天氣與狀態效果名稱依 Wiki 顯示單色、漸層或描邊，加成數值維持白色。", "突变页的两张属性表补上了 173 处文字配色。鱼竿、附魔、天气和状态效果名称按 Wiki 显示单色、渐变或描边，加成数值保持白色。", "Restored color at 173 points in both attribute tables. Rods, enchantments, weather and status effects use Wiki colors, gradients and outlines. Bonus values stay white."],
+ ["407 種突變在清單、搜尋結果和詳情標題中顯示各自的配色。深色名稱加上細描邊，方便閱讀。", "407 种突变在列表、搜索结果和详情标题中显示各自的配色。深色名称加上细描边，方便阅读。", "All 407 mutations now use their own colors in lists, search results and detail headings. Dark names have a thin outline."],
+ ["突變清單支援依類型、來源、優先級、鑑定條件和隨機屬性組合篩選。可搜尋中英文名稱、點選欄位標題排序，或一鍵重設。", "突变列表支持按类型、来源、优先级、鉴定条件和随机属性组合筛选。可搜索中英文名称、点击表头排序，或一键重置。", "Filter mutations by type, source, priority, appraisal and randomized attributes. Search Chinese or English names, sort by column or reset all filters."],
+ ["突變表格預設顯示七欄。點選表頭右側的箭頭即可展開來源欄。更新歷史可獨立捲動，點選彩色突變名稱即可開啟本機詳情。", "突变表格默认显示七列。点击表头右侧的箭头即可展开来源列。更新历史可独立滚动，点击彩色突变名称即可打开本地详情。", "The mutation table shows seven columns by default. Use the header arrow to show sources. Scroll through change history independently and select a colored mutation name to open its offline entry."],
+ ['修正魚餌連結與魚竿篩選返回問題，補上離線分類圖示。','修复鱼饵链接与鱼竿筛选返回问题，补上离线分类图标。','Fixed bait links, rod filter restoration and offline icons.'],
+ ['視窗標題列與頁面標題更新為「Fisch Wiki Desktop v1.2.1 Alpha2」。','窗口标题栏与页面标题更新为「Fisch Wiki Desktop v1.2.1 Alpha2」。','Updated the window title bar and page title to "Fisch Wiki Desktop v1.2.1 Alpha2".'],
+ ['魚類圖鑑底部新增「更新歷史」滾動框：彙整本地 102 個版本的魚類改動（vCats），附帶 22×22 離線魚類圖示、可點擊魚名與版本標題，並依語言快取避免篩選或翻頁時重複渲染。','鱼类图鉴底部新增「更新历史」滚动框：汇总本地 102 个版本的鱼类改动（vCats），附带 22×22 离线鱼类图标、可点击鱼名与版本标题，并按语言缓存避免筛选或翻页时重复渲染。','Added a scrollable Change History box below the Fish catalog aggregating 102 local versions (vCats) with 22×22 offline fish icons, clickable fish names and version headers, and per-language caching for smooth filtering and pagination.'],
+ ['魚竿頁面底部新增官方「Gallery」圖集與「更新歷史」滾動框：內建 3 張透明底離線 PNG 示意圖（含行內釣竿連結），並彙整 93 個版本的魚竿改動，附帶 22×22 離線魚竿圖示與活動專屬魚竿標題排版最佳化。','鱼竿页面底部新增官方「Gallery」图集与「更新历史」滚动框：内置 3 张透明底离线 PNG 示意图（含行内钓竿链接），并汇总 93 个版本的鱼竿改动，附带 22×22 离线鱼竿图标与活动专属鱼竿标题排版优化。','Added the official Gallery section (3 bundled transparent offline PNGs with inline rod links) and a scrollable 93-version Change History box with 22×22 offline rod icons and cleaned event-exclusive headers below the Fishing Rods page.'],
+ ['修復魚竿頁面突變配色發白並完成全部 287 支魚竿清查：移除導致 42 種淺色／粉彩突變過曝發白的全局 brightness(1.55) 濾鏡，改為暗色智慧提亮（liftDarkHex）並修正多色漸層文字渲染；同時補齊 Lullaby、Precision Rod、Remembrance 與 Seasons Rod（春／秋／冬）漏色。','修复鱼竿页面突变配色发白并完成全部 287 支鱼竿排查：移除导致 42 种浅色／粉彩突变过曝发白的全局 brightness(1.55) 滤镜，改为暗色智能提亮（liftDarkHex）并修正多色渐变文字渲染；同时补齐 Lullaby、Precision Rod、Remembrance 与 Seasons Rod（春／秋／冬）漏色。','Fixed washed-out mutation colors across all 287 rods: removed the global brightness(1.55) filter that turned 42 pale/pastel mutations white, replaced it with targeted dark-color lifting (liftDarkHex) and proper multi-color gradient rendering, and fixed uncolored entries on Lullaby, Precision Rod, Remembrance, and Seasons Rod (Spring/Autumn/Winter).'],
+ ['修復魚餌頁面（Bait）保留率與效率表來源無法跳轉，以及「異域（Exotic）」彩虹漸層文字隱身的問題：妖精釣線、大比目魚魚叉、憤怒的手套、多謀竿與刮傷等來源皆可站內直跳對應詳情或附魔條目；彩虹漸層文字改套用至行內 span，避免儲存格與按鈕裁切。','修复鱼饵页面（Bait）保留率与效率表来源无法跳转，以及「异域（Exotic）」彩虹渐变文字隐身的问题：妖精钓线、大比目鱼鱼叉、愤怒的手套、多谋竿与刮伤等来源均可站内直跳对应详情或附魔条目；彩虹渐变文字改套用至行内 span，避免单元格与按钮裁切。','Fixed non-clickable source links in Bait Preservation & Effectiveness tables (Leprechaun Line, Halibut Harpoon, Angler\'s Glove, Resourceful Rod, Scrapper) so every entry jumps in-app, and fixed invisible Exotic rainbow gradient text by applying gradients strictly to inline spans.'],
  ['魚餌頁面（Bait）1:1 依照官方 Wiki 實機截圖重構：包含右側白色魚餌圖示資訊框與紫色分類提示、可折疊魚餌箱價格矩陣（綠/黃/紅）、保留率與效率表（正白負紅、來源配色）、6 分頁屬性切換列（偏好幸運 / 通用幸運 / 韌性 / 誘餌速度 / 干擾度 / 特殊效果）、3 欄無偏好魚類清單、完整 4 行篩選欄（稀有度 / 箱子 / 來源 / 搜尋）與整列稀有度底色可排序大表，以及 53 版本可點擊更新歷史盒。','鱼饵页面（Bait）1:1 依照官方 Wiki 实机截图重构：包含右侧白色鱼饵图标信息框与紫色分类提示、可折叠鱼饵箱价格矩阵（绿/黄/红）、保留率与效率表（正白负红、来源配色）、6 分页属性切换栏（偏好幸运 / 通用幸运 / 韧性 / 诱饵速度 / 干扰度 / 特殊效果）、3 栏无偏好鱼类列表、完整 4 行筛选栏（稀有度 / 箱子 / 来源 / 搜索）与整行稀有度底色可排序大表，以及 53 版本可点击更新历史盒。','Rebuilt the Bait wiki page 1:1 from live Fischipedia screenshots: clean Infobox with purple Category:Bait box, collapsible green/yellow/red Crate Prices matrix, Preservation & Effectiveness tables with exact source colors and red negative values, 6-tab Bait Stats switcher, 3-column 0-favoring-fish list, full 4-row filter bar (Rarity / Crates / Source / Search) with rarity-tinted sortable rows, and scrollable 53-version Change History.'],
  ['修復點擊攻略表圖示會誤開舊版簡陋頁面：在 openPageEntry 中將魚類（pi=0）、魚竿（pi=1）與突變（pi=4）統一導向對應的完整詳情頁，避免點擊圖示或表格列時跳出不含更新歷史與獲取分頁的舊模板。','修复点击攻略表图标会误开旧版简陋页面：在 openPageEntry 中将鱼类（pi=0）、鱼竿（pi=1）与突变（pi=4）统一导向对应的完整详情页，避免点击图标或表格行时跳出不含更新历史与获取分页的旧模板。','Fixed clicking an icon/row in the guide table opening the legacy generic page: openPageEntry now redirects Fish (pi=0), Rods (pi=1), and Mutations (pi=4) straight to their full detail views.'],
  ['修復魚類詳情頁缺少遊戲更新日誌的問題：自動整合本地 212 個版本記錄（vCats）、精選補丁說明與活動地點版本關聯，為 1,640+ 種魚類補齊可點擊直達對應補丁的首次加入版本與更新歷史。','修复鱼类详情页缺少游戏更新日志的问题：自动整合本地 212 个版本记录（vCats）、精选补丁说明与活动地点版本关联，为 1,640+ 种鱼类补齐可点击直达对应补丁的首次加入版本与更新历史。','Fixed missing Change History on Fish detail pages by indexing all 212 local version records (vCats), curated patch notes, and event location associations—restoring clickable release versions and changelogs for 1,640+ fish.'],
@@ -3381,6 +4607,8 @@ function drawEntry(){paintEntry();addWikiRefs();cnPaint(view);localContent(view)
 function paintEntry(){
  if(!curEntry)return
  const E=escapeText,external=(u,tx)=>'<a target="_blank" rel="noopener" href="'+E(u)+'">'+tx+' ↗</a>'
+ if(curEntry.k==='forkmat'){paintForkMat(curEntry);return}
+ if(curEntry.k==='baitref'){paintBaitRef(curEntry);return}
  if(curEntry.k==='rodsource'){paintRodSource(curEntry);return}
  if(curEntry.k==='rodpatch'){paintRodPatch(curEntry);return}
  if(curEntry.k==='vh'){drawVersionHistory();return}
@@ -3390,11 +4618,12 @@ function paintEntry(){
   const title=ui('軟體更新日誌','软件更新日志','App Changelog')
   document.getElementById('mutCategories')?.remove()
   $('#right').insertAdjacentHTML('afterbegin','<div class="panel" id="mutCategories"><b>'+E(title)+'</b><button onclick="reset(9)">'+ico('house')+ui('返回首頁','返回首页','Home')+'</button><button onclick="reset(0)">'+ico('fish')+local(names[0])+'</button><button onclick="reset(1)">'+ico('rod')+local(names[1])+'</button></div>')
-  const itemsHtml=APP_CHANGELOG.map(([ver,dt,list],idx)=>'<div class="logCard"><div class="logHdr"><span class="logVer">'+E(ver)+'</span>'+(idx===0?'<span class="logNew">'+ui('目前版本','当前版本','Current')+'</span>':'')+'<span class="logDate">'+E(dt)+'</span></div>'+'<ul>'+(idx===1?fixes121.concat(list):list).map(x=>'<li>'+E(x[li])+'</li>').join('')+'</ul></div>').join('')
-  view.innerHTML='<div class="mutTop"><button onclick="closeMutation()">← '+ui('返回','返回','Back')+'</button><button onclick="reset(9)">'+ui('首頁','首页','Home')+'</button><span></span><span class="logBadge">Fisch Wiki v1.2.1 Alpha2</span></div>'+
+  const itemsHtml=APP_CHANGELOG.map(([ver,dt,list],idx)=>'<div class="logCard"><div class="logHdr"><span class="logVer">'+E(ver)+'</span>'+(idx===0?'<span class="logNew">'+ui('目前版本','当前版本','Current')+'</span>':'')+'<span class="logDate">'+E(dt)+'</span></div>'+'<ul>'+(ver==='v1.2.1 Alpha1'?fixes121.concat(list):list).map(x=>'<li>'+E(x[li])+'</li>').join('')+'</ul></div>').join('')
+  view.innerHTML='<div class="mutTop"><button onclick="closeMutation()">← '+ui('返回','返回','Back')+'</button><button onclick="reset(9)">'+ui('首頁','首页','Home')+'</button><span></span><span class="logBadge" data-keep="1">Fisch Wiki Desktop '+E(APP_VER)+'</span></div>'+
   '<h1 tabindex="-1">'+ico('history')+E(title)+'</h1>'+
   '<div class="mutNote">'+ui('本頁記錄 Fisch Wiki 桌面版的版本迭代與功能修復。','本页记录 Fisch Wiki 桌面版的版本迭代与功能修复。','Release notes and fixes for Fisch Wiki Desktop.')+'</div>'+
-  '<div class="logCredit">'+ui('作者：','作者：','Author: ')+'<a href="https://github.com/m1LL10N-Project/Fisch-Wiki-Desktop" target="_blank" rel="noopener" title="https://github.com/m1LL10N-Project/Fisch-Wiki-Desktop"><strong>@m1LL10N</strong></a></div><div class="logList">'+itemsHtml+'</div>'
+  '<div class="logBar"><div class="logUpdGrp"><button type="button" id="updCheckBtn" onclick="checkAppUpdate(true)"></button><span id="updStatus" data-keep="1"></span></div><div class="logCredit">'+ui('作者：','作者：','Author: ')+'<a href="https://github.com/m1LL10N-Project/Fisch-Wiki-Desktop" target="_blank" rel="noopener" title="https://github.com/m1LL10N-Project/Fisch-Wiki-Desktop"><strong>@m1LL10N</strong></a></div></div><div class="logList">'+itemsHtml+'</div>'
+  syncUpdUi()
   return
  }
  if(curEntry.k==='d'){
@@ -3451,12 +4680,13 @@ function paintEntry(){
  }
  const pi=curEntry.pi,idx=curEntry.idx
  if(pi===2){drawBaitEntry(idx);return}
+ if(pi===5&&getPageItems(5)[idx]?.fork!=null){forkDetail(getPageItems(5)[idx]);return}
  if(pi===7){drawLocationEntry(idx);return}
  const list=getPageItems(pi),it=list[idx]
  if(!it)return
  const prevIdx=(idx+list.length-1)%list.length,nextIdx=(idx+1)%list.length
- const heading=local(names[pi]),trNm=L===2?it.name:tr(it.name)
- const title=L===2?it.name:trNm
+ const homeKey=(pi===7?[0,1,2,3]:pi===9?[33,34,35,36]:[]).find(k=>en[k]===it.name);const heading=local(names[pi]),trNm=homeKey!==undefined?t(homeKey):L===2?it.name:tr(it.name)
+ const title=L===2?it.name:it.boost?({'Shiny Mini Event':ui('閃亮迷你活動','闪亮迷你活动',''),'Sparkling Mini Event':ui('閃光迷你活動','闪光迷你活动',''),'Santa Affix':ui('聖誕老人詞綴','圣诞老人词缀',''),'Festive Affix':ui('節日詞綴','节日词缀','')}[it.name]||trNm):trNm
  const url=it.url||'https://fischipedia.org/wiki/'+encodeURIComponent(it.name.replaceAll(' ','_'))
  const pic=it.img?'<img class="mutPic" src="'+E(it.img)+'" alt="'+E(title)+'">':'<div class="paletteOnly">'+ico(pictos[pi])+'</div>'
  const shortF=[],longF=[]
@@ -3471,7 +4701,7 @@ function paintEntry(){
  }
  const relM=relatedMutations(it.name)
  const relHtml=relM.length?'<h2>'+ui('相關突變','相关突变','Related mutations')+'</h2><div class="relChips">'+relM.map(k=>'<button type="button" class="howLink" data-mut="'+k+'">'+ico('dna')+mutStyled(k,E(mName(mutations[k])))+'</button>').join('')+'</div>':''
- const introTxt=shortF.length?shortF.slice(0,3).map(([lb,tx])=>translation(lb)+'：'+(L===2?tx:tr(tx))).join(' · '):(it.section?translation(it.section):heading)
+ const introTxt=it.boost?it.boost[L]:shortF.length?shortF.slice(0,3).map(([lb,tx])=>translation(lb)+'：'+(L===2?tx:tr(tx))).join(' · '):(it.section?translation(it.section):heading)
  document.getElementById('mutCategories')?.remove()
  $('#right').insertAdjacentHTML('afterbegin','<div class="panel" id="mutCategories"><b>'+ui('分類','分类','Categories')+'</b><button onclick="reset('+jump(pi)+')">'+E(heading)+'</button>'+external(url,ui('查看原頁','查看原页','Source'))+'</div>')
  view.innerHTML='<div class="mutTop"><button onclick="closeMutation()">← '+ui('返回','返回','Back')+'</button><button onclick="reset('+jump(pi)+')">'+E(heading)+'</button><span></span><button onclick="openPageEntry('+pi+','+prevIdx+',null,false)">‹ '+ui('上一個','上一个','Prev')+'</button><button onclick="openPageEntry('+pi+','+nextIdx+',null,false)">'+ui('下一個','下一个','Next')+' ›</button></div>'+
@@ -3482,6 +4712,13 @@ function paintEntry(){
  if(pi!==3)loadWikiLive(url)
 }
 function drawMutation(){paintMutation();addWikiRefs();cnPaint(view);localContent(view)}
+function wikiTint(i,text){
+ const cs=mutations[i].colors
+ const stroke=[18,19,40,41,53,75,125,154,179,260,272,348,391,396].includes(i)
+ const outline=stroke?'0.65px white':cs.some(c=>liftDarkHex(c)!==c)?'0.45px #d9ebffbb':'0 transparent'
+ const style=cs.length===1?'color:'+cs[0]+'!important':'background-image:linear-gradient(90deg,'+cs.join(',')+');background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;color:'+cs.at(-1)
+ return '<span class="wikiTint" style="'+style+';-webkit-text-stroke:'+outline+';paint-order:stroke fill">'+text+'</span>'
+}
 function paintMutation(){
  const i=selected,m=mutations[i],f=m.fields,E=escapeText
  const heading=ui('突變','突变','Mutations')
@@ -3500,12 +4737,12 @@ function paintMutation(){
  const changes=m.hist.map(([v,items])=>'<div><b>'+versionLink(v,v.replace(/^Version /,ui('版本 ','版本 ','Version ')))+'</b><ul>'+items.map(x=>'<li>'+mt(x)+'</li>').join('')+'</ul></div>').join('')
  const external=(u,text)=>'<a target="_blank" rel="noopener" href="'+u+'">'+text+' ↗</a>'
  view.innerHTML='<div class="mutTop"><button onclick="closeMutation()">← '+ui('返回','返回','Back')+'</button><button onclick="reset(14)">'+heading+'</button><span></span><button onclick="openMutation('+(i+406)%407+',null,false)">‹ '+ui('上一個','上一个','Prev')+'</button><button onclick="openMutation('+(i+1)%407+',null,false)">'+ui('下一個','下一个','Next')+' ›</button></div>'+
- '<h1 tabindex="-1">'+title+'</h1><div class="mutLinks"><strong>'+ui('條目','条目','Page')+'</strong>'+external(url.replace('/wiki/','/wiki/Talk:'),ui('討論','讨论','Discussion'))+'<span></span>'+external(url,ui('查看原文','查看原文','Source'))+external(url+'?action=history',ui('編輯記錄','编辑记录','History'))+'</div>'+
- '<div class="mutNote">'+note+'</div><div class="mutLayout"><div class="mutAside"><h3>'+title+'</h3>'+pic+'<small>'+(m.art?ui('突變外觀示例','突变外观示例','Appearance preview'):previewLabel(i)+' · '+ui('以大口黑鱸為例','以大口黑鲈为例','Largemouth Bass'))+'</small><dl>'+
+ '<h1 tabindex="-1">'+wikiTint(i,title)+'</h1><div class="mutLinks"><strong>'+ui('條目','条目','Page')+'</strong>'+external(url.replace('/wiki/','/wiki/Talk:'),ui('討論','讨论','Discussion'))+'<span></span>'+external(url,ui('查看原文','查看原文','Source'))+external(url+'?action=history',ui('編輯記錄','编辑记录','History'))+'</div>'+
+ '<div class="mutNote">'+note+'</div><div class="mutLayout"><div class="mutAside"><h3>'+wikiTint(i,title)+'</h3>'+pic+'<small>'+(m.art?ui('突變外觀示例','突变外观示例','Appearance preview'):previewLabel(i)+' · '+ui('以大口黑鱸為例','以大口黑鲈为例','Largemouth Bass'))+'</small><dl>'+
  fact(ui('類型','类型','Type'),mx(f.Type))+fact(ui('來源','来源','Source'),sources)+fact(ui('售價倍數','售价倍数','Value'),f.Value)+fact(ui('優先級','优先级','Priority'),f.Priority||'0')+fact(ui('可透過鑑定取得','可通过鉴定获得','Appraisable'),appraise)+fact(ui('可出現在游動魚上','可出现在游动鱼上','Roams'),f.Roams&&mx(f.Roams))+fact(ui('游動速度','游动速度','Speed'),f.Speed)+fact(ui('隨機外觀','随机外观','Randomized'),f.Randomized)+'</dl>'+(m.art?'<h3>'+ui('文字配色','文字配色','Text colors')+'</h3><div class="mutColors">'+colors+'</div>':'')+'</div>'+
- '<div class="mutCopy"><div class="mutIntro">'+introFor(i,m)+'</div>'+(L===2?'':'<details><summary>'+ui('查看英文介紹','查看英文介绍','Introduction')+'</summary>'+E(m.intro.join(' '))+'</details>')+
+ '<div class="mutCopy"><div class="mutIntro">'+introFor(i,m).replace(title,()=>wikiTint(i,title))+'</div>'+(L===2?'':'<details><summary>'+ui('查看英文介紹','查看英文介绍','Introduction')+'</summary>'+E(m.intro.join(' '))+'</details>')+
  '<h2>'+ui('怎麼取得','怎么获得','Obtainment')+'</h2><ul class="methods">'+how+'</ul>'+(m.rate!=='✗'&&f.Appraisable==='No'?'<div class="mutNote">'+ui('總表曾列出鑑定機率 ','总表曾列出鉴定概率 ','Overview lists ')+E(m.rate)+ui('，但詳情頁標為不可鑑定，請留意活動限制。','，但详情页标为不可鉴定，请留意活动限制。','; detail page marks it unavailable. Check event restrictions.')+'</div>':'')+
- '<h2>'+ui('更新記錄','更新记录','Change history')+'</h2>'+ui('首次加入遊戲：','首次加入游戏：','Released in ')+external('https://fischipedia.org/wiki/Version_'+release,ui('版本 ','版本 ','Version ')+release)+'<div class="mutHistory">'+(changes||'<div>'+ui('原站沒有列出其他更新。','原站没有列出其他更新。','No further changes listed.')+'</div>')+'</div></div></div>'
+ '<h2>'+ui('更新記錄','更新记录','Change history')+'</h2>'+ui('首次加入遊戲：','首次加入游戏：','Released in ')+versionLink(release,ui('版本 ','版本 ','Version ')+release)+'<div class="mutHistory">'+(changes||'<div>'+ui('原站沒有列出其他更新。','原站没有列出其他更新。','No further changes listed.')+'</div>')+'</div></div></div>'
 }
 
 const SEASON_SEC=34560
@@ -3714,19 +4951,733 @@ document.addEventListener('click',e=>{
  if(dlg&&dlg.open&&e.target===dlg)dlg.close()
 })
 
-tab=9;init()
+new MutationObserver(records=>{
+ for(const r of records)for(const el of r.addedNodes)if(el.nodeType===1){
+  const imgs=el.matches('img[src^="media/category"]')?[el]:el.querySelectorAll('img[src^="media/category"]')
+  for(const im of imgs)im.title=ui('分類圖示，未收錄原圖','分类图标，未收录原图','Category icon, original unavailable')
+ }
+}).observe(document.body,{childList:true,subtree:true})
+const appPages=[]
+function rememberPage(next,back){
+ if(next===9){appPages.length=0;return}
+ if(back||next===tab&&selected<0&&!curEntry)return
+ if(curEntry||selected>=0)pushCur()
+ appPages.push({tab,reading,page,rodState,fGrp,fRar,fTime,fWea,fSea,overviewBack,query:q.value,place:place.value,bait:bait.value,scroll:window.scrollY,origin:originScroll,stack:detailStack.slice()})
+ if(appPages.length>40)appPages.shift()
+}
+function appBack(){
+ if(detail.open){detail.close();return}
+ if(selected>=0||curEntry){closeMutation();return}
+ if(overviewBack){backToOverview();return}
+ const last=appPages.pop()
+ if(!last){if(tab!==9)reset(9);return}
+ ;({tab,reading,page,rodState,fGrp,fRar,fTime,fWea,fSea,overviewBack}=last)
+ q.value=last.query;place.value=last.place;bait.value=last.bait
+ render(true)
+ const token=sequence
+ if(last.stack.length){
+ detailStack=last.stack;curEntry={k:'restore'};closeMutation();originScroll=last.origin
+ }
+ const restore=()=>{if(sequence===token)window.scrollTo(0,last.scroll)}
+ restore();requestAnimationFrame(restore)
+}
+function syncBack(){
+ const b=document.getElementById('appBack')
+ if(!b)return
+ b.disabled=tab===9&&!curEntry&&selected<0&&!detail.open
+ const label=ui('返回','返回','Back')
+ b.title=label+' (Alt + ←)';b.setAttribute('aria-label',label)
+ b.lastElementChild.textContent=label
+}
+const backButton=document.createElement('button')
+backButton.type='button';backButton.id='appBack'
+backButton.innerHTML='<svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7-7-7 7 7 7"/></svg><span></span>'
+backButton.onclick=appBack
+document.querySelector('header>div').prepend(backButton)
+
+tab=9;init();syncBack()
 setInterval(updateSeasonTimers,1000)
 
-function localNotice(){
- const label=document.getElementById('localLabel')
- label.textContent=ui('軟體更新日誌','软件更新日志','App Changelog')
- label.title=ui('點擊查看軟體更新日誌','点击查看软件更新日志','Click to view App Changelog')
+const APP_VER='v1.2.1 Alpha3'
+const APP_REPO_BASE='https://github.com/m1LL10N-Project/Fisch-Wiki-Desktop'
+const APP_RELEASES_API='https://api.github.com/repos/m1LL10N-Project/Fisch-Wiki-Desktop/releases?per_page=3'
+const APP_RELEASES_FALLBACK='https://ungh.cc/repos/m1LL10N-Project/Fisch-Wiki-Desktop/releases'
+const APP_RELEASES_PAGE=APP_REPO_BASE+'/releases'
+const APP_DL_PREFIX=APP_REPO_BASE+'/releases/download/'
+const APP_UPD_DAY=86400000
+let _updChecking=false,_updState=null,_updLatest=null
+function parseAppVer(raw,fallbackBase){
+ const s=String(raw||'').trim()
+ const bm=s.match(/v?(\d+)\.(\d+)(?:\.(\d+))?(?:\.(\d+))?/i)
+ const hasBase=!!bm
+ const nums=bm?[+bm[1],+bm[2],+(bm[3]||0),+(bm[4]||0)]:(fallbackBase?fallbackBase.slice():[0,0,0,0])
+ const pm=s.match(/\b(alpha|beta|rc|pre|dev)[\s._-]*(\d*)/i)
+ const rank=pm?({dev:0,alpha:1,pre:2,beta:2,rc:3}[pm[1].toLowerCase()]??1):4
+ const pn=pm&&pm[2]?+pm[2]:0
+ return {nums,pre:rank,pn,hasBase,hasPre:!!pm}
 }
-lang.addEventListener('change',()=>{localNotice();updateSeasonTimers()});localNotice()
+function getRelExeAsset(rel){
+ const assets=Array.isArray(rel?.assets)?rel.assets:[]
+ const hit=assets.find(a=>{
+  const u=String(a?.browser_download_url||a?.downloadUrl||'')
+  const n=String(a?.name||u.split('/').pop()||'')
+  return /\.exe$/i.test(n)&&u.startsWith(APP_DL_PREFIX)
+ })
+ if(!hit)return null
+ const url=String(hit.browser_download_url||hit.downloadUrl||'')
+ const name=String(hit.name||decodeURIComponent(url.split('/').pop()||'')).trim()
+ return {name,url,size:+hit.size||0}
+}
+function normalizeRel(r){
+ if(!r||typeof r!=='object')return null
+ const tag=String(r.tag_name||r.tag||'').trim()
+ const assets=(Array.isArray(r.assets)?r.assets:[]).map(a=>{
+  const url=String(a?.browser_download_url||a?.downloadUrl||'')
+  if(!url.startsWith(APP_DL_PREFIX))return null
+  const nm=String(a?.name||decodeURIComponent(url.split('/').pop()||'')).trim()
+  return {name:nm,browser_download_url:url,size:+a?.size||0}
+ }).filter(Boolean)
+ const htmlUrl=String(r.html_url||'').startsWith(APP_REPO_BASE+'/')
+  ?r.html_url
+  :(tag?APP_RELEASES_PAGE+'/tag/'+encodeURIComponent(tag):APP_RELEASES_PAGE)
+ return {
+  tag_name:tag,
+  name:String(r.name||tag||'').trim(),
+  draft:!!r.draft,
+  prerelease:!!r.prerelease,
+  published_at:String(r.published_at||r.publishedAt||''),
+  html_url:htmlUrl,
+  body:String(r.body??r.markdown??''),
+  assets
+ }
+}
+function extractRelVer(rel){
+ const localBase=parseAppVer(APP_VER).nums
+ const asset=getRelExeAsset(rel)
+ const cands=[rel?.name,rel?.tag_name,asset?.name].filter(Boolean)
+ for(const c of cands){
+  const p=parseAppVer(c)
+  if(p.hasBase){
+   if(rel?.prerelease&&p.pre===4)p.pre=3
+   return p
+  }
+ }
+ const t=parseAppVer(rel?.tag_name||rel?.name||'',localBase)
+ if(rel?.prerelease&&t.pre===4)t.pre=3
+ return t
+}
+function compareAppVer(a,b){
+ for(let i=0;i<Math.max(a.nums.length,b.nums.length);i++){
+  const d=(a.nums[i]||0)-(b.nums[i]||0)
+  if(d)return d
+ }
+ if(a.pre!==b.pre)return a.pre-b.pre
+ return (a.pn||0)-(b.pn||0)
+}
+function isNewerAppVer(rel,local=APP_VER){
+ if(!rel)return false
+ return compareAppVer(extractRelVer(rel),parseAppVer(local))>0
+}
+function fmtUpdBytes(n){
+ if(!n)return ''
+ return (n/1048576).toFixed(1)+' MB'
+}
+function getRelLabel(rel){
+ const n=String(rel?.name||'').trim().replace(/^Fisch\s+Wiki\s+Desktop\s+/i,'')
+ const t=String(rel?.tag_name||'').trim()
+ return n||t||'New Release'
+}
+function renderUpdNotes(body){
+ const E=escapeText
+ const lines=String(body||'').replace(/\r\n/g,'\n').split('\n')
+ const out=[];let ul=[]
+ const flush=()=>{if(ul.length){out.push('<ul>'+ul.join('')+'</ul>');ul=[]}}
+ for(const raw of lines){
+  const ln=raw.trim()
+  if(!ln){flush();continue}
+  const bm=ln.match(/^(?:[•·\-*+])\s*(.+)$/)
+  if(bm){ul.push('<li>'+E(bm[1])+'</li>')}
+  else{flush();out.push('<p>'+E(ln)+'</p>')}
+ }
+ flush()
+ return out.length?out.join(''):'<p class="updEmpty">'+ui('此版本未填寫更新說明。','此版本未填写更新说明。','No release notes provided.')+'</p>'
+}
+function isUpdSkipped(rel){
+ try{return !!rel?.tag_name&&localStorage.getItem('fischUpdateSkipVer')===rel.tag_name}catch(e){return false}
+}
+function syncUpdUi(){
+ const label=document.getElementById('localLabel')
+ const hasNew=!!_updLatest&&!isUpdSkipped(_updLatest)
+ if(label){
+  const txt=ui('軟體更新日誌','软件更新日志','App Changelog')
+  label.innerHTML=escapeText(txt)+(hasNew?'<i class="updBtnDot" aria-hidden="true"></i>':'')
+  label.title=hasNew
+   ?ui('發現新版本：','发现新版本：','Update available: ')+getRelLabel(_updLatest)
+   :ui('點擊查看軟體更新日誌','点击查看软件更新日志','Click to view App Changelog')
+ }
+ const btn=document.getElementById('updCheckBtn')
+ if(btn){
+  btn.disabled=_updChecking
+  btn.innerHTML=_updChecking
+   ?'<span class="updSpin" aria-hidden="true"></span>'+ui('檢查中…','检查中…','Checking...')
+   :ico('sparkles')+ui('檢查更新','检查更新','Check for Updates')+(hasNew?'<i class="updBtnDot" aria-hidden="true"></i>':'')
+ }
+ const st=document.getElementById('updStatus')
+ if(!st)return
+ if(!_updState){
+  if(_updLatest){
+   st.className='updStatus okNew'
+   st.innerHTML='<button type="button" class="updInlineOpen" id="updOpenFoundBtn">'+ui('發現新版本 ','发现新版本 ','New: ')+escapeText(getRelLabel(_updLatest))+'</button>'
+   document.getElementById('updOpenFoundBtn').onclick=()=>openUpdateDialog(_updLatest)
+  }else{st.className='updStatus';st.textContent=''}
+  return
+ }
+ const k=_updState.k
+ if(k==='checking'){st.className='updStatus';st.textContent=ui('正在連線 GitHub Releases…','正在连接 GitHub Releases…','Connecting to GitHub Releases...')}
+ else if(k==='found'){
+  st.className='updStatus okNew'
+  st.innerHTML='<button type="button" class="updInlineOpen" id="updOpenFoundBtn">'+ui('發現新版本 ','发现新版本 ','New: ')+escapeText(getRelLabel(_updState.rel))+(isUpdSkipped(_updState.rel)?ui('（已跳過）','（已跳过）',' (skipped)'):'')+'</button>'
+  document.getElementById('updOpenFoundBtn').onclick=()=>openUpdateDialog(_updState.rel)
+ }
+ else if(k==='latest'){st.className='updStatus ok';st.textContent=ui('✓ 目前已是最新版本（','✓ 当前已是最新版本（','✓ Up to date (')+APP_VER+ui('）','）',')')}
+ else if(k==='empty'){st.className='updStatus warn';st.innerHTML=escapeText(ui('GitHub 暫未發布任何 Release','GitHub 暂未发布任何 Release','No GitHub Releases published yet'))+' · <a href="'+APP_RELEASES_PAGE+'" target="_blank" rel="noopener">Releases ↗</a>'}
+ else if(k==='ratelimit'){st.className='updStatus warn';st.innerHTML=escapeText(ui('API 請求過於頻繁，請稍後再試','API 请求过于频繁，请稍后再试','GitHub API rate limit reached'))+' · <a href="'+APP_RELEASES_PAGE+'" target="_blank" rel="noopener">Releases ↗</a>'}
+ else if(k==='err'){st.className='updStatus err';st.innerHTML=escapeText(ui('檢查失敗：請檢查網路連線','检查失败：请检查网络连接','Check failed: check your connection')+(_updState.msg?' ('+_updState.msg+')':''))+' · <a href="'+APP_RELEASES_PAGE+'" target="_blank" rel="noopener">Releases ↗</a>'}
+}
+function openUpdateDialog(rel){
+ if(!rel)return
+ let dlg=document.getElementById('updateDialog')
+ if(!dlg){dlg=document.createElement('dialog');dlg.id='updateDialog';document.body.appendChild(dlg)}
+ const E=escapeText
+ const verLabel=getRelLabel(rel)
+ const tag=String(rel.tag_name||'').trim()
+ const dt=rel.published_at?String(rel.published_at).slice(0,10):''
+ const relUrl=rel.html_url||APP_RELEASES_PAGE
+ const asset=getRelExeAsset(rel)
+ const dlUrl=asset?asset.url:relUrl
+ const dlTxt=asset
+  ?ui('下載最新版 (.exe)','下载最新版 (.exe)','Download (.exe)')
+  :ui('前往下載頁面 ↗','前往下载页面 ↗','Go to Release ↗')
+ dlg.setAttribute('data-keep','1')
+ dlg.innerHTML=
+  '<div class="thHead"><b>'+ico('sparkles')+ui('發現新版本','发现新版本','Update Available')+'</b><button type="button" class="thClose" id="updCloseX">✕</button></div>'+
+  '<div class="updVers">'+
+   '<span class="updVerPill cur">'+E(APP_VER)+'</span>'+
+   '<span class="updArr">→</span>'+
+   '<span class="updVerPill new">'+E(verLabel)+'</span>'+
+   (tag&&verLabel.toLowerCase()!==tag.toLowerCase()?'<span class="updTag">'+E(tag)+'</span>':'')+
+   (dt?'<span class="updDate">'+E(dt)+'</span>':'')+
+  '</div>'+
+  (asset?'<div class="updAssetMeta">'+ico('package')+'<span>'+E(asset.name)+'</span>'+(asset.size?'<b>'+E(fmtUpdBytes(asset.size))+'</b>':'')+'</div>':'')+
+  '<div class="updNotesLbl">'+ui('更新內容','更新内容','Release Notes')+'</div>'+
+  '<div class="updNotes">'+renderUpdNotes(rel.body)+'</div>'+
+  '<div class="thActions">'+
+   '<button type="button" id="updSkipBtn">'+ui('跳過此版本','跳过此版本','Skip this version')+'</button>'+
+   (asset?'<a class="updExtBtn" href="'+E(relUrl)+'" target="_blank" rel="noopener">'+ui('Release 頁面 ↗','Release 页面 ↗','Release Page ↗')+'</a>':'')+
+   '<button type="button" id="updLaterBtn" class="updLater">'+ui('稍後提醒','稍后提醒','Later')+'</button>'+
+   '<a class="updDlBtn" href="'+E(dlUrl)+'" target="_blank" rel="noopener">'+E(dlTxt)+'</a>'+
+  '</div>'
+ const close=()=>{try{dlg.close()}catch(e){dlg.removeAttribute('open')}}
+ dlg.onclick=e=>{if(e.target===dlg)close()}
+ document.getElementById('updCloseX').onclick=close
+ document.getElementById('updLaterBtn').onclick=close
+ document.getElementById('updSkipBtn').onclick=()=>{
+  if(tag)persist('fischUpdateSkipVer',tag)
+  close();syncUpdUi()
+ }
+ if(!dlg.open){try{dlg.showModal()}catch(e){dlg.setAttribute('open','')}}
+}
+async function fetchWithTimeout(url,ms){
+ const ctrl=new AbortController()
+ const timer=setTimeout(()=>ctrl.abort(),ms)
+ try{
+  return await fetch(url,{signal:ctrl.signal,cache:'no-store',credentials:'omit'})
+ }finally{
+  clearTimeout(timer)
+ }
+}
+async function checkAppUpdate(manual=false){
+ if(_updChecking)return
+ if(!manual){
+  let last=0
+  try{last=Number(localStorage.getItem('fischUpdateLastCheck')||0)}catch(e){}
+  if(last&&Date.now()-last<APP_UPD_DAY)return
+ }
+ _updChecking=true
+ if(manual){_updState={k:'checking'};syncUpdUi()}
+ let gotHttp=false,rateLimited=false,lastErr=null,list=null
+ try{
+  // Primary: official GitHub Releases API (no custom headers to avoid CORS preflight)
+  for(let i=0;i<2;i++){
+   try{
+    const res=await fetchWithTimeout(APP_RELEASES_API,6000)
+    gotHttp=true
+    if(res.ok){
+     const d=await res.json()
+     if(Array.isArray(d)){list=d.map(normalizeRel).filter(Boolean);break}
+    }else if(res.status===403){
+     rateLimited=true;break
+    }else{
+     lastErr=new Error('HTTP '+res.status);break
+    }
+   }catch(e){
+    lastErr=e
+    if(i===0&&e?.name!=='AbortError')await new Promise(r=>setTimeout(r,280))
+   }
+  }
+  // Fallback: ungh.cc read-only GitHub API mirror (bypasses proxy HTTP/2 resets & 403 limits)
+  if(!list){
+   for(let j=0;j<2;j++){
+    try{
+     const res2=await fetchWithTimeout(APP_RELEASES_FALLBACK,8000)
+     gotHttp=true
+     if(res2.ok){
+      const d2=await res2.json()
+      const arr=Array.isArray(d2?.releases)?d2.releases:(Array.isArray(d2)?d2:null)
+      if(arr){list=arr.map(normalizeRel).filter(Boolean);break}
+     }else if(!lastErr){
+      lastErr=new Error('HTTP '+res2.status);break
+     }
+    }catch(e2){
+     if(!lastErr)lastErr=e2
+     if(j===0&&e2?.name!=='AbortError')await new Promise(r=>setTimeout(r,350))
+    }
+   }
+  }
+  if(!list){
+   if(gotHttp)persist('fischUpdateLastCheck',String(Date.now()))
+   if(manual){
+    if(rateLimited)_updState={k:'ratelimit'}
+    else{
+     const m=lastErr?.name==='AbortError'?ui('連線逾時','连接超时','timeout'):(lastErr?.message?.startsWith('HTTP ')?lastErr.message:'')
+     _updState={k:'err',msg:m}
+    }
+   }
+   return
+  }
+  persist('fischUpdateLastCheck',String(Date.now()))
+  const rel=list.find(r=>r&&!r.draft)||null
+  if(!rel){
+   _updLatest=null
+   if(manual)_updState={k:'empty'}
+   return
+  }
+  if(isNewerAppVer(rel,APP_VER)){
+   _updLatest=rel
+   _updState={k:'found',rel}
+   if(manual||!isUpdSkipped(rel))openUpdateDialog(rel)
+  }else{
+   _updLatest=null
+   if(manual)_updState={k:'latest'}
+  }
+ }catch(e){
+  if(manual)_updState={k:'err',msg:e?.name==='AbortError'?ui('連線逾時','连接超时','timeout'):''}
+ }finally{
+  _updChecking=false
+  syncUpdUi()
+ }
+}
+setTimeout(()=>{try{checkAppUpdate(false)}catch(e){}},3500)
+function localNotice(){
+ syncUpdUi()
+}
+const FW_THEMES=[
+ {id:'winter',tw:'冬夜冰藍',cn:'冬夜冰蓝',en:'Winter',accent:'#67b8ff',accent2:'#818cf8',bg:'#0b1626',surf:'#19202c',hdr:'#0d3048',text:'#e6eef8'},
+ {id:'ocean',tw:'深海極光',cn:'深海极光',en:'Ocean',accent:'#22d3ee',accent2:'#2dd4bf',bg:'#04151e',surf:'#0b1f2c',hdr:'#073b4f',text:'#e6f6fa'},
+ {id:'sakura',tw:'暮櫻暗夜',cn:'暮樱暗夜',en:'Sakura',accent:'#f472b6',accent2:'#c084fc',bg:'#1a0f1c',surf:'#211626',hdr:'#441b35',text:'#f6ebf4'},
+ {id:'forest',tw:'幽林翡翠',cn:'幽林翡翠',en:'Forest',accent:'#34d399',accent2:'#a3e635',bg:'#0b1713',surf:'#10211b',hdr:'#123a2b',text:'#e7f6ee'},
+ {id:'sunset',tw:'日落琥珀',cn:'日落琥珀',en:'Sunset',accent:'#fbbf24',accent2:'#fb7185',bg:'#1c120d',surf:'#261a14',hdr:'#472415',text:'#fbf0e4'},
+ {id:'violet',tw:'星雲幻紫',cn:'星云幻紫',en:'Violet',accent:'#a78bfa',accent2:'#38bdf8',bg:'#110d24',surf:'#1a1533',hdr:'#2e1f5e',text:'#efeafe'},
+ {id:'slate',tw:'極簡曜灰',cn:'极简曜灰',en:'Slate',accent:'#93c5fd',accent2:'#cbd5e1',bg:'#0e1015',surf:'#161a22',hdr:'#1e2430',text:'#ebeff5'},
+ {id:'crimson',tw:'緋紅烈焰',cn:'绯红烈焰',en:'Crimson',accent:'#fb7185',accent2:'#f97316',bg:'#1b0c10',surf:'#251318',hdr:'#4a1720',text:'#fbe9ec'}
+]
+const FW_DEF_CUSTOM={accent:'#38bdf8',bg:'#0b1524',surf:'#141e2e',hdr:'#0f2e46',text:'#e8f1fa',radius:10,fs:14,alpha:95}
+function _hxRgb(h){const s=String(h||'').replace('#','');if(!/^[0-9a-f]{6}$/i.test(s))return [20,30,46];return [parseInt(s.slice(0,2),16),parseInt(s.slice(2,4),16),parseInt(s.slice(4,6),16)]}
+function _mix(h1,h2,t){const a=_hxRgb(h1),b=_hxRgb(h2);return '#'+[0,1,2].map(i=>Math.round(a[i]+(b[i]-a[i])*t).toString(16).padStart(2,'0')).join('')}
+function _rgba(h,a){const c=_hxRgb(h);return 'rgba('+c[0]+','+c[1]+','+c[2]+','+a+')'}
+function _hslHex(h,s,l){s/=100;l/=100;const k=n=>(n+h/30)%12,a=s*Math.min(l,1-l),f=n=>l-a*Math.max(-1,Math.min(k(n)-3,Math.min(9-k(n),1)));return '#'+[f(0),f(8),f(4)].map(x=>Math.round(255*x).toString(16).padStart(2,'0')).join('')}
+function loadCustomTheme(){
+ try{const o=JSON.parse(localStorage.getItem('fischCustomTheme')||'{}');return Object.assign({},FW_DEF_CUSTOM,o)}catch(e){return Object.assign({},FW_DEF_CUSTOM)}
+}
+function saveCustomTheme(c){persist('fischCustomTheme',JSON.stringify(c))}
+function getActiveThemeId(){
+ try{return localStorage.getItem('fischTheme')||'winter'}catch(e){return 'winter'}
+}
+function setThemeVars(cfg){
+ const st=document.documentElement.style
+ const acc=cfg.accent,acc2=cfg.accent2||_mix(acc,'#ffffff',0.22),bg=cfg.bg,surf=cfg.surf,hdr=cfg.hdr,txt=cfg.text
+ const op=Math.max(0.75,Math.min(1,(cfg.alpha??95)/100))
+ const r=Math.max(4,Math.min(16,cfg.radius??10))
+ const fs=Math.max(13,Math.min(16,cfg.fs??14))
+ const vars={
+  '--fw-accent':acc,'--fw-accent2':acc2,
+  '--fw-accent-10':_rgba(acc,.10),'--fw-accent-12':_rgba(acc,.12),
+  '--fw-accent-18':_rgba(acc,.18),'--fw-accent-24':_rgba(acc,.24),
+  '--fw-accent-28':_rgba(acc,.28),'--fw-accent-40':_rgba(acc,.42),
+  '--fw-accent-66':_rgba(acc,.68),'--fw-glow':_rgba(acc,.25),
+  '--fw-bg':bg,'--fw-surf':surf,
+  '--fw-surf-a':_rgba(surf,op),
+  '--fw-panel-a':_rgba(_mix(surf,'#ffffff',.035),Math.min(1,op+.01)),
+  '--fw-elev':_mix(surf,'#000000',.22),
+  '--fw-input':_mix(bg,'#000000',.18),
+  '--fw-border':_mix(surf,acc,.30),
+  '--fw-border-soft':_mix(surf,acc,.18),
+  '--fw-text':txt,
+  '--fw-link':_mix(acc,'#ffffff',.28),
+  '--fw-scroll':_mix(surf,acc,.38),
+  '--fw-hdr-bg':'linear-gradient(110deg,'+_rgba(hdr,.96)+','+_rgba(_mix(hdr,bg,.42),.96)+','+_rgba(_mix(hdr,acc,.08),.96)+')',
+  '--fw-badge-bg':'linear-gradient(180deg,'+_rgba(_mix(hdr,acc,.22),1)+','+_rgba(hdr,1)+')',
+  '--fw-hero-bg':'radial-gradient(ellipse at top,'+_mix(surf,acc,.26)+','+_mix(surf,bg,.35)+' 72%)',
+  '--fw-card-bg':'linear-gradient(180deg,'+_mix(surf,'#ffffff',.03)+','+_mix(surf,bg,.32)+')',
+  '--fw-card-ov':'linear-gradient(110deg,'+_rgba(surf,.80)+','+_rgba(hdr,.30)+')',
+  '--fw-btn':_mix(surf,'#ffffff',.045),
+  '--fw-btn-hi':_mix(surf,acc,.22),
+  '--fw-btn-bd':_mix(surf,acc,.30),
+  '--fw-mx1-bg':'linear-gradient(180deg,'+_mix(hdr,acc,.20)+','+_mix(bg,hdr,.68)+')',
+  '--fw-mx1-tx':_mix(acc,'#ffffff',.52),
+  '--fw-mx1-bd':_rgba(acc,.34),
+  '--fw-mx2-bg':'linear-gradient(180deg,'+_mix(surf,acc2,.22)+','+_mix(bg,surf,.72)+')',
+  '--fw-mx2-tx':_mix(acc2,'#ffffff',.48),
+  '--fw-mx2-bd':_rgba(acc2,.32),
+  '--fw-mx3-bg':'linear-gradient(180deg,'+_mix(surf,_mix(acc,acc2,.5),.16)+','+_mix(bg,surf,.82)+')',
+  '--fw-mx3-tx':_mix(_mix(acc,acc2,.5),'#ffffff',.56),
+  '--fw-mx3-bd':_rgba(_mix(acc,acc2,.5),.28),
+  '--fw-mx4-bg':'linear-gradient(180deg,'+_mix(surf,'#ffffff',.07)+','+_mix(bg,surf,.62)+')',
+  '--fw-mx4-tx':_mix(txt,acc,.24),
+  '--fw-mx4-bd':_mix(surf,acc,.22),
+  '--fw-tool-bg':'linear-gradient(180deg,'+_mix(hdr,acc2,.24)+','+_mix(surf,hdr,.58)+')',
+  '--fw-tool-bd':_rgba(acc2,.42),
+  '--fw-tool-tx':_mix(acc2,'#ffffff',.52),
+  '--fw-backdrop':'radial-gradient(ellipse 90% 55% at 50% -10%,'+_rgba(acc,.20)+',transparent 65%),radial-gradient(ellipse 65% 50% at 10% 82%,'+_rgba(hdr,.45)+',transparent 65%),radial-gradient(ellipse 55% 45% at 90% 72%,'+_rgba(acc2,.14)+',transparent 65%),linear-gradient(180deg,'+_mix(bg,'#000000',.18)+','+_mix(bg,surf,.35)+' 55%,'+bg+')',
+  '--fw-radius':r+'px','--fw-fs':fs+'px'
+ }
+ for(const [k,v] of Object.entries(vars))st.setProperty(k,v)
+}
+function clearThemeVars(){
+ const st=document.documentElement.style
+ for(const p of [...st])if(p.startsWith('--fw-'))st.removeProperty(p)
+}
+function applyTheme(id){
+ const preset=FW_THEMES.find(x=>x.id===id)
+ const custom=loadCustomTheme()
+ const root=document.documentElement
+ if(id==='winter'||(!preset&&id!=='custom')){
+  delete root.dataset.theme;delete root.dataset.fwThemed;clearThemeVars()
+  root.style.setProperty('--fw-accent','#67b8ff')
+  persist('fischTheme','winter')
+ }else if(id==='custom'){
+  root.dataset.theme='custom';root.dataset.fwThemed='1'
+  setThemeVars(custom);persist('fischTheme','custom')
+ }else{
+  root.dataset.theme=preset.id;root.dataset.fwThemed='1'
+  setThemeVars({accent:preset.accent,accent2:preset.accent2,bg:preset.bg,surf:preset.surf,hdr:preset.hdr,text:preset.text,radius:custom.radius,fs:custom.fs,alpha:96})
+  persist('fischTheme',preset.id)
+ }
+ localTheme()
+}
+function localTheme(){
+ const lbl=document.getElementById('themeLbl'),btn=document.getElementById('themeBtn')
+ if(!lbl||!btn)return
+ lbl.textContent=ui('設定','设置','Settings')
+ btn.title=ui('設定（語言與主題）','设置（语言与主题）','Settings (Language & Theme)')
+}
+function setAppLang(idx){
+ idx=+idx
+ if(!(idx>=0&&idx<=2)||idx===L)return
+ const sel=document.getElementById('lang')
+ if(sel){sel.selectedIndex=idx;sel.dispatchEvent(new Event('change'))}
+ else{L=idx;persist('fischLang',L);init();if(selected>=0)drawMutation();else if(curEntry)drawEntry();syncBack();localNotice();localTheme();updateSeasonTimers()}
+ const dlg=document.getElementById('themeDialog')
+ if(dlg&&dlg.open)renderThemeDialog()
+}
+const FW_DEF_BG={dim:45,blur:0,fit:'cover',url:''}
+let _fwBgObjUrl=''
+function loadBgOpts(){
+ try{return Object.assign({},FW_DEF_BG,JSON.parse(localStorage.getItem('fischBgOpts')||'{}'))}catch(e){return Object.assign({},FW_DEF_BG)}
+}
+function saveBgOpts(o){persist('fischBgOpts',JSON.stringify(o))}
+function _fwBgDb(){
+ return new Promise((res,rej)=>{
+  if(!window.indexedDB){rej(new Error('No IndexedDB'));return}
+  const req=indexedDB.open('fischWikiAssets',1)
+  req.onupgradeneeded=()=>{if(!req.result.objectStoreNames.contains('bg'))req.result.createObjectStore('bg')}
+  req.onsuccess=()=>res(req.result)
+  req.onerror=()=>rej(req.error)
+ })
+}
+async function fwSaveBgBlob(blob){
+ const db=await _fwBgDb()
+ return new Promise((res,rej)=>{const tx=db.transaction('bg','readwrite');tx.objectStore('bg').put(blob,'customBg');tx.oncomplete=()=>{db.close();res()};tx.onerror=()=>{db.close();rej(tx.error)}})
+}
+async function fwLoadBgBlob(){
+ try{const db=await _fwBgDb();return await new Promise((res,rej)=>{const tx=db.transaction('bg','readonly');const r=tx.objectStore('bg').get('customBg');r.onsuccess=()=>{db.close();res(r.result||null)};r.onerror=()=>{db.close();rej(r.error)}})}catch(e){return null}
+}
+async function fwClearBgBlob(){
+ try{const db=await _fwBgDb();await new Promise((res,rej)=>{const tx=db.transaction('bg','readwrite');tx.objectStore('bg').delete('customBg');tx.oncomplete=()=>{db.close();res()};tx.onerror=()=>{db.close();rej(tx.error)}})}catch(e){}
+}
+function _safeBgSrc(u){
+ const s=String(u||'').trim()
+ if(/^(https?:\/\/|data:image\/|blob:)/i.test(s))return s
+ return ''
+}
+function applyCustomBg(srcUrl,opts){
+ const o=opts||loadBgOpts()
+ const root=document.documentElement
+ const safe=_safeBgSrc(srcUrl)
+ if(!safe){
+  delete root.dataset.fwHasbg
+  root.style.removeProperty('--fw-bg-url')
+  return
+ }
+ root.dataset.fwHasbg='1'
+ root.style.setProperty('--fw-bg-url','url("'+safe.replace(/"/g,'\\"')+'")')
+ applyBgOpts(o)
+}
+function applyBgOpts(opts){
+ const o=opts||loadBgOpts()
+ const root=document.documentElement
+ const dim=Math.max(0,Math.min(90,+(o.dim??45)))
+ const blur=Math.max(0,Math.min(18,+(o.blur??0)))
+ const fit=o.fit==='contain'?'contain':o.fit==='tile'?'auto':'cover'
+ const rep=o.fit==='tile'?'repeat':'no-repeat'
+ root.style.setProperty('--fw-bg-dim','rgba(6,12,22,'+(dim/100).toFixed(2)+')')
+ root.style.setProperty('--fw-bg-blur',blur>0?'blur('+blur+'px)':'none')
+ root.style.setProperty('--fw-bg-size',fit)
+ root.style.setProperty('--fw-bg-repeat',rep)
+}
+function _currentBgSrc(){
+ return _fwBgObjUrl||_safeBgSrc(loadBgOpts().url)
+}
+async function restoreCustomBg(){
+ const opts=loadBgOpts()
+ const blob=await fwLoadBgBlob()
+ if(blob){
+  if(_fwBgObjUrl)URL.revokeObjectURL(_fwBgObjUrl)
+  _fwBgObjUrl=URL.createObjectURL(blob)
+  applyCustomBg(_fwBgObjUrl,opts)
+ }else if(opts.url){
+  applyCustomBg(opts.url,opts)
+ }
+}
+async function setBgFromFile(file,dlg){
+ if(!file||!/^image\//.test(file.type||'')){
+  const st=dlg?.querySelector('#thBgStatus');if(st)st.textContent=ui('請選擇有效的圖片檔案','请选择有效的图片文件','Please choose a valid image file')
+  return
+ }
+ try{
+  await fwSaveBgBlob(file)
+  const opts=loadBgOpts();opts.url='';saveBgOpts(opts);_thBgStatusMsg=''
+  if(_fwBgObjUrl)URL.revokeObjectURL(_fwBgObjUrl)
+  _fwBgObjUrl=URL.createObjectURL(file)
+  applyCustomBg(_fwBgObjUrl,opts)
+  if(dlg&&dlg.open)renderThemeDialog()
+ }catch(e){
+  const st=dlg?.querySelector('#thBgStatus');if(st)st.textContent=ui('儲存失敗：','保存失败：','Save failed: ')+(e?.message||e)
+ }
+}
+function _rgbToHsl(r,g,b){
+ r/=255;g/=255;b/=255
+ const mx=Math.max(r,g,b),mn=Math.min(r,g,b),d=mx-mn
+ let h=0,s=0,l=(mx+mn)/2
+ if(d>0){
+  s=l>0.5?d/(2-mx-mn):d/(mx+mn)
+  h=mx===r?((g-b)/d+(g<b?6:0)):mx===g?((b-r)/d+2):((r-g)/d+4)
+  h*=60
+ }
+ return [h,s,l]
+}
+let _thBgStatusMsg=''
+async function extractPaletteFromBg(src,dlg){
+ const safe=_safeBgSrc(src)
+ if(!safe)return
+ const setSt=msg=>{_thBgStatusMsg=msg;const el=dlg?.querySelector('#thBgStatus');if(el)el.innerHTML=msg}
+ setSt(ui('正在從壁紙取色…','正在从壁纸取色…','Extracting colors…'))
+ try{
+  const img=new Image()
+  if(/^https?:\/\//i.test(safe))img.crossOrigin='anonymous'
+  await new Promise((res,rej)=>{img.onload=res;img.onerror=()=>rej(new Error('load'));img.src=safe})
+  const mw=72,scale=Math.min(1,mw/Math.max(img.naturalWidth||1,img.naturalHeight||1))
+  const w=Math.max(1,Math.round((img.naturalWidth||mw)*scale))
+  const h=Math.max(1,Math.round((img.naturalHeight||mw)*scale))
+  const cv=document.createElement('canvas');cv.width=w;cv.height=h
+  const ctx=cv.getContext('2d',{willReadFrequently:true})
+  ctx.drawImage(img,0,0,w,h)
+  let px
+  try{px=ctx.getImageData(0,0,w,h).data}catch(e){
+   setSt(ui('受跨域限制無法從此網址取色，建議下載到本地後上傳。','受跨域限制无法从此网址取色，建议下载到本地后上传。','CORS blocked reading this URL. Download and pick it locally.'))
+   return
+  }
+  const bins=Array.from({length:24},()=>({w:0,hSin:0,hCos:0,sSum:0}))
+  let bgSin=0,bgCos=0,bgW=0,totSat=0,totCnt=0
+  for(let i=0;i<px.length;i+=4){
+   if(px[i+3]<128)continue
+   const [hh,ss,ll]=_rgbToHsl(px[i],px[i+1],px[i+2])
+   const rad=hh*Math.PI/180
+   totSat+=ss;totCnt++
+   // Track darker/background tones for ambient bg hue
+   const darkWt=(1-ll)*0.8+(1-Math.abs(ss-0.3))*0.2
+   if(ll<0.65){bgSin+=Math.sin(rad)*darkWt;bgCos+=Math.cos(rad)*darkWt;bgW+=darkWt}
+   // Score vibrant hues for accent
+   if(ss<0.14||ll<0.08||ll>0.94)continue
+   const vibWt=ss*ss*(1-Math.min(0.85,Math.abs(ll-0.55)*1.4))
+   const bi=Math.floor(((hh%360)+360)%360/15)%24
+   bins[bi].w+=vibWt;bins[bi].hSin+=Math.sin(rad)*vibWt;bins[bi].hCos+=Math.cos(rad)*vibWt;bins[bi].sSum+=ss*vibWt
+  }
+  const avgSat=totCnt?totSat/totCnt:0
+  let best=bins[0]
+  for(const b of bins)if(b.w>best.w)best=b
+  let accHue,accSat,baseHue
+  if(best.w<=0.5||avgSat<0.09){
+   // Monochrome / grayscale wallpaper -> clean slate-blue palette
+   accHue=212;accSat=48;baseHue=215
+  }else{
+   accHue=((Math.atan2(best.hSin,best.hCos)*180/Math.PI)+360)%360
+   const peakSat=best.sSum/best.w
+   accSat=Math.round(Math.max(58,Math.min(86,peakSat*95)))
+   baseHue=bgW>0?((Math.atan2(bgSin,bgCos)*180/Math.PI)+360)%360:accHue
+  }
+  const c=loadCustomTheme()
+  const accent=_hslHex(accHue,accSat,66)
+  const bg=_hslHex(baseHue,avgSat<0.09?16:32,8)
+  const surf=_hslHex(baseHue,avgSat<0.09?14:26,13)
+  const hdr=_hslHex((baseHue*0.6+accHue*0.4)%360,avgSat<0.09?18:38,19)
+  const text=_hslHex(accHue,avgSat<0.09?12:24,94)
+  Object.assign(c,{accent,accent2:_hslHex((accHue+32)%360,Math.max(52,accSat-6),68),bg,surf,hdr,text})
+  saveCustomTheme(c)
+  _thBgStatusMsg=ui('已從壁紙提取配色：強調色 ','已从壁纸提取配色：强调色 ','Extracted accent: ')+'<i class="thBgDot" style="background:'+accent+'"></i><code>'+accent.toUpperCase()+'</code>'
+  applyTheme('custom');fwPulseNavBar()
+  if(dlg&&dlg.open)renderThemeDialog()
+ }catch(e){
+  setSt(ui('讀取壁紙失敗，請重試。','读取壁纸失败，请重试。','Could not read wallpaper image.'))
+ }
+}
+function openThemeDialog(){
+ const dlg=document.getElementById('themeDialog');if(!dlg)return
+ renderThemeDialog()
+ if(!dlg.open)dlg.showModal()
+}
+function renderThemeDialog(){
+ const dlg=document.getElementById('themeDialog');if(!dlg)return
+ const E=escapeText,t=ui,curId=getActiveThemeId(),custom=loadCustomTheme(),bgOpts=loadBgOpts(),bgSrc=_currentBgSrc()
+ const li=L===2?'en':L===0?'tw':'cn'
+ const cards=FW_THEMES.map(p=>'<button type="button" class="thCard'+(curId===p.id?' on':'')+'" data-th="'+p.id+'" style="--pc-acc:'+p.accent+'"><div class="thSwatch"><i style="background:'+p.bg+'"></i><i style="background:'+p.surf+'"></i><i style="background:'+p.hdr+'"></i><i style="background:'+p.accent+'"></i></div><div class="thCardName"><span>'+E(p[li])+'</span>'+(curId===p.id?'<span class="thChk">✓</span>':'')+'</div></button>').join('')
+ const pick=(key,label)=>'<label class="thPick"><span>'+label+'</span><div class="thPickRow"><input type="color" data-c="'+key+'" value="'+E(custom[key])+'"><code data-hex="'+key+'">'+E(custom[key].toUpperCase())+'</code></div></label>'
+ const fitBtn=(k,lb)=>'<button type="button" data-bgfit="'+k+'" class="'+(bgOpts.fit===k?'on':'')+'">'+lb+'</button>'
+ const curThemeNm=curId==='custom'?t('自訂主題','自定义主题','Custom'):((FW_THEMES.find(x=>x.id===curId)||FW_THEMES[0])[li])
+ const langCards=[[0,'繁體中文','TC'],[1,'简体中文','SC'],[2,'English','EN']].map(([k,nm,tag])=>'<button type="button" class="thLangBtn'+(L===k?' on':'')+'" data-lang="'+k+'"><span class="thLangTag">'+tag+'</span><b>'+nm+'</b>'+(L===k?'<span class="thChk">✓</span>':'')+'</button>').join('')
+ dlg.innerHTML='<div class="thHead"><b>'+ico('settings')+t('設定','设置','Settings')+'</b><button type="button" class="thClose" id="thCloseBtn">✕</button></div>'+
+ '<div class="thSecLbl">'+ico('languages')+t('介面語言','界面语言','Language')+'<span>'+t('即時切換並自動記憶','实时切换并自动记忆','Applies instantly')+'</span></div>'+
+ '<div class="thLangGrid">'+langCards+'</div>'+
+ '<div class="thSecLbl">'+ico('sparkles')+t('精選預設主題','精选预设主题','Preset Themes')+'<span>'+E(curThemeNm)+' · '+t('點擊即刻切換','点击即刻切换','Click to apply')+'</span></div>'+
+ '<div class="thPresets">'+cards+'</div>'+
+ '<div class="thSecLbl">'+t('自訂主題工作室','自定义主题工作室','Custom Theme Studio')+'<span>'+(curId==='custom'?t('正在使用自訂配色','正在使用自定义配色','Custom active'):t('調整後自動切換為自訂','调整后自动切换为自定义','Edits switch to Custom'))+'</span></div>'+
+ '<div class="thEditor">'+
+  '<div class="thColors">'+
+   pick('accent',t('強調色','强调色','Accent'))+
+   pick('bg',t('背景主色','背景主色','Background'))+
+   pick('surf',t('面板底色','面板底色','Surface'))+
+   pick('hdr',t('頂欄配色','顶栏配色','Header'))+
+   pick('text',t('文字主色','文字主色','Text'))+
+  '</div>'+
+  '<div class="thSliders">'+
+   '<label class="thSlider"><div><span>'+t('面板圓角','面板圆角','Corner Radius')+'</span><b data-sv="radius">'+custom.radius+'px</b></div><input type="range" min="4" max="16" step="1" data-s="radius" value="'+custom.radius+'"></label>'+
+   '<label class="thSlider"><div><span>'+t('字體大小','字体大小','Font Size')+'</span><b data-sv="fs">'+custom.fs+'px</b></div><input type="range" min="13" max="16" step="1" data-s="fs" value="'+custom.fs+'"></label>'+
+   '<label class="thSlider"><div><span>'+t('面板不透明度','面板不透明度','Panel Opacity')+'</span><b data-sv="alpha">'+custom.alpha+'%</b></div><input type="range" min="80" max="100" step="1" data-s="alpha" value="'+custom.alpha+'"></label>'+
+  '</div>'+
+ '</div>'+
+ '<div class="thSecLbl">'+t('自訂背景圖','自定义背景图','Custom Background Image')+'<span>'+(bgSrc?t('已啟用自訂背景','已启用自定义背景','Custom background active'):t('支援本地圖片或網址','支持本地图片或网址','Local image or URL'))+'</span></div>'+
+ '<div class="thBgBox">'+
+  '<div class="thBgPrev'+(bgSrc?' has':'')+'" id="thBgPrev" title="'+t('點擊或拖曳圖片到此處','点击或拖拽图片到此处','Click or drop an image here')+'">'+(bgSrc?'<img src="'+E(bgSrc)+'" alt="">':'<small>'+t('點擊或拖曳圖片至此<br>離線持久保存','点击或拖拽图片至此<br>离线持久保存','Click or drop image<br>Saved offline')+'</small>')+'</div>'+
+  '<div class="thBgCtrl">'+
+   '<div class="thBgBtns"><button type="button" id="thBgPickBtn">'+t('選擇本地圖片','选择本地图片','Choose Image')+'</button><button type="button" class="thBgAuto" id="thBgAutoBtn"'+(bgSrc?'':' disabled')+'>'+ico('sparkles')+t('根據壁紙取色','根据壁纸取色','Auto Color')+'</button><button type="button" class="thBgClear" id="thBgClearBtn"'+(bgSrc?'':' disabled')+'>'+t('清除背景圖','清除背景图','Clear')+'</button><input type="file" id="thBgFile" accept="image/*" hidden></div>'+
+   '<div class="thBgUrlRow"><input type="url" id="thBgUrl" placeholder="'+t('或貼上圖片網址 (https://…)','或粘贴图片网址 (https://…)','Or paste image URL (https://…)')+'" value="'+E(bgOpts.url||'')+'"><button type="button" id="thBgUrlBtn">'+t('套用','应用','Apply')+'</button></div>'+
+   '<div class="thBgFit"><span>'+t('顯示：','显示：','Fit:')+'</span>'+fitBtn('cover',t('鋪滿','铺满','Cover'))+fitBtn('contain',t('適應','适应','Contain'))+fitBtn('tile',t('平鋪','平铺','Tile'))+'</div>'+
+   '<div class="thBgSliders">'+
+    '<label class="thSlider"><div><span>'+t('遮罩暗度','遮罩暗度','Dim')+'</span><b data-bgv="dim">'+bgOpts.dim+'%</b></div><input type="range" min="0" max="90" step="1" data-bg="dim" value="'+bgOpts.dim+'"></label>'+
+    '<label class="thSlider"><div><span>'+t('背景虛化','背景虚化','Blur')+'</span><b data-bgv="blur">'+bgOpts.blur+'px</b></div><input type="range" min="0" max="18" step="1" data-bg="blur" value="'+bgOpts.blur+'"></label>'+
+   '</div>'+
+   '<div class="thBgStatus" id="thBgStatus">'+_thBgStatusMsg+'</div>'+
+  '</div>'+
+ '</div>'+
+ '<div class="thActions">'+
+  '<button type="button" id="thCloneBtn">'+t('載入目前預設微調','载入当前预设微调','Load Active Preset')+'</button>'+
+  '<button type="button" id="thRandBtn">'+t('隨機配色','随机配色','Randomize')+'</button>'+
+  '<button type="button" id="thResetBtn">'+t('重設預設','重置默认','Reset Default')+'</button>'+
+  '<button type="button" class="thDone" id="thDoneBtn">'+t('完成','完成','Done')+'</button>'+
+ '</div>'
+ dlg.querySelector('#thCloseBtn').onclick=()=>dlg.close()
+ dlg.querySelector('#thDoneBtn').onclick=()=>dlg.close()
+ dlg.querySelectorAll('[data-lang]').forEach(b=>b.onclick=()=>setAppLang(b.dataset.lang))
+ dlg.querySelectorAll('[data-th]').forEach(b=>b.onclick=()=>{applyTheme(b.dataset.th);fwPulseNavBar();renderThemeDialog()})
+ dlg.querySelectorAll('input[data-c]').forEach(inp=>inp.oninput=()=>{
+  const c=loadCustomTheme();c[inp.dataset.c]=inp.value;saveCustomTheme(c)
+  const hexEl=dlg.querySelector('[data-hex="'+inp.dataset.c+'"]');if(hexEl)hexEl.textContent=inp.value.toUpperCase()
+  applyTheme('custom')
+  dlg.querySelectorAll('.thCard').forEach(x=>{x.classList.remove('on');x.querySelector('.thChk')?.remove()})
+ })
+ dlg.querySelectorAll('input[data-s]').forEach(inp=>inp.oninput=()=>{
+  const k=inp.dataset.s,c=loadCustomTheme();c[k]=+inp.value;saveCustomTheme(c)
+  const sv=dlg.querySelector('[data-sv="'+k+'"]');if(sv)sv.textContent=inp.value+(k==='alpha'?'%':'px')
+  applyTheme('custom')
+ })
+ const fileInp=dlg.querySelector('#thBgFile'),prevBox=dlg.querySelector('#thBgPrev')
+ dlg.querySelector('#thBgPickBtn').onclick=()=>fileInp.click()
+ prevBox.onclick=()=>fileInp.click()
+ fileInp.onchange=()=>{if(fileInp.files?.[0])setBgFromFile(fileInp.files[0],dlg)}
+ prevBox.ondragover=e=>{e.preventDefault();prevBox.classList.add('drag')}
+ prevBox.ondragleave=()=>prevBox.classList.remove('drag')
+ prevBox.ondrop=e=>{e.preventDefault();prevBox.classList.remove('drag');const f=e.dataTransfer?.files?.[0];if(f)setBgFromFile(f,dlg)}
+ dlg.querySelector('#thBgAutoBtn').onclick=()=>{extractPaletteFromBg(_currentBgSrc(),dlg)}
+ dlg.querySelector('#thBgClearBtn').onclick=async()=>{
+  await fwClearBgBlob()
+  if(_fwBgObjUrl){URL.revokeObjectURL(_fwBgObjUrl);_fwBgObjUrl=''}
+  const o=loadBgOpts();o.url='';saveBgOpts(o);_thBgStatusMsg=''
+  applyCustomBg('',o);renderThemeDialog()
+ }
+ dlg.querySelector('#thBgUrlBtn').onclick=async()=>{
+  const raw=(dlg.querySelector('#thBgUrl').value||'').trim()
+  const safe=_safeBgSrc(raw)
+  if(!safe){const st=dlg.querySelector('#thBgStatus');if(st)st.textContent=ui('請輸入有效的 http(s):// 或 data:image/ 網址','请输入有效的 http(s):// 或 data:image/ 网址','Enter a valid http(s):// or data:image/ URL');return}
+  await fwClearBgBlob()
+  if(_fwBgObjUrl){URL.revokeObjectURL(_fwBgObjUrl);_fwBgObjUrl=''}
+  const o=loadBgOpts();o.url=safe;saveBgOpts(o);_thBgStatusMsg=''
+  applyCustomBg(safe,o);renderThemeDialog()
+ }
+ dlg.querySelectorAll('[data-bgfit]').forEach(b=>b.onclick=()=>{
+  const o=loadBgOpts();o.fit=b.dataset.bgfit;saveBgOpts(o)
+  dlg.querySelectorAll('[data-bgfit]').forEach(x=>x.classList.toggle('on',x.dataset.bgfit===o.fit))
+  applyBgOpts(o)
+ })
+ dlg.querySelectorAll('input[data-bg]').forEach(inp=>inp.oninput=()=>{
+  const k=inp.dataset.bg,o=loadBgOpts();o[k]=+inp.value;saveBgOpts(o)
+  const v=dlg.querySelector('[data-bgv="'+k+'"]');if(v)v.textContent=inp.value+(k==='dim'?'%':'px')
+  applyBgOpts(o)
+ })
+ dlg.querySelector('#thCloneBtn').onclick=()=>{
+  const cur=FW_THEMES.find(x=>x.id===getActiveThemeId())||FW_THEMES[0]
+  const c=loadCustomTheme()
+  Object.assign(c,{accent:cur.accent,bg:cur.bg,surf:cur.surf,hdr:cur.hdr,text:cur.text})
+  saveCustomTheme(c);applyTheme('custom');renderThemeDialog()
+ }
+ dlg.querySelector('#thRandBtn').onclick=()=>{
+  const hue=Math.floor(Math.random()*360)
+  const c=loadCustomTheme()
+  Object.assign(c,{accent:_hslHex(hue,82,66),bg:_hslHex(hue,38,8),surf:_hslHex(hue,30,13),hdr:_hslHex((hue+10)%360,46,20),text:_hslHex(hue,28,94)})
+  saveCustomTheme(c);applyTheme('custom');fwPulseNavBar();renderThemeDialog()
+ }
+ dlg.querySelector('#thResetBtn').onclick=()=>{
+  try{localStorage.removeItem('fischCustomTheme')}catch(e){}
+  applyTheme('winter');fwPulseNavBar();renderThemeDialog()
+ }
+}
+document.addEventListener('click',e=>{const d=document.getElementById('themeDialog');if(d&&d.open&&e.target===d)d.close()})
+applyTheme(getActiveThemeId())
+restoreCustomBg()
+lang.addEventListener('change',()=>{syncBack();localNotice();localTheme();updateSeasonTimers()});localNotice()
 document.addEventListener('keydown',e=>{
  if(e.ctrlKey&&e.key.toLowerCase()==='k'){e.preventDefault();q.focus();q.select()}
  if((selected>=0||curEntry)&&(e.key==='Escape'||e.altKey&&e.key==='ArrowLeft')){e.preventDefault();closeMutation();return}
- if(e.altKey&&e.key==='ArrowLeft'){e.preventDefault();if(detail.open)detail.close();else reset(9)}
+ if(e.altKey&&e.key==='ArrowLeft'){e.preventDefault();appBack()}
 })
                                                                                                                                                                                                                                                                                                     
 const historyShortcut=document.querySelector('#trail a[href$="/Version_History"]')
@@ -3734,4 +5685,236 @@ if(historyShortcut){
  historyShortcut.removeAttribute('target')
  historyShortcut.href='#'
  historyShortcut.addEventListener('click',e=>{e.preventDefault();openVersionHistory()})
+}
+
+function mutationCatalogue(){
+ const table=grid.querySelectorAll('.wikiBody table')[2],box=table.parentElement
+ const h=box.nextElementSibling.nextElementSibling
+ h.classList.add('mutLog')
+ h.lastElementChild.tabIndex=0
+ if(L!==2){
+ h.firstElementChild.firstElementChild.firstChild.nodeValue=ui('首次加入於 ','首次加入于 ','')
+ h.firstElementChild.lastElementChild.remove()
+ const li=h.querySelector('li')
+ if(li?.textContent.includes('13'))li.firstChild.nodeValue=ui('新增 13 種活動限定突變：','新增 13 种活动限定突变：','')
+ }
+ box.classList.add('mutSheet')
+ const bar=document.createElement('div')
+ bar.className='mutFilters';bar.dataset.keep='filters'
+ box.before(bar)
+ const T=(a,b,c)=>ui(a,b,c),E=escapeText
+ const groups=[
+ [T('類型','类型','Type'),['Mutations','Attributes','Event Mutations','Limited Mutations','Exclusive Mutations','Admin Mutations','Unobtainable']],
+ [T('來源','来源','Source'),['Fishing Rods','Spears','Harpoon Guns','Enchantments','Companions','Bait','Accessories','Status Effects','Weather','Localized Events','Admin Events','Codes','NPCs','Appraisal','Natural','Treasure Chests','Abundances']],
+ [T('優先級','优先级','Priority'),['-1','0','1','2','3','4','5']],
+ [T('可鑑定','可鉴定','Appraisable'),['Yes','No','Temp']],
+ [T('隨機屬性','随机属性','Randomized Attribute'),['Colors','Materials','Saturation']]]
+ const labels={Unobtainable:['已絕版','已绝版'],Temp:['限時','限时'],Colors:['顏色','颜色'],Materials:['材質','材质'],Saturation:['飽和度','饱和度'],Accessories:['飾品','饰品'],'Localized Events':['區域活動','区域活动'],'Treasure Chests':['寶箱','宝箱'],Abundances:['魚群','鱼群'],NPCs:['遊戲角色','游戏角色'],'Status Effects':['狀態效果','状态效果'],'Harpoon Guns':['魚叉槍','鱼叉枪'],Appraisal:['鑑定','鉴定'],Codes:['兌換碼','兑换码'],Spears:['魚叉','鱼叉'],Yes:['是','是'],No:['否','否']}
+ const label=v=>!v?T('全部','全部','All'):L===2?v:labels[v]?.[L]||mx(v)
+ const rows=Array.from(table.rows).slice(2).map((r,i)=>{
+ const m=mutations[i],f=m.fields,c=r.cells
+ const src=(f.Source||'').split(', ').map(v=>({'Fishing Rod':'Fishing Rods','Admin Event':'Admin Events',Enchantment:'Enchantments',Baits:'Bait'})[v]||v)
+ const rate=c[6].textContent.trim(),ap=rate==='✗'?'No':f.Appraisable==='No'?'Temp':'Yes'
+ c[6].className='ap'+ap
+ c[6].title=label(ap)
+ c[0].title=c[0].textContent.trim()
+ const random=f.Randomized||''
+ const keys=[[f.Type,...(m.inactive?['Unobtainable']:[])],src,[String(Number(f.Priority||0))],[ap],groups[4][1].filter(v=>random.includes(v.replace(/s$/,'')))]
+ const name=mName(m)
+ return {r,i,keys,query:normText([name,m.name,mLex[m.name]||''].join(' ')),vals:[+!!m.art,name,f.Type,src.join(),parseFloat(c[4].textContent)||0,+keys[2][0],parseFloat(rate.replace('~',''))||0,random]}
+ })
+ const parent=rows[0].r.parentElement
+ const headers=Array.from(table.rows[1].cells)
+ const titles=[T('圖片','图片','Image'),T('名稱','名称','Name'),groups[0][0],groups[1][0],T('倍率','倍率','Value'),groups[2][0],groups[3][0],T('隨機','随机','Randomized')]
+ let col=-1,dir=1,filters=['','','','','']
+ bar.innerHTML='<button data-clear>'+T('重設全部','重置全部','Reset all')+'</button>'+groups.map(([name,opts],i)=>'<div><b>'+name+'</b>'+(i<3?['',...opts]:opts).map(v=>'<button data-group="'+i+'" data-key="'+v+'">'+E(label(v))+'</button>').join('')+'</div>').join('')+'<label>'+T('搜尋','搜索','Search')+' <input type="search" placeholder="'+T('輸入突變名稱','输入突变名称','Type to search…')+'"></label><output aria-live="polite"></output>'
+ const q=bar.querySelector('input')
+ function filter(){
+ const term=normText(q.value.trim())
+ let n=0
+ for(const row of rows){
+ row.r.hidden=!(row.query.includes(term)&&filters.every((v,i)=>!v||row.keys[i].includes(v)))
+ if(!row.r.hidden)n++
+ }
+ for(const b of bar.querySelectorAll('[data-group]'))b.setAttribute('aria-pressed',filters[b.dataset.group]===b.dataset.key)
+ bar.querySelector('output').textContent=T('顯示 ','显示 ','Showing ')+n+' / '+rows.length+T(' 種突變',' 种突变',' Mutations')
+ box.scrollTop=0
+ }
+ function sort(){
+ rows.sort((a,b)=>{
+ if(col<0)return a.i-b.i
+ const x=a.vals[col],y=b.vals[col]
+ return dir*(typeof x==='number'?x-y:x.localeCompare(y))||a.i-b.i
+ })
+ const fragment=document.createDocumentFragment()
+ for(const row of rows)fragment.append(row.r)
+ parent.append(fragment)
+ headers.forEach((th,j)=>th.setAttribute('aria-sort',j!==col?'none':dir===1?'ascending':'descending'))
+ box.scrollTop=0
+ }
+ headers.forEach((th,j)=>{
+ th.innerHTML='<button>'+titles[j]+'</button>'
+ th.firstChild.onclick=e=>{e.stopPropagation();dir=col===j?-dir:j>=4?-1:1;col=j;sort()}
+ })
+ const top=table.rows[0].cells
+ top[1].innerHTML=T('屬性','属性','Stats')+'<button aria-expanded="false" title="'+groups[1][0]+'">▼</button>'
+ top[1].lastChild.onclick=e=>{
+ e.stopPropagation()
+ const expanded=box.classList.toggle('showSrc')
+ top[1].colSpan=expanded?5:4
+ e.target.textContent=expanded?'▲':'▼';e.target.setAttribute('aria-expanded',expanded)
+ }
+ bar.onclick=e=>{
+ const b=e.target.closest('button');if(!b)return
+ if(b.hasAttribute('data-clear')){filters.fill('');q.value='';col=-1;sort()}
+ else{const g=b.dataset.group;filters[g]=filters[g]===b.dataset.key?'':b.dataset.key}
+ filter()
+ }
+ q.oninput=filter;filter()
+}
+
+function paintAttributeSources(body){
+ const palette={"Mosaic":[["#fbc1ff"],false,false],"Glitched":[["#237120"],false,false],"Shiny":[["#fff0bc"],false,false],"Sparkling":[["#fff0bc"],false,false],"Big":[["#8bff89"],false,false],"Silver":[["#ceeeff"],false,false],"Tiny":[["#6e9e9b"],false,false],"Giant":[["#8bff89"],false,false],"Alpha":[["#4b8aff"],false,false],"Alpha Anomaly":[["#4b8aff"],false,false],"Glimmering Crown":[["#ffcae1","#fff1a0"],false,true],"Blessed":[["#ff4fa4"],false,true],"Glittered":[["#fff1a0"],false,true],"Shiny Surge":[["#efdb92"],false,false],"Day/Night of the Luminous":[["#c0f9a1"],false,false],"Rainbow":[["#ff93c2"],false,false],"Polished":[["#ffe69e"],false,true],"Destiny Rod's":[["#fffedc"],false,false],"Chrysalis's":[["#ff8ef9"],false,false],"Noctone's":[["#e6a636"],false,false],"Polaris Serenade's":[["#7373ff"],false,false],"MiguRod's":[["#ff3939"],false,false],"Pinion's Aria's":[["#c9b8ff"],false,false],"Masterline Rod's":[["#ffffff"],false,false],"Seraphic Rod's":[["#ffaa00"],false,false],"SOULREAPER's":[["#212121"],"#ffffff",false],"Paintbrush's":[["#cc0000"],false,false],"Lullaby's":[["#898fff"],false,false],"Fabulous Rod's":[["#daa7eb"],false,false],"Remembrance (Living)'s":[["#ffffff"],false,false],"Stellarwave Melody's":[["#b4b5ff"],false,false],"Starfall":[["#9378ff"],false,false],"Aurora Borealis":[["#4effd9"],false,false],"Noiseform's":[["#00ff3c"],false,false],"Prismatic":[["#caf8ff","#edefc1","#edc2ba"],false,false],"Cosmic":[["#ff63a9","#bf50ff"],false,false],"Sovereign":[["#a7b3ff","#9d85ff"],false,false],"Locked In":[["#ff3cac"],false,false],"Bystander":[["#aa6aff"],false,false],"Possessed":[["#aa5fff"],false,false],"Abyssal":[["#2739ad"],false,true],"Vile":[["#c1ff15"],"#20380a",true],"Aberrant":[["#649f4b"],false,true],"Dreambreaker's":[["#242424"],"#ffffff",false],"Fallen Rod's":[["#ffffff"],false,false],"Random Rod's":[["#8a8a8a"],false,false],"Requiem's":[["#00ff8c"],false,false],"Bloomspire: Twisted Toxins's":[["#b04fff"],false,false],"Witch Kitty's":[["#7846aa"],false,false],"Small":[["#93d5ba"],false,false],"Abyssal Alignment":[["#3d47ff"],false,false],"Starforged Spirit":[["#c2aae5","#ffb4b5"],false,true],"Greed":[["#ffbf00"],false,true],"Sea Overlord":[["#33a8d3"],false,true],"Gingerbread":[["#8c462b"],false,true],"Sea King":[["#354dd3"],false,true],"Resilient":[["#6affc6"],false,true],"Noir":[["#ffffff"],false,true],"Sea Prince":[["#5476d3"],false,true],"Santa":[["#ea3939"],false,true],"Paradise":[["#ff85b0"],"#9f584b",true],"Stonewake Crown":[["#999999","#d3ceae"],false,true],"Magnitude Might":[["#ffa87d","#cb8fff"],false,true],"Eerie":[["#54d372"],false,true],"Festive":[["#2a0a0a"],"#ff9393",true],"Olympian Godbreaker's":[["#ff2f89"],false,false],"Terrotrapper's":[["#d53e5a"],false,false],"Hades' Soul-Scythe's":[["#53ff7e"],false,false],"Abyssal Specter Rod's":[["#f5cd30"],false,false],"Rod Of The Zenith's":[["#6594ad"],false,false],"Kings Rod's":[["#3460ff"],false,false],"Vinefang Rod's":[["#73ce5a"],false,false],"Poseidon Rod's":[["#f5cd30"],false,false],"Seasons Rod's":[["#ffb973"],false,false],"Rod Of The Forgotten Fang's":[["#319bff"],false,false],"Spiritbinder's":[["#4e5176"],false,false],"Fang of the Eclipse's":[["#a87000"],false,false],"Eclipse":[["#ff6a00"],false,false],"Ruinous Oath's":[["#ff0000"],false,false],"Evil Pitchfork's":[["#bd0000"],false,false],"Elder Mossripper's":[["#73ce5a"],false,false],"Nates Blade's":[["#ff0b0b"],false,false],"Cerebra's":[["#ff1491"],false,false],"Decayed Rod's":[["#322642"],"#ffffff",false],"Bloomspire: Blooming Splendor's":[["#acffab"],false,false],"Moonlit Rod's":[["#c6d6ff"],false,false],"Tiki Rod's":[["#c47738"],false,false],"Dead Man's Rod's":[["#124815"],false,false],"Greedy":[["#ffc226"],false,false],"Chasm-Stalker's":[["#a32117"],false,false],"Halibut Harpoon's":[["#ff00ff"],false,false],"Doomsekkar Rod's":[["#7500c8"],false,false],"Rod of the Singularity's":[["#ffba50"],false,false],"Singularity":[["#720391","#ffba50","#ff655d","#ffd642"],false,false],"Umbra":[["#e89f00"],false,false],"Meteoric Rod's":[["#000000"],"#ffffff",false],"Crown of Bones":[["#77abff"],false,false],"Moonlit":[["#5ebeee","#6ffffa"],false,false],"Zeus-Zapped":[["#ffff64"],false,false],"Blue Moon":[["#01dff6","#0098f6"],false,false],"Fortuitous":[["#e5fe7a","#78ff86"],false,false],"Sunset Smoothie":[["#ffab4c"],false,false],"Depth":[["#3d587c","#3b4199"],false,false],"Exalted":[["#e5a7ff","#9ee2ff"],false,false],"Scouted":[["#fbbe54","#322300"],false,false],"Hammyshork's":[["#59c2c4"],false,false],"Ocean's Apex":[["#4facfe"],false,false],"Black Fairy's":[["#465a3c"],false,false],"Oppressor's":[["#dce6f5"],false,false],"Aether":[["#89daff","#ffffff"],false,false]}
+ for(const [names,colors] of [
+ [['Isonade','Mythical','Calm Gauntlets'],['#d9487b']],
+ [['Legendary'],['#e8b16a']],
+ [['Exotic',"Mariana's Gauntlets","Glitched Potion's"],['#ff7eb3','#ffd97d','#8ef6a4','#7dd3fc','#c084fc']],
+ [['Glitched Beetle'],['#4569c4']],
+ [['Curse Meter'],['#28cf89']],
+ [['Shiny Mini Event','Sparkling Mini Event','Mastery Enhancement','Cosmic Crescendo','Moonlit Mirage','Night','Summer','Terminus','Caustic Hallow'],['#91b9ff']],
+ [['Tombstone'],['#A5CEFF','#B1D4FF']],
+ [['Zodiac Wheel'],['#9C27B0','#E1BEE7']],
+ [['Shark Powahh'],['#5fbac4','#a1c4ce']]
+ ])for(const name of names)palette[name]=[colors]
+ palette['Collapsing Gravity']=[['#ff0000','#000000'],'#ff0000']
+ const tables=body.querySelectorAll('table')
+ for(const t of [tables[0],tables[1]])t.classList.add('boostTable')
+ for(const el of body.querySelectorAll('a,b')){
+ if(tables[2].compareDocumentPosition(el)&Node.DOCUMENT_POSITION_FOLLOWING)break
+ const key=el.textContent.trim()
+ if(!Object.hasOwn(palette,key)||el.closest('.boostInk')||el.querySelector('a'))continue
+ const [cs,stroke,bold]=palette[key],span=document.createElement('span')
+ span.className='boostInk'
+ span.style.cssText='color:'+cs[0]+'!important;'+(cs.length>1?'background-image:linear-gradient(90deg,'+cs.join(',')+');background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;':'')+(stroke?'-webkit-text-stroke:0.65px '+stroke+';paint-order:stroke fill;':'')+(bold?'font-weight:700;':'')+(['Shiny','Sparkling','Alpha'].includes(key)?'font-style:italic;':'')
+ span.append(...el.childNodes);el.append(span)
+ }
+}
+
+function prepareGuide(body){
+ const palette={"Wormhole":[["#915aff"],false,true],"Flimsy Rod":[["#9aaabe"],false,false],"Auric Rod":[["#94132b"],false,false],"Magma Rod":[["#ff7a37"],false,false],"Midas Rod":[["#ffe253"],false,false],"Mystical":[["#c2dfff"],false,true],"Divine":[["#c6e5dc"],false,true],"Wisdom Rod":[["#362f05"],false,false],"Eclipse":[["#ff6a00"],false,false],"Clever":[["#ff6ea6"],false,true],"Fallen Rod":[["#ffffff"],false,false],"Abyssal":[["#2739ad"],false,true],"Rod Of The Depths":[["#ff4234"],false,false],"Hexed":[["#a60000"],false,false],"Quantum":[["#ff00b3"],false,true],"Terrotrapper":[["#d53e5a"],false,false],"Sea Overlord":[["#33a8d3"],false,true],"Sea Prince":[["#5476d3"],false,true],"Celestial Rod":[["#1391ff"],false,false],"Wise":[["#c869ff"],false,true],"Great Rod of Oscar":[["#e1b60b"],false,false],"Bloomspire: Blooming Splendor":[["#acffab"],false,false],"Bloomspire":[["#a88872"],false,false],"Aurora Borealis":[["#4effd9"],false,false],"Chaotic":[["#141316"],"#ffffff",false],"Pinion's Aria":[["#c9b8ff"],false,false],"Ruinous Oath":[["#ff0000"],false,false],"Shiny":[["#fff0bc"],false,false],"Sparkling":[["#fff0bc"],false,false],"Verdant Oath":[["#00ff00"],false,false],"Starforged Spirit":[["#c2aae5","#ffb4b5"],false,true],"Sanctified":[["#002553"],"#72c9ff",true],"Twisted":[["#1e004c"],"#9777ff",true],"Olympian Godbreaker":[["#ff2f89"],false,false],"Requiem":[["#00ff8c"],false,false],"Fabulous Rod":[["#daa7eb"],false,false],"Greed":[["#ffbf00"],false,true],"Rainbow":[["#ff93c2"],false,false],"Lucky":[["#00ff6a"],false,false],"Spring":[["#84F182"],false,false],"Summer":[["#FFE015"],false,false],"Autumn":[["#FF8D59"],false,false],"Winter":[["#96C8FF"],false,false],"Blue Moon":[["#01dff6","#0098f6"],false,false],"Insight":[["#009dff"],false,false]},cn={"0": "先完成新手教程。", "1": "在麋鹿岛海滩与 @0 对话，开始教程。", "2": "跟着提示练习抛竿、诱鱼和收线。", "3": "装备鱼竿。电脑按住鼠标左键，手机长按屏幕，手柄按住 RT。", "4": "按住时，角色右侧会出现蓄力条。", "5": "蓄力越满，鱼线抛得越远。", "6": "松开按键或手指，把浮标抛入水中。", "7": "浮标落水后，屏幕上会出现「摇晃」按钮。", "8": "每次点中按钮都能缩短等待鱼上钩的时间。", "9": "不点也能钓到鱼，只是等得久一点。", "10": "鱼上钩时会出现感叹号，提示音随鱼的稀有度而变化。", "11": "接着会自动进入收线小游戏。", "12": "按住鼠标左键、空格键或触摸屏幕，让白色控制条向右移动。", "13": "松开后，控制条会向左移动。", "14": "让鱼的标记留在白色控制条内，收线进度才会上升。", "15": "进度条填满就能钓起这条鱼。", "16": "如果从头到尾都让鱼留在控制条内并成功收线，就算完美捕获。", "17": "完美捕获可获得 1.5 倍经验和额外的 10 C$。", "18": "稀有度通常与捕获难度和售价有关。", "36": "除碳纤维箱和鱼桶外，其他箱子都可能开出鱼饵。鱼饵会影响以下属性。", "37": "通用幸运值", "38": "偏好鱼饵幸运值", "39": "上钩速度", "40": "控鱼稳定性", "41": "收线速度", "42": "控制力", "43": "不同鱼类偏好的鱼饵也不同。", "44": "在@0中查看目标鱼偏好的@1、@2、@3和@4，再按@5寻找钓点。", "45": "如果鱼很容易跑出控制条，换一支控鱼稳定性更高的鱼竿。", "46": "想在没有@2活动时钓到鲨鱼，可以尝试@0附魔。", "47": "遇到难钓的鱼，也可以到 Fisch Wiki 的 Discord 社区请教其他玩家。", "48": "在@0用@1钓鱼，升到 5 级。", "49": "攒够 400 C$，去@3找@2购买@1。", "50": "还可以花 100 C$ 买一个 @0。它就在@2前的椅子上。", "51": "划船前往@0，准备拿第二支鱼竿。", "52": "如果碰上@0活动，开箱有机会获得@1。", "53": "建议把@0留到第 3 步再用。", "54": "抵达@0后，找@1（-1850，165，160）接任务。", "55": "去@1（-1435，125，460）的鱼群中钓一条@0。", "56": "把@0交给兽人，领取@1。", "57": "带上@1去@0钓鱼，同时赚取经验和金币。", "58": "攒够 55,000 C$ 后就能购买@1。", "59": "@1会出售@0。", "60": "等@0出现后，向他购买@1。", "61": "前往@2，用之前攒下的@0给@1附上@3或@4，提升@5、@6、@7和@8。", "62": "升到 50 级后，可以制作@1。", "63": "前往@0。", "64": "在@1期间把@0放入对应的底座，开启@2。", "65": "带齐材料，走到锻造台前。", "66": "制作@0。", "67": "带着@0去@2，给@1附上@3，获取 2.25 倍经验。", "68": "用@2在@0钓鱼赚钱。", "69": "攒够 175,000 C$，准备购买@1。", "70": "先完成以下任务。", "71": "完成@0（3221，129，896）交给你的任务。", "72": "喝下@0，暂时免受@1影响。", "73": "进入@0，在@2旁边购买@1。", "74": "建议给@0附上@1，提高卖鱼收益。", "75": "升到 60 级后，可以把@0换成@1，方便往返各地。", "76": "用@2在@0钓鱼赚钱。", "77": "攒够 750,000 C$，准备购买@1。", "78": "按下面的顺序进入购买地点。", "79": "集齐@0的全部鱼类图鉴。", "80": "使用一把@0，打开通往深渊的大门。", "81": "准备两枚@0，一枚带@1突变，另一枚带@2突变，用它们打开水下迷宫入口。", "82": "穿戴@0，安全穿过迷宫。", "83": "给@0附上@1或@2，提高收益。", "84": "用@2回到@0继续赚钱。", "85": "达到 200 级并攒够 100,000 C$ 后，准备制作@2。", "86": "先完成以下准备。", "87": "前往@0。", "88": "完成@0的系列任务。", "89": "带齐材料返回@0制作鱼竿。", "90": "给@0搭配@1和@2，大幅增加鱼的重量。", "91": "用@2在@0或@1钓鱼，升到 250 级。", "92": "现在可以制作@1。", "93": "按以下步骤制作。", "94": "收集所需材料。", "95": "前往@0。", "96": "在锻造台制作鱼竿。", "97": "搭配@1与@2，提高@0的经验收益。", "98": "用@2在@0或@1钓鱼，攒够 2,500,000 C$。", "99": "完成@0获得@1。前往@3后方的@2（256，-393，3525）购买@4。", "100": "必须装备@1，才能打开存放@0的密室。", "101": "给@0搭配@1和@2，提高经验收益。", "102": "用@2在@0或@1钓鱼，升到 350 级并攒够 1,250,000 C$。", "103": "这时可以开始解锁@1。", "104": "在@0花 75,000 C$ 购买@1。", "105": "进入@0，前往@1。", "106": "完成@0的任务，获得@1。", "107": "去@0与花朵互动收集种子，每次有 2% 的概率获得@1。", "108": "继续与花朵互动，直到触发@0。", "109": "捕获@0。", "110": "种下一颗种子，手持@0，让@1出现。", "111": "花 1,250,000 C$ 购买这支鱼竿。", "112": "种下之前得到的@0，收获时必定获得@1。", "113": "集齐@3图鉴后，装备@1并与@0互动，解锁@2。", "114": "在@2期间前往@0或@1钓鱼，升到 424 级。", "115": "集齐@1图鉴以解锁@0，再进入@2。", "116": "将带@0突变的@1放在对应底座上，解锁@2。", "117": "@2附魔可以让鱼获获得@0突变。", "118": "进入@0，完成@1的系列任务，解锁@2。", "119": "给@0搭配@1和@2，提高经验收益。", "120": "在@2期间，用@3和@4在@0或@1钓鱼，升到 750 级并攒够 5,000,000 C$。", "121": "完成@2的任务，进入@1内的@0。集齐该地的@5和@6图鉴后，购买@3。", "122": "开始任务和收集图鉴前，建议额外准备 2,000,000 至 3,000,000 C$。", "123": "给@0搭配@1和@2，提高上钩速度、幸运值、控鱼稳定性、收线速度和鱼的体型。", "124": "在@2期间，用@3和@4在@0或@1钓鱼，升到 1000 级并攒够 12,500,000 C$。", "125": "前往@1内的@0。", "126": "集齐@1、@2和@3的图鉴后，购买@0。", "127": "给@0搭配@1、@2和@3，提高鱼重、控鱼稳定性和各类收线速度。", "128": "进入后期后，可以从以下鱼竿中自由选择。", "132": "想兼顾日常使用和赚钱，推荐@0。", "133": "在@1期间，用@2在@0钓鱼，攒够 50,000,000 C$。", "134": "前往@0。", "135": "抵达@0（-4295，-610，1810）。", "136": "逐层完成任务，前往@0。", "137": "在前几层使用各层对应的鱼竿钓鱼，触发@0。", "138": "捕获@0。", "139": "从@3的@2购买@1，在@0使用以防雷击。", "140": "等裂谷中的池水排空后进入传送门。", "141": "集齐@1、@2、@3、@4、@5和@6的图鉴后，购买@0。", "142": "给@0搭配@1和@2，提升鱼重、控鱼稳定性和各类收线速度。", "143": "本攻略按游戏版本 @0 编写。", "144": "这条路线以尽快获得高阶鱼竿为目标。", "145": "你也可以按自己的节奏探索岛屿，随时调整路线。"}
+ const E=escapeText
+ const inv=Object.fromEntries(Object.entries(map).map(([a,b])=>[b,a]))
+ const pairs='键鍵侧側满滿浆漿迈邁堕墮备備级級线線镜鏡别別发發处處报報获獲声聲经經击擊滚滾锁鎖赎贖图圖鉴鑑铸鑄岛島遗遺购購钱錢陆陸鱼魚竿竿飞飛选選扩擴页頁叶葉两兩齐齊头頭进進区區体體钓釣转轉动動后後术術达達机機门門队隊护護战戰价價块塊湾灣钮鈕游遊戏戲云雲额額优優灯燈风風钩鉤阶階种種标標渊淵练練质質筛篩级級础礎药藥剂劑临臨卖賣画畫据據预預会會号號双雙墙牆币幣撑撐旧舊泪淚狱獄镰鐮轴軸饮飲弯彎学學声聲开開稳穩误誤签籤專專'
+ for(let k=0;k<pairs.length-2;k+=2)inv[pairs[k]]=pairs[k+1]
+ const zh=s=>L===0?[...s].map(x=>inv[x]||x).join(''):s
+ const label=(s,en)=>L===2?en:zh(s)
+ const rodMap=new Map(data.flatMap((r,i)=>rod(i)?[[r[0].toLowerCase(),i]]:[]))
+ const rodName=i=>L===2?data[i][0]:zh(simp(data[i][1]))
+ const rodImg=i=>'<img alt="" src="'+(info[i][0]>=0?'img/'+info[i][0]:'catch/'+i)+'.webp">'
+ const dict={'Wisdom Rod':'智慧竿','Toxic Spire Rod':'毒塔竿','Daybreaker Rod':'破晓竿','Terrotrapper':'恐惧捕手','Tidemourner':'悼潮者','Duskwire':'暮色之弦','Elder Mossripper':'远古撕苔者','Bloomspire: Blooming Splendor':'花之塔·繁花盛放',"Pinion's Aria":'羽翼咏叹调',"Bellona's Waraxe":'贝罗娜的战斧','Cusk Purger':'鳕鱼净化者','Plaguereaver':'瘟疫收割者','Ruinous Oath':'毁灭誓言','Verdant Oath':'翠绿誓约',"Hades' Soul-Scythe":'哈迪斯的灵魂镰刀','Tryhard Rod':'硬核鱼竿','Stellarwave Melody':'星浪旋律','Olympian Godbreaker':'奥林匹斯弑神者','Fabulous Rod':'华丽鱼竿','Requiem':'安魂曲',"Deep Diver's":"深海潜水员","Fragments":"碎片","Abyssal Tonic":"深渊药剂","Drowned Appraiser":"沉没鉴定师","Dead Mans Tale Quest":"亡者传说任务","Oscar's Locker":"奥斯卡的密室","Olivia's":"奥利维亚","Toxic-Proof Raft":"防毒木筏","Gas Mask":"防毒面具","Mysterious Songstress's":"神秘歌姬","Verdant Pocket":"翠绿秘境","Lucky":"幸运","Double XP":"双倍经验","Slateskin Potion":"岩肤药剂","Olympian Devil":"奥林匹斯恶魔","Shady Bazaar":"暗影集市","The Shady Bazaar":"暗影集市","Toxic Cave Entrance":"剧毒洞穴入口","Spirit of the Forest":"森林之灵","Stone Rod":"石制鱼竿","Wrath of Olympus":"奥林匹斯之怒","Rod Of The Depths":"深渊之竿","Auric Rod":"鎏金竿","Mastery":"精通",'Moosewood':'麋鹿岛','Roslit Bay':'罗斯利特湾','Flimsy Rod':'简易钓竿','Fish':'鱼类图鉴','Moosewood Docks':'麋鹿岛码头','Relics':'附魔遗物','XP':'经验','C$':'C$','Level':'等级','Clever':'聪慧','Wise':'智慧','Bait':'鱼饵','The Sunken Reservoir':'沉没水库','Everturn Forest':'四季森林','Great Rod of Oscar':'奥斯卡巨竿','Rod Of The Depths':'深渊之竿','Mystical':'神秘','Divine':'神圣','Shipwright':'造船商','Orc':'兽人','Pufferfish':'河豚','Tidefall':'潮落之地','Enchant Relic':'附魔遗物','Enchant Relics':'附魔遗物','Travelling Merchant':'旅行商人','Fish Head':'鱼头','GPS':'GPS'}
+ body.classList.add('pgGuide')
+ const root=body.firstElementChild
+ if(L===0){
+ const intro=root.querySelector('p')
+ intro.textContent='從新手教學到後期裝備，按等級選擇魚竿、附魔與釣點。';intro.dataset.keep='intro'
+ const note=root.firstElementChild
+ note.textContent='本頁介紹遊戲進階路線。如要查詢同名角色，請前往地下音樂廳。';note.dataset.keep='intro'
+ }
+ const diagram=root.querySelector('img[data-wikithumb*="Progression_Guide"]').closest('p')
+ const groups=[['1–50','Flimsy Rod','Stone Rod','Carbon Rod','Magma Rod','Auric Rod'],['50–100','Midas Rod','Wisdom Rod','Brine-Infused Rod','Fallen Rod','Toxic Spire Rod'],['100–200','Spirit of the Forest','Daybreaker Rod','Rod Of The Depths'],['200–300','Terrotrapper','Tidemourner','Celestial Rod','Great Rod of Oscar','Duskwire'],['300–650','Elder Mossripper','Bloomspire: Blooming Splendor',"Pinion's Aria","Bellona's Waraxe",'Cusk Purger'],['650–1000','Plaguereaver','Ruinous Oath','Verdant Oath',"Hades' Soul-Scythe",'Tryhard Rod'],[label('后期','Endgame'),'Stellarwave Melody','Olympian Godbreaker','Fabulous Rod','Requiem']]
+ const kinds=['00123','22121','112','21221','12212','12213','2220']
+ const graph=document.createElement('div')
+ graph.className='pgGraph';graph.dataset.keep='guide'
+ graph.innerHTML='<div class="pgGraphTitle">'+ico('fish')+' Fisch <small>'+label('鱼竿进阶路线','Progression Guide Summary')+'</small></div><div class="pgScroll"><div class="pgStages">'+groups.map(([range,...rods],j)=>'<div><b>'+(j===6?'':'Lv. ')+range+'</b>'+rods.map((n,k)=>{
+ const i=rodMap.get(n.toLowerCase())
+ return '<button type="button" data-pgrod="'+i+'" title="'+E(n)+'" class="tier'+kinds[j][k]+'">'+rodImg(i)+E(L!==2&&dict[n]?zh(dict[n]):rodName(i))+'</button>'
+ }).join('')+'</div>').join('')+'</div></div><div class="pgGraphLegend">'+label('点击鱼竿查看详情','Select a rod to view details')+' <b class="tier2">'+label('优先推荐','Optimal')+'</b> <b class="tier1">'+label('推荐','Recommended')+'</b> <b class="tier3">'+label('可跳过','Optional')+'</b></div>'
+ diagram.replaceWith(graph)
+ body.onclick=e=>{
+ const b=e.target.closest('[data-pgrod]')
+ if(b){e.preventDefault();e.stopPropagation();openDataEntry(+b.dataset.pgrod,b)}
+ }
+ const lis=[...root.querySelectorAll('li')]
+ for(const img of root.querySelectorAll('img[src*="category3.svg"]'))img.closest('a')?.remove()||img.remove()
+ for(const a of root.querySelectorAll('a')){
+ const n=a.textContent.trim()
+ if(!n||a.querySelector('img'))continue
+ const i=rodMap.get(n.toLowerCase())
+ const name=L===2?n:dict[n]?zh(dict[n]):i!==undefined?rodName(i):L===0?zh(cnRead(n)):tr(n)
+ const cs=palette[n]?.[0]
+ const span=document.createElement('span')
+ span.textContent=name
+ if(cs)span.style.cssText=cs.length===1?'color:'+cs[0]:'background:linear-gradient(90deg,'+cs.join(',')+');background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent'
+ if(n==='C$')span.style.color='#ffec98'
+ a.replaceChildren(span);a.dataset.keep='term';a.title=n
+ if(i!==undefined){a.dataset.pgrod=i;a.removeAttribute('target');a.href='#'}
+ }
+ if(L!==2)for(const [id,line] of Object.entries(cn)){
+ const li=lis[id],links=[...li.querySelectorAll('a')].filter(a=>a.textContent.trim()&&a.closest('li')===li),nested=[...li.children].filter(x=>x.matches('ul,ol'))
+ const parts=zh(line).split(/(@\d)/g).map(x=>x.startsWith('@')?links[+x[1]]?.cloneNode(true)||'':x)
+ const span=document.createElement('span');span.dataset.keep='line';span.append(...parts)
+ for(const node of [...span.childNodes])if(node.nodeType===3){
+ const frag=node.textContent.split(/([0-9][0-9,]* C\$|（-?\d+，-?\d+，-?\d+）)/g)
+ if(frag.length>1)node.replaceWith(...frag.map((str,k)=>{
+ if(k%2===0)return str
+ const bit=document.createElement('span')
+ if(str.includes('C$')){bit.style.color='#f8e697';bit.textContent=str}
+ else bit.innerHTML='（'+str.slice(1,-1).split('，').map((v,j)=>'<span style="color:'+['#f5848b','#96e78c','#a8acff'][j]+'">'+v+'</span>').join('，')+'）'
+ return bit
+ }))
+ }
+ li.replaceChildren(span,...nested)
+ }
+ const tabs=[...root.querySelectorAll('h4')].slice(0,6)
+ const bar=document.createElement('div');bar.className='pgTabs';bar.dataset.keep='tabs'
+ tabs[0].before(bar)
+ const panels=tabs.map((h,i)=>{
+ const p=document.createElement('div');p.className='pgPanel'
+ while(h.nextSibling&&h.nextSibling!==tabs[i+1])p.append(h.nextSibling)
+ h.replaceWith(p)
+ const b=document.createElement('button');b.textContent=label(['抛竿','摇晃诱鱼','收线小游戏','完美捕获','鱼类稀有度','鱼饵'][i],h.textContent)
+ b.onclick=()=>activate(i);bar.append(b);return p
+ })
+ function activate(i){panels.forEach((p,j)=>{p.hidden=i!==j;bar.children[j].setAttribute('aria-pressed',i===j)})}
+ activate(0)
+ const titles=['鱼竿进阶路线','新手教程','钓鱼机制','如何集齐鱼类图鉴','游戏进阶攻略','推荐钓点']
+ for(const [i,h] of [...root.querySelectorAll('h2')].entries()){
+ if(L!==2&&titles[i])h.textContent=zh(titles[i])
+ h.dataset.keep='heading'
+ }
+ for(const h of root.querySelectorAll('h3,h4'))if(/Obtaining|获得奥运|獲得奧運/.test(h.textContent)){h.textContent=label('如何获得奥林匹斯弑神者','Obtaining Olympian Godbreaker');h.dataset.keep='heading'}
+ for(const [j,t] of [...root.querySelectorAll('table')].entries()){
+ t.className='pgTable'
+ const cap=t.querySelector('caption')
+ if(cap){cap.dataset.keep='cap';cap.textContent=j?label('经验推荐钓点','XP Locations'):label('赚钱推荐钓点','C$ Locations')}
+ }
+ const nav=document.createElement('details');nav.dataset.keep='nav';nav.className='pgNav';nav.open=true
+ nav.innerHTML='<summary>'+label('导航','Navigation')+'</summary>'+[0,1,2,4,7,9,15].map(i=>goBtn(jump(i),local(names[i]))).join('')
+ root.append(nav)
+}
+
+function indexBoosts(pi,items){
+ if(pi!==9&&pi!==15)return
+ function put(name,key,sc,tc,en){
+ let it=items.find(v=>v.name===name)
+ if(!it){it={name,_idx:items.length};items.push(it)}
+ Object.assign(it,{section:pi===9?'Weather':'Enchanting',url:wikiPrefix+key,fields:[],bodyHtml:'',boost:[tc,sc,en]})
+ }
+ if(pi===9){
+ put('Shiny Surge','Shiny_Surge','捕获或鉴定时，出现闪亮属性的概率提高 3%。可使用闪亮图腾触发。','捕獲或鑑定時，出現閃亮屬性的機率提高 3%。可使用閃亮圖騰觸發。','Adds 3% to Shiny catch and appraisal chances. Can be triggered with a Shiny Totem.')
+ put('Day/Night of the Luminous','Night_of_the_Luminous','捕获或鉴定时，出现闪光属性的概率提高 10%。可使用闪光图腾触发。','捕獲或鑑定時，出現閃光屬性的機率提高 10%。可使用閃光圖騰觸發。','Adds 10% to Sparkling catch and appraisal chances. Can be triggered with a Sparkling Totem.')
+ put('Shiny Mini Event','Weather#Mini-Events','活动期间，钓到闪亮鱼的概率为平时的 1.1 至 2 倍。','活動期間，釣到閃亮魚的機率為平時的 1.1 至 2 倍。','During this event, Shiny catch chances are multiplied by 1.1–2.')
+ put('Sparkling Mini Event','Weather#Mini-Events','活动期间，钓到闪光鱼的概率为平时的 1.1 至 2 倍。','活動期間，釣到閃光魚的機率為平時的 1.1 至 2 倍。','During this event, Sparkling catch chances are multiplied by 1.1–2.')
+ put('Alpha Anomaly','Alpha_Anomaly','捕获或鉴定时，出现阿尔法属性的概率提高 0.4%。','捕獲或鑑定時，出現阿爾法屬性的機率提高 0.4%。','Adds 0.4% to Alpha catch and appraisal chances.')
+ put('Moonlit Mirage','Moonlit_Mirage','钓到月光突变鱼可叠加月光效果，每层增加 5% 鱼重，最高 25%，持续到活动结束。','釣到月光突變魚可疊加月光效果，每層增加 5% 魚重，最高 25%，持續到活動結束。','Lunar catches grant Moonlit stacks, adding 5% fish weight per stack up to 25% until the event ends.')
+ }else{
+ put('Glimmering Crown','Enchanting#Glimmering_Crown','闪亮和闪光的出现概率提高 10%，所有突变的出现概率提高 20%。','閃亮和閃光的出現機率提高 10%，所有突變的出現機率提高 20%。','Adds 10% to Shiny and Sparkling chances and 20% to all mutation chances.')
+ put('Blessed','Enchanting#Blessed','闪亮和闪光的出现概率提高 5%，上钩速度和收线速度各提高 5%。','閃亮和閃光的出現機率提高 5%，上鉤速度和收線速度各提高 5%。','Adds 5% to Shiny and Sparkling chances, lure speed and progress speed.')
+ put('Glittered','Enchanting#Glittered','闪亮和闪光的出现概率提高 3%。','閃亮和閃光的出現機率提高 3%。','Adds 3% to Shiny and Sparkling chances.')
+ put('Polished','Enchanting#Polished','闪亮和闪光的出现概率提高 3%，所有属性提高 5%。','閃亮和閃光的出現機率提高 3%，所有屬性提高 5%。','Adds 3% to Shiny and Sparkling chances and 5% to all stats.')
+ put('Noir','Enchanting#Noir','白化和暗化突变的概率各为 50%，鱼重提高 20%。','白化和暗化突變的機率各為 50%，魚重提高 20%。','Equal chances of Albino and Darkened. Adds 20% fish weight.')
+ put('Santa','Enchanting#Santa','鱼重和收线速度各提高 30%，有 30% 概率触发节日突变。','魚重和收線速度各提高 30%，有 30% 機率觸發節日突變。','Adds 30% fish weight and progress speed, with a 30% holiday mutation chance.')
+ put('Santa Affix','Enchanting#Santa_affix','鱼重提高 10%，收线速度提高 15%，有 10% 概率触发节日突变。','魚重提高 10%，收線速度提高 15%，有 10% 機率觸發節日突變。','Adds 10% fish weight and 15% progress speed, with a 10% holiday mutation chance.')
+ put('Festive Affix','Enchanting#Festive_affix','上钩速度和幸运值各提高 10%，鱼重提高 5%，有 10% 概率触发节日突变。','上鉤速度和幸運值各提高 10%，魚重提高 5%，有 10% 機率觸發節日突變。','Adds 10% lure speed and luck, 5% fish weight and a 10% holiday mutation chance.')
+ }
 }
