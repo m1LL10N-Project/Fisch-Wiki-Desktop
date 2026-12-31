@@ -15,14 +15,44 @@ const cnSpecial={utc:'UTC',npc:'NPC',kg:'kg',fisch:'Fisch',roblox:'Roblox',fisch
 Object.assign(cnSpecial,{vega:'维加',krypt:'克里普特',petri:'佩特里',larry:'拉里',crasher:'破坏者',legacy:'旧版',roslit:'罗斯利特',zapped:'雷击',nick:'尼克',carson:'卡森',daily:'每日',abyssal:'深渊',corruption:'腐化',infkg:'不限重量',petization:'石化',increased:'提高',upon:'当',metronome:'节拍器',finds:'发现',activate:'触发',bypasses:'无视',gradually:'逐渐',gained:'获得',second:'秒',interval:'间隔',regionless:'不限区域',mariana:'马里亚纳',glimerfin:'闪鳍',granted:'赋予',stars:'星辰',lowered:'降低',ablaze:'燃烧',mossripper:'苔藓撕裂者',perfection:'完美',pitchfork:'干草叉',double:'双倍',strength:'力量',stuns:'眩晕',drylands:'旱地',extra:'额外',reduction:'减少',warning:'警告',reputation:'声望',strikes:'打击',chances:'概率',spirits:'灵魂',value:'价值',dragons:'巨龙',leprechaun:'幸运精灵',gradual:'逐步',life:'生命',loss:'损失',spire:'尖塔',amount:'数量',thunderstorm:'雷暴',spectral:'幽灵',phantasm:'幻影',abysal:'深渊',chain:'连锁',pulses:'脉冲',destruction:'毁灭',laser:'激光',movement:'移动',during:'期间',blade:'利刃',blooming:'绽放',splendor:'辉光',slowly:'缓慢',activation:'触发',threshold:'门槛',recipe:'配方',obsidian:'黑曜石',trench:'海沟',bonanza:'盛典',sparkles:'星辉',goldstorm:'黄金风暴',overgrowd:'蔓生',alongside:'同时',omni:'全能',sunhat:'遮阳帽',globally:'全服',heaveny:'天国',bones:'白骨',anomaly:'异常',affect:'影响',vertigo:'眩晕深渊',aether:'以太',rampage:'暴走',petrification:'石化',guster:'阵风',limeade:'青柠汽水',berrynade:'莓果汽水',seas:'海域',seasstorm:'海上风暴',meteoric:'流星',outburst:'爆发',cranberry:'蔓越莓',kinetic:'动能',crumble:'崩解',state:'状态',striker:'突击者',cemetery:'墓地',shoreline:'海岸',tear:'泪滴',duped:'复制',ii:'Ⅱ',iii:'Ⅲ',iv:'Ⅳ'})
 Object.assign(cnSpecial,{"og": "元老", "pontasm": "幻影", "there": "这里", "following": "以下", "respective": "各自的", "astra": "星辰", "diviity": "神性", "astreeus": "星神", "falling": "坠落", "followed": "随后", "excluded": "排除", "rerity": "稀有度", "familiar": "熟悉的", "stranger": "陌生人", "ufo": "飞碟", "to": "至", "gleebous": "格利布斯", "disturbance": "干扰", "for": "用于", "the": "该", "of": "的", "glorp": "格洛普", "slams": "猛击", "create": "生成", "sec": "秒", "stracker": "追踪者", "leaving": "离开", "early": "提前", "stop": "停止", "fill": "填满", "made": "制作", "laboratory": "实验室", "freezes": "冻结", "fully": "完全", "totalling": "合计", "attempts": "尝试", "nearby": "附近", "follow": "跟随", "blacks": "黑色", "transmit": "传送", "delay": "延迟", "overdrive": "超载", "resets": "重置", "grants": "赋予", "instead": "改为", "if": "如果", "has": "拥有", "discovered": "发现", "detonated": "引爆", "bomb": "炸弹", "dusekkar": "杜塞卡", "past": "过去", "hard": "硬性", "limit": "上限", "serene": "宁静", "darkened": "暗化", "decreased": "降低", "barrage": "弹幕", "sets": "设置", "mosripper": "苔藓撕裂者", "thorns": "荆棘", "crystallized": "结晶", "prismize": "棱镜化", "spite": "怨恨", "ruin": "毁灭", "evil": "邪恶", "exalted": "崇高", "unholy": "邪祟", "whispers": "低语", "beyond": "超越", "obtaining": "获取", "glamorous": "华丽", "haul": "渔获", "frequency": "频率", "fabulos": "非凡", "sno": "雪", "frogs": "青蛙", "fruits": "水果", "despawn": "消失", "resplective": "各自的", "increments": "增量", "table": "表格", "landing": "上岸", "home": "家园", "towards": "朝向", "place": "地点", "parkling": "闪耀", "terminus": "终点", "flagment": "碎片", "flak": "弗拉克", "krakenling": "小海怪", "king": "国王", "catch": "鱼获", "xl": "特大", "luckyx": "幸运×", "lurex": "上钩速度×", "buffs": "增益", "bukaloid": "布卡洛伊德", "shiny": "闪光", "or": "或", "sparkling": "闪耀", "hymn": "赞歌", "sinfonia": "交响曲", "resillience": "韧性", "regardless": "无论", "luminesscent": "发光", "shrinking": "缩小", "every": "每", "ascendant": "升华", "orb": "宝珠", "trophy": "奖杯", "gains": "获得", "reaches": "达到", "meteors": "流星", "mesmerizer": "魅惑者", "keybind": "快捷键", "mythical": "神话", "mutation": "突变", "rate": "概率", "necrotics": "亡灵", "yarncaster": "纱线钓竿", "mrrp": "喵", "lifeless": "无生机", "dance": "舞蹈", "caprine": "山羊", "flow": "流动", "penalty": "惩罚", "souldord": "灵魂领主", "and": "和", "while": "当", "is": "是", "inside": "内部", "fishing": "钓鱼", "bar": "进度条", "summons": "召唤", "hole": "洞", "shower": "雨", "hatred": "憎恨", "features": "特性", "interchangeable": "可切换", "modes": "模式", "offensive": "进攻", "bypass": "无视", "work": "生效", "scyllas": "斯库拉", "floppys": "弗洛皮", "stocks": "库存", "finale": "终曲", "missing": "缺少", "row": "连续", "ghosts": "幽灵", "behind": "身后", "bells": "铃铛", "tuning": "调音", "pinion": "羽翼", "aria": "咏叹调", "shells": "贝壳", "tides": "潮汐", "change": "变化", "listed": "列出", "actually": "实际", "crashes": "撞击", "tiderasher": "破潮者", "archon": "执政官", "flowstate": "心流", "rest": "剩余", "maniac": "狂人", "hit": "命中", "crit": "暴击", "reset": "重置", "words": "文字", "same": "相同", "sorrow": "悲伤", "my": "我的", "breath": "呼吸", "depart": "离开", "cathedra": "圣座", "requiei": "安息", "labrys": "双刃斧", "aeternum": "永恒", "duplication": "复制", "ancient": "远古", "depthseeker": "深渊探索者", "regular": "普通", "escort": "护送", "ghostly": "幽灵", "fangs": "獠牙", "gifts": "礼物", "soulraper": "噬魂者", "totals": "合计", "purchasing": "购买", "crafting": "制作", "seraphic": "炽天使", "bossfight": "首领战", "spiribinder": "缚灵者", "pushes": "推动", "facing": "面朝", "once": "一次", "sweeps": "横扫", "stable": "稳定", "sales": "销售", "snap": "断裂", "sterrorwave": "恐惧之潮", "sign": "标志", "mutiations": "突变", "threads": "丝线", "electrifying": "带电", "tempest": "风暴", "electric": "电", "easier": "更容易", "what": "什么", "doing": "正在做", "hooked": "上钩", "poisonous": "有毒", "bursts": "爆发", "increasing": "提高", "silently": "悄悄地", "celtix": "凯尔提克", "tiderrasher": "破潮者", "arcon": "执政官", "wisps": "幽光", "orcarina": "虎鲸陶笛", "spear": "鱼叉", "elusive": "难觅", "striver": "奋斗者", "unleash": "释放", "stunning": "眩晕", "next": "下一次", "summon": "召唤", "boosting": "提高", "vfx": "视觉特效", "roamer": "游荡鱼", "freight": "货运", "minutes": "分钟", "mutiation": "突变", "sic": "原文如此", "buwundle": "布温德尔", "wobbly": "华布利", "jelli": "捷利", "milku": "牛奶", "panko": "潘科", "pup": "幼犬", "crawlie": "爬虫", "boombox": "音响", "pm": "下午", "antlers": "鹿角", "tnt": "炸药", "went": "已", "off": "离开", "ran": "跑", "out": "出", "janurary": "一月", "hydrangea": "绣球花", "tee": "短袖", "hoodie": "连帽衫", "pogo": "弹跳杆", "reapers": "收割者", "mojipearcat": "梨猫", "mojiskelecat": "骷髅猫", "jounce": "颠簸", "smodge": "斯莫奇", "ghoul": "食尸鬼", "placing": "放置", "duo": "双人", "them": "它们", "inventory": "背包", "adept": "熟练", "pro": "专业", "fishable": "可钓", "ps": "每秒", "new": "新", "roadmap": "路线图", "july": "七月", "october": "十月", "here": "这里", "in": "在", "niiiicholas": "尼古拉斯", "happy": "快乐", "quack": "嘎嘎", "brickshell": "砖壳", "sam": "山姆", "nyx": "尼克斯", "rin": "凛", "orik": "奥里克", "johnny": "约翰尼", "divers": "潜水员", "kenny": "肯尼", "cozy": "舒适", "clara": "克拉拉", "tim": "蒂姆", "mortimer": "莫蒂默", "mortis": "莫蒂斯", "sable": "塞布尔", "dreadmore": "德雷德莫尔", "boone": "布恩", "dylan": "迪伦", "peter": "彼得", "grillin": "格里林", "scott": "斯科特", "scout": "侦察员", "ryan": "瑞安", "elara": "埃拉拉", "lily": "莉莉", "clark": "克拉克", "lars": "拉尔斯", "timberjaw": "木颚", "silas": "塞拉斯", "ulemon": "柠檬", "aegis": "神盾", "restore": "恢复", "casing": "外壳", "token": "代币", "pot": "罐子", "statee": "状态", "chud": "查德", "noob": "新手", "spotlight": "聚光灯", "gemidium": "宝石", "gauge": "计量条", "tripmine": "绊雷", "cranium": "头骨", "pal": "伙伴", "bbq": "烧烤", "waters": "水域", "colossal": "巨型", "gleam": "微光", "cider": "苹果酒", "lit": "点亮", "haystack": "干草堆", "bop": "轻敲", "sit": "坐下", "caramell": "焦糖", "konton": "混沌", "hollis": "霍利斯", "official": "官方", "weighing": "重量", "valued": "价值", "dodged": "闪避", "system": "系统", "resize": "调整大小", "anywhere": "任意位置", "oversized": "超大", "able": "能够", "based": "基于", "pools": "鱼池", "preferred": "偏好", "universal": "通用", "mobile": "手机", "console": "主机", "lured": "引诱", "his": "他的", "saving": "保存", "achieving": "达成", "obtains": "获得", "recommended": "推荐", "minimum": "最低", "translators": "翻译者", "base": "基础", "prioritize": "优先", "few": "少数", "exceptions": "例外", "pull": "拉动", "appeared": "出现", "earliest": "最早", "proposed": "提议", "release": "发布", "weekend": "周末", "however": "不过", "postponed": "推迟", "due": "由于", "constraints": "限制", "ski": "滑雪", "am": "上午", "weathers": "天气", "online": "在线", "zero": "零", "tenebris": "特内布里斯", "cole": "科尔", "corin": "科林", "chimey": "奇米", "sweep": "横扫", "ghester": "格斯特", "molases": "糖蜜", "molly": "莫莉", "nipy": "尼皮", "wendy": "温迪", "fraight": "弗雷特", "poot": "普特", "bibbers": "比伯斯", "deal": "交易", "bubbly": "泡泡", "bust": "半身像", "product": "商品", "entire": "整体", "multipliers": "倍率", "options": "选项", "extensions": "扩展", "plushie": "毛绒玩具", "tricky": "棘手", "treats": "糖果", "skiggles": "斯基格尔", "bluffs": "悬崖", "rawrs": "咆哮", "rivalling": "匹敌", "cream": "奶油", "kitty": "小猫", "cuddly": "毛茸茸", "sushi": "寿司", "splash": "水花", "inky": "墨色", "amounts": "数量", "shirts": "衬衫", "hoodies": "连帽衫"})
 const cnKey=s=>s.trim().replace(/\s+/g,' ')
+const cnFix={
+ 'Each catch affects Curse Meter by:':'每次钓获对诅咒槽的影响：',
+ '-10% per reel snapped':'每次断线 -10%',
+ '-20% per reel snapped':'每次断线 -20%',
+ 'Once full:':'诅咒槽蓄满后：',
+ 'Every few seconds a flurry of 4-10 Wisps will swarm the fish over a period of 1.5 seconds:':'每隔几秒，会有 4–10 只鬼火在 1.5 秒内蜂拥攻击上钩的鱼：',
+ 'Frequency of Wisps depends on Resilience, with higher Resilience resulting in more frequent attacks':'鬼火触发频率取决于韧性，韧性越高攻击越频繁',
+ 'Wisps will rapidly strike the fish, granting 4% progress per wisp during the Day, and 6% progress per wisp during Night':'鬼火会连续撞击鱼，白天每只 +4% 进度，夜晚每只 +6% 进度',
+ 'This passive ability will not trigger when catching a Styx Angler.':'钓到冥河鮟鱇（Styx Angler）时不会触发此被动。',
+ 'The Formula for getting seconds T required for a wisp attack to activate is T = Base Interval/(Resilience Factor*0.5), where Base Interval is a random value between 2 to 4 seconds and the formula for getting Resilience Factor is Resilience Factor = Resilience/50, with a minimum value of 0.1.':'鬼火攻击间隔 T（秒）= 基础间隔 ÷（韧性系数 × 0.5）；基础间隔为 2–4 秒随机值，韧性系数 = 韧性 ÷ 50（最低 0.1）。',
+ '10% chance to grant +100% progress at the start of the minigame.':'收线小游戏开始时有 10% 概率直接 +100% 进度。',
+ '16.7% chance to grant +75% Progress at the start of the minigame.':'收线小游戏开始时有 16.7% 概率直接 +75% 进度。',
+ '15% chance to grant +20% Progress at the start of the minigame.':'收线小游戏开始时有 15% 概率直接 +20% 进度。',
+ 'After a Perfect Cast, grants +50% Progress at the start of the minigame instead.':'完美抛竿后，改为在收线小游戏开始时直接 +50% 进度。',
+ 'Only applied once the Curse Meter is full':'仅在诅咒槽蓄满时生效',
+ "Hades' Soul-Scythe's passive (full Curse Meter) (+50%)":'哈迪斯魂镰被动（诅咒槽蓄满时）(+50%)',
+ 'Wisps':'鬼火',
+ 'From the Whimsical Whales':'来自奇想鲸活动',
+ 'Bittersweet Bundle':'苦甜礼包',
+ 'A maximum of 12 checks may occur per reel.':'每次收线最多触发 12 次判定。',
+ 'Replaced Laser beam with Flurry of stars that grant an influx of progress; strengthened during Starfall.':'将激光束替换为星光连击，大幅加快收线进度（星陨期间效果更强）。',
+ 'Tryhard rod was released to the public.':'硬核鱼竿（Tryhard Rod）正式向所有玩家开放。',
+ 'Weight debuff removed.':'移除鱼获重量减益。',
+ 'Added -10% Fish Weight penalty.':'新增 -10% 鱼获重量减益。',
+ 'Added a Level requirement of 750.':'新增 750 级等级要求。',
+ 'Added Disturbance Stat.':'新增干扰（Disturbance）属性。',
+ 'Styx Angler: Drains progress overtime and slows down notes, intermittent wisps shrink hit windows.':'冥河鮟鱇：持续消耗进度并减慢音符速度，间歇出现的鬼火会缩小判定窗口。'
+}
 function cnRead(s){
  if(L!==1||!s||typeof s!=='string'||!/[a-zA-Z]{2}/.test(s))return s
  const k=cnKey(s)
  if(/^(?:[A-Z0-9_!]{4,}|CC BY.*|English|[A-Za-z]+:\/\/.*)$/.test(k))return s
  if(/^#?[0-9a-f]{6}$/i.test(k)||/^(?:https?:|Fisch Wiki|@|File:|CC BY|\d+\.\d+\.\d+)/.test(k))return s
+ if(Object.hasOwn(cnFix,k))return s.slice(0,s.length-s.trimStart().length)+cnFix[k]+s.slice(s.trimEnd().length)
  let out=Object.hasOwn(cnTable,k)?cnTable[k]:k
- if(k.includes(' · '))out=k.split(' · ').map(v=>Object.hasOwn(cnTable,v)?cnTable[v]:v).join(' · ')
+ if(k.includes(' · '))out=k.split(' · ').map(v=>Object.hasOwn(cnFix,v)?cnFix[v]:(Object.hasOwn(cnTable,v)?cnTable[v]:v)).join(' · ')
  out=out.replaceAll('Yes (Materials)','是（材质）').replaceAll('There 为','共有').replaceAll('sic 语句','原文如此').replaceAll('[verification needed]','[待核实]').replaceAll('Сhanged','调整了').replaceAll("Ashe's 购买价格用于白化鱼提高","艾希收购白化鱼的价格提高").replaceAll('全服 赠送 out 在','全服发放于').replaceAll('在形态之','奖励为').replaceAll('Shiny or Sparkling','闪光或闪耀').replaceAll('每 2-4 秒， there 为 a 50% 概率至 触发 一之 following 在其 respective 概率:','每 2–4 秒有 50% 的概率触发一次效果，再按下列概率决定具体效果。').replace(/尼克，你好吗\? Nick\./g,'尼克').replace(/Stuns 鱼用于 (\d+) 秒\./g,'使鱼眩晕 $1 秒。').replaceAll('国家计委','非玩家角色').replaceAll('管理活动','管理员活动').replaceAll('被抓住','被钓到').replaceAll('进球','收线进度').replaceAll('化妆品','装饰品').replaceAll('费施','Fisch').replaceAll('浮标','浮漂')
+ out=out.replaceAll('曾上线','正式上线').replaceAll('在小赛','在收线小游戏').replaceAll('开始小赛','开始收线小游戏').replaceAll('诅咒测量仪','诅咒槽').replaceAll('诅咒测量','诅咒槽').replaceAll('星际崩塌','星陨').replaceAll('斯提克斯·昂格勒','冥河鮟鱇（Styx Angler）').replaceAll('斯提克斯·安格勒','冥河鮟鱇（Styx Angler）').replaceAll('罗德·马斯特里','鱼竿精通').replaceAll('罗德·马斯特利','鱼竿精通').replaceAll('罗德·马斯特','鱼竿精通').replaceAll('微软鲸鱼','奇想鲸').replaceAll('硬棒被公之于众','硬核鱼竿正式开放').replaceAll('允许进化的流星','星光连击').replaceAll('增加-10%的鱼体重处罚.','新增 -10% 鱼获重量减益。').replaceAll('重量减益移除.','移除鱼获重量减益。').replaceAll('鱼矛','鱼叉')
  if(/^Version [\d.]+$/.test(k))out='版本 '+k.slice(8)
  if(/^(\d+)(st|nd|rd|th) Step$/i.test(k))out='第 '+parseInt(k)+' 步'
  out=out.replace(/(\d+)(?:th|nd|st|rd)\b/g,'$1').replace(/\b[A-Za-z]{2,}\b/g,w=>cnSpecial[w.toLowerCase()]??w)
@@ -605,24 +635,32 @@ let overviewBack=null
 function overviewLinks(title){
  const p=view.querySelector('#rod-ov ~ p.rodP')
  if(!p)return
- const text=p.textContent,offset=text.startsWith(title)?title.length:0
  const groups=[['上钩速度','上鉤速度','诱饵速度','誘餌速度','Lure Speed'],['幸运加成','幸運加成','幸运值','幸運值','幸运','幸運','Luck'],['控制力','控制条宽度','控制條寬度','控制条','控制條','Control bar','Control'],['韧性','韌性','Resilience'],['最大承重','承重上限','承重','weight capacity'],['耐久度','Durability'],['干扰值','干擾值','Disturbance'],['抛线距离','拋線距離','Line Distance'],['鱼竿','魚竿','Fishing Rod'],['鱼类','魚類','Fish'],['附魔','Enchantments','Enchanting']]
  const terms=new Map()
  groups.forEach((g,i)=>g.forEach(w=>terms.set(w.toLowerCase(),i)))
  const rx=new RegExp('(?<![a-z])('+[...terms.keys()].sort((a,b)=>b.length-a.length).join('|')+')(?![a-z])','gi')
  const seen=new Set()
- p.replaceChildren(text.slice(0,offset))
- let last=offset
- for(const m of text.slice(offset).matchAll(rx)){
-  const n=terms.get(m[0].toLowerCase())
-  if(seen.has(n))continue
-  seen.add(n)
-  const b=document.createElement('button')
-  b.type='button';b.className='ovLocal';b.dataset.ov=n;b.textContent=m[0]
-  b.onclick=()=>{const back=rememberRod();reset(n===9?0:n===10?jump(15):1,back,n<8?n:0);window.scrollTo(0,0)}
-  p.append(text.slice(last,offset+m.index),b);last=offset+m.index+m[0].length
+ const nodes=[]
+ const tw=document.createTreeWalker(p,NodeFilter.SHOW_TEXT)
+ let tn;while((tn=tw.nextNode())){if(!tn.parentElement?.closest('button,a'))nodes.push(tn)}
+ for(let ni=0;ni<nodes.length;ni++){
+  const nd=nodes[ni],text=nd.nodeValue||'',offset=(ni===0&&text.startsWith(title))?title.length:0
+  const slice=text.slice(offset)
+  const matches=[...slice.matchAll(rx)].filter(m=>{const n=terms.get(m[0].toLowerCase());if(seen.has(n))return false;seen.add(n);return true})
+  if(!matches.length)continue
+  const frag=document.createDocumentFragment()
+  if(offset)frag.append(text.slice(0,offset))
+  let last=0
+  for(const m of matches){
+   const n=terms.get(m[0].toLowerCase())
+   const b=document.createElement('button')
+   b.type='button';b.className='ovLocal';b.dataset.ov=n;b.textContent=m[0]
+   b.onclick=()=>{const back=rememberRod();reset(n===9?0:n===10?jump(15):1,back,n<8?n:0);window.scrollTo(0,0)}
+   frag.append(slice.slice(last,m.index),b);last=m.index+m[0].length
+  }
+  frag.append(slice.slice(last))
+  nd.replaceWith(frag)
  }
- p.append(text.slice(last))
 }
 function backToOverview(){
  const b=overviewBack
@@ -1276,6 +1314,9 @@ async function readPage(i,token){
  grid.innerHTML=''
  try{
  if(i===5){renderForks();return}
+ if(i===6){renderHarpoons();return}
+ if(i===7){renderLocationsPage();return}
+ if(i===8){renderBoatsPage();return}
  if(i===2){renderBaitWikiPage(token);return}
  const html=await pageCopy(i)
  if(token!==sequence)return
@@ -1407,6 +1448,9 @@ function closeMutation(restore=true){
   }
   else if(prev.k==='w')openWikiSlug(prev.slug,prev.label,null,false)
   else if(prev.k==='log')openAppLog(false)
+  else if(prev.k==='creators')openCreators(false)
+  else if(prev.k==='hg')openHarpoon(prev.i,false)
+  else if(prev.k==='loc')openLocation(prev.slug,prev.label,false)
   else if(prev.k==='forkmat')openForkMat(prev.id,false)
   else if(prev.k==='baitref')openBaitRef(prev.key,prev.title,prev.ids,false)
   else if(prev.k==='rodsource')openRodSource(prev.url,prev.origin,false)
@@ -1801,6 +1845,1584 @@ function forkDetail(it){
  view.innerHTML='<div class="mutTop"><button onclick="closeMutation()">← '+t('返回','返回','Back')+'</button><button onclick="reset(15)">'+local(names[5])+'</button><span></span><button onclick="openPageEntry(5,'+go(i-1)+',this,false)">‹ '+t('上一支','上一支','Prev')+'</button><button onclick="openPageEntry(5,'+go(i+1)+',this,false)">'+t('下一支','下一支','Next')+' ›</button></div><h1 tabindex="-1">'+label+'</h1><div class="forkArticle"><div class="mutLayout">'+panel+'<div class="mutCopy"><p>'+intro+'</p>'+toc+h('ov')+ovHtml+abilHtml+h('ob')+how+'</div></div>'+trivia+h('ch')+'<p class="forkHistLine">'+t('首次加入於 ','首次加入于 ','Released in ')+ver(v)+'</p>'+h('nv')+nav+'</div>'
  const box=view.querySelector('.forkNav')
  box.onclick=e=>{const b=e.target.closest('[data-sp]');if(b&&!b.disabled)openPageEntry(5,go(+b.dataset.sp),b)}
+}
+/* === Official Wiki-style Harpoon Guns Page (16 Guns + 5 Skins + Sounds) === */
+const HG_LOCS=[
+ ['Ancient Archives','遠古檔案館','远古档案馆'],
+ ['Boreal Pines','極地松林','极地松林'],
+ ['Crystal Cove','水晶洞穴','水晶洞穴'],
+ ['Cursed Isle','詛咒之島','诅咒之岛'],
+ ['Lower Deep','下層深海','下层深海'],
+ ['Mushgrove Swamp','蘑菇沼澤','蘑菇沼泽'],
+ ['Outer Deep','外層深海','外层深海'],
+ ['Roslit Bay','羅斯利特灣','罗斯利特湾'],
+ ['Skycrest','天冠島','天冠岛'],
+ ['The Deep','深海','深海'],
+ ['Trident Vault','三叉戟密室','三叉戟密室'],
+ ['Limited','限時活動','限时活动'],
+ ['N/A','無','无']
+]
+const HG_SRCS=[
+ ['Purchasing','購買','购买'],
+ ['Quest','任務','任务'],
+ ['Bestiary','圖鑑','图鉴'],
+ ['Crafting','製作','制作']
+]
+// [en, zhTC, zhSC, img, color, locIdx, srcIdx(-1=other), srcDetailTC, srcDetailSC, srcDetailEN, priceText, power, range, reload, vel, res, acc, maxKg(0=inf), obt(1/0)]
+const HG_DATA=[
+ ['Breeze Guster','微風疾銃','微风疾铳','breeze_guster.png','#c6e9ff',8,1,'Aero（任務）','Aero（任务）','Aero (Quest)','',26,120,1.2,65,40,70,300000,1],
+ ['Clickbait Chaser','標題黨獵手','标题党猎手','clickbait_chaser.png','#ce2d2d',12,-1,'贈予推廣「深海」更新的官方創作者','赠予推广“深海”更新的官方创作者','Given to Official Content Creators who promoted The Deep update','',30,200,0.1,80,0,100,0,0],
+ ['Crystal Crasher','水晶粉碎銃','水晶粉碎铳','crystal_crasher.png','#8c96a8',2,2,'100% 圖鑑','100% 图鉴','100% Bestiary','2,400,000C$',20,110,2.5,35,-20,30,35000,1],
+ ['Cusk-Shot','長鰭連銃','长鳍连铳','cusk_shot.png','#8c73ba',0,3,'製作','制作','Crafting','',30,150,1,38,35,50,250000,1],
+ ['Frost Biter','霜噬魚叉槍','霜噬鱼叉枪','frost_biter.png','#98d6ff',1,2,'100% 圖鑑','100% 图鉴','100% Bestiary','270,000C$',18,80,3.5,100,20,15,10000,1],
+ ['Fungal Harpoon Gun','菌菇魚叉槍','菌菇鱼叉枪','fungal_harpoon_gun.png','#6fbf28',5,0,'購買','购买','Purchasing','155,000C$',15,64,5,15,10,12,5000,1],
+ ['Great Dream Waker','大夢喚醒者','大梦唤醒者','great_dream_waker.png','#3cffb4',3,2,'75% 圖鑑','75% 图鉴','75% Bestiary','1,500,000C$',22,128,2.5,35,-20,30,35000,1],
+ ['Halibut Harpoon Gun','大比目魚魚叉槍','大比目鱼鱼叉枪','halibut_harpoon_gun.png','#ff5bff',9,1,'Dr. Monty（任務）','Dr. Monty（任务）','Dr. Monty (Quest)','',25,100,1,120,30,15,0,0],
+ ['Ornament Launcher','彩球發射器','彩球发射器','ornament_launcher.png','#f0555d',11,0,'購買','购买','Purchasing','7,000 Peppermints',18,90,2.5,70,15,25,50000,1],
+ ['Relic Piercer','遺物穿刺者','遗物穿刺者','relic_piercer.png','#ffbc35',0,3,'製作','制作','Crafting','175,000C$',25,90,2.5,70,-5,20,50000,1],
+ ['Scrap-Cannon','廢鐵加農砲','废铁加农炮','scrap_cannon.png','#ffa53e',6,1,'Sledge（任務）','Sledge（任务）','Sledge (Quest)','',17,64,5,10,30,20,25000,1],
+ ['Sightless Oracle','盲眼先知','盲眼先知','sightless_oracle.png','#b1aeff',4,1,'The Blind Oracle（任務）','The Blind Oracle（任务）','The Blind Oracle (Quest)','',12,100,3,32,15,25,75000,1],
+ ["Snowman's Carrot Cannon",'雪人胡蘿蔔砲','雪人胡萝卜炮','snowmans_carrot_cannon.png','#f5faff',11,1,'Fischmas 2026: Freezy the Snowman（任務）','Fischmas 2026: Freezy the Snowman（任务）','Fischmas 2026: Freezy the Snowman (Quest)','',16,80,3,60,20,20,30000,1],
+ ['Steady Harpoon Gun','穩固魚叉槍','稳固鱼叉枪','steady_harpoon_gun.png','#a89b8a',7,0,'購買','购买','Purchasing','9,000C$',15,64,6,50,20,50,10000,1],
+ ['Titanic Scalder','泰坦燙焰銃','泰坦烫焰铳','titanic_scalder.png','#ffa53e',0,3,'製作','制作','Crafting','',9,128,2,32,40,20,100000,1],
+ ['Trident Striker','三叉戟突擊者','三叉戟突击者','trident_striker.png','#ffbc35',10,0,'購買','购买','Purchasing','175,000C$',25,100,2.5,60,-5,20,50000,1]
+]
+// [skinEn, img, rar, gunIdx, srcCat, srcDetailTC, srcDetailSC, srcDetailEN, priceType, priceText, obt, trd, ver]
+const HG_SKINS=[
+ ['Pufferfish Harpoon','harpoon_gun_skin_pufferfish_harpoon.png','Legendary',7,'Quest','Dr. Monty（任務）','Dr. Monty（任务）','Dr. Monty (Quest)','N/A','N/A',0,0,'1.97.0'],
+ ['Refined Scrap-Cannon','harpoon_gun_skin_refined_scrap_cannon.png','Rare',10,'Quest','Forge Hand Marcus（任務）','Forge Hand Marcus（任务）','Forge Hand Marcus (Quest)','N/A','N/A',1,0,'1.96.0'],
+ ['Oracle Blaster','harpoon_gun_skin_oracle_blaster.png','Legendary',11,'Quest','Deep Sea Stylist Corin（任務）','Deep Sea Stylist Corin（任务）','Deep Sea Stylist Corin (Quest)','N/A','N/A',1,0,'1.96.0'],
+ ['Faceless Cusk-Shot','harpoon_gun_skin_faceless_cusk_shot.png','Rare',3,'Quest','Deep Sea Stylist Corin（任務）','Deep Sea Stylist Corin（任务）','Deep Sea Stylist Corin (Quest)','N/A','N/A',1,1,'1.96.0'],
+ ['Chaotic Crasher','harpoon_gun_skin_chaotic_crasher.png','Legendary',2,'Code','HarpoonGunsAreAwesome（兌換碼）','HarpoonGunsAreAwesome（兑换码）','HarpoonGunsAreAwesome (Code)','N/A','N/A',0,1,'1.95.0']
+]
+const HG_UPDATES=[
+ ['2.14.0',1,[8,12]],
+ ['2.0',0,[0]],
+ ['1.97.0',1,[7]],
+ ['1.96.0',0,[3,10,11,14]],
+ ['1.95.0',2,[2,4,5,6,9,13,15]]
+]
+const HG_SOUNDS=[
+ ['hg_snd_spawn.mp3','Player','玩家','玩家','當 PULL 按鈕出現時','当 PULL 按钮出现时','When a pull button spawns'],
+ ['hg_snd_click.mp3','Player','玩家','玩家','當按下 PULL 按鈕時','当按下 PULL 按钮时','When a pull button is pressed'],
+ ['hg_snd_miss.mp3','Player','玩家','玩家','當點擊到按鈕以外區域時','当点击到按钮以外区域时','When pressing anywhere on the screen where a button is not'],
+ ['hg_snd_shoot.mp3','Harpoon','魚叉槍','鱼叉枪','當發射魚叉槍時','当发射鱼叉枪时','When a harpoon gun is fired']
+]
+let _hgAudio=null,_hgAudioBtn=null
+function playHgSound(src,btn){
+ if(_hgAudio&&_hgAudioBtn===btn&&!_hgAudio.paused){_hgAudio.pause();_hgAudio.currentTime=0;btn.classList.remove('is-playing');btn.textContent='▶';return}
+ if(_hgAudio){_hgAudio.pause();if(_hgAudioBtn){_hgAudioBtn.classList.remove('is-playing');_hgAudioBtn.textContent='▶'}}
+ const a=new Audio(src)
+ _hgAudio=a;_hgAudioBtn=btn
+ btn.classList.add('is-playing');btn.textContent='■'
+ const done=()=>{if(_hgAudioBtn===btn){btn.classList.remove('is-playing');btn.textContent='▶'}}
+ a.onended=done;a.onerror=done
+ a.play().catch(done)
+}
+function renderHarpoons(){
+ const E=escapeText,t=ui,li=L===2?2:L===0?0:1
+ const locName=idx=>HG_LOCS[idx]?.[L===2?0:L===0?1:2]||''
+ const srcName=idx=>idx>=0?HG_SRCS[idx][L===2?0:L===0?1:2]:''
+ const gunName=i=>{const r=HG_DATA[i];return L===2?r[0]:(L===0?r[1]:r[2])}
+ const gunChip=i=>{
+  const r=HG_DATA[i],nm=gunName(i),title=r[0]
+  return '<button type="button" class="hgGunBtn" onclick="openHarpoon('+i+')" title="'+E(title)+'"><img src="media/hg_'+r[3]+'" alt="" loading="lazy"><span class="hgName" style="color:'+r[4]+'">'+E(nm)+'</span></button>'
+ }
+ const verBtn=v=>'<button type="button" class="spLink" onclick="openVersion(\''+v+'\')">'+E(v)+'</button>'
+ const keyIco=(fn,alt)=>'<img class="hgKeyIco" src="media/hg_'+fn+'" alt="'+alt+'" title="'+alt+'">'
+ const all=t('全部','全部','All'),yes=t('是','是','Yes'),no=t('否','否','No')
+ const sections=[
+  ['用法','用法','Usage'],
+  ['屬性說明','属性说明','Stats'],
+  ['魚叉槍一覽','鱼叉枪一览','List of Harpoon Guns'],
+  ['魚叉槍皮膚','鱼叉枪皮肤','Harpoon Gun Skins'],
+  ['趣聞','趣闻','Trivia'],
+  ['音效','音效','Sounds'],
+  ['更新歷史','更新历史','Change History'],
+  ['物品類型','物品类型','Navigation']
+ ].map(x=>x[li])
+ const h=j=>'<h2 id="hgHead'+j+'">'+E(sections[j])+'</h2>'
+ const statsInfo=[
+  [t('威力','威力','Power'),t('小遊戲進度增量提升 <span class="hgMath">√<b>Power</b></span>。','小游戏进度增量提升 <span class="hgMath">√<b>Power</b></span>。','Increases minigame progress gain by <span class="hgMath">√<b>Power</b></span>.')],
+  [t('射程','射程','Range'),t('魚叉槍的最大可用距離（單位：studs）。','鱼叉枪的最大可用距离（单位：studs）。','The maximum range in studs that the harpoon gun can be used.')],
+  [t('裝填時間','装填时间','Reload Time'),t('發射後的冷卻時間（秒），未命中同樣需要裝填。','发射后的冷却时间（秒），未命中同样需要装填。','Reload time (in seconds) after firing the harpoon, which is the same for misses.')],
+  [t('彈速','弹速','Velocity'),t('提升魚叉飛行速度與 PULL 按鈕停留時間，公式為 <span class="hgMath">1 + <sup>Velocity</sup>⁄<sub>100</sub></span> 秒。','提升鱼叉飞行速度与 PULL 按钮停留时间，公式为 <span class="hgMath">1 + <sup>Velocity</sup>⁄<sub>100</sub></span> 秒。','Increases harpoon projectile velocity and pull button lifetime, determined as <span class="hgMath">1 + <sup>Velocity</sup>⁄<sub>100</sub></span> seconds.')],
+  [t('精度','精度','Accuracy'),t('增大小遊戲中按鈕的尺寸。','增大小游戏中按钮的尺寸。','Increases the size of buttons in the minigame.')],
+  [t('韌性','韧性','Resilience'),t('降低拉扯期間按鈕的移動速度。','降低拉扯期间按钮的移动速度。','Decreases button movement speed during pulling.')]
+ ]
+ const hgHeaders=[
+  t('名稱','名称','Name'),
+  t('地點','地点','Location'),
+  t('來源','来源','Source'),
+  t('威力','威力','Power'),
+  t('射程','射程','Range'),
+  t('裝填','装填','Reload'),
+  t('彈速','弹速','Velocity'),
+  t('韌性','韧性','Resilience'),
+  t('精度','精度','Accuracy'),
+  t('最大重量','最大重量','Max Kg'),
+  t('可取得','可获取','Obtainable')
+ ]
+ const skHeaders=[
+  t('名稱','名称','Name'),
+  t('稀有度','稀有度','Rarity'),
+  t('魚叉槍','鱼叉枪','Harpoon'),
+  t('來源','来源','Source'),
+  t('價格','价格','Price'),
+  t('可取得','可获取','Obtainability'),
+  t('可交易','可交易','Tradability'),
+  t('版本','版本','Version')
+ ]
+ const rarColor={Common:'#c4ccd8',Rare:'#4b8aff',Legendary:'#ffd900',Secret:'#ff77b7'}
+ const rarZh={Common:['普通','普通','Common'],Rare:['稀有','稀有','Rare'],Legendary:['傳說','传说','Legendary'],Secret:['隱藏','隐藏','Secret']}
+ const skSrcZh={Shop:['商店','商店','Shop'],Mastery:['精通','精通','Mastery'],Quest:['任務','任务','Quest'],Code:['兌換碼','兑换码','Code'],'Skin Crate':['皮膚箱','皮肤箱','Skin Crate']}
+ const nav=[[19,20,21,22],[8,7],[2,13,18],[17,0,1,6,5]]
+ count.textContent=t('共 16 把魚叉槍 · 5 款皮膚','共 16 把鱼叉枪 · 5 款皮肤','16 Harpoon Guns · 5 Skins')
+ const locFilterOpts=[-1,0,1,2,3,4,5,6,7,8,9,10,11]
+ const srcFilterOpts=[-1,0,1,2,3]
+ grid.innerHTML='<div id="spPage" class="hgPage" data-keep="harpoon">'+
+  '<aside><b>'+E(local(names[6]))+'</b><img src="media/hg_harpoon_guns.png" alt="Harpoon Guns"><b>'+t('基本資訊','基本信息','Information')+'</b><p><span>'+t('類型','类型','Type')+'</span><span>'+t('物品類型','物品类型','Item Types')+'</span></p></aside>'+
+  '<p>'+t('<b>魚叉槍</b>是專門用來捕捉<b>游蕩魚類（Roaming Fish）</b>的道具。目前 <i>Fisch</i> 共有 <b>16</b> 把魚叉槍——各有優缺點。已取得的魚叉槍存放在<b>裝備包</b>中。','<b>鱼叉枪</b>是专门用来捕捉<b>游荡鱼类（Roaming Fish）</b>的道具。目前 <i>Fisch</i> 共有 <b>16</b> 把鱼叉枪——各有优缺点。已获得的鱼叉枪存放在<b>装备包</b>中。','<b>Harpoon Guns</b> are a type of item specifically used in the catching of <b>Roaming Fish</b>. There are currently <b>16</b> Harpoon Guns in <i>Fisch</i> - each with their own benefits and drawbacks. Owned Harpoon Guns are stored in the <b>Equipment Bag</b>.')+'</p>'+
+  '<details open class="spToc"><summary>'+t('目錄','目录','Contents')+'</summary><ol>'+sections.map((x,j)=>'<li><button type="button" data-hghead="'+j+'">'+E(x)+'</button></li>').join('')+'</ol></details>'+
+  h(0)+
+  '<p>'+t('使用魚叉槍時，玩家需裝備並朝任意<b>游蕩魚類</b>射擊（','使用鱼叉枪时，玩家需装备并朝任意<b>游荡鱼类</b>射击（','To initiate harpooning, the player must equip and shoot a harpoon gun (')+keyIco('icon_pc_mouse1.png','LClick')+' / '+keyIco('ps4_l1.png','L1')+' / '+keyIco('xboxone_lt.png','LT')+t('），隨即進入拉扯小遊戲。靠近游蕩魚或魚群時，模型會高亮顯示以提示進入射程；準星對準魚時紅點亮起代表必中。按住 ','），随即进入拉扯小游戏。靠近游荡鱼或鱼群时，模型会高亮显示以提示进入射程；准星对准鱼时红点亮起代表必中。按住 ',") at any roamer, which then initiates the pulling minigame. Being near a roamer or school will highlight their model if the harpoon gun is equipped, indicating they are within range. Hovering over a fish turns the cursor dot red, indicating the shot will not miss. Aim down sights by holding ")+keyIco('icon_pc_mouse2.png','RClick')+t('（PC）或 ','（PC）或 ',' on PC, or ')+keyIco('ps4_l1.png','L1')+' / '+keyIco('xboxone_lt.png','LT')+t('（主機）即可舉槍瞄準。','（主机）即可开镜瞄准。',' on console.')+'</p>'+
+  '<p>'+t('拉扯小遊戲與魚竿上鉤類似，但按鈕標示為 <b>PULL</b> 並會朝隨機方向移動。點擊按鈕可推進進度，點空或按鈕超時則會倒扣進度。','拉扯小游戏与鱼竿上钩类似，但按钮标示为 <b>PULL</b> 并会朝随机方向移动。点击按钮可推进进度，点空或按钮超时则会倒扣进度。',"Pulling is similar to Luring for Fishing Rods, except that the button is labeled 'PULL' and moves in a random direction. Pressing the button advances the game and missing it decreases progress. Progress can also be lost when a button expires.")+'</p>'+
+  '<p>'+t('部分操作會因被動效果有所不同，例如 <i>水晶粉碎銃（Crystal Crasher）</i> 在未滿充能時每個按鈕需要連續點擊兩次。','部分操作会因被动效果有所不同，例如 <i>水晶粉碎铳（Crystal Crasher）</i> 在未满充能时每个按钮需要连续点击两次。','Some aspects of harpooning may differ depending on passive effects, e.g., the <i>Crystal Crasher</i> requires two presses of each button instead of one when not at max charge.')+'</p>'+
+  h(1)+
+  '<p>'+t('每把魚叉槍都有獨立數值，決定精度、速度、進度增益等表現。','每把鱼叉枪都有独立数值，决定精度、速度、进度增益等表现。','Harpoon Guns each possess their own stats, which determines their accuracy, speed, progress gain, and other properties.')+'</p>'+
+  '<div class="spScroll"><table class="hgStatInfo"><thead><tr><th>'+t('屬性','属性','Stat')+'</th><th>'+t('說明','说明','Description')+'</th></tr></thead><tbody>'+statsInfo.map(([a,b])=>'<tr><td><b>'+a+'</b></td><td>'+b+'</td></tr>').join('')+'</tbody></table></div>'+
+  '<p class="hgSubNote">'+t('<b>進度速度（Progress Speed）</b>、<b>強制進度速度（Forced Progress Speed）</b>與<b>真實進度速度（True Progress Speed）</b>並非魚叉槍固有屬性，但仍會受魚類特性或<b>狀態效果</b>影響而乘除計算。','<b>进度速度（Progress Speed）</b>、<b>强制进度速度（Forced Progress Speed）</b>与<b>真实进度速度（True Progress Speed）</b>并非鱼叉枪固有属性，但仍会受鱼类特性或<b>状态效果</b>影响而乘除计算。','Progress Speed, Forced Progress Speed, and True Progress Speed are not typically found on Harpoon Guns, but can still be modified by fish or Status Effects, multiplying or dividing progress gain accordingly.')+'</p>'+
+  h(2)+
+  '<div class="mutFilters" id="hgFilters">'+
+   '<button type="button" data-hgreset>'+t('重設全部','重置全部','Reset all')+'</button>'+
+   '<div><b>'+t('地點','地点','Location')+'</b>'+locFilterOpts.map(k=>'<button type="button" data-hgloc="'+k+'" aria-pressed="'+(k===-1)+'">'+(k===-1?all:E(locName(k)))+'</button>').join('')+'</div>'+
+   '<div><b>'+t('來源','来源','Source')+'</b>'+srcFilterOpts.map(k=>'<button type="button" data-hgsrc="'+k+'" aria-pressed="'+(k===-1)+'">'+(k===-1?all:E(srcName(k)))+'</button>').join('')+'</div>'+
+   '<div><b>'+t('可取得？','可获取？','Obtainable?')+'</b><button type="button" data-hgobt="1" aria-pressed="false">'+yes+'</button><button type="button" data-hgobt="0" aria-pressed="false">'+no+'</button></div>'+
+   '<label>'+t('搜尋','搜索','Search')+' <input type="search" id="hgSearch" placeholder="'+t('輸入魚叉槍名稱…','输入鱼叉枪名称…','Type to search…')+'"></label>'+
+   '<output id="hgOut" aria-live="polite"></output>'+
+  '</div>'+
+  '<div class="spScroll"><table class="spList hgTbl"><thead><tr><th colspan="3">'+t('魚叉槍','鱼叉枪','Harpoon')+'</th><th colspan="8">'+t('屬性','属性','Stats')+' <button type="button" id="hgFold" aria-expanded="true">▼</button></th></tr><tr>'+hgHeaders.map((x,j)=>'<th><button type="button" data-order="'+j+'">'+E(x)+'</button></th>').join('')+'</tr></thead><tbody id="hgBody"></tbody></table></div>'+
+  h(3)+
+  '<div class="mutFilters" id="skFilters">'+
+   '<button type="button" data-skreset>'+t('重設全部','重置全部','Reset all')+'</button>'+
+   '<div><b>'+t('稀有度','稀有度','Rarity')+'</b>'+['all','Common','Rare','Legendary','Secret'].map(k=>'<button type="button" data-skrar="'+k+'" aria-pressed="'+(k==='all')+'">'+(k==='all'?all:E(rarZh[k][li]))+'</button>').join('')+'</div>'+
+   '<div><b>'+t('來源','来源','Source')+'</b>'+['all','Shop','Mastery','Quest','Code','Skin Crate'].map(k=>'<button type="button" data-sksrc="'+k+'" aria-pressed="'+(k==='all')+'">'+(k==='all'?all:E(skSrcZh[k][li]))+'</button>').join('')+'</div>'+
+   '<div><b>'+t('價格類型','价格类型','Price Type')+'</b>'+['all','Coins','Robux','Glorp Bux','Sunshells'].map(k=>'<button type="button" data-skpt="'+k+'" aria-pressed="'+(k==='all')+'">'+(k==='all'?all:E(k))+'</button>').join('')+'</div>'+
+   '<div><b>'+t('可取得？','可获取？','Is Obtainable?')+'</b><button type="button" data-skobt="1" aria-pressed="false">'+yes+'</button><button type="button" data-skobt="0" aria-pressed="false">'+no+'</button></div>'+
+   '<div><b>'+t('可交易？','可交易？','Is Tradeable?')+'</b><button type="button" data-sktrd="1" aria-pressed="false">'+yes+'</button><button type="button" data-sktrd="0" aria-pressed="false">'+no+'</button></div>'+
+   '<label>'+t('搜尋','搜索','Search')+' <input type="search" id="skSearch" placeholder="'+t('輸入皮膚名稱…','输入皮肤名称…','Type to search…')+'"></label>'+
+   '<output id="skOut" aria-live="polite"></output>'+
+  '</div>'+
+  '<div class="spScroll"><table class="spList hgSkinTbl"><thead><tr><th colspan="5">'+t('皮膚','皮肤','Skin')+'</th><th colspan="3">'+t('屬性','属性','Stats')+' <button type="button" id="skFold" aria-expanded="true">▼</button></th></tr><tr>'+skHeaders.map((x,j)=>'<th><button type="button" data-skord="'+j+'">'+E(x)+'</button></th>').join('')+'</tr></thead><tbody id="skBody"></tbody></table></div>'+
+  h(4)+
+  '<ul class="hgTrivia">'+
+   '<li>'+t('雖然「彈速（Velocity）」原本用於影響飛行拋射物，但魚叉槍實際並不產生實體彈道；命中由隱形射線判定，再透過插值移動魚叉模型營造飛行效果，因此彈速只會輕微改變<i>動畫速度</i>。','虽然「弹速（Velocity）」原本用于影响飞行抛射物，但鱼叉枪实际并不产生实体弹道；命中由隐形射线判定，再通过插值移动鱼叉模型营造飞行效果，因此弹速只会轻微改变<i>动画速度</i>。',"While the 'Velocity' stat is intended to affect projectiles, Harpoon Guns do not use any. Hits are instead determined by an invisible ray, and then the harpoon's position is interpolated towards the target to create the effect. Thus, it only makes negligible changes to the <i>animation speed</i>.")+'</li>'+
+   '<li>'+t('「精度（Accuracy）」原本也計畫影響魚叉槍的散佈範圍，但該功能目前並未啟用。','「精度（Accuracy）」原本也计划影响鱼叉枪的散布范围，但该功能目前尚未启用。',"'Accuracy' was intended to also affect a harpoon gun's spread, although it is currently not functional.")+'</li>'+
+   '<li>'+t('魚叉槍最初登場於 2026 年 7–10 月官方路線圖，原訂於 7 月 25 日週末上線，後因工時因素順延一週實裝。','鱼叉枪最初登场于 2026 年 7–10 月官方路线图，原定于 7 月 25 日周末上线，后因工时因素顺延一周实装。','Harpoon Guns first appeared in the July-October roadmap for 2026. Their earliest proposed release was the weekend of July 25th, however this was postponed for a full week due to time constraints.')+'</li>'+
+  '</ul>'+
+  h(5)+
+  '<div class="spScroll"><table class="hgSndTbl"><thead><tr><th>'+t('播放','播放','Sound')+'</th><th>'+t('來源','来源','Source')+'</th><th>'+t('說明（觸發條件）','说明（触发条件）','Description')+'</th></tr></thead><tbody>'+
+   HG_SOUNDS.map(([fn,sEn,sTC,sSC,dTC,dSC,dEN])=>'<tr><td><button type="button" class="hgSndBtn" data-hgsnd="media/hg_'+fn.replace(/^hg_/,'')+'" aria-label="Play">▶</button></td><td>'+E([sTC,sSC,sEn][li])+'</td><td>'+E([dTC,dSC,dEN][li])+'</td></tr>').join('')+
+  '</tbody></table></div>'+
+  h(6)+
+  '<div>'+t('首次加入於版本 ','首次加入于版本 ','Released in Version ')+verBtn('1.95.0')+'</div>'+
+  '<div class="spHistory" tabindex="0">'+HG_UPDATES.map(([v,kind,ids])=>{
+   const head=kind===2?t('魚叉槍正式實裝，首發收錄：','鱼叉枪正式实装，首发收录：','Harpoon Guns were released with:'):t('新增 '+ids.length+' 把'+(kind===1?'限時':'')+'魚叉槍：','新增 '+ids.length+' 把'+(kind===1?'限时':'')+'鱼叉枪：','Added '+ids.length+(kind===1?' limited-time':'')+' Harpoon Gun'+(ids.length>1?'s':''))
+   return '<div class="spPatch">'+verBtn(v)+'<ul><li>'+head+'<ul>'+ids.map(idx=>'<li>'+gunChip(idx)+'</li>').join('')+'</ul></li></ul></div>'
+  }).join('')+'</div>'+
+  h(7)+
+  '<details open class="spNav"><summary>'+t('物品類型','物品类型','Item Types')+'</summary>'+nav.map((a,k)=>'<div><b>'+local(['外觀|外观|Cosmetic','出行|出行|Traversal','消耗品|消耗品|Consumable','其他|其他|Other'][k])+'</b>'+a.map(j=>j===6?E(local(names[j])):goBtn(jump(j),local(names[j]))).join(' · ')+'</div>').join('')+'</details>'+
+ '</div>'
+
+ const root=grid.firstElementChild
+ let fLoc=-1,fSrc=-1,fObt=-1,hgSort=-1,hgDir=1
+ let sRar='all',sSrc='all',sPt='all',sObt=-1,sTrd=-1,skSort=-1,skDir=1
+ const hgQ=root.querySelector('#hgSearch'),hgBody=root.querySelector('#hgBody'),hgOut=root.querySelector('#hgOut')
+ const skQ=root.querySelector('#skSearch'),skBody=root.querySelector('#skBody'),skOut=root.querySelector('#skOut')
+ function drawHg(){
+  const term=normText(hgQ.value.trim())
+  const ids=HG_DATA.map((_,idx)=>idx).filter(idx=>{
+   const r=HG_DATA[idx]
+   if(fLoc>=0&&r[5]!==fLoc)return false
+   if(fSrc>=0&&r[6]!==fSrc)return false
+   if(fObt>=0&&r[18]!==fObt)return false
+   if(term&&!normText(r[0]+' '+r[1]+' '+r[2]+' '+r[7]+' '+r[8]+' '+r[9]+' '+locName(r[5])).includes(term))return false
+   return true
+  })
+  if(hgSort>=0){
+   const val=idx=>{
+    const r=HG_DATA[idx]
+    return [gunName(idx),locName(r[5]),[r[7],r[8],r[9]][li],r[11],r[12],r[13],r[14],r[15],r[16],r[17]===0?1e15:r[17],r[18]][hgSort]
+   }
+   ids.sort((a,b)=>{const va=val(a),vb=val(b);return hgDir*(typeof va==='number'?va-vb:String(va).localeCompare(String(vb)))})
+  }
+  root.querySelectorAll('[data-hgloc]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.hgloc===fLoc))
+  root.querySelectorAll('[data-hgsrc]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.hgsrc===fSrc))
+  root.querySelectorAll('[data-hgobt]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.hgobt===fObt))
+  hgOut.textContent=t('顯示 ','显示 ','Showing ')+ids.length+' / '+HG_DATA.length+' '+t('把魚叉槍','把鱼叉枪','Harpoon Guns')
+  const locItems=getPageItems(7)
+  hgBody.innerHTML=ids.map(idx=>{
+   const r=HG_DATA[idx],ln=locName(r[5]),lIdx=locItems.findIndex(x=>x.name===HG_LOCS[r[5]][0])
+   const locCell=lIdx>=0?'<button type="button" class="spLink" onclick="openPageEntry(7,'+lIdx+',this)">'+E(ln)+'</button>':E(ln)
+   const pr=r[10]?('<small'+(r[10].includes('Peppermint')?' class="hgPep"':'')+'>'+E(r[10])+'</small>'):''
+   const kgTxt=r[17]===0?'infkg':(r[17].toLocaleString('en-US')+'kg')
+   const resCol=r[15]<0?'#ff7575':r[15]===0?'#939eae':'inherit'
+   return '<tr><td>'+gunChip(idx)+'</td><td>'+locCell+'</td><td>'+E([r[7],r[8],r[9]][li])+pr+'</td><td>'+r[11]+'</td><td>'+r[12]+' studs</td><td>'+r[13]+'s</td><td>'+r[14]+'/ps</td><td style="color:'+resCol+'">'+r[15]+'%</td><td>'+r[16]+'%</td><td>'+kgTxt+'</td><td class="'+(r[18]?'spYes':'hgNo')+'">'+(r[18]?'✓':'✗')+'</td></tr>'
+  }).join('')||'<tr><td colspan="11">'+t('沒有符合條件的魚叉槍','没有符合条件的鱼叉枪','No matching Harpoon Guns')+'</td></tr>'
+ }
+ function drawSk(){
+  const term=normText(skQ.value.trim())
+  const ids=HG_SKINS.map((_,idx)=>idx).filter(idx=>{
+   const r=HG_SKINS[idx]
+   if(sRar!=='all'&&r[2]!==sRar)return false
+   if(sSrc!=='all'&&r[4]!==sSrc)return false
+   if(sPt!=='all'&&r[8]!==sPt)return false
+   if(sObt>=0&&r[10]!==sObt)return false
+   if(sTrd>=0&&r[11]!==sTrd)return false
+   if(term&&!normText(r[0]+' '+HG_DATA[r[3]][0]+' '+r[5]+' '+r[6]+' '+r[7]).includes(term))return false
+   return true
+  })
+  if(skSort>=0){
+   const val=idx=>{const r=HG_SKINS[idx];return [r[0],r[2],gunName(r[3]),[r[5],r[6],r[7]][li],r[9],r[10],r[11],r[12]][skSort]}
+   ids.sort((a,b)=>{const va=val(a),vb=val(b);return skDir*(typeof va==='number'?va-vb:String(va).localeCompare(String(vb)))})
+  }
+  root.querySelectorAll('[data-skrar]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.skrar===sRar))
+  root.querySelectorAll('[data-sksrc]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.sksrc===sSrc))
+  root.querySelectorAll('[data-skpt]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.skpt===sPt))
+  root.querySelectorAll('[data-skobt]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.skobt===sObt))
+  root.querySelectorAll('[data-sktrd]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.sktrd===sTrd))
+  skOut.textContent=t('顯示 ','显示 ','Showing ')+ids.length+' / '+HG_SKINS.length+' '+t('款魚叉槍皮膚','款鱼叉枪皮肤','harpoon skins')
+  skBody.innerHTML=ids.map(idx=>{
+   const r=HG_SKINS[idx],rc=rarColor[r[2]]||'#eef4fc'
+   return '<tr><td><span class="hgGunCell"><img src="media/hg_'+r[1]+'" alt="" loading="lazy"><span class="hgName" style="color:'+rc+'">'+E(r[0])+'</span></span></td>'+
+    '<td style="color:'+rc+';font-weight:700">'+E(rarZh[r[2]][li])+'</td>'+
+    '<td>'+gunChip(r[3])+'</td>'+
+    '<td>'+E([r[5],r[6],r[7]][li])+'</td>'+
+    '<td>'+E(r[9])+'</td>'+
+    '<td class="'+(r[10]?'spYes':'hgNo')+'">'+(r[10]?'✓':'✗')+'</td>'+
+    '<td class="'+(r[11]?'spYes':'hgNo')+'">'+(r[11]?'✓':'✗')+'</td>'+
+    '<td>'+verBtn(r[12])+'</td></tr>'
+  }).join('')||'<tr><td colspan="8">'+t('沒有符合條件的皮膚','没有符合条件的皮肤','No matching skins')+'</td></tr>'
+ }
+ hgQ.oninput=drawHg;skQ.oninput=drawSk
+ root.onclick=e=>{
+  const b=e.target.closest('button');if(!b)return
+  if(b.dataset.hghead!==undefined){root.querySelector('#hgHead'+b.dataset.hghead)?.scrollIntoView({behavior:'smooth',block:'start'});return}
+  if(b.dataset.hgloc!==undefined){fLoc=+b.dataset.hgloc;drawHg();return}
+  if(b.dataset.hgsrc!==undefined){fSrc=+b.dataset.hgsrc;drawHg();return}
+  if(b.dataset.hgobt!==undefined){const v=+b.dataset.hgobt;fObt=fObt===v?-1:v;drawHg();return}
+  if(b.hasAttribute('data-hgreset')){fLoc=-1;fSrc=-1;fObt=-1;hgSort=-1;hgDir=1;hgQ.value='';root.querySelectorAll('.hgTbl th').forEach(th=>th.removeAttribute('aria-sort'));drawHg();return}
+  if(b.dataset.order!==undefined){
+   const k=+b.dataset.order
+   hgDir=hgSort===k?-hgDir:1;hgSort=k
+   root.querySelectorAll('.hgTbl th').forEach(th=>th.removeAttribute('aria-sort'))
+   b.parentElement.setAttribute('aria-sort',hgDir>0?'ascending':'descending')
+   drawHg();return
+  }
+  if(b.id==='hgFold'){const hide=!hgBody.hidden;hgBody.hidden=hide;b.textContent=hide?'▶':'▼';b.setAttribute('aria-expanded',!hide);return}
+  if(b.dataset.skrar!==undefined){sRar=b.dataset.skrar;drawSk();return}
+  if(b.dataset.sksrc!==undefined){sSrc=b.dataset.sksrc;drawSk();return}
+  if(b.dataset.skpt!==undefined){sPt=b.dataset.skpt;drawSk();return}
+  if(b.dataset.skobt!==undefined){const v=+b.dataset.skobt;sObt=sObt===v?-1:v;drawSk();return}
+  if(b.dataset.sktrd!==undefined){const v=+b.dataset.sktrd;sTrd=sTrd===v?-1:v;drawSk();return}
+  if(b.hasAttribute('data-skreset')){sRar='all';sSrc='all';sPt='all';sObt=-1;sTrd=-1;skSort=-1;skDir=1;skQ.value='';root.querySelectorAll('.hgSkinTbl th').forEach(th=>th.removeAttribute('aria-sort'));drawSk();return}
+  if(b.dataset.skord!==undefined){
+   const k=+b.dataset.skord
+   skDir=skSort===k?-skDir:1;skSort=k
+   root.querySelectorAll('.hgSkinTbl th').forEach(th=>th.removeAttribute('aria-sort'))
+   b.parentElement.setAttribute('aria-sort',skDir>0?'ascending':'descending')
+   drawSk();return
+  }
+  if(b.id==='skFold'){const hide=!skBody.hidden;skBody.hidden=hide;b.textContent=hide?'▶':'▼';b.setAttribute('aria-expanded',!hide);return}
+  if(b.dataset.hgsnd){playHgSound(b.dataset.hgsnd,b);return}
+ }
+ drawHg();drawSk();fwTriggerEnter(grid,'fw-enter-page')
+}
+window.openHarpoon=function(idx,push=true){
+ idx=(idx+HG_DATA.length)%HG_DATA.length
+ entrySeq++
+ if(push&&(selected>=0||curEntry)){if(curEntry?.k==='hg'&&curEntry.i===idx)return;pushCur()}
+ enterView(document.activeElement);selected=-1;curEntry={k:'hg',i:idx}
+ drawEntry();window.scrollTo(0,0);view.querySelector('h1')?.focus({preventScroll:true})
+}
+function _hgLinkMut(txt){
+ const E=escapeText
+ let out=E(txt)
+ if(typeof mutations==='undefined'||!mutations?.length)return out
+ const sorted=mutations.map((m,i)=>[m.name,i]).filter(([n])=>n&&n.length>=4).sort((a,b)=>b[0].length-a[0].length)
+ const hit=new Set()
+ for(const [nm,mi] of sorted){
+  const re=new RegExp('\\b('+nm.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')\\b','g')
+  if(re.test(out)&&!hit.has(nm)){
+   hit.add(nm)
+   out=out.replace(re,m=>'<button type="button" class="forkMutLink" onclick="openMutation('+mi+')">'+mutStyled(mi,E(L===2?m:mName(mutations[mi])))+'</button>')
+  }
+ }
+ return out
+}
+function drawHarpoonEntry(idx){
+ const E=escapeText,t=ui,li=L===2?2:L===0?0:1
+ const r=HG_DATA[idx],enName=r[0],zhName=L===0?r[1]:r[2],label=L===2?enName:zhName
+ const det=(typeof HG_DETAILS!=='undefined'&&HG_DETAILS[enName])||{}
+ const rawHex=det.menuColor||r[4]
+ const locEn=HG_LOCS[r[5]][0],locTxt=HG_LOCS[r[5]][L===2?0:L===0?1:2]
+ const lIdx=getPageItems(7).findIndex(x=>x.name===locEn)
+ const locHtml=lIdx>=0?'<button type="button" class="spLink" onclick="openPageEntry(7,'+lIdx+',this)">'+E(locTxt)+'</button>':E(locTxt)
+ const srcTxt=[r[7],r[8],r[9]][li]
+ const kgTxt=r[17]===0?'infkg':(r[17].toLocaleString('en-US')+'kg')
+ const resCol=r[15]<0?'#ff7575':r[15]===0?'#939eae':'inherit'
+ const prevI=(idx-1+HG_DATA.length)%HG_DATA.length,nextI=(idx+1)%HG_DATA.length
+ const navGroups=[
+  [t('製作','制作','Crafting'),[3,9,14]],
+  [t('購買','购买','Purchasable'),[5,8,13,15]],
+  [t('任務','任务','Quest'),[0,10,11,12]],
+  [t('圖鑑','图鉴','Bestiary'),[2,4,6]],
+  [t('絕版 / 不可取得','绝版 / 不可获取','Unobtainable'),[1,7]]
+ ]
+ const goBtnHg=j=>{
+  const x=HG_DATA[j],nm=L===2?x[0]:(L===0?x[1]:x[2])
+  const act=j===idx?' is-active':''
+  return '<button type="button" class="forkNavCard'+act+'"'+(j===idx?' disabled':' onclick="openHarpoon('+j+')"')+' style="--fc-bg:rgba(255,255,255,.06);--fc-bd:'+x[4]+'66;--fc-tx:'+x[4]+'"><img src="media/hg_'+x[3]+'" alt=""><span>'+E(nm)+'</span></button>'
+ }
+ const infoRow=(k,v)=>'<div><dt data-keep="1">'+E(k)+'</dt><dd>'+v+'</dd></div>'
+ const swatchHtml=rawHex?'<span class="hgSwatch" style="background:'+E(rawHex)+'"></span><code>'+E(rawHex)+'</code>':''
+ const panel='<aside class="mutAside" style="border-top:3px solid '+r[4]+'"><h3 style="color:'+r[4]+'">'+E(label)+'</h3><div class="rodPicWrap"><img src="media/hg_'+r[3]+'" alt="'+E(enName)+'"></div><div class="ibGrp"><h4>'+t('基本資訊','基本信息','Information')+'</h4><dl>'+
+  infoRow(t('地點','地点','Location'),locHtml)+
+  infoRow(t('來源','来源','Source'),E(srcTxt))+
+  (r[10]?infoRow(t('價格','价格','Price'),'<span'+(r[10].includes('Peppermint')?' class="hgPep"':'')+'>'+E(r[10])+'</span>'):'')+
+  (det.level?infoRow(t('等級需求','等级需求','Level'),E(det.level)):'')+
+  infoRow(t('可取得','可获取','Obtainable'),'<span style="color:'+(r[18]?'#8ef281':'#ff6b6b')+';font-weight:700">'+(r[18]?'✓ '+t('是','是','Yes'):'✗ '+t('否','否','No'))+'</span>')+
+  '</dl></div><div class="ibGrp"><h4>'+t('數值','数值','Stats')+'</h4><dl>'+
+  infoRow(t('威力','威力','Power'),E(r[11]))+
+  infoRow(t('射程','射程','Range'),E(r[12])+' studs')+
+  infoRow(t('裝填時間','装填时间','Reload'),E(r[13])+'s')+
+  infoRow(t('彈速','弹速','Velocity'),E(r[14])+'/ps')+
+  infoRow(t('韌性','韧性','Resilience'),'<span style="color:'+resCol+'">'+E(r[15])+'%</span>')+
+  infoRow(t('精度','精度','Accuracy'),E(r[16])+'%')+
+  infoRow(t('最大重量','最大重量','Max Kg'),E(kgTxt))+
+  (det.disturb?infoRow(t('干擾','干扰','Disturbance'),E(det.disturb)):'')+
+  (det.huntFocus?infoRow(t('目標魚種','目标鱼种','Hunt Focus'),E(det.huntFocus)):'')+
+  (det.prefDisturb?infoRow(t('偏好干擾','偏好干扰','Pref. Disturb'),E(det.prefDisturb)):'')+
+  '</dl></div>'+(swatchHtml?'<div class="ibGrp"><h4>'+t('配色','配色','Colors')+'</h4><dl>'+infoRow(t('選單','菜单','Menu'),swatchHtml)+'</dl></div>':'')+'</aside>'
+ const relVer=det.relVer||''
+ const skins=HG_SKINS.filter(s=>s[3]===idx)
+ const rarCol={Common:'#c4ccd8',Rare:'#4b8aff',Legendary:'#ffd900',Secret:'#ff77b7'}
+ const abilOrder=['Mutations','Slash Passives','Conditional Effects','Mechanics','Unique Effects','Money','Stat Bonuses','Effects']
+ const sortedGroups=(det.abilGroups||[]).slice().sort((a,b)=>(abilOrder.indexOf(a[0])<0?99:abilOrder.indexOf(a[0]))-(abilOrder.indexOf(b[0])<0?99:abilOrder.indexOf(b[0])))
+ const linkMutWithVal=txt=>{
+  let out=_hgLinkMut(txt)
+  if(typeof mutations!=='undefined'&&mutations?.length){
+   out=out.replace(/(<button[^>]*openMutation\((\d+)\)[^>]*>[\s\S]*?<\/button>)(?!\s*\()/g,(full,btn,mi)=>{
+    const mult=mutations[+mi]?.mult
+    return (mult&&mult!==1)?full+' <span class="hgMutMult">('+mult+'×)</span>':full
+   })
+  }
+  return out
+ }
+ const secs=[]
+ secs.push(['hgd-ov',t('概覽','概览','Overview')])
+ if(sortedGroups.length)secs.push(['hgd-ab',t('技能與被動','技能与被动','Ability')])
+ secs.push(['hgd-ob',t('獲取方式','获取方式','Obtainment')])
+ secs.push(['hgd-en',t('附魔推薦','附魔推荐','Enchanting')])
+ if(skins.length)secs.push(['hgd-sk',t('外觀皮膚','外观皮肤','Skins')])
+ if(det.notes?.length)secs.push(['hgd-gn',t('玩法說明','玩法说明','Gameplay Notes')])
+ if(det.trivia?.length)secs.push(['hgd-tr',t('趣聞','趣闻','Trivia')])
+ if(relVer)secs.push(['hgd-ch',t('更新歷史','更新历史','Change History')])
+ secs.push(['hgd-nv',t('導覽','导航','Navigation')])
+ const tocHtml='<details open class="spToc hgdToc"><summary>'+t('目錄','目录','Contents')+'</summary><ol>'+secs.map(([id,lb])=>'<li><button type="button" data-hgsec="'+id+'">'+E(lb)+'</button></li>').join('')+'</ol></details>'
+ const leadTxt=det.lead||(label+' — '+srcTxt)
+ const ovHtml='<h2 id="hgd-ov">'+t('概覽','概览','Overview')+'</h2>'+
+  (det.desc?'<blockquote class="rodQuote" data-keep="1">'+E(det.desc).replace(/\n/g,'<br>')+'</blockquote>':'')+
+  (det.overview?det.overview.split(/\n\n+/).map(p=>'<p class="rodP" data-keep="1">'+linkMutWithVal(p)+'</p>').join(''):'<p class="rodP" data-keep="1">'+t('（官方 Wiki 暫無詳細概覽說明。）','（官方 Wiki 暂无详细概览说明。）','(No detailed overview on the official wiki yet.)')+'</p>')
+ const abilHtml=sortedGroups.length?'<h2 id="hgd-ab">'+t('技能與被動','技能与被动','Ability')+'</h2><div class="rodBox rodGrid hgdAbil" style="border-top:2px solid '+r[4]+'" data-keep="1"><div class="rodBoxHdr">✓ '+E(label)+(L===2?"'s Ability":t(' 的技能',' 的技能',"'s Ability"))+'</div><div class="rodBoxBody">'+sortedGroups.map(([enT,tcT,scT,items])=>'<div class="hgdAbilGrp"><b>'+E([tcT,scT,enT][li])+'</b><ul>'+items.map(x=>{const sub=x.split('\n  • ');return sub.length>1?'<li>'+linkMutWithVal(sub[0])+'<ul>'+sub.slice(1).map(s=>'<li>'+linkMutWithVal(s)+'</li>').join('')+'</ul></li>':'<li>'+linkMutWithVal(x)+'</li>'}).join('')+'</ul></div>').join('')+'</div></div>':''
+ const obtHtml='<h2 id="hgd-ob">'+t('獲取方式','获取方式','Obtainment')+'</h2><p class="rodP" data-keep="1">'+E(det.obt||srcTxt+(r[10]?' ('+r[10]+')':''))+'</p>'
+ const enchBanner=det.enchVer?'<div class="hgdSubjBanner" data-keep="1">'+t('本區塊包含主觀推薦資訊，最後更新於版本 ','本区块包含主观推荐信息，最后更新于版本 ','This section contains subjective information that was last updated for ')+'<button type="button" class="spLink" onclick="openVersion(\''+E(det.enchVer)+'\')">'+(L===2?'Version ':'')+E(det.enchVer)+'</button>'+(L===2?'.':'。')+'</div>':''
+ const enchBody=det.enchGroups?.length
+  ?'<div class="rodBox rodGrid hgdEnchBox" data-keep="1"><div class="rodBoxHdr">'+ico('wand-sparkles')+t('推薦附魔方案','推荐附魔方案','Recommended Enchantments')+'</div><div class="rodBoxBody">'+det.enchGroups.map(([gt,items])=>'<div class="hgdAbilGrp"><b>'+E(gt)+'</b><ul>'+items.map(x=>'<li>'+x+'</li>').join('')+'</ul></div>').join('')+'</div></div>'
+  :'<p class="rodP" data-keep="1">'+E(det.enchEmpty||t('暫無推薦附魔。','暂无推荐附魔。','There are currently no recommended enchantments.'))+'</p>'
+ const enchHtml='<h2 id="hgd-en">'+t('附魔推薦','附魔推荐','Enchanting')+'</h2>'+enchBanner+enchBody
+ const skinHtml=skins.length?'<h2 id="hgd-sk">'+t('外觀皮膚','外观皮肤','Skins')+'</h2><div class="hgSkinList" data-keep="1">'+skins.map(s=>'<div class="hgSkinCard"><img src="media/hg_'+s[1]+'" alt=""><div><b style="color:'+(rarCol[s[2]]||'#eef4fc')+'">'+E(s[0])+'</b><small>'+E(s[2])+' · '+E([s[5],s[6],s[7]][li])+'</small></div></div>').join('')+'</div>':''
+ const notesHtml=det.notes?.length?'<h2 id="hgd-gn">'+t('玩法說明','玩法说明','Gameplay Notes')+'</h2><ul class="rodNotes" data-keep="1">'+det.notes.map(x=>'<li>'+_hgLinkMut(x)+'</li>').join('')+'</ul>':''
+ const trivHtml=det.trivia?.length?'<h2 id="hgd-tr">'+t('趣聞','趣闻','Trivia')+'</h2><ul class="rodNotes" data-keep="1">'+det.trivia.map(x=>'<li>'+_hgLinkMut(x)+'</li>').join('')+'</ul>':''
+ const histHtml=relVer?'<h2 id="hgd-ch">'+t('更新歷史','更新历史','Change History')+'</h2><p class="forkHistLine">'+t('首次加入於版本 ','首次加入于版本 ','Released in Version ')+'<button type="button" class="spLink" onclick="openVersion(\''+E(relVer)+'\')">'+E(relVer)+'</button></p>':''
+ const navHtml='<h2 id="hgd-nv">'+t('導覽','导航','Navigation')+'</h2><details open class="forkNav"><summary class="forkNavMaster"><span>'+E(local(names[6]))+'</span></summary><div class="forkNavBody">'+navGroups.map(([gn,ids])=>'<details class="forkNavSec"'+(ids.includes(idx)?' open':'')+'><summary><span>'+E(gn)+'</span></summary><div class="forkNavGrid">'+ids.map(goBtnHg).join('')+'</div></details>').join('')+'</div></details>'
+ document.getElementById('mutCategories')?.remove()
+ $('#right').insertAdjacentHTML('afterbegin','<div class="panel" id="mutCategories"><b>'+E(local(names[6]))+'</b><button onclick="reset(16)">'+ico('harpoon')+t('返回魚叉槍列表','返回鱼叉枪列表','All Harpoon Guns')+'</button><button onclick="openHarpoon('+prevI+')">‹ '+t('上一把','上一把','Previous')+'</button><button onclick="openHarpoon('+nextI+')">'+t('下一把','下一把','Next')+' ›</button><a target="_blank" rel="noopener" href="https://fischipedia.org/wiki/'+encodeURIComponent(enName.replaceAll(' ','_'))+'">'+ico('external-link')+t('原站 Wiki','原站 Wiki','Official Wiki')+' ↗</a></div>')
+ view.innerHTML=
+  '<div class="mutTop"><button onclick="closeMutation()">← '+t('返回','返回','Back')+'</button><button onclick="reset(16)">'+E(local(names[6]))+'</button><span></span><button onclick="openHarpoon('+prevI+',false)">‹ '+t('上一把','上一把','Prev')+'</button><button onclick="openHarpoon('+nextI+',false)">'+t('下一把','下一把','Next')+' ›</button></div>'+
+  '<h1 tabindex="-1" style="color:'+r[4]+'">'+E(label)+'</h1>'+
+  '<div class="forkArticle"><div class="mutLayout">'+panel+'<div class="mutCopy"><p class="rodP" data-keep="1">'+E(leadTxt)+'</p>'+tocHtml+ovHtml+abilHtml+obtHtml+enchHtml+skinHtml+notesHtml+trivHtml+'</div></div>'+histHtml+navHtml+'</div>'
+ view.querySelectorAll('[data-hgsec]').forEach(b=>b.onclick=()=>{document.getElementById(b.dataset.hgsec)?.scrollIntoView({behavior:'smooth',block:'start'})})
+}
+/* === Official Wiki-style Boats List Page & 357 Detail Pages === */
+function _getBoatKey(raw){
+ if(typeof BOATS_WIKI_HTML==='undefined')return null
+ const s=String(raw||'').trim()
+ if(Object.hasOwn(BOATS_WIKI_HTML,s))return s
+ const sp=s.replaceAll('_',' ')
+ if(Object.hasOwn(BOATS_WIKI_HTML,sp))return sp
+ const low=sp.toLowerCase()
+ for(const k of Object.keys(BOATS_WIKI_HTML))if(k.toLowerCase()===low)return k
+ return null
+}
+function _boatDisp(enNm){
+ if(L===2||!enNm)return enNm
+ if(typeof BOATS_WIKI_ZH!=='undefined'&&BOATS_WIKI_ZH.t&&Object.hasOwn(BOATS_WIKI_ZH.t,enNm))return BOATS_WIKI_ZH.t[enNm]
+ return enNm
+}
+function _upgradeWikiImgHD(im,useOrig){
+ if(!im)return
+ const src=im.getAttribute('src')||''
+ const fb=im.getAttribute('data-fb')||src
+ im.setAttribute('referrerpolicy','no-referrer')
+ if(fb&&fb!==src)im.onerror=()=>{im.onerror=null;im.src=fb}
+ if(useOrig){
+  const m=src.match(/^(https:\/\/static\.wikitide\.net\/fischwiki)\/thumb\/([^/]+\/[^/]+\/[^/]+)\/\d+px-[^/?#]+$/i)
+  if(m){
+   const origUrl=m[1]+'/'+m[2]
+   im.onerror=()=>{im.onerror=null;im.src=src}
+   im.src=origUrl
+  }
+ }
+}
+function _wireWikiCommon(wrap,isBoat){
+ // Ensure referrerpolicy, HD originals on detail/large images, and lazy loading (eager on infobox cover)
+ const isListPage=!!wrap.querySelector('#boat-table-1')
+ const ibImg=wrap.querySelector('.infobox-img img')
+ if(ibImg){_upgradeWikiImgHD(ibImg,true);ibImg.loading='eager'}
+ wrap.querySelectorAll('img').forEach(im=>{
+  if(im===ibImg)return
+  const inMainTbl=isListPage&&!!im.closest('#boat-table-1')
+  const isLarge=!inMainTbl&&(!!im.closest('figure,.gallery,table.wikitable,.mbox__content__image')||(Number(im.getAttribute('width'))>=80))
+  _upgradeWikiImgHD(im,isLarge)
+  im.loading='lazy'
+ })
+ // Floating-ui tooltip -> native title
+ wrap.querySelectorAll('.ext-floatingui-reference').forEach(ref=>{
+  const tip=ref.nextElementSibling
+  if(tip&&tip.classList.contains('ext-floatingui-content')){
+   const txt=(tip.textContent||'').trim();if(txt)ref.setAttribute('title',txt)
+  }
+ })
+ // Wrap wikitable in scroll container
+ wrap.querySelectorAll('table.wikitable').forEach(tbl=>{
+  if(tbl.parentElement?.classList.contains('locTblScroll'))return
+  const sc=document.createElement('div');sc.className='locTblScroll'
+  tbl.parentNode.insertBefore(sc,tbl);sc.appendChild(tbl)
+ })
+ const getHdrRows=tbody=>{
+  const out=[]
+  for(const r of tbody.rows){if(r.cells.length&&[...r.cells].every(c=>c.tagName==='TH'))out.push(r);else break}
+  return out
+ }
+ // Wire collapsible tables
+ wrap.querySelectorAll('table.mw-collapsible').forEach(tbl=>{
+  const tbody=tbl.tBodies[0];if(!tbody||tbody.rows.length<2)return
+  const hdrRows=getHdrRows(tbody),hCnt=Math.max(1,hdrRows.length),bodyRows=[...tbody.rows].slice(hCnt)
+  const cap=tbl.querySelector('caption'),sc=tbl.parentElement?.classList.contains('locTblScroll')?tbl.parentElement:null
+  const startCollapsed=tbl.classList.contains('mw-collapsed')
+  const btn=document.createElement('button');btn.type='button';btn.className='locColBtn'
+  const apply=col=>{
+   tbl.classList.toggle('mw-collapsed',col)
+   bodyRows.forEach(r=>{r.hidden=col})
+   if(sc)sc.classList.toggle('locTblCol',col)
+   btn.textContent=col?ui('[展開]','[展开]','[Expand]'):ui('[收合]','[收起]','[Collapse]')
+  }
+  btn.onclick=e=>{e.stopPropagation();apply(!tbl.classList.contains('mw-collapsed'))}
+  if(cap&&sc){
+   const box=document.createElement('div');box.className='locTblBox'
+   const bar=document.createElement('div');bar.className='locTblCapBar'
+   const title=document.createElement('span');title.innerHTML=cap.innerHTML
+   bar.appendChild(title);bar.appendChild(btn);bar.style.cursor='pointer'
+   bar.onclick=e=>{if(e.target.closest('button,a'))return;apply(!tbl.classList.contains('mw-collapsed'))}
+   cap.remove();sc.parentNode.insertBefore(box,sc);box.appendChild(bar);box.appendChild(sc)
+  }else if(cap)cap.appendChild(btn)
+  else if(hdrRows[0]?.cells.length)hdrRows[0].cells[hdrRows[0].cells.length-1].appendChild(btn)
+  apply(startCollapsed)
+ })
+ // Wire sortable headers (honors hidden <span class="sortkey"> numeric keys!)
+ wrap.querySelectorAll('table.wikitable.sortable').forEach(tbl=>{
+  const tbody=tbl.tBodies[0];if(!tbody||tbody.rows.length<2)return
+  const hdrRows=getHdrRows(tbody);if(!hdrRows.length)return
+  const leafHdr=hdrRows[hdrRows.length-1],hCnt=hdrRows.length
+  ;[...leafHdr.cells].forEach((th,ci)=>{
+   if(th.tagName!=='TH')return
+   th.classList.add('locSortTh');th.dataset.dir='1'
+   th.addEventListener('click',e=>{
+    if(e.target.closest('.locColBtn'))return
+    const dir=Number(th.dataset.dir)||1;th.dataset.dir=String(-dir)
+    leafHdr.querySelectorAll('th.locSortTh').forEach(x=>{if(x!==th)delete x.dataset.sorted})
+    th.dataset.sorted=dir>0?'asc':'desc'
+    const dataRows=[...tbody.rows].slice(hCnt)
+    dataRows.sort((a,b)=>{
+     const ac=a.cells[ci],bc=b.cells[ci]
+     const parseNum=el=>{
+      const sk=(el?.querySelector('.sortkey')?.textContent||'').trim().toLowerCase()
+      if(sk==='inf'||sk==='infinity')return Infinity
+      if(sk&&!isNaN(+sk))return +sk
+      const tx=(el?.textContent||'').replace(/inf\b/gi,'').trim()
+      if(tx==='∞')return Infinity
+      const n=parseFloat(tx.replace(/[,$C%\s]/g,''))
+      return Number.isFinite(n)?n:NaN
+     }
+     const an=parseNum(ac),bn=parseNum(bc)
+     if(!Number.isNaN(an)&&!Number.isNaN(bn))return dir*(an===bn?0:an>bn?1:-1)
+     return dir*(ac?.textContent||'').trim().localeCompare((bc?.textContent||'').trim())
+    })
+    for(const r of dataRows)tbody.appendChild(r)
+   })
+  })
+ })
+ // TOC collapse
+ const toc=wrap.querySelector('#toc')
+ if(toc){
+  const ul=toc.querySelector('ul'),lbl=toc.querySelector('.toctogglelabel')
+  if(ul&&lbl){
+   lbl.textContent=ui('隱藏','隐藏','hide')
+   lbl.onclick=e=>{e.preventDefault();const h=!ul.hidden;ul.hidden=h;lbl.textContent=h?ui('顯示','显示','show'):ui('隱藏','隐藏','hide')}
+  }
+ }
+ // Internal offline link routing
+ wrap.addEventListener('click',e=>{
+  const a=e.target.closest('a[href]');if(!a)return
+  const href=a.getAttribute('href')||''
+  if(href.startsWith('#')){
+   const tid=decodeURIComponent(href.slice(1))
+   const el=wrap.querySelector('[id="'+tid.replace(/"/g,'\\"')+'"]')
+   if(el){e.preventDefault();el.scrollIntoView({behavior:'smooth',block:'start'});el.classList.remove('fw-anchor-hit');void el.offsetWidth;el.classList.add('fw-anchor-hit');setTimeout(()=>el.classList.remove('fw-anchor-hit'),1600)}
+   return
+  }
+  const wm=href.match(/^https:\/\/fischipedia\.org\/wiki\/([^#?]+)(#.*)?$/i)
+  if(!wm)return
+  const rawSlug=decodeURIComponent(wm[1])
+  if(/^File:/i.test(rawSlug)){e.preventDefault();return}
+  if(/^Category:/i.test(rawSlug)){a.target='_blank';a.rel='noopener';return}
+  const name=rawSlug.replaceAll('_',' '),low=name.toLowerCase()
+  if(low==='boats'){e.preventDefault();reset(18);return}
+  if(low==='locations'){e.preventDefault();reset(17);return}
+  const vm=name.match(/^Version\s+([0-9.]+)$/i)
+  if(vm){e.preventDefault();openVersion(vm[1]);return}
+  const bk=_getBoatKey(name)
+  if(bk){e.preventDefault();openBoat(bk,bk);return}
+  if(typeof LOC_WIKI_HTML!=='undefined'&&LOC_WIKI_HTML[name]){e.preventDefault();openLocation(name,name);return}
+  if(typeof HG_DATA!=='undefined'){const hi=HG_DATA.findIndex(x=>x[0].toLowerCase()===low);if(hi>=0){e.preventDefault();openHarpoon(hi);return}}
+  if(typeof forkData!=='undefined'){const si=forkData.findIndex(x=>x[0].toLowerCase()===low);if(si>=0){e.preventDefault();openPageEntry(5,si,a);return}}
+  if(typeof data!=='undefined'){const di=data.findIndex(x=>x[0].toLowerCase()===low);if(di>=0){e.preventDefault();openDataEntry(di,a);return}}
+  if(typeof mutations!=='undefined'){const mi=mutations.findIndex(x=>(x.name||'').toLowerCase()===low);if(mi>=0){e.preventDefault();openMutation(mi);return}}
+  const bItems=getPageItems(2),bi=bItems.findIndex(x=>(x.name||'').toLowerCase()===low)
+  if(bi>=0){e.preventDefault();openPageEntry(2,bi,a);return}
+  a.target='_blank';a.rel='noopener'
+ })
+ // Chinese translation pass combining BOATS_WIKI_ZH + LOC_WIKI_ZH + catalog dicts
+ if(L!==2&&isBoat){
+  const bMerged=Object.assign({},(typeof LOC_WIKI_ZH!=='undefined'&&LOC_WIKI_ZH.b)||{},(typeof BOATS_WIKI_ZH!=='undefined'&&BOATS_WIKI_ZH.b)||{})
+  wrap.querySelectorAll('p,li,dd,dt,figcaption,blockquote,.gallerytext,.hatnote,h2,h3,h4,.locTblCapBar > span,th').forEach(el=>{
+   if(el.closest('#toc,.infobox-datarow .data-heading,.coords,#boat-table-1'))return
+   _locApplyBlockTpl(el,bMerged)
+  })
+  // Translate #boat-table-1 headers cleanly (handle trailing .locColBtn button inside "Stats" header!)
+  const bt=wrap.querySelector('#boat-table-1')
+  if(bt){
+   const hdrMap={'Boat':'船只','Stats':'属性','Image':'图片','Name':'名称','Obtainment':'获取方式','Max Speed (S/ps)':'最大航速\n(S/ps)','Steering':'转向','Acceleration (S/ps²)':'加速度\n(S/ps²)','Seats':'座位','Availability':'可获取'}
+   bt.querySelectorAll('th').forEach(th=>{
+    for(const n of th.childNodes){
+     if(n.nodeType!==3)continue
+     const k=n.nodeValue.trim()
+     if(k&&hdrMap[k])n.nodeValue=hdrMap[k]
+    }
+   })
+   // Hide stray text "inf" next to "∞" on Meteor (Boat) etc.
+   bt.querySelectorAll('td.speed').forEach(td=>{
+    td.childNodes.forEach(n=>{if(n.nodeType===3&&/^\s*inf\s*$/i.test(n.nodeValue))n.nodeValue=''})
+   })
+  }
+  // Translate Category:Boats purple box & Robux monetary banner (used on 188 boats!)
+  wrap.querySelectorAll('.mbox.terminology-category, .mbox.purple').forEach(mb=>{
+   const hdr=mb.querySelector('.mbox__content__header, [class*="header"]')
+   if(hdr)hdr.textContent='本页面有对应的分类。'
+   const tx=mb.querySelector('.mbox__content__text, [class*="text"]')
+   if(tx){const a=tx.querySelector('a');tx.textContent='查看该主题的相关页面列表：';if(a){a.textContent='分类:船只';tx.appendChild(a)}}
+  })
+  wrap.querySelectorAll('.mbox.premium').forEach(mb=>{
+   const hdr=mb.querySelector('.mbox__content__header, [class*="header"]')
+   if(hdr)hdr.textContent='该船只仅可通过付费购买获取。'
+   const tx=mb.querySelector('.mbox__content__text, [class*="text"]')
+   if(tx)tx.textContent='本页面介绍的是仅限付费购买获取的船只，无法通过其他方式获得。'
+  })
+  // Translate Boat page headings/infobox labels & exact terms
+  const boatExtra={
+   'Spawning':'召唤船只','Shipwrights':'造船师','Gamepass':'通行证','Boat Stats':'船只属性',
+   'List of Boats':'船只列表','Gallery':'图库','Stats':'属性','Speed':'航速',
+   'Vertical Speed':'垂直速度','Steering':'转向','Acceleration':'加速度','Seats':'座位',
+   'Durability':'耐久度','Price':'价格','Level':'等级','Boats':'船只','Boat':'船只',
+   'Category:Boats':'分类:船只','Rowboat':'划艇','In-game Image':'游戏内图片','Shipwright Menu':'造船师菜单',
+   'Released in ':'首次加入于 ','The shipwright at ':'造船师位于 ','A ':'一艘 '
+  }
+  const tBoat=_getLocZhExact(),li=L===0?0:1
+  const trBoatStr=raw=>{
+   if(!raw)return raw
+   const s=raw.trim();if(!s||!/[A-Za-z]{2}/.test(s))return raw
+   if(Object.hasOwn(boatExtra,s))return boatExtra[s]
+   if(typeof BOATS_WIKI_ZH!=='undefined'&&BOATS_WIKI_ZH.t&&Object.hasOwn(BOATS_WIKI_ZH.t,s))return BOATS_WIKI_ZH.t[s]
+   const h=tBoat.get(s.toLowerCase());if(h)return h[li]
+   if(typeof LOC_WIKI_ZH!=='undefined'&&LOC_WIKI_ZH.t&&Object.hasOwn(LOC_WIKI_ZH.t,s))return LOC_WIKI_ZH.t[s]
+   let m
+   if((m=s.match(/^Version\s+([0-9.]+)$/i)))return '版本 '+m[1]
+   if((m=s.match(/^Level\s+(\d[\d,]*)$/i)))return m[1]+' 级'
+   if((m=s.match(/^Added\s+(\d+)\s+new\s+limited-tim[es]+\s+Boats?:?$/i)))return '新增 '+m[1]+' 艘限时船只：'
+   if((m=s.match(/^Added\s+(\d+)\s+new\s+Boats?:?$/i)))return '新增 '+m[1]+' 艘新船只：'
+   if((m=s.match(/^Removed\s+(\d+)\s+Boats?:?$/i)))return '移除 '+m[1]+' 艘船只：'
+   if((m=s.match(/^(\d[\d,]*)\s+(.+)$/))&&typeof BOATS_WIKI_ZH!=='undefined'&&BOATS_WIKI_ZH.t?.[m[2]])return m[1]+' '+BOATS_WIKI_ZH.t[m[2]]
+   return raw
+  }
+  wrap.querySelectorAll('#toc .toctext,#toc .toctitle h2,.infobox .data-heading,.infobox .heading b,.infobox .data-content a,h2,h3,h4,a,b,i,strong,em,span,small,big,dt,th').forEach(el=>{
+   if(el.closest('.coords,.tocnumber,.locColBtn,.item-icon,.fish-icon,.npc-icon,.sortkey,#boat-table-1 thead'))return
+   if(el.childNodes.length===1&&el.firstChild.nodeType===3){
+    const o=el.firstChild.nodeValue
+    if(o&&/[A-Za-z]{2}/.test(o)){
+     const v=trBoatStr(o)
+     if(v!==o)el.firstChild.nodeValue=v
+    }
+   }
+  })
+  // Translate Boat Change History bullets ("Added X new limited-time Boat:")
+  wrap.querySelectorAll('.change-history-content li').forEach(li=>{
+   for(const n of li.childNodes){
+    if(n.nodeType!==3)continue
+    const v=trBoatStr(n.nodeValue)
+    if(v!==n.nodeValue)n.nodeValue=v
+   }
+  })
+  // Translate Change History header "Released in Version X"
+  wrap.querySelectorAll('.change-history-header span,.change-history-header > div').forEach(sp=>{
+   const a=sp.querySelector('a')
+   if(a&&sp.firstChild?.nodeType===3&&/Released in/i.test(sp.firstChild.nodeValue)){
+    sp.firstChild.nodeValue='首次加入于 '
+    a.textContent=trBoatStr(a.textContent)
+   }
+  })
+  // Clean "A 划艇." caption & "The shipwright at 穆斯伍德."
+  wrap.querySelectorAll('figcaption, .infobox-caption, .infobox-img').forEach(el=>{
+   for(const n of el.childNodes){
+    if(n.nodeType!==3)continue
+    const s=n.nodeValue
+    if(/^\s*A\s*$/i.test(s))n.nodeValue='一艘 '
+    else if(/The shipwright at/i.test(s))n.nodeValue=s.replace(/The shipwright at/i,'位于')
+   }
+  })
+  // Translate inline Level / expired labels in boat table
+  if(bt){
+   bt.querySelectorAll('td.obtainment li').forEach(li=>{
+    li.childNodes.forEach(n=>{
+     if(n.nodeType!==3)return
+     const s=n.nodeValue
+     if(/^\s*Level\s+\d+/i.test(s))n.nodeValue=s.replace(/Level\s+(\d[\d,]*)/i,'$1 级')
+     else if(/expired/i.test(s))n.nodeValue=s.replace(/\(expired\)/i,'（已过期）')
+    })
+   })
+  }
+ }
+}
+function _buildBoatNavHtml(curName){
+ const t=ui,E=escapeText
+ const itTypes=[
+  [t('外觀','外观','Cosmetic'),[['Bobbers',29],['Lanterns',31],['Skins',32],['Titles',30]]],
+  [t('移動','移动','Traversal'),[['Boats',18]]],
+  [t('收集','收集','Other'),[['Fish',0],['Fishing Rods',1],['Bait',12],['Harpoon Guns',16],['Spears',15],['Locations',17],['Companions',27]]]
+ ]
+ const sysRows=itTypes.map(([cat,links])=>'<tr><th>'+E(cat)+'</th><td>'+links.map(([nm,tab])=>nm==='Boats'&&!curName?'<b>'+E(local(names[8]))+'</b>':'<button type="button" class="spLink" onclick="reset('+tab+')">'+E(tr(nm))+'</button>').join(' · ')+'</td></tr>').join('')
+ let listRow=''
+ if(curName&&typeof BOATS_WIKI_HTML!=='undefined'){
+  const allNames=Object.keys(BOATS_WIKI_HTML)
+  listRow='<details class="forkNavSec" open><summary><span>'+t('全部船隻','全部船只','All Boats')+' ('+allNames.length+')</span></summary><div class="boatNavLinks">'+allNames.map(nm=>nm===curName?'<b class="boatNavCur">'+E(_boatDisp(nm))+'</b>':'<button type="button" class="spLink" onclick="openBoat(\''+E(nm).replace(/'/g,"\\'")+'\',\''+E(nm).replace(/'/g,"\\'")+'\')">'+E(_boatDisp(nm))+'</button>').join(' · ')+'</div></details>'
+ }
+ return '<h2 class="locNavH">'+t('導覽','导航','Navigation')+'</h2><details open class="forkNav boat-navbox"><summary class="forkNavMaster"><span>'+t('物品類型 · 船隻','物品类型 · 船只','Item Types · Boats')+'</span></summary><div class="forkNavBody"><table class="boatNavTbl"><tbody>'+sysRows+'</tbody></table>'+listRow+'</div></details>'
+}
+window.openBoat=function(slug,label='',push=true){
+ const key=_getBoatKey(slug)||String(slug||'').replaceAll('_',' ')
+ entrySeq++
+ if(push&&(selected>=0||curEntry)){if(curEntry?.k==='boat'&&curEntry.slug===key)return;pushCur()}
+ enterView(document.activeElement);selected=-1;curEntry={k:'boat',slug:key,label:label||key}
+ drawEntry();window.scrollTo(0,0);view.querySelector('h1')?.focus({preventScroll:true})
+}
+function drawWikiBoat(slug,label){
+ const E=escapeText,t=ui
+ const allNames=typeof BOATS_WIKI_HTML!=='undefined'?Object.keys(BOATS_WIKI_HTML):[]
+ const key=_getBoatKey(slug)||slug
+ const pos=Math.max(0,allNames.indexOf(key))
+ const prevB=allNames[(pos-1+allNames.length)%Math.max(1,allNames.length)]||key
+ const nextB=allNames[(pos+1)%Math.max(1,allNames.length)]||key
+ const disp=_boatDisp(key)
+ const rawHtml=(typeof BOATS_WIKI_HTML!=='undefined'&&BOATS_WIKI_HTML[key])||''
+ document.getElementById('mutCategories')?.remove()
+ $('#right').insertAdjacentHTML('afterbegin','<div class="panel" id="mutCategories"><b>'+E(local(names[8]))+'</b><button onclick="reset(18)">'+ico('ship')+t('返回船隻總覽','返回船只总览','All Boats')+'</button><button onclick="openBoat(\''+E(prevB).replace(/'/g,"\\'")+'\',\''+E(prevB).replace(/'/g,"\\'")+'\')">‹ '+t('上一艘','上一艘','Previous')+'</button><button onclick="openBoat(\''+E(nextB).replace(/'/g,"\\'")+'\',\''+E(nextB).replace(/'/g,"\\'")+'\')">'+t('下一艘','下一艘','Next')+' ›</button><a target="_blank" rel="noopener" href="https://fischipedia.org/wiki/'+encodeURIComponent(key.replaceAll(' ','_'))+'">'+ico('external-link')+t('原站 Wiki','原站 Wiki','Official Wiki')+' ↗</a></div>')
+ view.innerHTML=
+  '<div class="mutTop"><button onclick="closeMutation()">← '+t('返回','返回','Back')+'</button><button onclick="reset(18)">'+E(local(names[8]))+'</button><span></span><button onclick="openBoat(\''+E(prevB).replace(/'/g,"\\'")+'\',\''+E(prevB).replace(/'/g,"\\'")+'\',false)">‹ '+t('上一艘','上一艘','Prev')+'</button><button onclick="openBoat(\''+E(nextB).replace(/'/g,"\\'")+'\',\''+E(nextB).replace(/'/g,"\\'")+'\',false)">'+t('下一艘','下一艘','Next')+' ›</button></div>'+
+  '<h1 tabindex="-1">'+ico('ship')+E(disp)+(L!==2&&disp!==key?' <small class="locEnSub" data-keep="1">'+E(key)+'</small>':'')+'</h1>'+
+  '<div class="locWikiWrap boatWikiWrap" data-keep="1">'+rawHtml+'</div>'+_buildBoatNavHtml(key)
+ const wrap=view.querySelector('.boatWikiWrap')
+ if(wrap)_wireWikiCommon(wrap,true)
+}
+function renderBoatsPage(){
+ const t=ui
+ const rawMain=typeof BOATS_MAIN_HTML!=='undefined'?BOATS_MAIN_HTML:''
+ const total=(typeof BOATS_WIKI_HTML!=='undefined'?Object.keys(BOATS_WIKI_HTML).length:0)||357
+ count.textContent=t('共收錄 '+total+' 艘船隻','共收录 '+total+' 艘船只',total+' Boats')
+ grid.innerHTML='<div class="locWikiWrap boatWikiWrap" data-keep="1">'+rawMain+'</div>'+_buildBoatNavHtml('')
+ const wrap=grid.querySelector('.boatWikiWrap')
+ if(!wrap)return
+ // Replace wiki's empty .filter-wrapper with a live interactive filter bar
+ const fw=wrap.querySelector('.filter-wrapper')
+ const tbl=wrap.querySelector('#boat-table-1')
+ if(fw&&tbl){
+  const tbody=tbl.tBodies[0]
+  const dataRows=tbody?[...tbody.rows].slice(2):[]
+  // Precompute filter tags for every row (matches official Wiki categories)
+  const meta=dataRows.map(tr=>{
+   const nm=(tr.querySelector('td.name')?.textContent||'').trim()
+   const ob=(tr.querySelector('td.obtainment')?.textContent||'').trim()
+   const av=(tr.querySelector('td.availability')?.textContent||'').trim()
+   const nmL=nm.toLowerCase(),obL=ob.toLowerCase()
+   return {
+    tr,
+    text:(nm+' '+ob).toLowerCase(),
+    sub:nmL.includes('submarine')||nmL.includes('sub'),
+    util:nmL.includes('utility')||nmL.includes('lobster')||nmL.includes('trawler'),
+    ev:/fischmas|fischfright|fischgiving|anniversary|valentid|easter|halloween|christmas|summer|shamrock|event/i.test(ob)||!!tr.querySelector('td.name [style*="display:none"]'),
+    robux:obL.includes('robux')||!!tr.querySelector('img[alt*="Robux"]'),
+    level:/\blevel\b/i.test(ob),
+    cs:ob.includes('C$'),
+    code:/\bcode\b|expired/i.test(ob),
+    mastery:/mastery/i.test(ob),
+    yes:av.includes('✓'),
+    no:av.includes('✗')
+   }
+  })
+  const st={type:'',obt:'all',avail:'',q:''}
+  fw.innerHTML=
+   '<div class="filter-row"><button type="button" class="filter-button filter-reset" data-br="reset">'+t('重置全部','重置全部','Reset all')+'</button></div>'+
+   '<div class="filter-row"><span class="filter-label">'+t('類型：','类型：','Type:')+'</span>'+
+    '<button type="button" class="filter-button" data-bt="sub">'+t('潛水艇','潜水艇','Submarine')+'</button>'+
+    '<button type="button" class="filter-button" data-bt="util">'+t('功能船','功能船','Utility')+'</button>'+
+    '<button type="button" class="filter-button" data-bt="ev">'+t('活動','活动','Event')+'</button></div>'+
+   '<div class="filter-row"><span class="filter-label">'+t('獲取方式：','获取方式：','Obtainment:')+'</span>'+
+    '<button type="button" class="filter-button button-selected" data-bo="all">'+t('全部','全部','All')+'</button>'+
+    '<button type="button" class="filter-button" data-bo="robux">Robux</button>'+
+    '<button type="button" class="filter-button" data-bo="level">'+t('等級','等级','Level')+'</button>'+
+    '<button type="button" class="filter-button" data-bo="cs">C$</button>'+
+    '<button type="button" class="filter-button" data-bo="code">'+t('兌換碼','兑换码','Code')+'</button>'+
+    '<button type="button" class="filter-button" data-bo="mastery">'+t('精通','精通','Mastery')+'</button></div>'+
+   '<div class="filter-row"><span class="filter-label">'+t('可獲取？','可获取？','Available?')+'</span>'+
+    '<button type="button" class="filter-button" data-ba="yes">'+t('是','是','Yes')+'</button>'+
+    '<button type="button" class="filter-button" data-ba="no">'+t('否','否','No')+'</button></div>'+
+   '<div class="filter-search"><span class="filter-label">'+t('搜尋：','搜索：','Search:')+'</span><input type="search" id="boatFilterQ" placeholder="'+t('輸入船名或獲取方式…','输入船名或获取方式…','Type to search…')+'"></div>'+
+   '<div class="boatFilterCount" id="boatFilterCount"></div>'
+  const cntEl=fw.querySelector('#boatFilterCount')
+  const qEl=fw.querySelector('#boatFilterQ')
+  const apply=()=>{
+   const q=st.q.trim().toLowerCase()
+   let shown=0
+   for(const m of meta){
+    let ok=true
+    if(st.type&&!m[st.type])ok=false
+    if(ok&&st.obt!=='all'&&!m[st.obt])ok=false
+    if(ok&&st.avail&&!m[st.avail])ok=false
+    if(ok&&q){
+     const zhNm=(m.tr.querySelector('td.name')?.textContent||'').toLowerCase()
+     if(!m.text.includes(q)&&!zhNm.includes(q))ok=false
+    }
+    m.tr.hidden=!ok
+    if(ok)shown++
+   }
+   cntEl.textContent=t('顯示 '+shown+' / '+meta.length+' 艘船隻。','显示 '+shown+' / '+meta.length+' 艘船只。','Showing '+shown+' of '+meta.length+' Boats.')
+   cntEl.classList.remove('fw-tick');void cntEl.offsetWidth;cntEl.classList.add('fw-tick')
+  }
+  fw.addEventListener('click',e=>{
+   const b=e.target.closest('button');if(!b)return
+   if(b.dataset.br==='reset'){
+    st.type='';st.obt='all';st.avail='';st.q='';qEl.value=''
+    fw.querySelectorAll('.filter-button').forEach(x=>x.classList.remove('button-selected'))
+    fw.querySelector('[data-bo="all"]')?.classList.add('button-selected')
+    apply();return
+   }
+   if(b.dataset.bt!==undefined){
+    st.type=st.type===b.dataset.bt?'':b.dataset.bt
+    fw.querySelectorAll('[data-bt]').forEach(x=>x.classList.toggle('button-selected',x.dataset.bt===st.type))
+    apply();return
+   }
+   if(b.dataset.bo!==undefined){
+    st.obt=b.dataset.bo
+    fw.querySelectorAll('[data-bo]').forEach(x=>x.classList.toggle('button-selected',x.dataset.bo===st.obt))
+    apply();return
+   }
+   if(b.dataset.ba!==undefined){
+    st.avail=st.avail===b.dataset.ba?'':b.dataset.ba
+    fw.querySelectorAll('[data-ba]').forEach(x=>x.classList.toggle('button-selected',x.dataset.ba===st.avail))
+    apply()
+   }
+  })
+  qEl.oninput=()=>{st.q=qEl.value;apply()}
+  apply()
+ }
+ _wireWikiCommon(wrap,true)
+ // Ensure live boat name search still works after translation
+ const bt=wrap.querySelector('#boat-table-1')
+ if(bt&&L!==2){
+  bt.querySelectorAll('td.name a').forEach(a=>{
+   const orig=a.getAttribute('title')||a.textContent
+   if(orig)a.textContent=_boatDisp(orig)
+  })
+ }
+}
+/* === Official Wiki-style Locations Gallery Page (96 Permanent + 17 Removed + 17 Limited) === */
+window.openLocCard=function(linkSlug,label){
+ const target=String(linkSlug||'').trim()
+ const tSp=target.replaceAll('_',' ')
+ if((typeof LOC_WIKI_HTML!=='undefined'&&(LOC_WIKI_HTML[target]||LOC_WIKI_HTML[tSp]))||(typeof LOC_DETAILS!=='undefined'&&(LOC_DETAILS[target]||LOC_DETAILS[tSp]))){
+  openLocation(LOC_WIKI_HTML?.[target]?target:tSp,label||tSp,true);return
+ }
+ const items=getPageItems(7)
+ const tl=target.toLowerCase(),tNorm=tl.replaceAll('_',' ')
+ const idx=items.findIndex(x=>{const nm=(x.name||'').toLowerCase();return nm===tNorm||nm===tl})
+ if(idx>=0){openPageEntry(7,idx,null);return}
+ openWikiSlug(target.replaceAll(' ','_'),label||target)
+}
+let _locAllList=null
+function _getLocAll(){
+ if(_locAllList)return _locAllList
+ const D=typeof LOC_PAGE_DATA!=='undefined'?LOC_PAGE_DATA:{permMajor:[],permSub:[],sea2Major:[],sea2Sub:[],sea2Moved:[],limited:[]}
+ const groups=[
+  ['permMajor',0],['permSub',1],['sea2Major',2],['sea2Sub',2],['sea2Moved',2],['limited',3]
+ ]
+ const seen=new Set(),arr=[]
+ for(const [gk,ci] of groups)for(const [lbl,lnk,img] of (D[gk]||[])){
+  if(seen.has(lnk))continue
+  seen.add(lnk)
+  arr.push({lbl,lnk,img,ci,gk})
+ }
+ _locAllList=arr
+ return arr
+}
+window.openLocation=function(slug,label='',push=true,secId=''){
+ entrySeq++
+ if(push&&(selected>=0||curEntry)){if(curEntry?.k==='loc'&&curEntry.slug===slug&&!secId)return;pushCur()}
+ enterView(document.activeElement);selected=-1;curEntry={k:'loc',slug,label:label||slug,secId:secId||''}
+ drawEntry()
+ if(secId){
+  const el=view.querySelector('.locWikiWrap [id="'+secId.replace(/"/g,'\\"')+'"]')
+  if(el){el.scrollIntoView({behavior:'smooth',block:'start'});el.classList.remove('fw-anchor-hit');void el.offsetWidth;el.classList.add('fw-anchor-hit');setTimeout(()=>el.classList.remove('fw-anchor-hit'),1600);return}
+ }
+ window.scrollTo(0,0);view.querySelector('h1')?.focus({preventScroll:true})
+}
+let _locZhExactCache=null
+function _getLocZhExact(){
+ if(_locZhExactCache)return _locZhExactCache
+ const m=new Map()
+ const add=(en,tc,sc)=>{if(!en)return;m.set(String(en).toLowerCase(),[tc,sc||tc])}
+ // Base UI, headings, infobox labels, table headers, weather/time/season
+ const pairs=[
+  ['Contents','目錄','目录'],['Information','資訊','信息'],['Sea','海域','海域'],
+  ['First Sea','第一海域','第一海域'],['Second Sea','第二海域','第二海域'],
+  ['Type','類型','类型'],['Start','開始','开始'],['End','結束','结束'],
+  ['Spawn','生成','生成'],['Duration','持續時間','持续时间'],
+  ['Sublocations','子地點','子地点'],['Sub-Locations','子地點','子地点'],['Sub-locations','子地點','子地点'],
+  ['NPCs','NPC','NPC'],['Items for Sale','出售物品','出售物品'],['Items For Sale','出售物品','出售物品'],
+  ['For Sale','出售清單','出售列表'],['Fishing Locations','釣點分佈','钓点分布'],
+  ['Fishing Spots','釣點','钓点'],['Full Bestiary','完整圖鑑','完整图鉴'],
+  ['Event Bestiary','活動圖鑑','活动图鉴'],['Badges','徽章','徽章'],
+  ['Trivia','趣聞','趣闻'],['Gameplay Notes','玩法說明','玩法说明'],
+  ['Change History','更新歷史','更新历史'],['Navigation','導覽','导航'],
+  ['References','參考資料','参考资料'],['Map Changes','地圖變動','地图变动'],
+  ['Cave System','洞穴系統','洞穴系统'],['Boss Fights','首領戰','首领战'],
+  ['Ingredients','材料','材料'],['Exclusive Content','專屬內容','专属内容'],
+  ['Exclusive Mutations','專屬突變','专属突变'],['Oxygen/Temperature','氧氣／溫度','氧气／温度'],
+  ['Leaderboards','排行榜','排行榜'],['Message In a Bottle','漂流瓶','漂流瓶'],
+  ['Message in a Bottle','漂流瓶','漂流瓶'],['Event Area','活動區域','活动区域'],
+  ['Runic Obelisk Puzzles','符文方尖碑謎題','符文方尖碑谜题'],
+  ['Underwater Opening','水下入口','水下入口'],['Beacon Towers','信標塔','信标塔'],
+  ['Winter Boots Quest','冬靴任務','冬靴任务'],['List of Riddles','謎題列表','谜题列表'],
+  ['Button Locations','按鈕位置','按钮位置'],['Event Items','活動物品','活动物品'],
+  ['Surrounding Ocean','周邊海域','周边海域'],['Deep Ocean','深海','深海'],
+  ['Ocean','海洋','海洋'],['Freshwater Pond','淡水池塘','淡水池塘'],
+  ['Docks','碼頭','码头'],['The pond','池塘','池塘'],['Crew House','船員小屋','船员小屋'],
+  ['Moosewood Village','穆斯伍德村','穆斯伍德村'],['The Shady Bazaar','暗市集','暗市集'],
+  ['Fish','魚類','鱼类'],['Name','名稱','名称'],['Preferences','偏好條件','偏好条件'],
+  ['Weather','天氣','天气'],['Time','時間','时间'],['Season','季節','季节'],
+  ['Bait','魚餌','鱼饵'],['Area','區域','区域'],['Radar Location','雷達座標','雷达坐标'],
+  ['Avg. Value','平均價值','平均价值'],['Avg.Weight','平均重量','平均重量'],
+  ['Item','物品','物品'],['Cost','價格','价格'],['Price','價格','价格'],
+  ['Location','位置','位置'],['Use','用途','用途'],['Coordinates','座標','坐标'],
+  ['Image','圖片','图片'],['Source','來源','来源'],['Chance','機率','概率'],
+  ['Notes','備註','备注'],['Requirements','條件','条件'],['Requirement','條件','条件'],
+  ['Reward','獎勵','奖励'],['Rewards','獎勵','奖励'],['Mutation','突變','突变'],
+  ['Function','功能','功能'],['Island','島嶼','岛屿'],['Stock','庫存','库存'],
+  ['Multiplier','倍率','倍率'],['Instrument','樂器','乐器'],['Obtainment','獲取方式','获取方式'],
+  ['Riddle','謎題','谜题'],['C$/kg','C$/kg','C$/kg'],['Kg','Kg','Kg'],['C$','C$','C$'],
+  ['Clear','晴朗','晴朗'],['Foggy','起霧','起雾'],['Rain','下雨','下雨'],
+  ['Windy','颳風','刮风'],['Eclipse','日食','日食'],['Rainbow','彩虹','彩虹'],
+  ['Aurora Borealis','極光','极光'],['Snow','下雪','下雪'],['Storm','暴風雨','暴风雨'],
+  ['Day','白天','白天'],['Night','夜晚','夜晚'],['Dusk','黃昏','黄昏'],['Dawn','黎明','黎明'],
+  ['Spring','春季','春季'],['Summer','夏季','夏季'],['Autumn','秋季','秋季'],
+  ['Fall','秋季','秋季'],['Winter','冬季','冬季'],
+  ['Any','任意','任意'],['None','無','无'],['Permanent','常駐','常驻'],['Limited','限時','限时'],
+  ['Multiple locations','多處地點','多处地点'],
+  ['Merchant\'s Shop','商人商店','商人商店'],['At the Docks','碼頭旁','码头旁'],
+  ['Forest, Next to a Tent','森林帳篷旁','森林帐篷旁'],
+  ['Next to the Crew Architect','船員建築師旁','船员建筑师旁'],
+  ['On a Chair next to the Freshwater Pond','淡水池塘旁的椅子上','淡水池塘旁的椅子上'],
+  ['Next to the Shipwright','造船師旁','造船师旁'],
+  ['Allows for increased Underwater Breathing','延長水下呼吸時間','延长水下呼吸时间'],
+  ['Allows for increased Underwater Breathing time','延長水下呼吸時間','延长水下呼吸时间'],
+  ['Basic Diving Gear','基礎潛水裝備','基础潜水装备'],
+  ['Advanced Diving Gear','進階潛水裝備','进阶潜水装备'],
+  ['Used to Catch Fish','用於釣魚','用于钓鱼'],
+  ['Used to view GPS Coordinates','用於檢視 GPS 座標','用于查看 GPS 坐标'],
+  ['Used to View Fish Hotspots','用於檢視魚群熱點','用于查看鱼群热点'],
+  ['Used to fish','用於釣魚','用于钓鱼'],
+  ['Used to spawn boats','用於召喚船隻','用于召唤船只'],
+  ['Used for lighting','用於照明','用于照明'],
+  ['Used to appraise fish','用於鑑定魚類','用于鉴定鱼类'],
+  ['Conditions that generally increase the chances of catching the fish. These are NOT requirements.','通常可提高釣到該魚機率的偏好條件（並非硬性要求）。','通常可提高钓到该鱼概率的偏好条件（并非硬性要求）。'],
+  ['Appraiser','鑑定師','鉴定师'],['Merchant','商人','商人'],
+  ['Angler','釣魚大師','钓鱼大师'],['Inn Keeper','旅館老闆','旅馆老板'],
+  ['Shipwright','造船師','造船师'],['Skin Merchant','皮膚商人','皮肤商人'],
+  ['Crew Architect','船員建築師','船员建筑师'],['Daily Shopkeeper','每日店主','每日店主'],
+  ['Seaweed and Daily Shopkeeper','海草與每日店主','海草与每日店主'],
+  ['Seaweed and Mini-Island','海草與小島','海草与小岛'],
+  ['Mini-Island','小島','小岛'],
+  ['Locations','地點','地点'],['Fishing Rods','魚竿','鱼竿'],
+  ['Appraised','鑑定','鉴定'],['Lanterns','提燈','提灯'],['Lantern','提燈','提灯'],
+  ['Fish Radar','魚群雷達','鱼群雷达'],['GPS','GPS','GPS'],
+  ['Bestiary','圖鑑','图鉴'],['Fishing','釣魚','钓鱼'],['Crab Cages','蟹籠','蟹笼'],
+  ['Enchanting','附魔','附魔'],['Mutations','突變','突变'],
+  ['Boot','靴子','靴子'],['Seaweed','海草','海草'],['Tire','輪胎','轮胎'],
+  ['Bait Crate','魚餌箱','鱼饵箱'],['Common Crate','普通箱子','普通箱子'],
+  ['Fish Barrel','魚桶','鱼桶'],['Carbon Crate','碳素箱','碳素箱'],
+  ['Quality Bait Crate','優質魚餌箱','优质鱼饵箱'],['Volcanic Geode','火山晶洞','火山晶洞'],
+  ['Relic','遺物','遗物'],['Enchant Relic','附魔遺物','附魔遗物'],
+  ['Log','木頭','木头'],['Driftwood','浮木','浮木'],['Fungal Cluster','菌群','菌群'],
+  ['Trash','垃圾','垃圾'],['Message In a Bottle','漂流瓶','漂流瓶']
+ ]
+ for(const [en,tc,sc] of pairs)add(en,tc,sc)
+ // Pull all known fish & rods from data (r[0] = English, cnOriginal[i] = TC, cnFish[r[0]] = SC)
+ if(typeof data!=='undefined'&&Array.isArray(data)){
+  data.forEach((r,i)=>{
+   const enNm=r[0]
+   const tcNm=(typeof cnOriginal!=='undefined'&&cnOriginal[i])||''
+   const scNm=(typeof cnFish!=='undefined'&&cnFish[r[0]])||(tcNm&&typeof simp==='function'?simp(tcNm):tcNm)
+   if(enNm&&(tcNm||scNm)&&/[一-鿿]/.test(tcNm||scNm))add(enNm,tcNm||scNm,scNm||tcNm)
+  })
+ }
+ // Pull locations from LOC_PAGE_DATA.zh
+ if(typeof LOC_PAGE_DATA!=='undefined'&&LOC_PAGE_DATA.zh){
+  for(const [enNm,pair] of Object.entries(LOC_PAGE_DATA.zh)){
+   if(Array.isArray(pair))add(enNm,pair[0],pair[1])
+  }
+ }
+ // Pull baits
+ if(typeof getPageItems==='function'){
+  try{
+   for(const b of (getPageItems(2)||[])){
+    const enNm=b.name||'',cn=b.zh||b.cn||''
+    if(enNm&&cn)add(enNm,cn,typeof simp==='function'?simp(cn):cn)
+   }
+  }catch{}
+ }
+ // Pull Harpoon Guns
+ if(typeof HG_DATA!=='undefined'&&Array.isArray(HG_DATA)){
+  for(const h of HG_DATA){if(h[0]&&h[1])add(h[0],h[1],h[2]||h[1])}
+ }
+ // Pull Spears
+ if(typeof forkData!=='undefined'&&Array.isArray(forkData)){
+  for(const s of forkData){if(s[0]&&s[1])add(s[0],s[1],typeof simp==='function'?simp(s[1]):s[1])}
+ }
+ // Pull Mutations
+ if(typeof mutations!=='undefined'&&Array.isArray(mutations)){
+  for(const mt of mutations){
+   const enNm=mt.name||''
+   const tc=(mt.zh&&mt.zh[0])||mt.cn||'',sc=(mt.zh&&mt.zh[1])||mt.cn||''
+   if(enNm&&(tc||sc))add(enNm,tc||sc,sc||tc)
+  }
+ }
+ _locZhExactCache=m
+ return m
+}
+function _locZhStr(raw,locDisp){
+ if(L===2||!raw)return raw
+ const s=raw.trim();if(!s||!/[A-Za-z]{2}/.test(s))return raw
+ const M=_getLocZhExact(),li=L===0?0:1
+ const hit=M.get(s.toLowerCase())
+ if(hit)return hit[li]
+ // Safe exact templates (zero word-by-word Chinglish!)
+ let m
+ if((m=s.match(/^Main article:\s*(.+)$/i)))return (L===0?'主條目：':'主条目：')+_locZhStr(m[1],locDisp)
+ if((m=s.match(/^Released in Version\s+([0-9.]+)$/i)))return (L===0?'首次加入於版本 ':'首次加入于版本 ')+m[1]
+ if((m=s.match(/^Version\s+([0-9.]+)$/i)))return (L===0?'版本 ':'版本 ')+m[1]
+ if((m=s.match(/^Cost\s*\(([^)]+)\)$/i)))return (L===0?'價格':'价格')+' ('+m[1]+')'
+ if((m=s.match(/^(\d[\d,]*)\s+Crew Rating$/i)))return m[1]+(L===0?' 船員評分':' 船员评分')
+ if((m=s.match(/^(.+?)\s+Fish$/)))return _locZhStr(m[1],locDisp)+(L===0?' 魚類':' 鱼类')
+ if((m=s.match(/^(.+?)\s+Items$/)))return _locZhStr(m[1],locDisp)+(L===0?' 物品':' 物品')
+ if((m=s.match(/^(.+?)\s+Locations$/)))return _locZhStr(m[1],locDisp)+(L===0?' 地點':' 地点')
+ // Comma-separated lists (Weather / Time / Season / Bait lists)
+ if(s.includes(',')){
+  const parts=s.split(',').map(x=>x.trim()).filter(Boolean)
+  if(parts.length>=2&&parts.every(p=>M.has(p.toLowerCase()))){
+   return parts.map(p=>M.get(p.toLowerCase())[li]).join('、')
+  }
+ }
+ // Also check `wording.dict` exact match (whole string only!)
+ if(typeof wording!=='undefined'&&wording.dict&&Object.hasOwn(wording.dict,s)){
+  return wording.dict[s][li]||raw
+ }
+ // Fall back to full 127-location inline term dictionary
+ if(typeof LOC_WIKI_ZH!=='undefined'&&LOC_WIKI_ZH.t&&Object.hasOwn(LOC_WIKI_ZH.t,s)){
+  return LOC_WIKI_ZH.t[s]
+ }
+ return raw
+}
+function _locApplyBlockTpl(el,bMap){
+ if(!el||!bMap)return false
+ // Skip container elements with nested block tags (except LI head before nested list)
+ const isLi=el.tagName==='LI'
+ if(!isLi&&el.querySelector('ul,ol,table,div'))return false
+ const elems=[]
+ let s=''
+ for(const n of el.childNodes){
+  if(n.nodeType===3)s+=n.nodeValue
+  else if(n.nodeType===1){
+   if(isLi&&/^(UL|OL|TABLE|DIV)$/i.test(n.tagName))break
+   s+='⟦'+elems.length+'⟧'
+   elems.push(n)
+  }
+ }
+ const key=s.replace(/[\u00a0\s]+/g,' ').trim()
+ if(!key||!Object.hasOwn(bMap,key))return false
+ const zhTpl=bMap[key]
+ const frag=document.createDocumentFragment()
+ const parts=zhTpl.split(/(⟦\d+⟧)/g)
+ for(const p of parts){
+  if(!p)continue
+  const m=p.match(/^⟦(\d+)⟧$/)
+  if(m){const node=elems[+m[1]];if(node)frag.appendChild(node)}
+  else frag.appendChild(document.createTextNode(p))
+ }
+ const tail=[]
+ if(isLi){
+  let keep=false
+  for(const n of [...el.childNodes]){
+   if(n.nodeType===1&&/^(UL|OL|TABLE|DIV)$/i.test(n.tagName))keep=true
+   if(keep)tail.push(n)
+  }
+ }
+ el.innerHTML=''
+ el.appendChild(frag)
+ for(const n of tail)el.appendChild(n)
+ return true
+}
+function _locZhPass(wrap,locDisp){
+ if(L===2||!wrap)return
+ const bMap=(typeof LOC_WIKI_ZH!=='undefined'&&LOC_WIKI_ZH.b)||null
+ // 0. Exact lossless DOM-template block translation across all 127 locations (3,513 prose blocks)
+ if(bMap){
+  wrap.querySelectorAll('p,li,figcaption,td,blockquote,.gallerytext,.hatnote,h2,h3,h4,.locTblCapBar > span,th').forEach(el=>{
+   if(el.closest('#toc,.infobox-datarow .data-heading,.coords'))return
+   if(el.tagName==='TD'&&el.querySelector('img')&&el.children.length===1&&!el.textContent.trim())return
+   _locApplyBlockTpl(el,bMap)
+  })
+ }
+ const trEl=el=>{
+  if(!el)return
+  // Only translate if single text node or simple inline text
+  if(el.childNodes.length===1&&el.firstChild.nodeType===3){
+   const orig=el.firstChild.nodeValue
+   const v=_locZhStr(orig,locDisp)
+   if(v!==orig)el.firstChild.nodeValue=v
+  }
+ }
+ // 1. Headings & TOC
+ wrap.querySelectorAll('h2,h3,h4,.toctext').forEach(trEl)
+ // 2. Infobox headings & data rows
+ wrap.querySelectorAll('.infobox .data-heading,.infobox .heading b').forEach(trEl)
+ wrap.querySelectorAll('.infobox .data-content a').forEach(trEl)
+ // 3. Table caption bars & headers
+ wrap.querySelectorAll('.locTblCapBar > span').forEach(trEl)
+ wrap.querySelectorAll('table.wikitable th').forEach(th=>{
+  const ref=th.querySelector('.ext-floatingui-reference')
+  if(ref){
+   const sp=ref.querySelector('span')||ref
+   trEl(sp)
+   const ti=ref.getAttribute('title')
+   if(ti){const tv=_locZhStr(ti,locDisp);if(tv!==ti)ref.setAttribute('title',tv)}
+   return
+  }
+  if(th.childNodes.length===1&&th.firstChild.nodeType===3)trEl(th)
+  else{
+   // Handle multi-line headers like C$<br>/kg
+   th.childNodes.forEach(n=>{
+    if(n.nodeType===3){const tv=_locZhStr(n.nodeValue,locDisp);if(tv!==n.nodeValue)n.nodeValue=tv}
+   })
+  }
+ })
+ // 4. Table cells & links (fish, rods, baits, weather, time, season, shop uses)
+ wrap.querySelectorAll('table.wikitable td').forEach(td=>{
+  // Whole-cell exact phrase match FIRST (handles "Used to Catch <a>Fish</a>", "On a Chair next to the <a>Freshwater Pond</a>")
+  if(!td.querySelector('img')){
+   const fullTxt=(td.textContent||'').replace(/\s+/g,' ').trim()
+   if(fullTxt&&/[A-Za-z]{2}/.test(fullTxt)){
+    const fullZh=_locZhStr(fullTxt,locDisp)
+    if(fullZh!==fullTxt){
+     const hasLinkOnly=td.children.length===1&&td.firstElementChild.tagName==='A'&&td.firstElementChild.textContent.trim()===fullTxt
+     if(!hasLinkOnly){td.textContent=fullZh;return}
+    }
+   }
+  }
+  // Exact full-cell links
+  td.querySelectorAll('a').forEach(a=>{
+   const orig=a.textContent
+   const v=_locZhStr(orig,locDisp)
+   if(v!==orig&&a.childNodes.length===1&&a.firstChild.nodeType===3)a.firstChild.nodeValue=v
+  })
+  // Remaining direct text nodes
+  td.childNodes.forEach(n=>{
+   if(n.nodeType!==3)return
+   const t0=n.nodeValue
+   if(!t0||!/[A-Za-z]{2}/.test(t0))return
+   const v=_locZhStr(t0,locDisp)
+   if(v!==t0)n.nodeValue=v
+  })
+ })
+ // 5. Structured prose paragraphs & Change History headers & links
+ wrap.querySelectorAll('p,figcaption,.gallerytext,.change-history-content p,.change-history-content li,.hatnote,.mbox').forEach(el=>{
+  const full=el.textContent?.trim()||''
+  let m
+  if((m=full.match(/^There are\s+(\d+)\s*Fish\s+in\s+(.+?)'s Bestiary:?$/i))){
+   const lzh=locDisp(m[2])
+   el.innerHTML=(L===0?'<b>'+lzh+'</b> 圖鑑共收錄 <b>'+m[1]+'</b> 種魚：':'<b>'+lzh+'</b> 图鉴共收录 <b>'+m[1]+'</b> 种鱼：')
+   return
+  }
+  if((m=full.match(/^(\d+)\s*fish can be caught in\s+(.+?)\s*[—–-]\s*(.+?):?$/i))){
+   const lzh=locDisp(m[2]),szh=_locZhStr(m[3],locDisp)
+   el.innerHTML='<b>'+lzh+'</b> — '+szh+(L===0?' 可釣到 <b>'+m[1]+'</b> 種魚：':' 可钓到 <b>'+m[1]+'</b> 种鱼：')
+   return
+  }
+  if((m=full.match(/^Completing the\s+(.+?)\s+Bestiary will reward the following:?$/i))){
+   const lzh=locDisp(m[1])
+   el.textContent=(L===0?'完成 '+lzh+' 圖鑑可獲得以下獎勵：':'完成 '+lzh+' 图鉴可获得以下奖励：')
+   return
+  }
+  if((m=full.match(/^Main article:\s*(.+)$/i))){
+   const a=el.querySelector('a')
+   if(a){
+    const lbl=_locZhStr(a.textContent,locDisp)
+    el.firstChild.nodeValue=(L===0?'主條目：':'主条目：')
+    a.textContent=lbl
+   }
+   return
+  }
+  if(/^Released in Version\s+[0-9.]+$/i.test(full)){
+   const a=el.querySelector('a')
+   if(a&&el.firstChild?.nodeType===3){
+    el.firstChild.nodeValue=(L===0?'首次加入於':'首次加入于')+' '
+    a.textContent=_locZhStr(a.textContent,locDisp)
+   }
+   return
+  }
+  // Translate exact inline entity links inside prose (keeps surrounding English sentence readable, zero broken Chinglish)
+  el.querySelectorAll('a').forEach(a=>{
+   if(a.childNodes.length===1&&a.firstChild.nodeType===3){
+    const orig=a.firstChild.nodeValue
+    const v=_locZhStr(orig,locDisp)
+    if(v!==orig)a.firstChild.nodeValue=v
+   }
+  })
+  // Translate caption exact labels (e.g. "Moosewood Village", "The pond")
+  if(el.tagName==='FIGCAPTION'||el.classList.contains('gallerytext'))trEl(el)
+ })
+ // 5b. Translate remaining exact inline labels inside <b>/<i>/<strong>/<em>/<span>/<a> (preserving coords/icons/toc numbers)
+ wrap.querySelectorAll('a,b,i,strong,em,span,small,big').forEach(el=>{
+  if(el.closest('.coords,.tocnumber,.locColBtn,.item-icon,.fish-icon,.npc-icon'))return
+  if(el.childNodes.length===1&&el.firstChild.nodeType===3){
+   const orig=el.firstChild.nodeValue
+   if(orig&&/[A-Za-z]{2}/.test(orig)){
+    const v=_locZhStr(orig,locDisp)
+    if(v!==orig)el.firstChild.nodeValue=v
+   }
+  }
+ })
+ // 6. Change History header "Released in Version X"
+ wrap.querySelectorAll('.change-history-header span').forEach(sp=>{
+  const a=sp.querySelector('a')
+  if(a&&sp.firstChild?.nodeType===3&&/Released in/i.test(sp.firstChild.nodeValue)){
+   sp.firstChild.nodeValue=(L===0?'首次加入於 ':'首次加入于 ')
+   a.textContent=_locZhStr(a.textContent,locDisp)
+  }
+ })
+ // 7. Tabber labels
+ wrap.querySelectorAll('.tabber__tab').forEach(trEl)
+}
+function drawWikiLocation(slug,label){
+ const E=escapeText,t=ui
+ const D=typeof LOC_PAGE_DATA!=='undefined'?LOC_PAGE_DATA:{permMajor:[],permSub:[],sea2Major:[],sea2Sub:[],sea2Moved:[],limited:[],zh:{}}
+ const allLocs=_getLocAll()
+ const pos=Math.max(0,allLocs.findIndex(x=>x.lnk===slug))
+ const metaInfo=allLocs[pos]||{lbl:label||slug,lnk:slug,img:'loc_wikiicon1.png',ci:0,gk:'permMajor'}
+ const prevL=allLocs[(pos-1+allLocs.length)%allLocs.length]
+ const nextL=allLocs[(pos+1)%allLocs.length]
+ const locDisp=enNm=>{if(L===2)return enNm;const z=D.zh?.[enNm];return z?(L===0?z[0]:z[1]):enNm}
+ const title=locDisp(metaInfo.lbl)
+ const rawHtml=((typeof LOC_WIKI_HTML!=='undefined'&&(LOC_WIKI_HTML[slug]||LOC_WIKI_HTML[slug.replaceAll('_',' ')]))||'').replace(/(<\/b>)(<a\b[^>]*>Fish<\/a>)/gi,'$1 $2')
+ const navGroups=[
+  [t('主要地點 (30)','主要地点 (30)','Major Locations (30)'),D.permMajor||[]],
+  [t('子地點 (66)','子地点 (66)','Sub-Locations (66)'),D.permSub||[]],
+  [t('第二海域 (17)','第二海域 (17)','Second Sea (17)'),[...(D.sea2Major||[]),...(D.sea2Sub||[]),...(D.sea2Moved||[])]],
+  [t('限時地點 (17)','限时地点 (17)','Limited-Time (17)'),D.limited||[]]
+ ]
+ const navHtml='<h2 class="locNavH">'+t('導覽','导航','Navigation')+'</h2><details open class="forkNav"><summary class="forkNavMaster"><span>'+E(local(names[7]))+'</span></summary><div class="forkNavBody">'+navGroups.map(([gn,arr])=>{
+  const hasCur=arr.some(x=>x[1]===slug)
+  return '<details class="forkNavSec"'+(hasCur?' open':'')+'><summary><span>'+E(gn)+'</span></summary><div class="locNavLinks">'+arr.map(([lbl,lnk])=>lnk===slug?'<b class="locNavCur">'+E(locDisp(lbl))+'</b>':'<button type="button" class="spLink" onclick="openLocation(\''+E(lnk).replace(/'/g,"\\'")+'\',\''+E(lbl).replace(/'/g,"\\'")+'\')">'+E(locDisp(lbl))+'</button>').join(' · ')+'</div></details>'
+ }).join('')+'</div></details>'
+
+ document.getElementById('mutCategories')?.remove()
+ $('#right').insertAdjacentHTML('afterbegin','<div class="panel" id="mutCategories"><b>'+E(local(names[7]))+'</b><button onclick="reset(17)">'+ico('map-pin')+t('返回地點總覽','返回地点总览','All Locations')+'</button><button onclick="openLocation(\''+E(prevL.lnk).replace(/'/g,"\\'")+'\',\''+E(prevL.lbl).replace(/'/g,"\\'")+'\')">‹ '+t('上一個','上一个','Previous')+'</button><button onclick="openLocation(\''+E(nextL.lnk).replace(/'/g,"\\'")+'\',\''+E(nextL.lbl).replace(/'/g,"\\'")+'\')">'+t('下一個','下一个','Next')+' ›</button><a target="_blank" rel="noopener" href="https://fischipedia.org/wiki/'+encodeURIComponent(slug.replaceAll(' ','_'))+'">'+ico('external-link')+t('原站 Wiki','原站 Wiki','Official Wiki')+' ↗</a></div>')
+ view.innerHTML=
+  '<div class="mutTop"><button onclick="closeMutation()">← '+t('返回','返回','Back')+'</button><button onclick="reset(17)">'+E(local(names[7]))+'</button><span></span><button onclick="openLocation(\''+E(prevL.lnk).replace(/'/g,"\\'")+'\',\''+E(prevL.lbl).replace(/'/g,"\\'")+'\',false)">‹ '+t('上一個','上一个','Prev')+'</button><button onclick="openLocation(\''+E(nextL.lnk).replace(/'/g,"\\'")+'\',\''+E(nextL.lbl).replace(/'/g,"\\'")+'\',false)">'+t('下一個','下一个','Next')+' ›</button></div>'+
+  '<h1 tabindex="-1">'+ico('map-pin')+E(title)+(L!==2&&title!==metaInfo.lbl?' <small class="locEnSub" data-keep="1">'+E(metaInfo.lbl)+'</small>':'')+'</h1>'+
+  '<div class="locWikiWrap" data-keep="1">'+rawHtml+'</div>'+navHtml
+
+ const wrap=view.querySelector('.locWikiWrap')
+ if(!wrap)return
+ // Replace broken/missing infobox cover with guaranteed local offline copy; upgrade to HD original when online
+ const ibImg=wrap.querySelector('.infobox-img img')
+ if(ibImg){
+  _upgradeWikiImgHD(ibImg,true)
+  ibImg.loading='eager'
+  ibImg.onerror=()=>{ibImg.onerror=null;ibImg.src='media/'+metaInfo.img}
+ }
+ wrap.querySelectorAll('img').forEach(im=>{
+  if(im===ibImg)return
+  const isLarge=!!im.closest('figure,.gallery')||(Number(im.getAttribute('width'))>=80)
+  _upgradeWikiImgHD(im,isLarge)
+  im.loading='lazy'
+ })
+ // Turn MediaWiki floating-ui inline tooltips into hover title attributes
+ wrap.querySelectorAll('.ext-floatingui-reference').forEach(ref=>{
+  const tip=ref.nextElementSibling
+  if(tip&&tip.classList.contains('ext-floatingui-content')){
+   const txt=(tip.textContent||'').trim()
+   if(txt)ref.setAttribute('title',txt)
+  }
+ })
+ // Wrap wide tables in horizontal scroll containers
+ wrap.querySelectorAll('table.wikitable').forEach(tbl=>{
+  if(tbl.parentElement?.classList.contains('locTblScroll'))return
+  const sc=document.createElement('div');sc.className='locTblScroll'
+  tbl.parentNode.insertBefore(sc,tbl);sc.appendChild(tbl)
+ })
+ // Helper: collect contiguous leading <th> header rows (handles 2-row fish tables!)
+ const getHdrRows=tbody=>{
+  const out=[]
+  for(const r of tbody.rows){
+   if(r.cells.length&&[...r.cells].every(c=>c.tagName==='TH'))out.push(r)
+   else break
+  }
+  return out
+ }
+ // Wire collapsible tables (mw-collapsible / mw-collapsed)
+ wrap.querySelectorAll('table.mw-collapsible').forEach(tbl=>{
+  const tbody=tbl.tBodies[0];if(!tbody)return
+  const rows=[...tbody.rows]
+  if(rows.length<2)return
+  const hdrRows=getHdrRows(tbody)
+  const hCnt=Math.max(1,hdrRows.length)
+  const bodyRows=rows.slice(hCnt)
+  const cap=tbl.querySelector('caption')
+  const startCollapsed=tbl.classList.contains('mw-collapsed')
+  const btn=document.createElement('button')
+  btn.type='button';btn.className='locColBtn'
+  const sc=tbl.parentElement?.classList.contains('locTblScroll')?tbl.parentElement:null
+  const apply=col=>{
+   tbl.classList.toggle('mw-collapsed',col)
+   bodyRows.forEach(r=>{r.hidden=col})
+   if(tbl.classList.contains('location-fish-table'))hdrRows.forEach(r=>{r.hidden=col})
+   if(sc)sc.classList.toggle('locTblCol',col)
+   btn.textContent=col?t('[展開]','[展开]','[Expand]'):t('[收合]','[收起]','[Collapse]')
+  }
+  btn.onclick=e=>{e.stopPropagation();apply(!tbl.classList.contains('mw-collapsed'))}
+  if(cap&&sc){
+   const box=document.createElement('div');box.className='locTblBox'
+   const bar=document.createElement('div');bar.className='locTblCapBar'
+   const title=document.createElement('span');title.innerHTML=cap.innerHTML
+   bar.appendChild(title);bar.appendChild(btn)
+   bar.style.cursor='pointer'
+   bar.onclick=e=>{if(e.target.closest('button,a'))return;apply(!tbl.classList.contains('mw-collapsed'))}
+   cap.remove()
+   sc.parentNode.insertBefore(box,sc);box.appendChild(bar);box.appendChild(sc)
+  }else if(cap){cap.appendChild(btn)}
+  else if(hdrRows[0]?.cells.length){
+   hdrRows[0].cells[hdrRows[0].cells.length-1].appendChild(btn)
+  }
+  apply(startCollapsed)
+ })
+ // Wire sortable headers on wikitable.sortable (uses leaf header row)
+ wrap.querySelectorAll('table.wikitable.sortable').forEach(tbl=>{
+  const tbody=tbl.tBodies[0];if(!tbody||tbody.rows.length<2)return
+  const hdrRows=getHdrRows(tbody)
+  if(!hdrRows.length)return
+  const leafHdr=hdrRows[hdrRows.length-1]
+  const hCnt=hdrRows.length
+  ;[...leafHdr.cells].forEach((th,ci)=>{
+   if(th.tagName!=='TH')return
+   th.classList.add('locSortTh')
+   th.dataset.dir='1'
+   th.addEventListener('click',e=>{
+    if(e.target.closest('.locColBtn'))return
+    const dir=Number(th.dataset.dir)||1
+    th.dataset.dir=String(-dir)
+    leafHdr.querySelectorAll('th.locSortTh').forEach(x=>{if(x!==th)delete x.dataset.sorted})
+    th.dataset.sorted=dir>0?'asc':'desc'
+    const dataRows=[...tbody.rows].slice(hCnt)
+    dataRows.sort((a,b)=>{
+     const at=(a.cells[ci]?.textContent||'').trim()
+     const bt=(b.cells[ci]?.textContent||'').trim()
+     const an=parseFloat(at.replace(/[,$C%\s]/g,'')),bn=parseFloat(bt.replace(/[,$C%\s]/g,''))
+     if(Number.isFinite(an)&&Number.isFinite(bn))return dir*(an-bn)
+     return dir*at.localeCompare(bt)
+    })
+    for(const r of dataRows)tbody.appendChild(r)
+   })
+  })
+ })
+ // Wire MediaWiki Tabber panels
+ wrap.querySelectorAll('.tabber').forEach(tb=>{
+  const tabs=[...tb.querySelectorAll('.tabber__tab')]
+  const panels=[...tb.querySelectorAll('.tabber__panel')]
+  if(!tabs.length||!panels.length)return
+  const show=idx=>{
+   tabs.forEach((a,i)=>a.setAttribute('aria-selected',i===idx?'true':'false'))
+   panels.forEach((p,i)=>{p.hidden=i!==idx})
+  }
+  tabs.forEach((a,i)=>{
+   a.addEventListener('click',e=>{e.preventDefault();show(i)})
+  })
+  show(0)
+ })
+ // Wire TOC collapse & smooth in-page jumps
+ const toc=wrap.querySelector('#toc')
+ if(toc){
+  const ul=toc.querySelector('ul'),lbl=toc.querySelector('.toctogglelabel')
+  if(ul&&lbl){
+   lbl.textContent=t('隱藏','隐藏','hide')
+   lbl.onclick=e=>{
+    e.preventDefault()
+    const h=!ul.hidden;ul.hidden=h
+    lbl.textContent=h?t('顯示','显示','show'):t('隱藏','隐藏','hide')
+   }
+  }
+ }
+ // Apply exact, natural Chinese localization (avoids legacy word-by-word Chinglish)
+ _locZhPass(wrap,locDisp)
+ // Route internal Fischipedia links offline inside the app
+ wrap.addEventListener('click',e=>{
+  const a=e.target.closest('a[href]');if(!a)return
+  const href=a.getAttribute('href')||''
+  if(href.startsWith('#')){
+   const tid=decodeURIComponent(href.slice(1))
+   const el=wrap.querySelector('[id="'+tid.replace(/"/g,'\\"')+'"]')
+   if(el){e.preventDefault();el.scrollIntoView({behavior:'smooth',block:'start'});el.classList.remove('fw-anchor-hit');void el.offsetWidth;el.classList.add('fw-anchor-hit');setTimeout(()=>el.classList.remove('fw-anchor-hit'),1600)}
+   return
+  }
+  const wm=href.match(/^https:\/\/fischipedia\.org\/wiki\/([^#?]+)(#.*)?$/i)
+  if(!wm)return
+  const rawSlug=decodeURIComponent(wm[1])
+  if(/^File:/i.test(rawSlug)){e.preventDefault();return}
+  const name=rawSlug.replaceAll('_',' '),low=name.toLowerCase()
+  // Version links
+  const vm=name.match(/^Version\s+([0-9.]+)$/i)
+  if(vm){e.preventDefault();openVersion(vm[1]);return}
+  // Location links
+  if(typeof LOC_WIKI_HTML!=='undefined'&&LOC_WIKI_HTML[name]){e.preventDefault();openLocation(name,name);return}
+  // Harpoon Guns
+  if(typeof HG_DATA!=='undefined'){
+   const hi=HG_DATA.findIndex(x=>x[0].toLowerCase()===low)
+   if(hi>=0){e.preventDefault();openHarpoon(hi);return}
+  }
+  // Spears
+  if(typeof forkData!=='undefined'){
+   const si=forkData.findIndex(x=>x[0].toLowerCase()===low)
+   if(si>=0){e.preventDefault();openPageEntry(5,si,a);return}
+  }
+  // Fish & Rods
+  if(typeof data!=='undefined'){
+   const di=data.findIndex(x=>x[0].toLowerCase()===low)
+   if(di>=0){e.preventDefault();openDataEntry(di,a);return}
+  }
+  // Mutations
+  if(typeof mutations!=='undefined'){
+   const mi=mutations.findIndex(x=>(x.name||'').toLowerCase()===low)
+   if(mi>=0){e.preventDefault();openMutation(mi);return}
+  }
+  // Baits
+  const bItems=getPageItems(2),bi=bItems.findIndex(x=>(x.name||'').toLowerCase()===low)
+  if(bi>=0){e.preventDefault();openPageEntry(2,bi,a);return}
+  a.target='_blank';a.rel='noopener'
+ })
+}
+function renderLocationsPage(){
+ const E=escapeText,t=ui,li=L===2?2:L===0?0:1
+ const D=typeof LOC_PAGE_DATA!=='undefined'?LOC_PAGE_DATA:{permMajor:[],permSub:[],sea2Major:[],sea2Sub:[],sea2Moved:[],limited:[],patches:[],zh:{}}
+ const locDisp=enNm=>{
+  if(L===2)return enNm
+  const z=D.zh?.[enNm]
+  return z?(L===0?z[0]:z[1]):enNm
+ }
+ const cardHtml=([lbl,lnk,img])=>{
+  const disp=locDisp(lbl)
+  return '<button type="button" class="locCard" onclick="openLocCard(\''+E(lnk).replace(/'/g,"\\'")+'\',\''+E(lbl).replace(/'/g,"\\'")+'\')" title="'+E(lbl)+'"><span class="locThumb"><img src="media/'+E(img)+'" alt="'+E(lbl)+'" loading="lazy" decoding="async"></span><span class="locCap">'+E(disp)+'</span></button>'
+ }
+ const gridSec=(arr)=>'<div class="locGrid">'+arr.map(cardHtml).join('')+'</div>'
+ const verBtn=v=>'<button type="button" class="spLink" onclick="openVersion(\''+E(v)+'\')">'+E(v)+'</button>'
+ const gsNav=[
+  [t('機制','机制','Mechanics'),[
+   [t('採集','采集','Gathering'),[['Bait Catching',12],['Fishing',0],['Spear Fishing',15]]],
+   [t('狀態','状态','Conditions'),[['Status Effects',28],['Mutations',14]]],
+   [t('道具','道具','Item'),[['Crafting',null],['Enchanting',25],['Trading',null]]]
+  ]],
+  [t('世界','世界','World'),[[null,[['Locations',17],['Events',20],['NPCs',21],['Weather',19]]]]],
+  [t('收集','收集','Progression'),[[null,[['Fish',0],['Fishing Rods',1],['Bait',12],['Boats',18],['Companions',27]]]]],
+  [t('外觀','外观','Cosmetic'),[[null,[['Bobbers',29],['Titles',30],['Lanterns',31],['Skins',32],['Emotes',33]]]]]
+ ]
+ const navRows=gsNav.map(([cat,subs])=>subs.map(([sub,links],si)=>{
+  const rowHead=si===0?'<th rowspan="'+subs.length+'">'+E(cat)+'</th>':''
+  const subCell=sub?'<th class="locNavSub">'+E(sub)+'</th>':''
+  const body=links.map(([nm,tabId])=>nm==='Locations'?'<b>'+E(local(names[7]))+'</b>':(tabId!==null?'<button type="button" class="spLink" onclick="reset('+tabId+')">'+E(tr(nm))+'</button>':'<a target="_blank" rel="noopener" href="https://fischipedia.org/wiki/'+encodeURIComponent(nm.replaceAll(' ','_'))+'">'+E(tr(nm))+'</a>')).join(' · ')
+  return '<tr>'+rowHead+(sub?subCell+'<td>'+body+'</td>':'<td colspan="2">'+body+'</td>')+'</tr>'
+ }).join('')).join('')
+ // Build exact link map for Locations Change History items (offline in-app first, explicit external ↗ fallback)
+ const _locCardMap=new Map()
+ for(const gk of ['permMajor','permSub','sea2Major','sea2Sub','sea2Moved','limited'])for(const [lbl,lnk] of (D[gk]||[])){
+  _locCardMap.set(lbl.toLowerCase(),[lbl,lnk])
+  _locCardMap.set(lnk.toLowerCase(),[lbl,lnk])
+  _locCardMap.set(lnk.replaceAll('_',' ').toLowerCase(),[lbl,lnk])
+ }
+ const _locHtmlKeys=typeof LOC_WIKI_HTML!=='undefined'?new Map(Object.keys(LOC_WIKI_HTML).map(k=>[k.toLowerCase(),k])):new Map()
+ const _locSecAliases={
+  'foggy path':['Underground Music Venue#The Auditorium','Foggy_Path'],
+  "astraeus' void":['Underground Music Venue#The Auditorium',"Astraeus'_Void"],
+  'haunted cemetery':['FischFright 3#Caustic Hallow','Haunted_Cemetery'],
+  "scarecrow's maze":['FischFright 3#Caustic Hallow',"Scarecrow's_Maze"],
+  'the phantasmal zone':['FischFright 3#Caustic Hallow','The_Phantasmal_Zone'],
+  'webridden cavern':['FischFright 3#Caustic Hallow','Webridden_Cavern'],
+  'the shady bazaar':['Shady Bazaar',''],
+  "zeus's thunder of chaos":["Wrath_of_Olympus#Zeus's_Thunder_of_Chaos",'']
+ }
+ const _escJs=s=>E(String(s)).replace(/'/g,"\\'")
+ const _mkLocLink=(rawName,dispTxt)=>{
+  const nm=String(rawName||'').trim().replace(/\.$/,''),nl=nm.toLowerCase()
+  if(nl==='the second sea'||nl==='second sea')return '<button type="button" class="spLink" onclick="document.getElementById(\'loc-sea2\')?.scrollIntoView({behavior:\'smooth\',block:\'start\'})">'+E(dispTxt)+'</button>'
+  if(_locSecAliases[nl]){
+   const [pg,sec]=_locSecAliases[nl]
+   return '<button type="button" class="spLink" onclick="openLocation(\''+_escJs(pg)+'\',\''+_escJs(nm)+'\',true,\''+_escJs(sec)+'\')">'+E(dispTxt)+'</button>'
+  }
+  if(_locCardMap.has(nl)){
+   const [lbl,lnk]=_locCardMap.get(nl)
+   return '<button type="button" class="spLink" onclick="openLocCard(\''+_escJs(lnk)+'\',\''+_escJs(lbl)+'\')">'+E(dispTxt)+'</button>'
+  }
+  if(_locHtmlKeys.has(nl)){
+   const key=_locHtmlKeys.get(nl)
+   return '<button type="button" class="spLink" onclick="openLocation(\''+_escJs(key)+'\',\''+_escJs(nm)+'\')">'+E(dispTxt)+'</button>'
+  }
+  return '<a target="_blank" rel="noopener" href="https://fischipedia.org/wiki/'+encodeURIComponent(nm.replaceAll(' ','_'))+'">'+E(dispTxt)+' ↗</a>'
+ }
+ const _patchHeadHtml=s=>{
+  if(!s)return ''
+  const sc=L===1,t0=s.trim()
+  let m
+  if((m=t0.match(/^Removed\s+(.+?)\.?$/i))&&!/^\d+\s/.test(m[1])){
+   const lbl=L===2?m[1]:locDisp(m[1].replace(/\.$/,''))
+   return (L===2?'Removed ':'移除 ')+_mkLocLink(m[1],lbl)
+  }
+  if(L===2)return E(t0)
+  if((m=t0.match(/^Added\s+(\d+)\s+new\s+limited(?:-time)?\s+sub-location(?:s)?:?$/i)))return '新增 '+m[1]+(sc?' 个新限时子地点：':' 個新限時子地點：')
+  if((m=t0.match(/^Added\s+(\d+)\s+(?:new\s+)?limited(?:-time)?[- ]location(?:s)?:?$/i)))return '新增 '+m[1]+(sc?' 个新限时地点：':' 個新限時地點：')
+  if((m=t0.match(/^Added\s+(\d+)\s+new\s+sub-location(?:s)?:?$/i)))return '新增 '+m[1]+(sc?' 个新子地点：':' 個新子地點：')
+  if((m=t0.match(/^Added\s+(\d+)\s+new\s+location(?:s)?:?$/i)))return '新增 '+m[1]+(sc?' 个新地点：':' 個新地點：')
+  if((m=t0.match(/^Removed\s+(\d+)\s+sub-location(?:s)?:?$/i)))return '移除 '+m[1]+(sc?' 个子地点：':' 個子地點：')
+  if((m=t0.match(/^Added\s+Second\s+Sea\s+with\s+(\d+)\s+locations?:?$/i)))return (sc?'新增第二海域（含 ':'新增第二海域（含 ')+m[1]+(sc?' 个地点）：':' 個地點）：')
+  if(/^Added\s+limited-time\s+locations?:?$/i.test(t0))return sc?'新增限时地点：':'新增限時地點：'
+  if(/^Fixed\s+location\s+ambience$/i.test(t0))return sc?'修复地点环境音效':'修復地點環境音效'
+  if(/^Locations\s+were\s+released\s+with:?$/i.test(t0))return sc?'地点系统首次发布，包含：':'地點系統首次發布，包含：'
+  return E(t0)
+ }
+ const _patchSubHtml=s=>{
+  if(!s)return ''
+  const sc=L===1,t0=s.trim()
+  let m
+  if((m=t0.match(/^Moved\s+(.+?)\s+to\s+First\s+sea$/i))){
+   const nm=m[1].trim()
+   if(L===2)return 'Moved '+_mkLocLink(nm,nm)+' to First sea'
+   return (sc?'将 ':'將 ')+_mkLocLink(nm,locDisp(nm))+(sc?' 迁至第一海域':' 遷至第一海域')
+  }
+  if((m=t0.match(/^(.+?)\s*\((First Sea|Second Sea|Miscellaneous Locations)\)$/i))){
+   const nm=m[1].trim()
+   if(L===2)return _mkLocLink(nm,nm)+' ('+m[2]+')'
+   const tag=/first/i.test(m[2])?'第一海域':/second/i.test(m[2])?'第二海域':(sc?'其他地点':'其他地點')
+   return _mkLocLink(nm,locDisp(nm))+'（'+tag+'）'
+  }
+  return _mkLocLink(t0,L===2?t0:locDisp(t0))
+ }
+ const patchesHtml=(D.patches||[]).map(p=>'<div class="spPatch">'+verBtn((L===2?'Version ':L===0?'版本 ':'版本 ')+p.ver)+'<ul>'+p.items.map(it=>'<li>'+_patchHeadHtml(it.h)+(it.sub?.length?'<ul>'+it.sub.map(s=>'<li>'+_patchSubHtml(s)+'</li>').join('')+'</ul>':'')+'</li>').join('')+'</ul></div>').join('')
+ count.textContent=t('96 個永久地點 · 17 個限時地點 · 17 個已移除地點','96 个永久地点 · 17 个限时地点 · 17 个已移除地点','96 Permanent · 17 Limited · 17 Removed')
+ grid.innerHTML='<div id="spPage" class="locPage" data-keep="locations">'+
+  '<aside><b>'+E(local(names[7]))+'</b><img class="locHeroIco" src="media/loc_wikiicon1.png" alt="Locations"><b>'+t('基本資訊','基本信息','Information')+'</b><p><span>'+t('類型','类型','Type')+'</span><span>'+t('遊戲系統','游戏系统','Game Systems')+'</span></p></aside>'+
+  '<p>'+t('<b>地點</b>是玩家在 <i>Fisch</i> 中可以探索的各個區域，涵蓋大型島嶼、海域與小型子地點，各自擁有獨特的 NPC、魚種、任務、商人與地標。新手玩家會從 ','<b>地点</b>是玩家在 <i>Fisch</i> 中可以探索的各个区域，涵盖大型岛屿、海域与小型子地点，各自拥有独特的 NPC、鱼种、任务、商人与地标。新手玩家会从 ','<b>Locations</b> are explorable areas in <i>Fisch</i> that players can visit throughout the game. They range from large islands and regions to smaller sub-locations, each offering unique NPCs, fish, quests, merchants, and points of interest. New players start their journey at ')+'<button type="button" class="spLink" onclick="openLocCard(\'Moosewood\',\'Moosewood\')">'+locDisp('Moosewood')+'</button>'+t(' 出發，乘船往返各地。',' 出发，乘船往返各地。',' and can travel between locations by boat to access different content and progression paths.')+'</p>'+
+  '<p>'+t('目前 <i>Fisch</i> 地圖包含 <b>96</b> 個永久地點，以及 <b>17</b> 個限時活動地點。','目前 <i>Fisch</i> 地图包含 <b>96</b> 个永久地点，以及 <b>17</b> 个限时活动地点。','The map of <i>Fisch</i> comprises <b>96</b> locations, as well as <b>17</b> Limited-time Locations.')+'</p>'+
+  '<details open class="locToc"><summary>'+t('目錄','目录','Contents')+'</summary><ol>'+
+   '<li><button type="button" data-locsec="loc-perm">'+t('永久地點','永久地点','Permanent Locations')+'</button><ol><li><button type="button" data-locsec="loc-pmaj">'+t('主要地點','主要地点','Major Locations')+'</button></li><li><button type="button" data-locsec="loc-psub">'+t('子地點','子地点','Sub-Locations')+'</button></li></ol></li>'+
+   '<li><button type="button" data-locsec="loc-rem">'+t('已移除地點','已移除地点','Removed Locations')+'</button><ol><li><button type="button" data-locsec="loc-sea2">'+t('第二海域','第二海域','Second Sea')+'</button><ol><li><button type="button" data-locsec="loc-s2maj">'+t('主要地點','主要地点','Major Locations')+'</button></li><li><button type="button" data-locsec="loc-s2sub">'+t('子地點','子地点','Sub-Locations')+'</button></li><li><button type="button" data-locsec="loc-s2mov">'+t('遷移地點','迁移地点','Moved Locations')+'</button></li></ol></li></ol></li>'+
+   '<li><button type="button" data-locsec="loc-lim">'+t('限時地點','限时地点','Limited-Time Locations')+'</button></li>'+
+   '<li><button type="button" data-locsec="loc-ch">'+t('更新歷史','更新历史','Change History')+'</button></li>'+
+   '<li><button type="button" data-locsec="loc-nv">'+t('導覽','导航','Navigation')+'</button></li>'+
+  '</ol></details>'+
+  '<h2 id="loc-perm">'+t('永久地點','永久地点','Permanent Locations')+'</h2>'+
+  '<div class="locFilterBar"><div class="upSearchBox">'+ico('search')+'<input id="locSearch" type="search" placeholder="'+t('快速搜尋地點名稱（中英文）…','快速搜索地点名称（中英文）…','Filter locations…')+'"></div><span id="locFilterCnt" class="locFilterCnt"></span></div>'+
+  '<p>'+t('玩家從 ','玩家从 ','Players begin at ')+'<button type="button" class="spLink" onclick="openLocCard(\'Moosewood\',\'Moosewood\')">'+locDisp('Moosewood')+'</button>'+t(' 出發並前往探索其他島嶼。',' 出发并前往探索其他岛屿。',' and can venture out to explore other islands.')+'</p>'+
+  '<ul class="locSummaryUl"><li><b>30</b> '+t('個主要地點','个主要地点','Major Locations')+'</li><li><b>66</b> '+t('個子地點','个子地点','Sub-Locations')+'</li></ul>'+
+  '<h3 id="loc-pmaj" class="locSubH">'+t('主要地點','主要地点','Major Locations')+'</h3>'+gridSec(D.permMajor)+
+  '<h3 id="loc-psub" class="locSubH">'+t('子地點','子地点','Sub-Locations')+'</h3>'+gridSec(D.permSub)+
+  '<h2 id="loc-rem">'+t('已移除地點','已移除地点','Removed Locations')+'</h2>'+
+  '<div class="locRemovedBox" id="loc-sea2"><div class="locRemovedHdr">'+t('第二海域','第二海域','Second Sea')+'</div><div class="locRemovedBody">'+
+   '<p>'+t('第二海域為已移除的舊區域，玩家曾從 ','第二海域为已移除的旧区域，玩家曾从 ','The Second Sea is the removed location where players begin at ')+'<button type="button" class="spLink" onclick="openLocCard(\'Waveborne\',\'Waveborne\')">'+locDisp('Waveborne')+'</button>'+t(' 開始冒險。',' 开始冒险。',' and can venture out to explore other islands.')+'</p>'+
+   '<ul class="locSummaryUl"><li><b>10</b> '+t('個主要地點','个主要地点','Major Locations')+'</li><li><b>4</b> '+t('個子地點','个子地点','Sub-Locations')+'</li><li><b>3</b> '+t('個遷回第一海域的地點','个迁回第一海域的地点','Moved to the First Sea Locations')+'</li></ul>'+
+   '<h3 id="loc-s2maj" class="locSubH">'+t('主要地點','主要地点','Major Locations')+'</h3>'+gridSec(D.sea2Major)+
+   '<h3 id="loc-s2sub" class="locSubH">'+t('子地點','子地点','Sub-Locations')+'</h3>'+gridSec(D.sea2Sub)+
+   '<h3 id="loc-s2mov" class="locSubH">'+t('遷移地點','迁移地点','Moved Locations')+'</h3>'+gridSec(D.sea2Moved)+
+  '</div></div>'+
+  '<h2 id="loc-lim">'+t('限時地點','限时地点','Limited-Time Locations')+'</h2>'+
+  '<p>'+t('限時地點僅在<b>限時活動</b>期間開放，活動結束後會從遊戲中移除。目前共計出現過 <b>17</b> 個限時地點：','限时地点仅在<b>限时活动</b>期间开放，活动结束后会从游戏中移除。目前共计出现过 <b>17</b> 个限时地点：','Limited-Time locations exist only as part of Limited-Time Events and are removed from the game after their respective event ends. There have been <b>17</b> Limited-Time Locations so far in <i>Fisch</i>:')+'</p>'+
+  gridSec(D.limited)+
+  '<h2 id="loc-ch">'+t('更新歷史','更新历史','Change History')+'</h2>'+
+  '<div>'+t('首次加入於版本 ','首次加入于版本 ','Released in ')+verBtn('1.0')+'</div>'+
+  '<div class="spHistory" tabindex="0">'+patchesHtml+'</div>'+
+  '<h2 id="loc-nv">'+t('導覽','导航','Navigation')+'</h2>'+
+  '<details open class="locNavbox"><summary>'+t('遊戲系統','游戏系统','Game Systems')+'</summary><table><tbody>'+navRows+'</tbody></table></details>'+
+ '</div>'
+ const root=grid.firstElementChild
+ root.querySelectorAll('[data-locsec]').forEach(b=>b.onclick=()=>{document.getElementById(b.dataset.locsec)?.scrollIntoView({behavior:'smooth',block:'start'})})
+ const si=root.querySelector('#locSearch'),cnt=root.querySelector('#locFilterCnt')
+ if(si){
+  si.oninput=()=>{
+   const q=si.value.trim().toLowerCase()
+   let shown=0,total=0
+   root.querySelectorAll('.locCard').forEach(c=>{
+    total++
+    const hit=!q||(c.textContent+' '+(c.title||'')).toLowerCase().includes(q)
+    c.hidden=!hit
+    if(hit)shown++
+   })
+   cnt.textContent=q?(t('符合 ','匹配 ','Matches ')+shown+' / '+total):''
+  }
+ }
+ fwTriggerEnter(grid,'fw-enter-page')
 }
 function renderForks(){
  const {locations,sources,headers,effects,name,source,price,btn,ver}=forkUI(),t=ui
@@ -2868,7 +4490,7 @@ Object.assign(ROD_EXTRA,{"Tryhard Rod":{
   ["在版本 1.27.0 正式面向所有玩家开放之前，硬核鱼竿仅限官方 Fisch 内容创作者与开发者拥有。", "在版本 1.27.0 正式面向所有玩家開放之前，硬核魚竿僅限官方 Fisch 內容創作者與開發者擁有。", "Before its full release to the public in Version 1.27.0, the Tryhard Rod was available exclusively to various Official Fisch Content Creators and developers."]
  ]
 }});
-/* V215_ROD_EXTRA_INJECTED */Object.assign(ROD_EXTRA,{"Fairylight Line":{"line":"75m","visuals":{"eff":1,"anim":0,"abil":1,"ui":0},"quote":["仅在钓鱼圣诞节 3 期间可获取；由点灯人亲手在竿身缠绕了一串五彩圣诞灯饰的鱼竿。","僅在釣魚聖誕節 3 期間可取得；由點燈人親手在竿身纏繞了一串五彩聖誕燈飾的魚竿。","Only obtainable during Fischmas 3; A rod wrapped tip to handle in a strand of multicolored Christmas lights, strung by the Lamplighter himself."],"overview":["仙灯钓线是一支圣诞节 3 活动限定鱼竿，拥有出色的上钩速度（85%）、幸运值（140%）以及均衡的控制力与韧性，可在完成欢灯草甸图鉴后用 6,000 薄荷糖购买。","仙燈釣線是一支聖誕節 3 活動限定魚竿，擁有出色的上鉤速度（85%）、幸運值（140%）以及均衡的控制力與韌性，可在完成歡燈草甸圖鑑後用 6,000 薄荷糖購買。","The Fairylight Line is a Fischmas 3 limited Fishing Rod with strong Lure Speed (85%), Luck (140%), and balanced Control/Resilience, purchasable for 6,000 Peppermints after completing the Merrylight Meadow Bestiary."],"hint":["发现欢灯草甸的所有鱼类后，可在点灯人小屋以 6,000 薄荷糖购买。","發現歡燈草甸的所有魚類後，可在點燈人小屋以 6,000 薄荷糖購買。","Purchasable for 6,000 Peppermints at the Lamplighter's Cottage after discovering every fish in Merrylight Meadow."]},"Fallen Divinity":{"dur":"777","durNote":["可在岩浆池、毒液池与卤水池中垂钓","可在岩漿池、毒液池與滷水池中垂釣","Can fish in Lava, Noxious Fluid, and Brine pools"],"line":"777m","colors":{"menu":["#ffd146"],"bobber":["#ffffff","#000000"]},"visuals":{"eff":1,"anim":1,"abil":1,"ui":0},"quote":["仅在钓鱼圣诞节 3 期间可获取；Sno 的鱼竿，在光环与双角之间徘徊。天使模式降下羽毛并带来额外渔获，恶魔模式以暗影束缚鱼类并放大重量。","僅在釣魚聖誕節 3 期間可取得；Sno 的魚竿，在光環與雙角之間徘徊。天使模式降下羽毛並帶來額外漁獲，惡魔模式以暗影束縛魚類並放大重量。","Only obtainable during Fischmas 3; Sno's rod, torn between a halo and a pair of horns. Angel mode rains feathers and brings extra fish, Devil mode holds fish in shadow and makes them bigger."],"overview":["堕落神性是一支双形态终局限定鱼竿，拥有 339% 幸运、111% 上钩速度、无限承重、777 耐久度与 777m 抛线距离，支持在「天使的祝福」与「恶魔的诱惑」两种模式间切换并为周围 64 格玩家提供增益。","墮落神性是一支雙形態終局限定魚竿，擁有 339% 幸運、111% 上鉤速度、無限承重、777 耐久度與 777m 拋線距離，支援在「天使的祝福」與「惡魔的誘惑」兩種模式間切換並為周圍 64 格玩家提供增益。","Fallen Divinity is a dual-mode endgame Fischmas 3 rod with 339% Luck, 111% Lure Speed, infinite weight, 777 Durability, and 777m Line Distance, switching between Angel's Blessing and Devil's Temptation modes."],"hint":["完成雪冠岛上 Sno 的堕落神性任务线后获得。","完成雪冠島上 Sno 的墮落神性任務線後取得。","Rewarded by Sno on Snowcap Island for completing the Fallen Divinity questline."]},"Gemstone Rod":{"dur":"50","line":"300m","colors":{"menu":["#c478ff"],"bobber":["#e2beff","#461e6e"]},"visuals":{"eff":0,"anim":0,"abil":0,"ui":0},"quote":["由霜生铁匠用从熔炉壁上撬下的宝石锻造而成。触发眩目突变时有概率额外获得一颗宝石。","由霜生鐵匠用從熔爐壁上撬下的寶石鍛造而成。觸發眩目突變時有機率額外獲得一顆寶石。","Forged by the Frost-Born Smith from gems pried out of the Furnace walls. Bedazzled catches can bring up a gemstone alongside them."],"overview":["宝石鱼竿是一支中期制作鱼竿，拥有无限承重、300m 抛线距离和 108% 幸运，但上钩速度、韧性与控制力较低。注意：该鱼竿无法附魔。","寶石魚竿是一支中期製作魚竿，擁有無限承重、300m 拋線距離和 108% 幸運，但上鉤速度、韌性與控制力較低。注意：該魚竿無法附魔。","The Gemstone Rod is a mid-tier crafted rod with infinite weight capacity, 300m Line Distance, and 108% Luck, balanced by lower Lure Speed, Control, and Resilience. Note: this rod cannot be enchanted."],"hint":["帮助霜生铁匠（Frost-Born Smith）完成第 3 个任务后，在古代档案馆或冰封熔炉制作。","幫助霜生鐵匠（Frost-Born Smith）完成第 3 個任務後，在古代檔案館或冰封熔爐製作。","Crafted at Ancient Archives or Frozen Furnace after helping the Frost-Born Smith."],"craftAt":"Ancient Archives","enchHtml":["<p><b>宝石鱼竿无法进行附魔。</b></p>","<p><b>寶石魚竿無法進行附魔。</b></p>","<p><b>The Gemstone Rod cannot be enchanted.</b></p>"]},"Miku's Melody":{"line":"3939m","visuals":{"eff":1,"anim":0,"abil":1,"ui":0},"quote":["蓝发蓝领带，藏在你的 Wi-Fi 里！[For @.const]","藍髮藍領帶，藏在你的 Wi-Fi 裡！[For @.const]","Blue hair, blue tie, hiding in your wifi! [For @.const]"],"overview":["初音旋律（Miku's Melody）是一支兑换码限定鱼竿（兑换码：SuperSecretMikuCode249，需等级 25），拥有夸张的 3939 主题数值（3939% 上钩速度、3939% 韧性、3939m 抛线距离），控制力硬上限为 0.6，并有 20% 概率触发 Idol 突变。","初音旋律（Miku's Melody）是一支兌換碼限定魚竿（兌換碼：SuperSecretMikuCode249，需等級 25），擁有誇張的 3939 主題數值（3939% 上鉤速度、3939% 韌性、3939m 拋線距離），控制力硬上限為 0.6，並有 20% 機率觸發 Idol 突變。","Miku's Melody is a code-exclusive Fishing Rod (code: SuperSecretMikuCode249, Level 25) featuring themed 39/3939 stats, a 0.6 hard cap on Control, and a 20% chance for the Idol mutation."],"hint":["输入兑换码 SuperSecretMikuCode249 领取（需要 25 级）。","輸入兌換碼 SuperSecretMikuCode249 領取（需要 25 級）。","Obtained by redeeming the code SuperSecretMikuCode249 (Level 25)."]},"Nevermoor":{"dur":"200","durNote":["可在岩浆池、毒液池与卤水池中垂钓","可在岩漿池、毒液池與滷水池中垂釣","Can fish in Lava, Noxious Fluid, and Brine pools"],"line":"300m","colors":{"menu":["#ffd146"],"bobber":["#ffd15c","#3d2f0f"]},"visuals":{"eff":1,"anim":1,"abil":1,"ui":1},"quote":["可怜的 Yorick。一支永不停止冰冷的鱼竿；冰柱倾泻而下将鱼冻结，冬季来临时更为强悍。","可憐的 Yorick。一支永不停止冰冷的魚竿；冰柱傾瀉而下將魚凍結，冬季來臨時更為強悍。","Alas, poor Yorick. A rod that never stops being cold; icicles rain down on the hooked fish, freezing it in place, and it only grows stronger as winter sets in."],"overview":["永夜沼泽（Nevermoor）是一支高阶制作鱼竿，拥有 280% 幸运、120% 上钩速度、200 耐久度、300m 抛线距离和 12,232,008kg 承重上限。尽管基础韧性为 -6,552,254%，但配合冰柱冻结机制与 Sub-Zero 附魔在后期刷钱表现极强。","永夜沼澤（Nevermoor）是一支高階製作魚竿，擁有 280% 幸運、120% 上鉤速度、200 耐久度、300m 拋線距離和 12,232,008kg 承重上限。儘管基礎韌性為 -6,552,254%，但配合冰柱凍結機制與 Sub-Zero 附魔在後期刷錢表現極強。","The Nevermoor is a high-tier crafted rod with 280% Luck, 120% Lure Speed, 200 Durability, 300m Line Distance, and 12,232,008 kg capacity, especially strong when paired with the Sub-Zero Enchantment."],"hint":["协助 Yorick 后，使用 Nevermoor Cloak、Skull of Nevermoor 与 FrostFormed Spinal-cord 在 Nevermoor 制作。","協助 Yorick 後，使用 Nevermoor Cloak、Skull of Nevermoor 與 FrostFormed Spinal-cord 在 Nevermoor 製作。","Crafted after helping Yorick, from the Nevermoor Cloak, Skull of Nevermoor and FrostFormed Spinal-cord."],"enchVer":"2.15.2","enchHtml":["<h4>推荐组合</h4><ul><li><b>Sub-Zero + Sanctified + Twisted</b>：激活专属强化，大幅提高鱼获重量、进度速度与真实进度速度。</li><li><b>刷钱 / 刷重</b>：推荐 <b>Greed + Sea Prince</b>（无 Twisted Relic 时可选 Sea Overlord 或 Sea King）。</li></ul>","<h4>推薦組合</h4><ul><li><b>Sub-Zero + Sanctified + Twisted</b>：啟用專屬強化，大幅提高魚獲重量、進度速度與真實進度速度。</li><li><b>刷錢 / 刷重</b>：推薦 <b>Greed + Sea Prince</b>（無 Twisted Relic 時可選 Sea Overlord 或 Sea King）。</li></ul>","<h4>Recommended</h4><ul><li><b>Sub-Zero + Sanctified + Twisted</b> to synergize with icicle passives and maximize Fish Weight and Progress Speed.</li><li><b>Optimal Money:</b> <b>Greed + Sea Prince</b> (or Sea Overlord / Sea King without Twisted Relic).</li></ul>"]}});
+/* V215_ROD_EXTRA_INJECTED */Object.assign(ROD_EXTRA,{"Fairylight Line":{"line":"75m","visuals":{"eff":1,"anim":0,"abil":1,"ui":0},"quote":["仅在钓鱼圣诞节 3 期间可获取；由点灯人亲手在竿身缠绕了一串五彩圣诞灯饰的鱼竿。","僅在釣魚聖誕節 3 期間可取得；由點燈人親手在竿身纏繞了一串五彩聖誕燈飾的魚竿。","Only obtainable during Fischmas 3; A rod wrapped tip to handle in a strand of multicolored Christmas lights, strung by the Lamplighter himself."],"overview":["仙灯钓线是一支圣诞节 3 活动限定鱼竿，拥有出色的上钩速度（85%）、幸运值（140%）以及均衡的控制力与韧性，可在完成欢灯草甸图鉴后用 6,000 薄荷糖购买。","仙燈釣線是一支聖誕節 3 活動限定魚竿，擁有出色的上鉤速度（85%）、幸運值（140%）以及均衡的控制力與韌性，可在完成歡燈草甸圖鑑後用 6,000 薄荷糖購買。","The Fairylight Line is a Fischmas 3 limited Fishing Rod with strong Lure Speed (85%), Luck (140%), and balanced Control/Resilience, purchasable for 6,000 Peppermints after completing the Merrylight Meadow Bestiary."],"hint":["发现欢灯草甸的所有鱼类后，可在点灯人小屋以 6,000 薄荷糖购买。","發現歡燈草甸的所有魚類後，可在點燈人小屋以 6,000 薄荷糖購買。","Purchasable for 6,000 Peppermints at the Lamplighter's Cottage after discovering every fish in Merrylight Meadow."]},"Fallen Divinity":{"dur":"777","durNote":["可在岩浆池、毒液池与卤水池中垂钓","可在岩漿池、毒液池與滷水池中垂釣","Can fish in Lava, Noxious Fluid, and Brine pools"],"line":"777m","colors":{"menu":["#ffd146"],"bobber":["#ffffff","#000000"]},"visuals":{"eff":1,"anim":1,"abil":1,"ui":1},"quote":["仅在钓鱼圣诞节 3 期间可获取；Sno 的鱼竿，在光环与双角之间徘徊。天使模式降下羽毛并带来额外渔获，恶魔模式以暗影束缚鱼类并放大重量。","僅在釣魚聖誕節 3 期間可取得；Sno 的魚竿，在光環與雙角之間徘徊。天使模式降下羽毛並帶來額外漁獲，惡魔模式以暗影束縛魚類並放大重量。","Only obtainable during Fischmas 3; Sno's rod, torn between a halo and a pair of horns. Angel mode rains feathers and brings extra fish, Devil mode holds fish in shadow and makes them bigger."],"overview":["堕落神性是一支双形态终局限定鱼竿，拥有 339% 幸运、111% 上钩速度、无限承重、777 耐久度与 777m 抛线距离，支持在「天使的祝福」与「恶魔的诱惑」两种模式间切换并为周围 64 格玩家提供增益。","墮落神性是一支雙形態終局限定魚竿，擁有 339% 幸運、111% 上鉤速度、無限承重、777 耐久度與 777m 拋線距離，支援在「天使的祝福」與「惡魔的誘惑」兩種模式間切換並為周圍 64 格玩家提供增益。","Fallen Divinity is a dual-mode endgame Fischmas 3 rod with 339% Luck, 111% Lure Speed, infinite weight, 777 Durability, and 777m Line Distance, switching between Angel's Blessing and Devil's Temptation modes."],"hint":["完成雪冠岛上 Sno 的堕落神性任务线后获得。","完成雪冠島上 Sno 的墮落神性任務線後取得。","Rewarded by Sno on Snowcap Island for completing the Fallen Divinity questline."]},"Gemstone Rod":{"dur":"50","line":"300m","colors":{"menu":["#c478ff"],"bobber":["#e2beff","#461e6e"]},"visuals":{"eff":0,"anim":0,"abil":0,"ui":0},"quote":["由霜生铁匠用从熔炉壁上撬下的宝石锻造而成。触发眩目突变时有概率额外获得一颗宝石。","由霜生鐵匠用從熔爐壁上撬下的寶石鍛造而成。觸發眩目突變時有機率額外獲得一顆寶石。","Forged by the Frost-Born Smith from gems pried out of the Furnace walls. Bedazzled catches can bring up a gemstone alongside them."],"overview":["宝石鱼竿是一支中期制作鱼竿，拥有无限承重、300m 抛线距离和 108% 幸运，但上钩速度、韧性与控制力较低。注意：该鱼竿无法附魔。","寶石魚竿是一支中期製作魚竿，擁有無限承重、300m 拋線距離和 108% 幸運，但上鉤速度、韌性與控制力較低。注意：該魚竿無法附魔。","The Gemstone Rod is a mid-tier crafted rod with infinite weight capacity, 300m Line Distance, and 108% Luck, balanced by lower Lure Speed, Control, and Resilience. Note: this rod cannot be enchanted."],"hint":["帮助霜生铁匠（Frost-Born Smith）完成第 3 个任务后，在古代档案馆或冰封熔炉制作。","幫助霜生鐵匠（Frost-Born Smith）完成第 3 個任務後，在古代檔案館或冰封熔爐製作。","Crafted at Ancient Archives or Frozen Furnace after helping the Frost-Born Smith."],"craftAt":"Ancient Archives","enchHtml":["<p><b>宝石鱼竿无法进行附魔。</b></p>","<p><b>寶石魚竿無法進行附魔。</b></p>","<p><b>The Gemstone Rod cannot be enchanted.</b></p>"]},"Miku's Melody":{"line":"3939m","visuals":{"eff":1,"anim":0,"abil":1,"ui":0},"quote":["蓝发蓝领带，藏在你的 Wi-Fi 里！[For @.const]","藍髮藍領帶，藏在你的 Wi-Fi 裡！[For @.const]","Blue hair, blue tie, hiding in your wifi! [For @.const]"],"overview":["初音旋律（Miku's Melody）是一支兑换码限定鱼竿（兑换码：SuperSecretMikuCode249，需等级 25），拥有夸张的 3939 主题数值（3939% 上钩速度、3939% 韧性、3939m 抛线距离），控制力硬上限为 0.6，并有 20% 概率触发 Idol 突变。","初音旋律（Miku's Melody）是一支兌換碼限定魚竿（兌換碼：SuperSecretMikuCode249，需等級 25），擁有誇張的 3939 主題數值（3939% 上鉤速度、3939% 韌性、3939m 拋線距離），控制力硬上限為 0.6，並有 20% 機率觸發 Idol 突變。","Miku's Melody is a code-exclusive Fishing Rod (code: SuperSecretMikuCode249, Level 25) featuring themed 39/3939 stats, a 0.6 hard cap on Control, and a 20% chance for the Idol mutation."],"hint":["输入兑换码 SuperSecretMikuCode249 领取（需要 25 级）。","輸入兌換碼 SuperSecretMikuCode249 領取（需要 25 級）。","Obtained by redeeming the code SuperSecretMikuCode249 (Level 25)."]},"Nevermoor":{"dur":"200","durNote":["可在岩浆池、毒液池与卤水池中垂钓","可在岩漿池、毒液池與滷水池中垂釣","Can fish in Lava, Noxious Fluid, and Brine pools"],"line":"300m","colors":{"menu":["#ffd146"],"bobber":["#ffd15c","#3d2f0f"]},"visuals":{"eff":1,"anim":1,"abil":1,"ui":1},"quote":["可怜的 Yorick。一支永不停止冰冷的鱼竿；冰柱倾泻而下将鱼冻结，冬季来临时更为强悍。","可憐的 Yorick。一支永不停止冰冷的魚竿；冰柱傾瀉而下將魚凍結，冬季來臨時更為強悍。","Alas, poor Yorick. A rod that never stops being cold; icicles rain down on the hooked fish, freezing it in place, and it only grows stronger as winter sets in."],"overview":["永夜沼泽（Nevermoor）是一支高阶制作鱼竿，拥有 280% 幸运、120% 上钩速度、200 耐久度、300m 抛线距离和 12,232,008kg 承重上限。尽管基础韧性为 -6,552,254%，但配合冰柱冻结机制与 Sub-Zero 附魔在后期刷钱表现极强。","永夜沼澤（Nevermoor）是一支高階製作魚竿，擁有 280% 幸運、120% 上鉤速度、200 耐久度、300m 拋線距離和 12,232,008kg 承重上限。儘管基礎韌性為 -6,552,254%，但配合冰柱凍結機制與 Sub-Zero 附魔在後期刷錢表現極強。","The Nevermoor is a high-tier crafted rod with 280% Luck, 120% Lure Speed, 200 Durability, 300m Line Distance, and 12,232,008 kg capacity, especially strong when paired with the Sub-Zero Enchantment."],"hint":["协助 Yorick 后，使用永夜斗篷（Nevermoor Cloak）、永夜头骨（Skull of Nevermoor）与霜铸脊椎（FrostFormed Spinal-cord）在 Nevermoor 制作。","協助 Yorick 後，使用永夜斗篷（Nevermoor Cloak）、永夜頭骨（Skull of Nevermoor）與霜鑄脊椎（FrostFormed Spinal-cord）在 Nevermoor 製作。","Crafted after helping Yorick, from the Nevermoor Cloak, Skull of Nevermoor and FrostFormed Spinal-cord."],"enchVer":"2.15.2","enchHtml":["<h4>推荐组合</h4><ul><li><b>Sub-Zero + Sanctified + Twisted</b>：激活专属强化，大幅提高鱼获重量、进度速度与真实进度速度。</li><li><b>刷钱 / 刷重</b>：推荐 <b>Greed + Sea Prince</b>（无 Twisted Relic 时可选 Sea Overlord 或 Sea King）。</li></ul>","<h4>推薦組合</h4><ul><li><b>Sub-Zero + Sanctified + Twisted</b>：啟用專屬強化，大幅提高魚獲重量、進度速度與真實進度速度。</li><li><b>刷錢 / 刷重</b>：推薦 <b>Greed + Sea Prince</b>（無 Twisted Relic 時可選 Sea Overlord 或 Sea King）。</li></ul>","<h4>Recommended</h4><ul><li><b>Sub-Zero + Sanctified + Twisted</b> to synergize with icicle passives and maximize Fish Weight and Progress Speed.</li><li><b>Optimal Money:</b> <b>Greed + Sea Prince</b> (or Sea Overlord / Sea King without Twisted Relic).</li></ul>"]}});
 const rodHead={
 'Mutations':['突變機率','突变概率'],'Special Mechanics':['特殊機制','特殊机制'],'Progress Speed Passives':['收線速度','收线速度'],'Progress Bar Boosts':['進度條加成','进度条加成'],'Slash Passives':['斬擊效果','斩击效果'],'Mastery':['精通強化（需解鎖）','精通强化（需解锁）'],'Conditional Effects':['觸發條件與效果','触发条件与效果'],'Weight and XP Boosts':['重量與經驗加成','重量与经验加成'],'Notes':['補充說明','补充说明'],'Unique Effects':['專屬效果','专属效果'],'Miscellaneous Effects':['其他效果','其他效果'],'Control Effects':['控制效果','控制效果'],'Fishing Location':['釣魚地點','钓鱼地点'],'Stat Boosts':['屬性加成','属性加成']}
 const wikiMut=new Map(mutations.map((m,k)=>[m.name.toLowerCase(),k]))
@@ -2941,8 +4563,12 @@ function rodSkills(name,url){
   if(/50% chance for Departed/i.test(t)&&L!==2){
    return ui('使用該魚竿時有 50% 機率獲得 ','使用该鱼竿时有 50% 概率获得 ','')+chip('Departed',t)+' <small>(10.5×)</small>'
   }
+  if(/^75% chance for Soultouched .* during Night$/i.test(t)&&L!==2){
+   return ui('夜晚期間有 75% 機率觸發 ','夜晚期间有 75% 概率触发 ','')+chip('Soultouched',t)+' <small>(7.5×)</small>'
+  }
   if(L===2)return linked(t)
-  if(rodZh[t])return linked(rodZh[t][L],true,t)
+  if(Object.hasOwn(cnFix,t))return linked(L===1?cnFix[t]:_sc2tc(cnFix[t]),true,t)
+  if(typeof rodZh!=='undefined'&&rodZh[t])return linked(rodZh[t][L],true,t)
   m=t.match(/^([+-]?[\d.]+%) (Forced Progress Speed|Progress Speed|Weight Boost|Fish Weight|XP from all fish|XP Boost|Lure Speed|Resilience|Luck|Control)\.?$/i)
   if(m)return E(rodTerms[m[2].toLowerCase()][L])+' '+m[1]
   m=t.match(/^([\d.]+)% chance per fish movement to slash for \+?([\d.]+)% progress, stunning the fish for ([\d.]+) seconds?\.?$/i)
@@ -2970,22 +4596,69 @@ for(let i=0;i<data.length;i++){
  }
 }
 function changeText(t){
- if(L!==2){
- if(t==='Removed Stun on Slashes.')return ui('斬擊不再造成眩暈。','斩击不再造成眩晕。','')
- if(t.startsWith('Increased progress granted per slash (1% → 2%)'))return ui('每次斬擊增加的收線進度由 1% 提高至 2%。','每次斩击增加的收线进度由 1% 提高至 2%。','')
- if(t.startsWith('Level 2 or higher Passive-Blocked fish can no longer be hooked more than once'))return ui('被動限制等級達到 2 級或以上的魚，現在不能同時重複上鉤。','被动限制等级达到 2 级或以上的鱼，现在不能同时重复上钩。','')
- }
  if(L===2)return t
- const terms={'lure speed':'誘餌速度|诱饵速度','lure':'誘餌速度|诱饵速度','control':'控制力|控制力','luck':'幸運值|幸运值','resilience':'韌性|韧性','max kg':'承重上限|承重上限','price':'價格|价格','progress speed':'收線速度|收线速度','forced progress speed':'強制收線速度|强制收线速度','durability':'耐久度|耐久度'}
- let m=t.match(/^(Increased|Decreased) (.+?) (\(.*?\))\.?$/i)
- if(!m){const z=t.match(/^(.+?) (increased|decreased) (\(.*?\))\.?$/i);if(z)m=[t,z[2],z[1],z[3]]}
- if(m&&terms[m[2].toLowerCase()])return terms[m[2].toLowerCase()].split('|')[L]+(m[1].toLowerCase()==='increased'?'提高':'降低')+' '+m[3]
- if(/^Added Rod Mastery\.?$/i.test(t))return L?'新增鱼竿精通。':'新增魚竿精通。'
- if(/^Charged? Decay has been halved\.?$/i.test(t))return L?'蓄力衰减速度减半。':'蓄力衰減速度減半。'
- if(/^Increased (Forced )?Progress Speed at Max Charge \(/i.test(t))return (L?'满蓄力时的':'滿蓄力時的')+(t.includes('Forced')?terms['forced progress speed']:terms['progress speed']).split('|')[L]+'提高 '+t.slice(t.indexOf('('))
- if(/^Added \d+ new Skins? for .+:$/i.test(t))return '新增 '+t.match(/\d+/)[0]+(L?' 款皮肤':' 款造型')
- if(/^.+ was made unobtainable\.?$/i.test(t))return L?'这支鱼竿不再能通过原途径获得。':'這支魚竿不再能透過原途徑取得。'
- return L===1?cnRead(t):t
+ const s=String(t||'').trim()
+ const T=x=>L===1?x:_sc2tc(x)
+ if(s==='Removed Stun on Slashes.')return T('斩击不再造成眩晕。')
+ if(s.startsWith('Increased progress granted per slash (1% → 2%)'))return T('每次斩击增加的收线进度由 1% 提高至 2%。')
+ if(s.startsWith('Level 2 or higher Passive-Blocked fish can no longer be hooked more than once'))return T('被动限制等级达到 2 级或以上的鱼，现在不能同时重复上钩。')
+ if(Object.hasOwn(cnFix,s))return T(cnFix[s])
+ const fixed={
+  'Categorized as a Warm Rod.':'归类为温暖鱼竿（可在寒冷环境抗冻）。',
+  'Now has Custom UI for both modes.':'两种模式现已支持自定义界面。',
+  'Crafting this rod will now consume the required Driftwood.':'制作此鱼竿现在会消耗所需的浮木。',
+  'Fixed ability to catch Exotic fish.':'修复了无法钓到异域稀有度鱼类的问题。',
+  'Now uses the Status Effect system.':'现已接入状态效果系统。',
+  'Passive reworked:':'被动技能重做：',
+  'Reworked passive ability:':'被动技能重做：',
+  'Adjusted passive ability:':'被动技能调整：',
+  'Passive ability adjusted':'被动技能调整。',
+  'Added new ability:':'新增技能：',
+  'Adjusted Mastery Enhancement:':'精通强化调整：',
+  'Modified Mastery:':'精通任务调整：',
+  'Added custom UI':'新增自定义界面。',
+  'Code was removed, no longer obtainable from it.':'兑换码已失效，无法再通过该兑换码获取。',
+  'Added Rod Mastery.':'新增鱼竿精通。',
+  'Weight debuff removed.':'移除鱼获重量减益。',
+ }
+ if(Object.hasOwn(fixed,s))return T(fixed[s])
+ const terms={'lure speed':'上钩速度','lure':'上钩速度','control':'控制力','luck':'幸运值','resilience':'韧性','max kg':'承重上限','price':'价格','progress speed':'收线速度','forced progress speed':'强制收线速度','true progress speed':'真实收线速度','durability':'耐久度','disturbance':'干扰值','level requirement':'等级要求','fish weight':'鱼获重量','line distance':'抛线距离'}
+ let m=s.match(/^(Increased|Decreased|Adjusted) (.+?)(?: (?:chance|chances|rate|rates))? (\(.*?\))\.?$/i)
+ if(!m){const z=s.match(/^(.+?) (increased|decreased|adjusted|changed):? (\(.*?\))\.?$/i);if(z)m=[s,z[2],z[1],z[3]]}
+ if(m){
+  const act=m[1].toLowerCase(),verb=act==='increased'?'提高':act==='decreased'?'降低':'调整',rawSub=m[2].replace(/\s+(?:chance|chances|rate|rates)$/i,'').trim()
+  if(terms[rawSub.toLowerCase()])return T(terms[rawSub.toLowerCase()]+verb+' '+m[3])
+  if(/^(?:chances?|rates?)$/i.test(m[2].trim()))return T('概率'+verb+' '+m[3])
+  if(/\b(?:chance|chances|rate|rates)\b/i.test(s))return T(rawSub+' 概率'+verb+' '+m[3])
+ }
+ if((m=s.match(/^(.+?) rate changed:? (\(.*?\))\.?$/i)))return T(m[1]+' 概率调整 '+m[2])
+ if((m=s.match(/^Added (\d+%?) chance for (.+?) during (Night|Day)\.?$/i)))return T((m[3].toLowerCase()==='night'?'夜晚':'白天')+'期间新增 '+m[1]+' 概率触发 '+m[2]+'。')
+ if((m=s.match(/^Added ([+-]?[\d.,]+) (Durability|Disturbance|Progress Speed|Forced Progress Speed|Fish Weight|Lure Speed|Resilience|Luck|Control)(?: Stat)?\.?$/i))){
+  const k=m[2].toLowerCase();return T('新增 '+m[1]+' '+(terms[k]||m[2])+'。')
+ }
+ if((m=s.match(/^Added -(\d+%) Fish Weight penalty\.?$/i)))return T('新增 -'+m[1]+' 鱼获重量减益。')
+ if((m=s.match(/^Added a? ?Level requirement of (\d+)\.?$/i)))return T('新增 '+m[1]+' 级等级要求。')
+ if((m=s.match(/^Added (\d+) new Skins? for .+:$/i)))return T('新增 '+m[1]+' 款皮肤：')
+ if((m=s.match(/^Added animations for (.+?)\.?$/i)))return T('新增 '+m[1]+' 的动画效果。')
+ if((m=s.match(/^Added new UI to (.+?)\.?$/i)))return T('为 '+m[1]+' 新增专属界面。')
+ if((m=s.match(/^Added Rod Mastery for (.+?)\.?$/i)))return T('为 '+m[1]+' 新增鱼竿精通。')
+ if((m=s.match(/^Charged? Decay has been halved\.?$/i)))return T('蓄力衰减速度减半。')
+ if((m=s.match(/^Increased (Forced )?Progress Speed at Max Charge \(/i)))return T('满蓄力时的'+(m[1]?'强制收线速度':'收线速度')+'提高 '+s.slice(s.indexOf('(')))
+ if((m=s.match(/^Increased charge on Perfect Cast (\(.*?\))\.?$/i)))return T('完美抛竿充能提高 '+m[1]+'。')
+ if((m=s.match(/^(.+?) was released to the public\.?$/i)))return T(m[1]+' 正式向所有玩家开放。')
+ if((m=s.match(/^(.+?) was released with (\d+) skins?:?$/i)))return T(m[1]+' 正式上线，同时推出 '+m[2]+' 款皮肤：')
+ if((m=s.match(/^(.+?) was released\.?$/i)))return T(m[1]+' 正式上线。')
+ if((m=s.match(/^(.+?) was made unobtainable with the removal of the code\.?$/i)))return T('随着兑换码失效，'+m[1]+' 已绝版。')
+ if((m=s.match(/^(.+?) was made unobtainable(?: again)?\.?$/i)))return T(m[1]+' 已无法再通过原途径获得。')
+ if((m=s.match(/^(.+?) was made obtainable again\.?$/i)))return T(m[1]+' 已恢复获取途径。')
+ if((m=s.match(/^Adjusted Mastery Enhancement for (.+?):?$/i)))return T('调整 '+m[1]+' 的精通强化：')
+ if((m=s.match(/^Increased \"([^\"]+)\" Perfect Catch time reduction (\(.*?\))\.?$/i)))return T('“'+m[1]+'”完美钓获缩短时间提高 '+m[2]+'。')
+ if((m=s.match(/^Increased extra falling stars during Starfall (\(.*?\))\.?$/i)))return T('星陨期间额外流星数量提高 '+m[1]+'。')
+ if((m=s.match(/^Slashes from other sources no longer stun\.?$/i)))return T('其他来源的斩击不再造成眩晕。')
+ if((m=s.match(/^Slash damage from other sources reduced by (\d+%)\.?$/i)))return T('其他来源的斩击进度伤害降低 '+m[1]+'。')
+ if((m=s.match(/^Split \+?([\d%]+) Progress Speed to ([\d%]+) Progress Speed and ([\d%]+) Forced Progress Speed\.?$/i)))return T('将 +'+m[1]+' 收线速度拆分为 '+m[2]+' 收线速度与 '+m[3]+' 强制收线速度。')
+ if((m=s.match(/^Split \+?([\d%]+) Progress Speed Enhancement into ([\d%]+) Progress Speed and ([\d%]+) Forced Progress Speed\.?$/i)))return T('将 +'+m[1]+' 收线速度强化拆分为 '+m[2]+' 收线速度与 '+m[3]+' 强制收线速度。')
+ return L===1?cnRead(s):s
 }
 const skinKeys={"forager's twig":"Forager's_Twig","resourceful rod":"Resourceful_Rod","polar":"Polar","magnet rod":"Magnet_Rod","sage's staff":"Sage's_Staff","wisdom rod":"Wisdom_Rod","archer's mark":"Archer's_Mark","precision rod":"Precision_Rod","celestial aurora":"Celestial_Aurora","aurora rod":"Aurora_Rod","emberlight":"Emberlight","mythical rod":"Mythical_Rod","crowned glory":"Crowned_Glory","kings rod":"Kings_Rod","nebula (skin)":"Nebula_(Skin)","abyssal wreck":"Abyssal_Wreck","sunken rod":"Sunken_Rod","fallen angel":"Fallen_Angel","destiny rod":"Destiny_Rod","ocean monarch":"Ocean_Monarch","stormbreaker trident":"Stormbreaker_Trident","trident rod":"Trident_Rod","driftwood voyager":"Driftwood_Voyager","voyager rod":"Voyager_Rod","tempest":"Tempest","riptide rod":"Riptide_Rod","lunar halo":"Lunar_Halo","celestial rod":"Celestial_Rod","the lost relic":"The_Lost_Relic","the lost rod":"The_Lost_Rod","dark monarch":"Dark_Monarch","rod of the eternal king":"Rod_Of_The_Eternal_King","abyssal trenchkeeper":"Abyssal_Trenchkeeper","rod of the depths":"Rod_Of_The_Depths","cursed fang":"Cursed_Fang","rod of the forgotten fang":"Rod_Of_The_Forgotten_Fang","sunken relic":"Sunken_Relic","depthseeker rod":"Depthseeker_Rod","coral champion":"Coral_Champion","champions rod":"Champions_Rod","depth's darkness":"Depth's_Darkness","abyssal specter rod":"Abyssal_Specter_Rod","phantom ghoul":"Phantom_Ghoul","tempest rod":"Tempest_Rod","nessie's revelation":"Nessie's_Revelation","kraken rod":"Kraken_Rod","neptune's demand":"Neptune's_Demand","poseidon rod":"Poseidon_Rod","stormbringer":"Stormbringer","zeus rod":"Zeus_Rod","volcano's maw":"Volcano's_Maw","volcanic rod":"Volcanic_Rod","frostledge":"Frostledge","challenger's rod":"Challenger's_Rod","silent zenith":"Silent_Zenith","rod of the zenith":"Rod_Of_The_Zenith","crimson crystal":"Crimson_Crystal","ethereal prism rod":"Ethereal_Prism_Rod","soul of scylla":"Soul_of_Scylla","leviathan's fang rod":"Leviathan's_Fang_Rod","pathfinders grip":"Pathfinders_Grip","adventurer's rod":"Adventurer's_Rod","glowtail branch":"Glowtail_Branch","firefly rod":"Firefly_Rod","petalwork stem":"Petalwork_Stem","wildflower rod":"Wildflower_Rod","lumpy boghopper":"Lumpy_Boghopper","frog rod":"Frog_Rod","driftwind weave":"Driftwind_Weave","free spirit rod":"Free_Spirit_Rod","thornspike branch":"Thornspike_Branch","verdant shear rod":"Verdant_Shear_Rod","monsleeper rod":"Monsleeper_Rod","great dreamer rod":"Great_Dreamer_Rod","red carbon":"Red_Carbon","carbon rod":"Carbon_Rod","mighty magma":"Mighty_Magma","magma rod":"Magma_Rod","eternal marlin":"Eternal_Marlin","challenger of marlin":"Challenger_of_Marlin","marlin zenith":"Marlin_Zenith","gemfly rod":"Gemfly_Rod","midas lagoon":"Midas_Lagoon","azure of lagoon":"Azure_Of_Lagoon","midas shears":"Midas_Shears","rod of the gemmer":"Rod_of_the_Gemmer","midas spirit":"Midas_Spirit","eternal ghoul":"Eternal_Ghoul","spirit seeker":"Spirit_Seeker","spirit of the depths":"Spirit_of_the_Depths","celestial ghoul":"Celestial_Ghoul","spirit of the eclipse":"Spirit_of_the_Eclipse","fang of the eclipse":"Fang_of_the_Eclipse","purple clover":"Purple_Clover","lucky rod":"Lucky_Rod","long violet":"Long_Violet","long rod":"Long_Rod","violetfly":"Violetfly","violet kraken":"Violet_Kraken","no violet rod":"No_Violet_Rod","no-life rod":"No-Life_Rod","twig of triumph":"Twig_Of_Triumph","flimsy rod":"Flimsy_Rod","titan's spine":"Titan's_Spine","reinforced rod":"Reinforced_Rod","abyssal constrictor":"Abyssal_Constrictor","frostbite piercer":"Frostbite_Piercer","arctic rod":"Arctic_Rod","voidcaller":"Voidcaller","divine ascension":"Divine_Ascension","heaven's rod":"Heaven's_Rod","cult follower":"Cult_Follower","cursed frog":"Cursed_Frog","lagoon tidebreaker":"Lagoon_Tidebreaker","reverse emberreach":"Reverse_Emberreach","blazebringer rod":"Blazebringer_Rod","flame shears":"Flame_Shears","cthulu's revenge":"Cthulu's_Revenge","whispering tentacles":"Whispering_Tentacles","anchor of the sleeper":"Anchor_of_the_Sleeper","steady rod":"Steady_Rod","eldritch sovereign":"Eldritch_Sovereign","leviathan's trident":"Leviathan's_Trident","abyssal conduit":"Abyssal_Conduit","voided flimsy rod":"Voided_Flimsy_Rod","voided rod of the depths":"Voided_Rod_Of_The_Depths","voided destiny rod":"Voided_Destiny_Rod","voided rod of the forgotten fang":"Voided_Rod_Of_The_Forgotten_Fang","voided elder mossripper":"Voided_Elder_Mossripper","elder mossripper":"Elder_Mossripper","voided seraphic rod":"Voided_Seraphic_Rod","seraphic rod":"Seraphic_Rod","voided ruinous oath":"Voided_Ruinous_Oath","ruinous oath":"Ruinous_Oath","voided fabulous rod":"Voided_Fabulous_Rod","fabulous rod":"Fabulous_Rod","voided tryhard rod":"Voided_Tryhard_Rod","tryhard rod":"Tryhard_Rod","voided onirifalx":"Voided_Onirifalx","onirifalx":"Onirifalx","arctic coral":"Arctic_Coral","coral specter":"Coral_Specter","heavenly coral":"Heavenly_Coral","core of the lagoon":"Core_of_the_Lagoon","coralhook":"Coralhook","astralhook rod":"Astralhook_Rod","plush pleco party":"Plush_Pleco_Party","hammyshork":"Hammyshork","hook of the lamb":"Hook_of_the_Lamb","oppressor":"Oppressor","mukagen overdrive":"Mukagen_Overdrive","olympian godbreaker":"Olympian_Godbreaker","glacia's whisper":"Glacia's_Whisper","halibut harpoon":"Halibut_Harpoon","frostfang":"Frostfang","polar abyss":"Polar_Abyss","frostmourner":"Frostmourner","frostpiercer":"Frostpiercer","abyssal sovereign":"Abyssal_Sovereign","abyssal vortex":"Abyssal_Vortex","depth growler":"Depth_Growler","heaven's savior":"Heaven's_Savior","hellbringer":"Hellbringer","megaladon's tooth":"Megaladon's_Tooth","poseidon's wrath":"Poseidon's_Wrath","snake charmer":"Snake_Charmer","sunken beauty":"Sunken_Beauty","dionysus's chalice":"Dionysus's_Chalice","orca's demise":"Orca's_Demise","deepened ink":"Deepened_Ink","love specter":"Love_Specter","heartless":"Heartless","heaven's love":"Heaven's_Love","bombastic carbon":"Bombastic_Carbon","tundra strike":"Tundra_Strike","forgotten doomspire":"Forgotten_Doomspire","dead trident":"Dead_Trident","scylla's shadow":"Scylla's_Shadow","skeletal death":"Skeletal_Death","blue trainer":"Blue_Trainer","training rod":"Training_Rod","royal scepter":"Royal_Scepter","slimebound":"Slimebound","celestial relic":"Celestial_Relic","celestial ascension":"Celestial_Ascension","rod of the exalted one":"Rod_Of_The_Exalted_One","banana rod":"Banana_Rod","lucky tinkerer":"Lucky_Tinkerer","rainbows blessing":"Rainbows_Blessing","seraphic rainbow":"Seraphic_Rainbow","cosmic eruption":"Cosmic_Eruption","thunderbolt":"Thunderbolt","arcane elegance":"Arcane_Elegance","abyssal fang":"Abyssal_Fang","rainbow revolution":"Rainbow_Revolution","cyanic demonride":"Cyanic_Demonride","golden roar":"Golden_Roar","silverback dreamer":"Silverback_Dreamer","celestial prismheart":"Celestial_Prismheart","forgotten serpent":"Forgotten_Serpent","celestial colonist":"Celestial_Colonist","eternal shears":"Eternal_Shears","fyregem":"Fyregem","phantom spectre":"Phantom_Spectre","hand of slime":"Hand_of_Slime","feather finder rod":"Feather_Finder_Rod","emerald lagoon":"Emerald_Lagoon","victors grace":"Victors_Grace","glitchseeker":"Glitchseeker","doodle king":"Doodle_King","banana of the depths":"Banana_of_the_Depths","devil's trident":"Devil's_Trident","forgotten doodle":"Forgotten_Doodle","galactic tentacles":"Galactic_Tentacles","midas avalanche":"Midas_Avalanche","calvin's revenge":"Calvin's_Revenge","great rod of oscar":"Great_Rod_of_Oscar","pineapple play":"Pineapple_Play","carrot rod":"Carrot_Rod","fallen king":"Fallen_King","crystallized dagger":"Crystallized_Dagger","obsidian key":"Obsidian_Key","flame leviathan":"Flame_Leviathan","nessie rod":"Nessie_Rod","shiny nessie":"Shiny_Nessie","pirate trident":"Pirate_Trident","starry tempest":"Starry_Tempest","lunar prism":"Lunar_Prism","archaelogist rod":"Archaelogist_Rod","rod of the dino fang":"Rod_of_the_Dino_Fang","rainbow spirit":"Rainbow_Spirit","bonecaller's spire":"Bonecaller's_Spire","summit rod":"Summit_Rod","stellarweaver":"Stellarweaver","viridbane":"Viridbane","aetherwrath":"Aetherwrath","wings of ruin":"Wings_of_Ruin","sapphire blossom":"Sapphire_Blossom","sundawn":"Sundawn","halberd of reverence":"Halberd_of_Reverence","black opal":"Black_Opal","wrath of zeus":"Wrath_of_Zeus","grandmaster key":"Grandmaster_Key","arcspine":"Arcspine","seraphs judgment":"Seraphs_Judgment","blightwing":"Blightwing","lucid dreamer":"Lucid_Dreamer","phantom gripper":"Phantom_Gripper","pond splasher":"Pond_Splasher","chicken leg":"Chicken_Leg","petalstrike":"Petalstrike","rainbow cluster rod":"Rainbow_Cluster_Rod","aurelia's grace":"Aurelia's_Grace","waffle rod":"Waffle_Rod","draconic champion":"Draconic_Champion","raijin's wrath":"Raijin's_Wrath","gilded heart":"Gilded_Heart","silkbane":"Silkbane","dreamline":"Dreamline","soulflayer":"Soulflayer","spiritbinder":"Spiritbinder","meteor blade":"Meteor_Blade","fuchsia fidelity":"Fuchsia_Fidelity","chromatic cascade":"Chromatic_Cascade","abyssal goliath (skin)":"Abyssal_Goliath_(Skin)","scarwing":"Scarwing","duskwire":"Duskwire","majesty's wand":"Majesty's_Wand","cyber shooter":"Cyber_Shooter","the reaper":"The_Reaper","luminol calamity":"Luminol_Calamity","tanuki trinket":"Tanuki_Trinket","raven's hush":"Raven's_Hush","vulcan's blaze":"Vulcan's_Blaze","monarch charm":"Monarch_Charm","celestial cadence":"Celestial_Cadence","devil's delicacy":"Devil's_Delicacy","evil pitchfork":"Evil_Pitchfork","nightly blossom":"Nightly_Blossom","somber oath":"Somber_Oath","spooky swirl":"Spooky_Swirl","vampiric fang":"Vampiric_Fang","cerulean fang rod":"Cerulean_Fang_Rod","soulful omen":"Soulful_Omen","sweet scratches":"Sweet_Scratches","sinister gates":"Sinister_Gates","witchy ember":"Witchy_Ember","prismatic lightkeeper":"Prismatic_Lightkeeper","spinal spectrum":"Spinal_Spectrum","runeflare":"Runeflare","sunken seabunny":"Sunken_Seabunny","no melody":"No_Melody","meowtastic tower":"Meowtastic_Tower","magician's cluster":"Magician's_Cluster","frosted oscar":"Frosted_Oscar","crypted ivory":"Crypted_Ivory","sugarspike":"Sugarspike","velvet's jelly":"Velvet's_Jelly","sanzu's embrace":"Sanzu's_Embrace","dragon's vigilance":"Dragon's_Vigilance","icedagger":"Icedagger","umbral vengeance":"Umbral_Vengeance","dreambreaker":"Dreambreaker","staff of the phoenix":"Staff_of_the_Phoenix","krampus fang":"Krampus_Fang","heavyblade of glory":"Heavyblade_of_Glory","unfortunate present":"Unfortunate_Present","peppermint purrs":"Peppermint_Purrs","evergreene":"Evergreene","soft stocking":"Soft_Stocking","blade of glorp":"Blade_Of_Glorp","pineslicer":"Pineslicer","sickle of krampus":"Sickle_of_Krampus","mistletoe prism":"Mistletoe_Prism","cryo cerulean":"Cryo_Cerulean","icedolon":"Icedolon","eidolon rod":"Eidolon_Rod","timeless steel":"Timeless_Steel","evil claws":"Evil_Claws","clock's locket":"Clock's_Locket","gothic archer":"Gothic_Archer","maelstrom":"Maelstrom","mighty leek":"Mighty_Leek","cherub's chill":"Cherub's_Chill","stygian winter":"Stygian_Winter","wind elemental":"Wind_Elemental","akagiri":"Akagiri","jaded spire":"Jaded_Spire","purr of rebellion":"Purr_of_Rebellion","astraeus serenade":"Astraeus_Serenade","dango paradise":"Dango_Paradise","bubblegum ripper":"Bubblegum_Ripper","decadent cutlass":"Decadent_Cutlass","keeper of regalia":"Keeper_of_Regalia","crimson solace":"Crimson_Solace","imperial mauve":"Imperial_Mauve","wisteria petals":"Wisteria_Petals","pixel passion":"Pixel_Passion","cupid's cut":"Cupid's_Cut","heartseeker bat":"Heartseeker_Bat","regal harmony":"Regal_Harmony","sweetheart scissors":"Sweetheart_Scissors","orion's trace":"Orion's_Trace","stellar labrys":"Stellar_Labrys","requiem":"Requiem","starcrusher":"Starcrusher","tidemourner":"Tidemourner","rosebud rod":"Rosebud_Rod","wildflower spectra":"Wildflower_Spectra","bloom of delicacy":"Bloom_of_Delicacy","stereo catness":"Stereo_Catness","grand symphony":"Grand_Symphony","masterline rod":"Masterline_Rod","shadowfell's reckoning":"Shadowfell's_Reckoning","aquabriar":"Aquabriar","luckysaurus":"Luckysaurus","toxinburst rod":"Toxinburst_Rod","malevolence":"Malevolence","plaguereaver":"Plaguereaver","seabun scepter":"Seabun_Scepter","neon beats":"Neon_Beats","cobalt crusader":"Cobalt_Crusader","scarlet saber":"Scarlet_Saber","lagoon's shard":"Lagoon's_Shard","radiant executioner":"Radiant_Executioner","fruitshido":"Fruitshido","verdant oath":"Verdant_Oath","luvly bunny wand":"Luvly_Bunny_Wand","bunblade":"Bunblade","signal 02":"Signal_02","neptune's edge":"Neptune's_Edge","melodii":"Melodii","migurod":"MiguRod","sealphone":"Sealphone","galactic virge":"Galactic_Virge","pinion's aria":"Pinion's_Aria","bubbly benediction":"Bubbly_Benediction","caelum lullaby":"Caelum_Lullaby","apollo's sunshot":"Apollo's_Sunshot","hades' servitude":"Hades'_Servitude","hades' soul-scythe":"Hades'_Soul-Scythe","dutchman's penance":"Dutchman's_Penance","spade of sorrow":"Spade_of_Sorrow","random rod":"Random_Rod","twilight's wildcard":"Twilight's_Wildcard","pyre of mercy":"Pyre_of_Mercy","bellona's waraxe":"Bellona's_Waraxe","vespera's dream":"Vespera's_Dream","appl cider":"Appl_Cider","echolocator":"Echolocator","castbound":"Castbound","drac-u-cutie":"Drac-u-Cutie","lavenescence":"Lavenescence","soulreaper":"SOULREAPER","seastrum":"Seastrum","lullaby":"Lullaby","pretty painter":"Pretty_Painter","pegasus":"Pegasus","celestiana":"Celestiana","magenta mayhem":"Magenta_Mayhem","acidgrinder":"Acidgrinder","porcelain chord":"Porcelain_Chord","critslasher":"CritSlasher","pearsicle":"Pearsicle","wisteria scythe":"Wisteria_Scythe","platinum menace":"Platinum_Menace","requne grape":"Requne_Grape","froggy snips":"Froggy_Snips","final census":"Final_Census","ulemon":"ULemon","fishi citrus":"Fishi_Citrus","noiseform":"Noiseform","meanie dog":"Meanie_Dog","nekobura":"Nekobura","archangelite":"Archangelite","surgeon's sword":"Surgeon's_Sword","poltergeist (skin)":"Poltergeist_(Skin)","ecosync":"Ecosync","hollowed harp":"Hollowed_Harp","cherry boom":"Cherry_Boom","remembrance":"Remembrance","pow-nom":"Pow-Nom","martyr's battleaxe":"Martyr's_Battleaxe","shrimply delicious":"Shrimply_Delicious","malisteel":"Malisteel","infrared tunes":"Infrared_Tunes","luxcutter":"Luxcutter","onslaught":"Onslaught","amouria":"Amouria","sterling parasol":"Sterling_Parasol","fishcake snack":"Fishcake_Snack","tranquility rod":"Tranquility_Rod","gloombear":"Gloombear","lemonade serenade":"Lemonade_Serenade","joyous lollipop":"Joyous_Lollipop","crowbar":"Crowbar","angel's minigame":"Angel's_Minigame","chromancer":"Chromancer","brutal redemption":"Brutal_Redemption","bandit squid":"Bandit_Squid","exclamatorius":"Exclamatorius","rawrboard":"Rawrboard","crest of galactica":"Crest_of_Galactica","dovepoint":"Dovepoint","lemeownade":"Lemeownade","triple fishstaff":"Triple_Fishstaff","party puffer":"Party_Puffer","mighty pencil":"Mighty_Pencil","fierce sushi":"Fierce_Sushi","kitty keys":"Kitty_Keys","stellarwave melody":"Stellarwave_Melody","antimatter":"AntiMatter","bubblecrest sceptre":"Bubblecrest_Sceptre","rod of the singularity":"Rod_of_the_Singularity","burgerbound":"Burgerbound","talismania":"Talismania","stars highways":"Stars_Highways","nameless illuminator":"Nameless_Illuminator","salty sardines":"Salty_Sardines","solstice partners":"Solstice_Partners","petrichor":"Petrichor","time reaper":"Time_Reaper","whalesong orcarina":"Whalesong_Orcarina","centicutie":"Centicutie","chasm-stalker":"Chasm-Stalker","caelinfernum":"Caelinfernum","fishymotion":"Fishymotion","zombygdala":"Zombygdala","ominous ouija":"Ominous_Ouija","crimson excision":"Crimson_Excision","plushreaver batty":"Plushreaver_Batty","plushreaver ghosty":"Plushreaver_Ghosty","gruuther":"Gruuther","weeping mumster":"Weeping_Mumster","john reaper":"John_Reaper","ghouly orange":"Ghouly_Orange","ghouly pink":"Ghouly_Pink","dead man's rod":"Dead_Man's_Rod","toothly interstellar":"Toothly_Interstellar","never after":"Never_After","nates blade":"Nates_Blade","prismatic parasite":"Prismatic_Parasite","spinal scythia":"Spinal_Scythia","undead ruin":"Undead_Ruin","pawsome ghoulfestation":"Pawsome_Ghoulfestation","omniscient spinecaster":"Omniscient_Spinecaster","specimen of the skeleton":"Specimen_of_the_Skeleton","doomsekkar rod":"Doomsekkar_Rod","fangtearer":"Fangtearer","webweaver rod":"Webweaver_Rod","blackout crusher":"Blackout_Crusher","crew rod":"Crew_Rod","petrified pumpkin":"Petrified_Pumpkin","whiteout maul":"Whiteout_Maul","fine offering":"Fine_Offering","trickordool":"Trickordool","crucifix":"Crucifix","nessiegg":"Nessiegg","zanshin zen":"Zanshin_Zen","black fairy":"Black_Fairy","n.i.c.o.":"N.I.C.O.","d.r.e.d.":"D.R.E.D.","soapy pibble":"Soapy_Pibble","deceptive shears":"Deceptive_Shears","kurohane":"Kurohane","meispear":"Meispear","queasy cloud":"Queasy_Cloud","tokyo fury":"Tokyo_Fury","sabre of elegance":"Sabre_of_Elegance","bitter bass":"Bitter_Bass","sweet symphony":"Sweet_Symphony","glorpybrella":"Glorpybrella","royal butterfly":"Royal_Butterfly","seriphanji":"Seriphanji","metro beat":"Metro_Beat","record breaker":"Record_Breaker","puff of heaven":"Puff_of_Heaven","pufferfish plushie":"Pufferfish_Plushie","inkling overseer":"Inkling_Overseer","fisch hoodie - roslit (black)":"Fisch_Hoodie_-_Roslit_(Black)","roslit leviathan":"Roslit_Leviathan","fisch hoodie - squid (black)":"Fisch_Hoodie_-_Squid_(Black)","ethereal kraken":"Ethereal_Kraken","tidepiercer":"Tidepiercer","phatmojo fisch 4 inch blind collectible plush":"PhatMojo_Fisch_4_Inch_Blind_Collectible_Plush","dusekkar":"Dusekkar","ghostdeeri":"Ghostdeeri","pancaked flimsy rod":"Pancaked_Flimsy_Rod","retraxx":"Retraxx","xl meteoric rod":"XL_Meteoric_Rod","meteoric rod":"Meteoric_Rod","chaotic crasher":"Chaotic_Crasher","crystal crasher":"Crystal_Crasher","mericaaa":"MERICAAA","chromatic noiseform":"Chromatic_Noiseform","longurt":"Longurt","dave rod":"Dave_Rod","silver crew rod":"Silver_Crew_Rod","shadyreaper":"SHADYREAPER","neongrinder":"Neongrinder","weird chainsaw rod":"Weird_chainsaw_rod","folk":"Folk","bigger part":"Bigger_Part","part":"Part","chroma migurod":"Chroma_MiguRod","baguette":"Baguette","bassanjo":"Bassanjo","hades' rose-scythe":"Hades'_Rose-Scythe","violet dusk":"Violet_Dusk","zeus's frostbolt":"Zeus's_Frostbolt","zeus's thundermaul":"Zeus's_Thundermaul","evilwire":"Evilwire","dragon slayer":"Dragon_Slayer","driftwood (skin)":"Driftwood_(Skin)","splitbranch twig":"Splitbranch_Twig","monochrome pitchfork":"Monochrome_Pitchfork","second years scythe":"Second_Years_Scythe","piercer":"Piercer","frigid beauty":"Frigid_Beauty","long pike (skin)":"Long_Pike_(Skin)","lucille":"Lucille","noctone":"Noctone","forestwing":"Forestwing","chroma blade of glorp":"Chroma_Blade_Of_Glorp","cyanbreaker":"Cyanbreaker","daybreaker rod":"Daybreaker_Rod","lunar new years rocket":"Lunar_New_Years_Rocket","bow of the skies":"Bow_of_the_Skies","cupid's bow":"Cupid's_Bow","amorifalx":"Amorifalx","requiem aeternum":"Requiem_Aeternum","ruina thalassae":"Ruina_Thalassae","thalassar's ruin":"Thalassar's_Ruin","lamentum maris":"Lamentum_Maris","flamemourner":"Flamemourner","tiny fabulous rod":"Tiny_Fabulous_Rod","lilaclash":"Lilaclash","cryolash":"Cryolash","shadow pole":"Shadow_Pole","north pole":"North_Pole","minimalstrom":"Minimalstrom","red blade of glorp":"Red_Blade_Of_Glorp","blade of the eclipse":"Blade_of_the_Eclipse","scarlet":"Scarlet","snowy christmas":"Snowy_Christmas","christmas tree rod":"Christmas_Tree_Rod","crimsonwing":"Crimsonwing","wingripper":"Wingripper","domodrum":"Domodrum","eardrum":"Eardrum","meowing melody":"Meowing_Melody","polaris serenade":"Polaris_Serenade","illumina":"Illumina","fallen snowblade":"Fallen_Snowblade","tideglass rod":"Tideglass_Rod","last dance":"Last_Dance","sanguine spire":"Sanguine_Spire","lime silly time":"Lime_Silly_Time","silly fun happy rod":"Silly_Fun_Happy_Rod","eidolight":"Eidolight","garnetbreaker":"Garnetbreaker","golden staff":"Golden_Staff","minty fab":"Minty_Fab","acidic dusekkar":"Acidic_Dusekkar","dusekkar rod":"Dusekkar_Rod","blue overgrowth":"Blue_Overgrowth","vineweaver rod":"Vineweaver_Rod","cyan oath":"Cyan_Oath","silver onirifalx":"Silver_Onirifalx","the bomb ball":"The_Bomb_Ball","the boom ball":"The_Boom_Ball","tiny flimsy rod":"Tiny_Flimsy_Rod","tiny no-life rod":"Tiny_No-Life_Rod","tiny seraphic rod":"Tiny_Seraphic_Rod","celestial canvas":"Celestial_Canvas","paper fan rod":"Paper_Fan_Rod","popsicle rod":"Popsicle_Rod","sanguisfalx":"Sanguisfalx","summer beachblade":"Summer_Beachblade","classic no-life rod":"Classic_No-Life_Rod","poisonbinder":"Poisonbinder","stone cluster rod":"Stone_Cluster_Rod","darkheart (skin)":"Darkheart_(Skin)","severed voyager":"Severed_Voyager","azure phoenix":"Azure_Phoenix","phoenix rod":"Phoenix_Rod","trenchborn":"Trenchborn","aquatic curse":"Aquatic_Curse","scurvy rod":"Scurvy_Rod","the longest one":"The_Longest_One","lunarhook":"Lunarhook","fang of the moon":"Fang_of_the_Moon","purple carrot":"Purple_Carrot","mortisfalx":"Mortisfalx","golden abyssal specter rod":"Golden_Abyssal_Specter_Rod","golden aurora rod":"Golden_Aurora_Rod","glorply blade":"Glorply_Blade","copperbound":"Copperbound","mastered crew rod":"Mastered_Crew_Rod","golden depthseeker rod":"Golden_Depthseeker_Rod","dark destiny":"Dark_Destiny","golden destiny rod":"Golden_Destiny_Rod","dreamshredder":"Dreamshredder","crosslink":"Crosslink","elder spirit":"Elder_Spirit","golden elder mossripper":"Golden_Elder_Mossripper","golden ethereal prism rod":"Golden_Ethereal_Prism_Rod","voidpiercer":"Voidpiercer","golden evil pitchfork":"Golden_Evil_Pitchfork","golden fabulous rod":"Golden_Fabulous_Rod","golden flimsy rod":"Golden_Flimsy_Rod","flak krakenling":"Flak_Krakenling","heavenly breeze":"Heavenly_Breeze","golden heaven's rod":"Golden_Heaven's_Rod","xl kings rod":"XL_Kings_Rod","golden kings rod":"Golden_Kings_Rod","bananade serenade":"Bananade_Serenade","berrynade serenade":"Berrynade_Serenade","limeade serenade":"Limeade_Serenade","serenity (skin)":"Serenity_(Skin)","golden magnet rod":"Golden_Magnet_Rod","masterscepter":"Masterscepter","golden midas rod":"Golden_Midas_Rod","midas rod":"Midas_Rod","mankind's demise":"Mankind's_Demise","golden mythical rod":"Golden_Mythical_Rod","golden nico's yarncaster":"Golden_Nico's_Yarncaster","nico's yarncaster":"Nico's_Yarncaster","golden no-life rod":"Golden_No-Life_Rod","ravereign":"Ravereign","olympian ascension":"Olympian_Ascension","xl onirifalx":"XL_Onirifalx","floppinator":"Floppinator","golden onirifalx":"Golden_Onirifalx","golden part (skin)":"Golden_Part_(Skin)","golden pinion's aria":"Golden_Pinion's_Aria","plaguecleaver":"Plaguecleaver","golden poseidon rod":"Golden_Poseidon_Rod","the butterfly's wake":"The_Butterfly's_Wake","ethereal requiem":"Ethereal_Requiem","golden rod of the forgotten fang":"Golden_Rod_Of_The_Forgotten_Fang","golden rod of the depths":"Golden_Rod_Of_The_Depths","golden rod of the exalted one":"Golden_Rod_Of_The_Exalted_One","platinum reverie":"Platinum_Reverie","golden rod of the zenith":"Golden_Rod_Of_The_Zenith","golden ruinous oath":"Golden_Ruinous_Oath","biblically accurate seraphic rod":"Biblically_Accurate_Seraphic_Rod","golden spiritbinder":"Golden_Spiritbinder","golden steady rod":"Golden_Steady_Rod","nullwave":"Nullwave","golden summit rod":"Golden_Summit_Rod","golden sunken rod":"Golden_Sunken_Rod","golden tempest rod":"Golden_Tempest_Rod","golden the boom ball":"Golden_The_Boom_Ball","golden trident rod":"Golden_Trident_Rod","golden tryhard rod":"Golden_Tryhard_Rod","golden wisdom rod":"Golden_Wisdom_Rod","silver bolt":"Silver_Bolt","golden zeus rod":"Golden_Zeus_Rod","golden lurker of the loch":"Golden_Lurker_of_the_Loch","igneous rupturer":"Igneous_Rupturer","silver lurker of the loch":"Silver_Lurker_of_the_Loch","bronze lurker of the loch":"Bronze_Lurker_of_the_Loch","lurker of the loch":"Lurker_of_the_Loch","nates ultimate legendary find":"Nates_Ultimate_Legendary_Find","caeruleus reliquiarium":"Caeruleus_Reliquiarium","capella vitrea":"Capella_Vitrea","cathedra requiei":"Cathedra_Requiei","ruptor derelictus":"Ruptor_Derelictus","sanctuarium lucis seraphim":"Sanctuarium_Lucis_Seraphim","hypermourner":"Hypermourner","golden crew mast":"Golden_Crew_Mast","silver crew mast":"Silver_Crew_Mast","bronze crew mast":"Bronze_Crew_Mast","crew mast":"Crew_Mast","abyssal godseeker":"ABYSSAL_GODSEEKER","tidal omen":"TIDAL_OMEN","dread ascendant":"DREAD_ASCENDANT","deepwater warden":"DEEPWATER_WARDEN","golden veilsplitter":"Golden_Veilsplitter","silver veilsplitter":"Silver_Veilsplitter","bronze veilsplitter":"Bronze_Veilsplitter","veilsplitter":"Veilsplitter","gurt":"Gurt","stinky gurt":"Stinky_Gurt","emo gurt":"Emo_Gurt","girlypop gurt":"Girlypop_Gurt","makhroing":"Makhroing","boukar":"Boukar","skeleton scythe":"Skeleton_Scythe","cobalt rupturer":"Cobalt_Rupturer","tryhard chroma":"Tryhard_Chroma","xmas chrysalis":"XMAS_Chrysalis","chrysalis":"Chrysalis","xmas haunted rod":"XMAS_Haunted_Rod","haunted rod":"Haunted_Rod","xmas astralhook rod":"XMAS_Astralhook_Rod","xmas polaris serenade":"XMAS_Polaris_Serenade","xmas fabulous rod":"XMAS_Fabulous_Rod","xmas wingripper":"XMAS_Wingripper","xmas tryhard rod":"XMAS_Tryhard_Rod","white blade":"White_Blade","gilded staff":"Gilded_Staff","merlin's staff":"Merlin's_Staff","devstring":"Devstring","cinderstring":"Cinderstring","great ascended immortal venerable sage of heaven's equal wiki staff":"Great_Ascended_Immortal_Venerable_Sage_of_Heaven's_Equal_Wiki_Staff","pufferfish harpoon":"Pufferfish_Harpoon","stellar vengeance":"Stellar_Vengeance","elongated rubber ducky":"Elongated_Rubber_Ducky","big knife":"Big_Knife","slasher's spatula":"Slasher's_Spatula","eldritch effigy":"Eldritch_Effigy","eldritch rod":"Eldritch_Rod","rave rod":"Rave_Rod","blueberry serenade":"Blueberry_Serenade","lavender serenade":"Lavender_Serenade","boukaloid":"Boukaloid","rubber ducky floatie":"Rubber_Ducky_Floatie","floatie rod":"Floatie_Rod","snowshell rod":"Snowshell_Rod","starshell rod":"Starshell_Rod","wave rod":"Wave_Rod","lucky cloverblade":"Lucky_Cloverblade","shamrock rainbow":"Shamrock_Rainbow","leprechaun line":"Leprechaun_Line","sacred embrace":"Sacred_Embrace","cupid's embrace":"Cupid's_Embrace","dove rod":"Dove_Rod","balloon doggy":"Balloon_Doggy","etherium":"Etherium","memories of gold":"Memories_Of_Gold","eidolon's mistletoe":"Eidolon's_Mistletoe","candy cane serenade":"Candy_Cane_Serenade","glacial blade":"Glacial_Blade","fabulous gift":"Fabulous_Gift","solstice striver":"Solstice_Striver","krampus's miracle":"Krampus's_Miracle","santa's miracle rod":"Santa's_Miracle_Rod","carbon meister":"Carbon_Meister"}
 let _pmRxEn=null,_pmMapEn=null,_pmRxAll=null,_pmMapAll=null
@@ -3269,14 +4942,38 @@ function rmFmt(raw,isDesc){
  // Light Chinese translation of common quest phrasing (preserving styled tokens)
  if(L!==2&&isDesc){
   html=html.replace(/^Complete all quests for this prize!$/i,ui('完成所有任務即可獲得此獎勵！','完成所有任务即可获得此奖励！',''))
-  html=html.replace(/^Perfect Catch (\d+) /i,ui('完美釣獲 $1 條 ','完美钓获 $1 条 ',''))
-  html=html.replace(/^Catch (\d+) /i,ui('釣獲 $1 條 ','钓获 $1 条 ',''))
-  html=html.replace(/^Sell (\d+) fish\b/i,ui('出售 $1 條魚','出售 $1 条鱼',''))
+  html=html.replace(/^Complete one third of all other mastery quests!$/i,ui('完成其餘精通任務的 1/3！','完成其余精通任务的 1/3！',''))
+  html=html.replace(/^Complete two thirds of all other mastery quests!$/i,ui('完成其餘精通任務的 2/3！','完成其余精通任务的 2/3！',''))
+  html=html.replace(/^Complete every other rod mastery quests!$/i,ui('完成其餘所有魚竿精通任務！','完成其余所有鱼竿精通任务！',''))
+  html=html.replace(/^Directly Catch ([\d,]+) /i,ui('直接釣獲 $1 條 ','直接钓获 $1 条 ',''))
+  html=html.replace(/^Perfect Catch ([\d,]+) /i,ui('完美釣獲 $1 條 ','完美钓获 $1 条 ',''))
+  html=html.replace(/^Catch ([\d,]+) /i,ui('釣獲 $1 條 ','钓获 $1 条 ',''))
+  html=html.replace(/^Sell ([\d,]+) fish\b/i,ui('出售 $1 條魚','出售 $1 条鱼',''))
+  html=html.replace(/^Sell /i,ui('出售 ','出售 ',''))
+  html=html.replace(/^Use ([\d,]+) /i,ui('使用 $1 個 ','使用 $1 个 ',''))
+  html=html.replace(/^Use /i,ui('使用 ','使用 ',''))
   html=html.replace(/^Own /i,ui('擁有 ','拥有 ',''))
+  html=html.replace(/^Gain ([\d,]+) XP\b/i,ui('獲得 $1 經驗','获得 $1 经验',''))
+  html=html.replace(/^Appraise ([\d,]+) fish\b/i,ui('鑑定 $1 條魚','鉴定 $1 条鱼',''))
+  html=html.replace(/^Appraise /i,ui('鑑定 ','鉴定 ',''))
+  html=html.replace(/^Contribute ([\d,]+) Disturbance\b/i,ui('累計貢獻 $1 干擾值','累计贡献 $1 干扰值',''))
+  html=html.replace(/^Obtain ([\d,]+) /i,ui('獲得 $1 ','获得 $1 ',''))
+  html=html.replace(/^Hit the (.+?) knife ([\d,]+) times$/i,ui('命中 $1 飛刀 $2 次','命中 $1 飞刀 $2 次',''))
+  html=html.replace(/^Trigger a (.+?) ([\d,]+) times\b/i,ui('觸發 $1 $2 次','触发 $1 $2 次',''))
+  html=html.replace(/^Maintain the "(.+?)" status for a total of ([\d,]+) minutes$/i,ui('累計維持「$1」狀態 $2 分鐘','累计维持“$1”状态 $2 分钟',''))
+  html=html.replace(/^Sacrifice /i,ui('獻祭 ','献祭 ',''))
+  html=html.replace(/ (\d+) times\b/gi,' $1 '+ui('次','次',''))
+  html=html.replace(/(條|条) fish\b/gi,'$1'+ui('魚','鱼',''))
+  html=html.replace(/\bfish(?=(?:（|\s*\(|$))/i,ui('魚','鱼',''))
+  html=html.replace(/ with a weight exceeding ([\d,]+)\s*kg/i,ui('（重量超過 $1 kg','（重量超过 $1 kg',''))
+  html=html.replace(/ with Crab Cages?/gi,ui('（使用蟹籠）','（使用蟹笼）',''))
   html=html.replace(/ with the /g,ui('（使用 ','（使用 ',''))
   html=html.replace(/ with /g,ui('（使用 ','（使用 ',''))
+  html=html.replace(/ during (Night|Day)\b/gi,(_,w)=>ui('（','（','')+(w.toLowerCase()==='night'?ui('夜晚','夜晚',''):ui('白天','白天','')))
+  html=html.replace(/ in the /gi,ui('（在 ','（在 ',''))
+  html=html.replace(/ at (?=[A-Za-z<])/gi,ui('（在 ','（在 ',''))
   html=html.replace(/ fish$/i,ui(' 魚類',' 鱼类',''))
-  if(/（使用 /.test(html)&&!html.includes('）',html.lastIndexOf('（使用 ')))html+='）'
+  if(/（(?:使用|在|重量) /.test(html)&&!html.includes('）',html.lastIndexOf('（')))html+='）'
  }
  return html
 }
@@ -3363,6 +5060,347 @@ function _linkEnchNote(raw){
  }
  return out+E(s.slice(last))
 }
+let _s2tMap=null
+function _sc2tc(s){
+ if(!s)return s
+ if(!_s2tMap){
+  _s2tMap={}
+  for(const [tc,sc] of Object.entries(map)){if(sc&&tc&&sc!==tc&&!_s2tMap[sc])_s2tMap[sc]=tc}
+  const pairs='鱼魚钓釣获獲钩鉤韧韌线線强強实實验驗动動属屬击擊减減级級图圖鉴鑑买買卖賣钱錢经經随隨机機选選择擇无無法法该該这這个個条條们們与與为為让讓时時间間网網络絡页頁说說話話补補节節关關闭閉开開启啟发發变變换換处處于於后後里裡现現点點标標签籤栏欄目目錄錄项項单單双雙复複杂雜简簡难難稳穩承承制制材材料料途途径徑价價任任務務奖獎勵勵解解锁鎖隐隱藏藏宝寶遗遺迹跡渊淵岛島屿嶼风風昼晝灵靈恶惡圣聖红紅蓝藍绿綠黄黃银銀饵餌终終极極专專独獨闪閃辉輝规規庆慶诞誕万萬兑兌码碼领領购購壳殼坛壇馆館档檔废廢试試炼煉谜謎败敗齐齊缩縮宽寬达達额額挥揮轻輕鬆鬆推推薦薦替替没沒建建議議浪浪资資源源触觸阶階段段显顯著著彻徹进進迫迫真真总總体體对對干干远遠距距離離断斷省省伤傷输輸适適确確暂暫扩擴'
+  for(let i=0;i+1<pairs.length;i+=2){if(!_s2tMap[pairs[i+1]])_s2tMap[pairs[i+1]]=pairs[i]}
+  Object.assign(_s2tMap,{'获':'獲','发':'發','为':'為','里':'裡','后':'後','条':'條','击':'擊','选':'選','无':'無','这':'這','个':'個','们':'們','与':'與','让':'讓','时':'時','间':'間','说':'說','补':'補','关':'關','闭':'閉','开':'開','变':'變','换':'換','处':'處','现':'現','点':'點','标':'標','栏':'欄','录':'錄','项':'項','单':'單','双':'雙','简':'簡','难':'難','稳':'穩','务':'務','奖':'獎','励':'勵','锁':'鎖','隐':'隱','藏':'藏','遗':'遺','迹':'跡','渊':'淵','岛':'島','风':'風','灵':'靈','恶':'惡','圣':'聖','红':'紅','蓝':'藍','绿':'綠','黄':'黃','银':'銀','饵':'餌','终':'終','极':'極','专':'專','独':'獨','闪':'閃','辉':'輝','规':'規','庆':'慶','诞':'誕','万':'萬','兑':'兌','码':'碼','领':'領','购':'購','壳':'殼','坛':'壇','馆':'館','档':'檔','废':'廢','试':'試','炼':'煉','谜':'謎','败':'敗','齐':'齊','缩':'縮','宽':'寬','达':'達','额':'額','轻':'輕','松':'鬆','荐':'薦','没':'沒','议':'議','资':'資','触':'觸','阶':'階','显':'顯','著':'著','彻':'徹','进':'進','总':'總','体':'體','对':'對','远':'遠','离':'離','断':'斷','伤':'傷','输':'輸','适':'適','确':'確','暂':'暫','扩':'擴','长':'長','短':'短','过':'過','还':'還','来':'來','动':'動','鱼':'魚','钓':'釣','钩':'鉤','韧':'韌','线':'線','强':'強','实':'實','验':'驗','属':'屬','减':'減','级':'級','图':'圖','鉴':'鑑','买':'買','卖':'賣','钱':'錢','经':'經','随':'隨','机':'機','择':'擇','该':'該'})
+ }
+ return [...s].map(ch=>_s2tMap[ch]||ch).join('')
+}
+const _enchTermZh=[
+ ['Forced Progress Speed','强制收线速度'],
+ ['True Progress Speed','真实收线速度'],
+ ['Progress Speed','收线速度'],
+ ['Progress speed','收线速度'],
+ ['Slash Frequency','斩击频率'],
+ ['slash frequency','斩击频率'],
+ ['Lure Speed','上钩速度'],
+ ['lure speed','上钩速度'],
+ ['Line Distance','抛线距离'],
+ ['Fish Weight','鱼获重量'],
+ ['Max Kg','承重上限'],
+ ['Max KG','承重上限'],
+ ['Resilience','韧性'],
+ ['resilience','韧性'],
+ ['Control','控制力'],
+ ['Luck','幸运值'],
+ ['XP gain','经验获取'],
+ ['C$ income','C$ 收益'],
+ ['Disturbance increase','干扰值'],
+ ['Disturbance','干扰值'],
+ ['Shiny/Sparkling fish','闪光/闪耀鱼'],
+ ['Shiny/Sparkling chances','闪光/闪耀概率'],
+ ['Shiny/Sparkling Bestiary completion','闪光/闪耀图鉴收集'],
+ ['Shiny fish','闪光鱼'],
+ ['Darkened fish','暗化鱼'],
+ ['Bestiary completion','图鉴收集'],
+ ['Rare Finds','稀有发现'],
+ ['Mutation baits','突变鱼饵'],
+ ['Exalted Relic chances','崇高遗物概率'],
+ ['Enchant Relic chances','附魔遗物概率'],
+ ['Perfect Catches','完美钓获'],
+ ['Mastery quests','精通任务'],
+ ['Mastery quest','精通任务'],
+ ['overall stats','综合属性'],
+]
+function _zhEnchRest(raw){
+ const s=String(raw||'').replace(/^\s*\+\s*/,'').trim()
+ if(!s||L===2)return s
+ const exact={
+  'for an additional slash passive ability and an increase to Disturbance, Progress Speed, and True Progress Speed.':'额外提供斩击被动，并提升干扰值、收线速度与真实收线速度。',
+  'to slow down fish movement, maximize the chance of catching a Shiny fish, and to increase Progress Speed and True Progress Speed.':'减缓鱼的移动，最大化钓到闪光鱼的概率，并提升收线速度与真实收线速度。',
+  'to drastically increase Lure Speed.':'大幅提升上钩速度。',
+  'to drastically increase lure speed.':'大幅提升上钩速度。',
+  'to maximize Lure Speed.':'最大化上钩速度。',
+  'to increase Lure Speed.':'提升上钩速度。',
+  'to increase Control, Max Kg, and Progress Speed.':'提升控制力、承重上限与收线速度。',
+  'to increase Control, Max KG and Progress Speed.':'提升控制力、承重上限与收线速度。',
+  'to increase Control, Progress Speed, and Max Kg.':'提升控制力、收线速度与承重上限。',
+  'to Control, Max Kg, and Progress Speed.':'提升控制力、承重上限与收线速度。',
+  'to gradually increase Lure Speed, Resilience, and Progress Speed.':'逐步提升上钩速度、韧性与收线速度。',
+  'to increase Lure Speed, Progress Speed and Resilience incrementally.':'逐步提升上钩速度、收线速度与韧性。',
+  'to increase Lure Speed, Luck, and Resilience.':'提升上钩速度、幸运值与韧性。',
+  'to increase Lure Speed, Resilience and Luck.':'提升上钩速度、韧性与幸运值。',
+  'to increase Lure Speed, Luck and Resilience.':'提升上钩速度、幸运值与韧性。',
+  'to maximize Fish Weight.':'最大化鱼获重量。',
+  'to drastically increase Fish Weight.':'大幅提升鱼获重量。',
+  'to increase Fish Weight.':'提升鱼获重量。',
+  'to increase Resilience and maximize C$ income.':'提升韧性并最大化 C$ 收益。',
+  'to increase Resilience and C$ income.':'提升韧性与 C$ 收益。',
+  'for a slash passive ability and an increase to Progress Speed.':'提供斩击被动，并提升收线速度。',
+  'for a slash passive ability and an increase to Progress Speed and Fish Weight.':'提供斩击被动，并提升收线速度与鱼获重量。',
+  'for a powerful slash passive ability.':'提供强力斩击被动。',
+  'for a powerful slash passive ability and to increase Fish Weight.':'提供强力斩击被动，并提升鱼获重量。',
+  'to increase Lure Speed, Luck, Resilience, and Progress Speed.':'提升上钩速度、幸运值、韧性与收线速度。',
+  'to increase Lure Speed, Luck, Resilience, and Progress Speed':'提升上钩速度、幸运值、韧性与收线速度。',
+  'to increase Luck, Resilience, Lure Speed, and Progress Speed.':'提升幸运值、韧性、上钩速度与收线速度。',
+  'to increase Control and Progress Speed.':'提升控制力与收线速度。',
+  'to drastically increase Luck and Progress Speed.':'大幅提升幸运值与收线速度。',
+  'to drastically increase Progress Speed and True Progress Speed.':'大幅提升收线速度与真实收线速度。',
+  'to drastically increase Progress Speed, and True Progress Speed.':'大幅提升收线速度与真实收线速度。',
+  'to synergize with the rod\'s passive.':'配合鱼竿自身被动效果。',
+  'to synergize with the rod\'s low resilience.':'弥补鱼竿韧性较低的缺点。',
+  'to maximize XP gain.':'最大化经验获取。',
+  'to maximize C$ income.':'最大化 C$ 收益。',
+  'to maximize Disturbance increase.':'最大化干扰值。',
+  'to maximize fish duplication.':'最大化复制渔获概率。',
+  'to maximize slash frequency.':'最大化斩击频率。',
+  'to maximize slash frequency and increase Progress Speed.':'最大化斩击频率并提升收线速度。',
+  'to increase Lure Speed and Progress Speed.':'提升上钩速度与收线速度。',
+  'to increase Lure Speed and Luck.':'提升上钩速度与幸运值。',
+  'to increase Control, Progress Speed, and Fish Weight.':'提升控制力、收线速度与鱼获重量。',
+  'to increase Control, Max Kg, Progress Speed, and Fish Weight.':'提升控制力、承重上限、收线速度与鱼获重量。',
+  'to increase Lure Speed, Luck, and C$ income.':'提升上钩速度、幸运值与 C$ 收益。',
+  'to drastically increase Control.':'大幅提升控制力。',
+  'to drastically increase Control':'大幅提升控制力。',
+  'to decrease Luck.':'降低幸运值。',
+  'to increase overall stats.':'全面提升综合属性。',
+  'to help with Bestiary completion.':'便于补齐图鉴收集。',
+  'to help with Shiny/Sparkling Bestiary completion.':'便于补齐闪光/闪耀图鉴。',
+  'to preserve Mutation baits.':'节省突变鱼饵消耗。',
+  'to maximize Fish Weight when paired with Mutation baits.':'搭配突变鱼饵时最大化鱼获重量。',
+  'for inf Max Kg and to be able to fish anywhere.':'获得无限承重，并可在任意水域垂钓。',
+  'for a chance to completely stop fish movement.':'有概率让鱼完全停止移动。',
+  'for a higher chance for Rare Finds.':'提高稀有发现的触发概率。',
+  'for easier Perfect Catches to complete Mastery quests.':'更容易完成完美钓获以推进精通任务。',
+  'for Perfect Catches to complete Mastery quests easier.':'更容易完美钓获以完成精通任务。',
+  'for higher Enchant Relic chances to complete the Mastery quest.':'提高附魔遗物获取率以完成精通任务。',
+  'for higher Exalted Relic chances to complete the rod\'s Mastery.':'提高崇高遗物获取率以完成鱼竿精通。',
+  'to catch Darkened fish easier if Mastery Enhancement is not unlocked.':'未解锁精通强化前，更容易钓到暗化鱼。',
+  'to earn even more buffs during Windy':'刮风天气期间可获得更多增益。',
+  'to increase progress speed and maximize rod\'s passive.':'提升收线速度并最大化鱼竿被动效果。',
+  'to increase Luck, Lure Speed, and Progress Speed during Windy weather.':'刮风天气下提升幸运值、上钩速度与收线速度。',
+  'to drastically decrease Control and synergize with the rod\'s passive.':'大幅降低控制力以触发并配合鱼竿被动。',
+  'to synergize with the rod\'s passive and drastically increase Progress Speed.':'配合鱼竿被动，并大幅提升收线速度。',
+  'to synergize with the rod\'s abilities and increase Progress Speed.':'配合鱼竿技能，并提升收线速度。',
+  'to synergize with the rod\'s low Resilience, adding slashes and Progress Speed.':'弥补韧性偏低的问题，补充斩击与收线速度。',
+  'to increase Line Distance, Progress Speed, and Resilience, while granting more Progress Speed from snapped reels.':'提升抛线距离、收线速度与韧性，并强化断线时的进度加成。',
+  'as a countermeasure for the unpredictable Resilience stat.':'用来稳定波动较大的韧性属性。',
+  'as a countermeasure for the unpredictable Control stat.':'用来稳定波动较大的控制力属性。',
+  'as a countermeasure for the unpredictable Progress Speed.':'用来稳定波动较大的收线速度。',
+ }
+ if(Object.hasOwn(exact,s))return L===1?exact[s]:_sc2tc(exact[s])
+ let out=s
+ out=out.replace(/^if Mastery Enhancement is unlocked,\s*/i,'解锁精通强化后，')
+ out=out.replace(/^if Rod Improvement is (\d+%) or higher,\s*/i,'鱼竿强化达到 $1 及以上时，')
+ out=out.replace(/\bduring Windy weather\b/gi,'（刮风天气时）')
+ out=out.replace(/for an additional slash passive ability,?\s*/gi,'额外提供斩击被动，')
+ out=out.replace(/for a slash passive ability,?\s*/gi,'提供斩击被动，')
+ out=out.replace(/for a chance to completely stop fish movement and (?:an increase to|to increase)\s*/gi,'有概率让鱼完全停止移动，并提升')
+ out=out.replace(/a chance to duplicate caught fish,?\s*(?:and\s*)?/gi,'有概率复制钓获的鱼，')
+ out=out.replace(/and a chance to completely stop fish movement/gi,'并有概率让鱼完全停止移动')
+ out=out.replace(/and slow the fish down/gi,'并减缓鱼的移动')
+ out=out.replace(/and to slow down fish movement/gi,'并减缓鱼的移动')
+ out=out.replace(/to slow (?:down )?(?:the )?fish movement,?\s*(?:and\s*)?(?:to\s*)?/gi,'减缓鱼的移动，')
+ out=out.replace(/and to be able to fish anywhere/gi,'并可在任意水域垂钓')
+ out=out.replace(/and synergize with the rod's passive/gi,'并配合鱼竿被动效果')
+ out=out.replace(/to synergize with the rod's (?:passive|abilities),?\s*/gi,'配合鱼竿效果，')
+ out=out.replace(/to maximize the chance of catching a Shiny fish,?\s*/gi,'最大化钓到闪光鱼的概率，')
+ out=out.replace(/to greatly increase the chance of catching a Shiny fish/gi,'大幅提高钓到闪光鱼的概率')
+ out=out.replace(/to drastically increase /gi,'大幅提升')
+ out=out.replace(/to gradually increase /gi,'逐步提升')
+ out=out.replace(/to increase the chances of catching a Shiny\/Sparkling fish/gi,'提高钓到闪光/闪耀鱼的概率')
+ out=out.replace(/to increase /gi,'提升')
+ out=out.replace(/and increase /gi,'并提升')
+ out=out.replace(/\bmaximize\b/gi,'最大化')
+ out=out.replace(/\bincrease\b/gi,'提升')
+ for(const [enK,zhV] of _enchTermZh)out=out.replaceAll(enK,zhV)
+ out=out.replace(/\s*,\s*and\s+/g,'与').replace(/\s+and\s+/g,'与').replace(/\s*,\s*/g,'、').replace(/,\s*$/,'').replace(/\.\s*$/,'。').replace(/。+/g,'。')
+ if(!/[。！？）]$/.test(out))out+='。'
+ return L===1?out:_sc2tc(out)
+}
+function _zhEnchNote(raw){
+ const s=String(raw||'').trim()
+ if(!s)return ''
+ if(L===2)return _linkEnchNote(s)
+ const T=x=>L===1?x:_sc2tc(x)
+ const exact={
+  '(To be added.)':'（待补充）',
+  '(To be added)':'（待补充）',
+  '(To be extended.)':'（待扩展）',
+  'The Gemstone Rod cannot be enchanted.':'宝石鱼竿无法附魔。',
+  'This rod cannot function without Control increasing enchantments or effects.':'没有增加控制力的附魔或效果时，这支鱼竿基本无法正常使用。',
+  "This rod's main purpose is seemingly non-existent, it is recommended to not waste any resource on this rod.":'这支鱼竿没有明显实用定位，不建议浪费附魔资源。',
+  "This rod's main purpose is to allow the player to catch and collect fish with High Progress Speed Penalty more efficiently, the best enchantments for this are:":'这支鱼竿主要用于更高效地钓取带有高进度减速惩罚的鱼类，最佳附魔推荐如下：',
+  'It is recommended to enchant the Bat Whisperer Rod. Its best enchantments are:':'建议给蝠语者鱼竿附魔，最佳推荐如下：',
+  "This rod's main purpose is for allowing the player to catch and collect Shiny/Sparkling fish more efficiently, the best enchantments for this are:":'这支鱼竿主要用于更高效地钓取闪光/闪耀鱼类，最佳附魔推荐如下：',
+  "This rod's main purpose is for allowing the player to catch and collect Friend Fish, the best enchantments for this are:":'这支鱼竿主要用于钓取好友鱼（Friend Fish），最佳附魔推荐如下：',
+  "This rod's main purpose is for grinding C$ during Winter Night as it is not as effective in any other condition, the best enchantments for this are:":'这支鱼竿主要适合在冬季夜晚刷钱（其他时段效率较低），最佳附魔推荐如下：',
+  "This rod's main purpose is for allowing the player to catch and collect Crates more efficiently, the best enchantments for this are:":'这支鱼竿主要用于更高效地钓取各类箱子，最佳附魔推荐如下：',
+  "This rod's main purpose is for allowing the player to have an easier time catching the Scylla, the best enchantments for this are:":'这支鱼竿主要用于降低钓取斯库拉（Scylla）的难度，最佳附魔推荐如下：',
+  "This rod's main purpose is for allowing the player to catch and collect non-limited Baits, the best enchantments for this are:":'这支鱼竿主要用于更高效地收集非常驻/非限定鱼饵，最佳附魔推荐如下：',
+  "This rod's main purpose is for allowing the player to catch fish in Brine Pool/Roslit Volcano. It is not efficient for anything else, the best Enchantments for this rod are:":'这支鱼竿主要用于在卤水池与罗斯利特火山垂钓（其他场景效率较低），最佳附魔推荐如下：',
+  "This fishing rod's main focus is the unique reeling minigame and the high chance for catching Shiny fish, the most suitable enchantments are:":'这支鱼竿的特色在于独特的收线小游戏与高闪光鱼概率，最合适的附魔推荐如下：',
+  "This rod's main purpose is for allowing the player to catch and collect Treasure Map more efficiently, the best enchantments for this are:":'这支鱼竿主要用于更高效地钓取藏宝图，最佳附魔推荐如下：',
+ }
+ if(Object.hasOwn(exact,s))return escapeText(T(exact[s]))
+ const m=s.match(/^(.+?)\s+if\s+(.+?)\s+is\s+(?:not available|unavailable)\.?$/i)
+ if(m){
+  const alt=m[1].split(/\s*,\s*|\s+(?:or|and)\s+/).map(x=>x.trim()).filter(Boolean)
+  const sep=m[1].includes(' and ')?T(' 与 '):T(' 或 ')
+  const rel=m[2].trim()
+  const relMap={'Exalted Relic':'崇高遗物（Exalted Relic）','Twisted Relic':'扭曲遗物（Twisted Relic）','Empyrean Relic':'天穹遗物（Empyrean Relic）','Sovereign Relic':'君主遗物（Sovereign Relic）','Song of the Deep':'深海之歌（Song of the Deep）'}
+  const relHtml=Object.hasOwn(relMap,rel)
+   ?(Object.hasOwn(ENCH_COLORS,rel)&&rel.endsWith('Relic')
+    ?'<button type="button" class="howLink" data-anchor="13|'+escapeText(rel)+'">'+styledTerm(rel,T(relMap[rel]))+'</button>'
+    :(Object.hasOwn(ENCH_COLORS,rel)?'<button type="button" class="howLink" data-jump="15|'+escapeText(rel)+'">'+styledTerm(rel,T(relMap[rel]))+'</button>':'<b>'+escapeText(T(relMap[rel]))+'</b>'))
+   :_linkEnchNote(rel)
+  return T('如果没有 ')+relHtml+T('，可改用 ')+alt.map(x=>_enchChip(x)).join(sep)+T('。')
+ }
+ return _linkEnchNote(s)
+}
+function _zhCbSubj(raw){
+ const s=String(raw||'').trim()
+ if(!s)return ''
+ const mapCb={
+  'After the first two perfect catches, The Cinderstring':'前 2 次完美钓获后，灰烬之弦',
+  'After an additional two perfect catches, The Cinderstring':'再完成 2 次完美钓获后，灰烬之弦',
+  "While catching a Greedy fish, the Dead Man's Rod":'钓取贪婪鱼时，亡者之竿',
+  'At minimum bar size, The Castbound':'控制条缩到最窄时，抛竿之约',
+  'During an Eclipse, the Fang of the Eclipse':'日食期间，日蚀之牙',
+  'Before the third slash, the Fabulous Rod':'第 3 次斩击前，华丽鱼竿',
+  'After the third slash, the Fabulous Rod':'第 3 次斩击后，华丽鱼竿',
+  'At 15 Bats, Fangsplitter':'累计 15 只蝙蝠时，裂牙者',
+  'The nilCaster':'虚空施法者（nilCaster）',
+  'When the Perfect Catch ability is maxed out, the Onirifalx':'完美钓获能力叠满时，梦境镰刀',
+  'When the Starcaller Cry passive is active, the Olympian Godbreaker':'星唤咆哮被动激活时，奥林匹斯破神者',
+  'Before a maxed-out perfect catch, the Ruinous Oath':'完美钓获叠满前，毁灭誓言',
+  'After a maxed-out perfect catch, the Ruinous Oath':'完美钓获叠满后，毁灭誓言',
+  'During the bossfight minigame, the Silly Fun Happy Rod':'首领战小游戏期间，傻乐开心竿',
+  'When the Autumn Spirit is max level, the Spirit of the Forest':'秋之灵满级时，森林之灵',
+  'With the Unbreakable or Spooky Enchant, the Tryhard Rod':'搭配 Unbreakable 或 Spooky 附魔时，硬核鱼竿',
+  'With the Controlled Enchant, the Tryhard Rod':'搭配 Controlled 附魔时，硬核鱼竿',
+  'With the Herculean Enchant, the Tryhard Rod':'搭配 Herculean 附魔时，硬核鱼竿',
+  'With Magnitude Might Enchant, the Tryhard Rod':'搭配 Magnitude Might 附魔时，硬核鱼竿',
+  'During the Day, The Wingripper':'白天期间，撕翼者',
+  'During the Night, The Wingripper':'夜晚期间，撕翼者',
+  'During the Day, The Wingkeeper':'白天期间，翼守护者',
+  'During the Night, The Wingkeeper':'夜晚期间，翼守护者',
+  'The xorcist':'驱魔师（xorcist）',
+ }
+ const tx=mapCb[s]
+ if(!tx)return _linkEnchText(s)
+ return _linkEnchText(L===1?tx:_sc2tc(tx))
+}
+function _zhWikiHint(raw){
+ const s=String(raw||'').trim()
+ if(!s)return ''
+ if(L===2)return s
+ const T=x=>L===1?x:_sc2tc(x)
+ const locZh=w=>tr(String(w||'').replace(/^the /i,'').trim())
+ const exact={
+  "Every Fischer's starting point.":'每位钓手的起点。',
+  'A series of bricks...':'一串神秘的砖块……',
+  'BOULDER BOULDER BOULDER.':'巨石，巨石，还是巨石。',
+  'Somewhere, a very hungry content creator is blocking a door.':'某个地方，有位饿坏了的创作者正堵在门前。',
+  'A secret of the Dead Mans Tale.':'隐藏在《亡者传说》中的秘密。',
+  'A Labyrinth.':'一座迷宫。',
+  '"A late reward from Dr. Vane."':'“来自韦恩博士迟到的奖励。”',
+  'Freely given upon entering the Second Sea.':'进入第二海时免费赠送。',
+  'Rarely obtained from Sunken Chests.':'小概率从沉没宝箱中获得。',
+  'Rarely obtained from Treasure Chests.':'小概率从藏宝盒中获得。',
+  'Obtainable from a code.':'通过兑换码获得。',
+  'Obtainable from AFK Mine rewards.':'通过挂机矿洞奖励获得。',
+  'Obtainable from the Underground Music Venue.':'在地下音乐厅获取。',
+  'Obtained from the Underground Music Venue.':'在地下音乐厅获取。',
+  'Obtained from the Black Market.':'在黑市获取。',
+  'Obtained at The Laboratory.':'在实验室获取。',
+  'Purchased from the Rod Dealer.':'向鱼竿商人购买。',
+  'Obtained from Fisch Toy Codes.':'通过 Fisch 周边玩具兑换码获得。',
+  'Obtained from Starter Pack.':'通过新手礼包获得。',
+  'Obtainable from Winter Bundle.':'通过冬季礼包获得。',
+  'Obtained from XMAS Pack.':'通过圣诞礼包获得。',
+  'Obtained from XMAS Pack (II).':'通过圣诞礼包（II）获得。',
+  'Walmart Event purchase exclusive.':'沃尔玛联名活动限定购买。',
+  'Purchasable after completing the Ice Puzzle.':'完成冰块谜题后可购买。',
+  'Purchasable after flipping all frozen levers.':'拉下所有冰封拉杆后可购买。',
+  'Purchasable after returning all crystals to the peak.':'将所有水晶归还至山顶后可购买。',
+  'Purchasable after an absurd amount of explosion related deaths.':'因爆炸死亡离谱次数后解锁购买。',
+  'Purchasable near the heights of the Brine Pool; a very difficult reach.':'在卤水池高处购买（位置非常刁钻）。',
+  'Purchasable at a small pocket nearby the Desolate Deep.':'在荒凉深渊附近的小凹洞处购买。',
+  'Purchasable at a hidden mineshaft during Rainbow weather.':'彩虹天气期间在隐藏矿井中购买。',
+  'Purchasable below a tree after perfectly catching 5 fish at Night.':'夜晚完美钓获 5 条鱼后，在树下购买。',
+  'Purchasable from the Daily Shopkeeper or randomly around the sea.':'可在每日商店购买，或在海上随机出现。',
+  'Purchasable somewhere near a hidden cave of the Desolate Deep; hidden behind a mysterious locked door.':'在荒凉深渊某处隐藏洞穴的神秘锁门后购买。',
+  'Purchasable somewhere near the underwater cave of Tidefall; a part of Thalassar\'s Secret.':'在潮落海域水下洞穴附近购买（萨拉萨秘密的一部分）。',
+  'Obtained from offering Wisps and navigating the Underworld\'s hidden path.':'献祭鬼火并穿越冥界隐藏道路后获得。',
+  'Obtained by offering Wisps and navigating the Underworld\'s hidden path.':'献祭鬼火并穿越冥界隐藏道路后获得。',
+  'Obtainable from a maze hidden within The Depths.':'在深渊隐藏的迷宫中获得。',
+  'Obtained by completing the entire Fisch Bestiary and Rod Journal':'集齐全部 Fisch 鱼类图鉴与鱼竿图鉴后获得。',
+  'Obtained by completing the Zeus layer of the Wrath of Olympus.':'通关奥林匹斯之怒的宙斯层后获得。',
+  'Obtained from the Bunny NPC after collecting all eggs.':'集齐所有彩蛋后向兔子 NPC 领取。',
+  'Obtained by solving Apollo\'s instrument puzzle and completing a Solar Eclipse trial.':'解开阿波罗乐器谜题并完成日食试炼后获得。',
+  'Obtained by purchasing it at The Crew House.':'在船队小屋购买获得。',
+  'Obtained through offerings during a Storm Flood.':'在风暴洪水期间通过献祭获得。',
+  'Obtainable from Day 5 of the Fischmas 3 Advent Calendar.':'在钓鱼圣诞节 3 倒数日历第 5 天领取。',
+  'Rewarded by Santa for saving Fischmas and catching the Hollyfrost Serpent.':'拯救钓鱼圣诞节并钓获冬青霜蛇后由圣诞老人奖励。',
+  'Rewarded for enjoying the milk and cookies left out while delivering presents down chimneys.':'从烟囱派送礼物并享用牛奶曲奇后获得奖励。',
+  'A final reward from the Vesper of the Deep.':'深海晚祷活动的最终奖励。',
+  'Reap from a seed blessed by a Flower Guardian.':'由花之守护者祝福的种子培育收获。',
+  'Crafted from what Abaia leaves behind.':'使用阿拜亚留下的材料制作。',
+  'Crafted from materials dropped by the Monstrous Cusk, in addition to other materials.':'使用巨型鼬鱼掉落的材料及其他素材制作。',
+  'Crafted from various Titanium parts at Ancient Archives.':'在古代档案馆使用多种钛金部件制作。',
+  'Obtainable by collecting a series of relics and returning them to a hidden area under Mushgrove Swamp.':'收集一系列遗物并带回蘑菇沼泽地下的隐藏区域获得。',
+  'Obtainable from the guide':'向向导获取。',
+  'Obtainable from RoRed.':'向 RoRed 获取。',
+  'Forged by Forgemaster Torin at Skycrest.':'由天冠岛的锻造大师托林打造。',
+  'Craftable at Level 25 at the Ancient Archives using an anchor and some scraps.':'达到 25 级后，在古代档案馆用锚与废料制作。',
+  'Craftable at the Ancient Archives at Level 1000 using parts mostly found in chests.':'达到 1000 级后，在古代档案馆用主要从宝箱获得的部件制作。',
+  'Purchasable for 20,000 Peppermints after rebuilding the Gingerbread Bridge in Gingerbread Town.':'重建姜饼镇的姜饼桥后，可用 20,000 薄荷糖购买。',
+  'Purchasable at Calm Zone after completing the Veil of the Forsaken bestiary and reaching Level 250.':'完成遗忘之幕图鉴并达到 250 级后，可在平静地带购买。',
+  'Obtained by getting 10 of 23 eggs during the Egg Hunt.':'彩蛋狩猎活动期间收集 23 枚彩蛋中的 10 枚即可获得。',
+  'Purchasable during the Snowstorm admin event.':'暴风雪管理员活动期间可购买。',
+  'Craftable at Level 350 after catching the beasts of the temple.':'达到 350 级并捕获神庙巨兽后可制作。',
+  'Craftable at Level 150 at the Ancient Archives using flowers obtained from the Living Garden.':'达到 150 级后，在古代档案馆用生机花园的花朵制作。',
+  'Rewarded by Fruit Lover Frank at Skycrest.':'由天冠岛的水果爱好者弗兰克赠送。',
+  'Purchasable from the Travelling Merchant.':'向流浪商人购买。',
+  'Purchasable inside the Whale Interior.':'在鲸鱼体内购买。',
+  "Craftable at Level 50 after fulfilling Tessael's request.":'达到 50 级并完成泰萨尔的请求后可制作。',
+  'Purchasable within the Volcanic Depths after completing the bestiary and reaching Level 500.':'完成图鉴并达到 500 级后，可在火山深处购买。',
+  'Obtained from Liberty Larry during 4th of July.':'美国独立日活动期间向自由拉里获取。',
+  "Purchasable for 10,000 Peppermints after uncovering a secret in Santa's Factory.":'发现圣诞工厂里的秘密后，可用 10,000 薄荷糖购买。',
+  'Purchasable for 12,000 Peppermints at the Tinsel Timberlands during Northstar Borealis.':'北极星极光期间，可在彩饰林地用 12,000 薄荷糖购买。',
+  'Purchasable at the Crimson Cavern after completing the shiny sparkling bestiary and reaching Level 750.':'完成闪光/闪耀图鉴并达到 750 级后，可在绯红洞穴购买。',
+  'Craftable at Level 1000 at the Ancient Archives using essences and a core earned from the Magical Diver.':'达到 1000 级后，在古代档案馆用魔法潜水员给予的精华与核心制作。',
+  'Purchasable for 2,500 Peppermints at the North Pole after completing 3 Snowman quests.':'完成 3 个雪人任务后，可在北极用 2,500 薄荷糖购买。',
+  'Craftable at Level 90 after completing the rising toxic water puzzle in the forgotten temple.':'达到 90 级并完成遗忘神庙的毒水上涨谜题后可制作。',
+  'Craftable at Level 70 after completing the vine puzzle in the forgotten temple.':'达到 70 级并完成遗忘神庙的藤蔓谜题后可制作。',
+  'Craftable using a key part found in Tidefall at the Ancient Archives at Level 200.':'达到 200 级后，用潮落海域找到的关键部件在古代档案馆制作。',
+  'Purchasable at a hidden location after completing every bestiary below the Lost Jungle and reaching Level 1000.':'完成失落丛林以下所有图鉴并达到 1000 级后，在隐藏地点购买。',
+  'Craftable at Level 150 at the Ancient Archives using parts obtained from the Toxic Grove.':'达到 150 级后，在古代档案馆用剧毒林地获得的部件制作。',
+  'Crafted at Ancient Archives after helping the Frost-Born Smith.':'帮助霜生铁匠后，在古代档案馆制作。',
+  'Crafted after helping Yorick, from the Nevermoor Cloak, Skull of Nevermoor and FrostFormed Spinal-cord.':'协助 Yorick 后，用永夜斗篷、永夜头骨与霜铸脊椎制作。',
+  'Rewarded by Sno on Snowcap Island for completing the Fallen Divinity questline.':'完成雪冠岛上 Sno 的堕落神性任务线后获得。',
+  "Purchasable for 6,000 Peppermints at the Lamplighter's Cottage after discovering every fish in Merrylight Meadow.":'发现欢灯草甸所有鱼类后，可在点灯人小屋用 6,000 薄荷糖购买。',
+  '???':'？？？',
+ }
+ if(Object.hasOwn(exact,s))return T(exact[s])
+ let m
+ if((m=s.match(/^Obtain(?:ed|able) from reaching Level ([\d,]+)\.?$/i)))return T('达到 '+m[1]+' 级后获得。')
+ if((m=s.match(/^Obtainable during (.+?)\.?$/i)))return T('在 '+locZh(m[1])+' 活动期间获取。')
+ if((m=s.match(/^Obtained from (.+?)\.?$/i))||((m=s.match(/^Obtainable from (.+?)\.?$/i))))return T('从 '+locZh(m[1])+' 处获得。')
+ if((m=s.match(/^Purchasable for ([\d,]+) (\w+) at (?:the )?(.+?) after (.+?)\.?$/i)))return T(m[4]+'后，可在 '+locZh(m[3])+' 以 '+m[1]+' '+tr(m[2])+' 购买。')
+ if((m=s.match(/^Purchasable for ([\d,]+) (\w+) at (?:the )?(.+?)\.?$/i)))return T('可在 '+locZh(m[3])+' 以 '+m[1]+' '+tr(m[2])+' 购买。')
+ if((m=s.match(/^Purchasable at (?:the )?(.+?) after completing (\d+%) of the bestiary\.?$/i)))return T('完成 '+m[2]+' 区域图鉴后，可在 '+locZh(m[1])+' 购买。')
+ if((m=s.match(/^Purchasable at (?:the )?(.+?) after completing the bestiary and reaching Level ([\d,]+)\.?$/i)))return T('完成该区图鉴且达到 '+m[2]+' 级后，可在 '+locZh(m[1])+' 购买。')
+ if((m=s.match(/^Purchasable at (?:the )?(.+?) after completing the bestiary\.?$/i)))return T('完成该区图鉴后，可在 '+locZh(m[1])+' 购买。')
+ if((m=s.match(/^Purchasable at (?:the )?(.+?) after reaching Level ([\d,]+)\s*\.?$/i)))return T('达到 '+m[2]+' 级后，可在 '+locZh(m[1])+' 购买。')
+ if((m=s.match(/^Purchasable at (?:the )?(.+?) during (?:an? )?(.+?)\.?$/i)))return T(locZh(m[2])+' 期间，可在 '+locZh(m[1])+' 购买。')
+ if((m=s.match(/^Purchasable at (?:the )?(.+?)\.?$/i)))return T('可在 '+locZh(m[1])+' 购买。')
+ if((m=s.match(/^Purchasable from (.+?) at (.+?)\.?$/i)))return T('可在 '+locZh(m[2])+' 向 '+locZh(m[1])+' 购买。')
+ if((m=s.match(/^Purchasable at Level ([\d,]+) within (?:the )?(.+?) during (.+?) weather\.?$/i)))return T('达到 '+m[1]+' 级后，在 '+locZh(m[3])+' 天气期间于 '+locZh(m[2])+' 购买。')
+ if((m=s.match(/^Craftable at (?:the )?(.+?) at Level ([\d,]+)\.?$/i)))return T('达到 '+m[2]+' 级后，在 '+locZh(m[1])+' 制作。')
+ if((m=s.match(/^Craftable at Level ([\d,]+) at (?:the )?(.+?)\.?$/i)))return T('达到 '+m[1]+' 级后，在 '+locZh(m[2])+' 制作。')
+ if((m=s.match(/^Craftable at Level ([\d,]+) after (.+?)\.?$/i)))return T('达到 '+m[1]+' 级且 '+m[2]+' 后可制作。')
+ if((m=s.match(/^Crafted at (.+?) using ingredients from (?:the )?(.+?)\.?$/i)))return T('在 '+locZh(m[1])+' 使用来自 '+locZh(m[2])+' 的材料制作。')
+ if((m=s.match(/^Obtained by harnessing the power of a (.+?)\.?$/i)))return T('通过凝聚 '+locZh(m[1])+' 的力量获得。')
+ return s
+}
 function renderWikiEnch(rows){
  if(!Array.isArray(rows)||!rows.length)return ''
  const grpTitle={
@@ -3384,11 +5422,55 @@ function renderWikiEnch(rows){
   for(const [,names,rest,note] of list){
    const combo=String(names||'').split('+').map(x=>_enchChip(x)).filter(Boolean).join(' + ')
    const desc=String(rest||'').replace(/^\s*\+\s*/,'').trim()
-   html+='<li>'+combo+(desc?' '+escapeText(desc):'')+(note?'<br><small class="rodMuted">'+_linkEnchNote(note)+'</small>':'')+'</li>'
+   html+='<li>'+combo+(desc?' '+escapeText(L===2?desc:_zhEnchRest(desc)):'')+(note?'<br><small class="rodMuted">'+_zhEnchNote(note)+'</small>':'')+'</li>'
   }
   html+='</ul>'
  }
  return html
+}
+
+let _rlRx=null,_rlMap=null
+function _initRodLinks(){
+ if(_rlRx)return
+ const skip=new Set(['part','蛹','零件'])
+ _rlMap=new Map()
+ const keys=[]
+ for(let i=0;i<data.length;i++){
+  if(!rod(i))continue
+  const en=data[i][0],tc=data[i][1]||'',sc=simp(tc)
+  const add=s=>{
+   const t=String(s||'').trim();if(!t||t.length<2)return
+   const low=t.toLowerCase()
+   if(skip.has(low))return
+   if(!/[A-Za-z]/.test(t)&&t.length<3)return
+   if(/[A-Za-z]/.test(t)&&t.length<4)return
+   if(!_rlMap.has(low)){_rlMap.set(low,i);keys.push(t)}
+  }
+  add(en);add(tc);add(sc)
+ }
+ keys.sort((a,b)=>b.length-a.length)
+ const esc=s=>s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&').replace(/'/g,"['’]")
+ const pat=keys.map(k=>/[A-Za-z]/.test(k[0])?`(?<![A-Za-z0-9_])${esc(k)}(?![A-Za-z0-9_])`:esc(k)).join('|')
+ _rlRx=new RegExp('('+pat+')','gi')
+}
+function _linkRodRefs(raw,selfEn){
+ if(!raw)return ''
+ const E=escapeText,s=String(raw)
+ _initRodLinks()
+ const selfLow=String(selfEn||'').toLowerCase()
+ const out=[]
+ let last=0
+ _rlRx.lastIndex=0
+ let m
+ while((m=_rlRx.exec(s))){
+  const txt=m[1],key=txt.replace(/’/g,"'").toLowerCase(),ri=_rlMap.get(key)
+  if(ri===undefined||data[ri][0].toLowerCase()===selfLow)continue
+  out.push(E(s.slice(last,m.index)))
+  out.push('<button type="button" class="howLink rodInlineRef" data-data="'+ri+'">'+E(txt)+'</button>')
+  last=m.index+txt.length
+ }
+ out.push(E(s.slice(last)))
+ return out.join('')
 }
 
 function drawRodEntry(i){
@@ -3406,27 +5488,34 @@ function drawRodEntry(i){
   const pNum=Number(pct),dNum=Number(cv),dStr=isNaN(dNum)?'':((dNum>=0?'+':'')+Math.round(dNum*100)+'%')
   const lbEn=subj?_linkEnchText(subj)+' has <b>'+E(String(cv))+'</b> control ('+E(dStr)+'), resulting in a bar <b>'+E(String(pNum))+'%</b> of the reeling minigame:'
    :E(title)+' has <b>'+E(String(cv))+'</b> control ('+E(dStr)+'), resulting in a bar <b>'+E(String(pNum))+'%</b>:'
-  const lbZh=subj?_linkEnchText(subj)+'：'+ui('控制值 ','控制值 ','')+'<b>'+E(String(cv))+'</b>（'+E(dStr)+'）→ '+ui('控制條寬度 ','控制条宽度 ','')+'<b>'+E(String(pNum))+'%</b>：'
+  const lbZh=subj?_zhCbSubj(subj)+'：'+ui('控制值 ','控制值 ','')+'<b>'+E(String(cv))+'</b>（'+E(dStr)+'）→ '+ui('控制條寬度 ','控制条宽度 ','')+'<b>'+E(String(pNum))+'%</b>：'
    :E(title)+' '+ui('擁有 ','拥有 ','')+'<b>'+E(String(cv))+'</b> '+ui('控制值（','控制值（','')+E(dStr)+ui('），在收線小遊戲中控制條寬度佔總長度的 ','），在收线小游戏中控制条宽度占总长度的 ','')+'<b>'+E(String(pNum))+'%</b>：'
   const tx=pNum<=10?[pNum+'%',pNum+'%',pNum+'%']:[pNum+'% 宽度',pNum+'% 寬度',pNum+'% Width']
   return {pct:pNum,label:[lbZh,lbZh,lbEn],text:tx}
  }):undefined
+ const wZh=(typeof ROD_WIKI_ZH!=='undefined'&&ROD_WIKI_ZH[enName])||null
+ const wQ=w?.q?[wZh?.q||w.q,wZh?.q?_sc2tc(wZh.q):w.q,w.q]:undefined
+ const wO=w?.o?[wZh?.o||w.o,wZh?.o?_sc2tc(wZh.o):w.o,w.o]:undefined
+ const wG=w?.g?.length?w.g.map((x,k)=>{const zs=wZh?.g?.[k]||x;return [_linkRodRefs(zs,enName),_linkRodRefs(wZh?.g?.[k]?_sc2tc(zs):x,enName),_linkRodRefs(x,enName)]}):undefined
+ const wT=w?.t?.length?w.t.map((x,k)=>{const zs=wZh?.t?.[k]||x;return [_linkRodRefs(zs,enName),_linkRodRefs(wZh?.t?.[k]?_sc2tc(zs):x,enName),_linkRodRefs(x,enName)]}):undefined
  const wEnchHtml=w?.e?.[1]?.length?renderWikiEnch(w.e[1]):''
+ const wHintZh=w?.h?_zhWikiHint(w.h):''
  const ex=(rawEx||w)?{
   ...(rawEx||{}),
   line:rawEx?.line||w?.l||'',
   colors:rawEx?.colors||wColors,
   accent:rawEx?.accent||wMenu?.[0]||'',
   visuals:rawEx?.visuals||(w?.v?{eff:w.v[0],anim:w.v[1],abil:w.v[2],ui:w.v[3]}:undefined),
-  quote:rawEx?.quote||(w?.q?[w.q,w.q,w.q]:undefined),
-  overview:rawEx?.overview||(w?.o?[w.o,w.o,w.o]:undefined),
-  hint:rawEx?.hint||(w?.h?[w.h,w.h,w.h]:undefined),
+  quote:rawEx?.quote||wQ,
+  overview:rawEx?.overview||wO,
+  hint:rawEx?.hint||(w?.h?[wHintZh,wHintZh,w.h]:undefined),
   ctrlBars:rawEx?.ctrlBars||wCtrlBars,
   enchVer:rawEx?.enchVer||w?.e?.[0]||'',
+  enchNoteRaw:rawEx?.enchNote?null:(w?.e?.[2]||''),
   enchNote:rawEx?.enchNote||(w?.e?.[2]?[w.e[2],w.e[2],w.e[2]]:undefined),
   enchHtml:rawEx?.enchHtml||(wEnchHtml?[wEnchHtml,wEnchHtml,wEnchHtml]:undefined),
-  gameplayNotes:rawEx?.gameplayNotes||(w?.g?.length?w.g.map(x=>{const h=E(x);return [h,h,h]}):undefined),
-  trivia:rawEx?.trivia||(w?.t?.length?w.t.map(x=>{const h=E(x);return [h,h,h]}):undefined)
+  gameplayNotes:rawEx?.gameplayNotes||wG,
+  trivia:rawEx?.trivia||wT
  }:null
  const li=L===2?2:L===0?1:0
  const rawSrc=r[2]||''
@@ -3492,7 +5581,7 @@ function drawRodEntry(i){
   const capTxt=r[7]==='infkg'?ui('無限承重，可無限制釣起遊戲中任何重量的魚類。','无限承重，可无限制钓起游戏中任何重量的鱼类。','Infinite weight capacity allows catching any fish without restriction.'):ui('最大承重為 ','最大承重为 ','Maximum weight capacity is ')+readable(i,r[7],5)+'。'
   return E(title)+' '+ui('是一支透過 ','是一支通过 ','is a Fishing Rod obtained via ')+E(L===2?(srcCore||rawSrc):tr(srcCore||rawSrc))+' '+ui('取得的魚竿，具備 ','获取的鱼竿，具备 ','featuring ')+parts.join(L===2?', ':'、')+'。'+capTxt+(obtOk?'':ui(' 本版資料顯示目前已經絕版。',' 本版资料显示目前已绝版。',' Currently unobtainable.'))
  }
- const ovParas=ex?.overview?String(ex.overview[li]||'').split('\n').map(p=>p.trim()).filter(Boolean).map(p=>'<p class="rodP" data-keep="1">'+E(p)+'</p>').join(''):'<p class="rodP" data-keep="1">'+autoOv()+'</p>'
+ const ovParas=ex?.overview?String(ex.overview[li]||'').split('\n').map(p=>p.trim()).filter(Boolean).map(p=>'<p class="rodP" data-keep="1">'+_linkRodRefs(p,enName)+'</p>').join(''):'<p class="rodP" data-keep="1">'+autoOv()+'</p>'
  const ovHtml='<h2 id="rod-ov">'+ui('概覽','概览','Overview')+'</h2>'+
   (ex?.quote?'<blockquote class="rodQuote" data-keep="1">'+E(ex.quote[li])+'</blockquote>':'')+
   ovParas
@@ -3544,7 +5633,7 @@ function drawRodEntry(i){
  }
  const enchHtml='<h2 id="rod-en">'+ui('推薦附魔','推荐附魔','Enchanting')+'</h2>'+
   '<div class="rodWarn">'+(L===2?'This section contains subjective information'+(ex?.enchVer?' that was last updated for Version '+E(ex.enchVer):'')+'.':ui('本區包含主觀推薦資訊','本区包含主观推荐信息','')+(ex?.enchVer?'（'+ui('最後更新至版本 ','最后更新至版本 ','')+E(ex.enchVer)+'）':'')+'。')+'</div>'+
-  (ex?.enchNote?'<p class="rodP" data-keep="1"><b>'+E(ex.enchNote[li])+'</b></p>':'')+
+  (ex?.enchNoteRaw?'<p class="rodP" data-keep="1"><b>'+_zhEnchNote(ex.enchNoteRaw)+'</b></p>':(ex?.enchNote?'<p class="rodP" data-keep="1"><b>'+E(ex.enchNote[li])+'</b></p>':''))+
   '<div class="rodBox rodGrid"><div class="rodBoxHdr">'+ui('推薦附魔方案','推荐附魔方案','Recommended Enchantments')+'</div><div class="rodBoxBody" data-keep="1">'+(ex?.enchHtml?ex.enchHtml[li]:autoEnch())+'</div></div>'
  const gnHtml=ex?.gameplayNotes?'<h2 id="rod-gn">'+ui('玩法說明','玩法说明','Gameplay Notes')+'</h2><ul class="rodNotes" data-keep="1">'+ex.gameplayNotes.map(x=>'<li>'+x[li]+'</li>').join('')+'</ul>':''
  const trHtml=ex?.trivia?'<h2 id="rod-tr">'+ui('趣聞','趣闻','Trivia')+'</h2><ul class="rodNotes" data-keep="1">'+ex.trivia.map(x=>'<li>'+x[li]+'</li>').join('')+'</ul>':''
@@ -3906,7 +5995,7 @@ function drawFishEntry(i){
  const id=det[0],src=id>=0?'img/'+id+'.webp':'catch/'+i+'.webp'
  document.getElementById('mutCategories')?.remove()
  $('#right').insertAdjacentHTML('afterbegin','<div class="panel" id="mutCategories"><b>'+ui('分類','分类','Categories')+'</b><button onclick="reset(0)">'+E(heading)+'</button>'+(hasLoc?'<button type="button" data-jump="7|'+E(loc)+'">'+ico('map-pin')+E(L===2?loc:tr(loc))+'</button>':'')+(baitRaw&&!['—','None','Any'].includes(baitRaw)?'<button type="button" data-jump="2|'+E(baitRaw.split(/,\s*/)[0])+'">'+ico('worm')+E(L===2?baitRaw.split(/,\s*/)[0]:tr(baitRaw.split(/,\s*/)[0]))+'</button>':'')+external(url,ui('查看原頁','查看原页','Source'))+'</div>')
- view.innerHTML='<div class="mutTop"><button onclick="closeMutation()">← '+ui('返回','返回','Back')+'</button><button onclick="reset(0)">'+E(heading)+'</button><button onclick="fav('+i+');drawEntry()">'+(saved.has(i)?'★ '+t(67):'☆ '+t(66))+'</button><span></span><button onclick="openDataEntry('+prevI+',null,false)">‹ '+ui('上一個','上一个','Prev')+'</button><button onclick="openDataEntry('+nextI+',null,false)">'+ui('下一個','下一个','Next')+' ›</button></div>'+
+ view.innerHTML='<div class="mutTop"><button onclick="closeMutation()">← '+ui('返回','返回','Back')+'</button><button onclick="reset(0)">'+E(heading)+'</button><button onclick="fav('+i+');drawEntry()">'+(saved.has(i)?'★ '+t(67):'☆ '+t(66))+'</button><button type="button" onclick="openFishCalc('+E(JSON.stringify(enName))+')">'+ico('badge-check')+ui('估算售價','估算售价','Value Calc')+'</button><span></span><button onclick="openDataEntry('+prevI+',null,false)">‹ '+ui('上一個','上一个','Prev')+'</button><button onclick="openDataEntry('+nextI+',null,false)">'+ui('下一個','下一个','Next')+' ›</button></div>'+
  '<h1 tabindex="-1">'+E(title)+'</h1><div class="mutLinks"><strong>'+ui('條目','条目','Page')+'</strong>'+external(url.replace('/wiki/','/wiki/Talk:'),ui('討論','讨论','Discussion'))+'<span></span>'+external(url,ui('查看原文','查看原文','Source'))+external(url+'?action=history',ui('編輯記錄','编辑记录','History'))+'</div>'+
  '<div class="mutNote">'+leadHtml+'</div><div class="mutLayout"><div class="mutAside rodAside fishAside"><h3>'+E(title)+'</h3><img class="mutPic rodPic" src="'+E(src)+'" alt="'+E(title)+'"><small>'+E(title)+' '+ui('外觀圖','外观图','preview')+'</small>'+
  '<div class="ibGrp"><h4>'+ui('基本資訊','基本信息','Information')+'</h4><dl>'+infoRows+'</dl></div>'+
@@ -4336,11 +6425,13 @@ function verLinkify(raw){
  _initVerLk()
  const E=escapeText,s=String(raw||'')
  if(!_verLkRx||!s)return E(s)
+ const skipMut=/^新增\s*\d+\s*[个個](?:词缀|詞綴)?(?:附魔|皮肤|皮膚|道具|物品)|^新增\s*\d+\s*款.*(?:皮肤|皮膚)|^Added\s+\d+\s+new\s+(?:Affix\s+)?(?:Enchantments?|Skins?)/i.test(s)
  _verLkRx.lastIndex=0
  let out='',last=0
  for(const m of s.matchAll(_verLkRx)){
   const info=_verLkMap.get(m[0].toLowerCase())
   if(!info)continue
+  if(info.k==='m'&&skipMut)continue
   out+=E(s.slice(last,m.index))
   if(info.k==='d'){
    out+='<button type="button" class="howLink" data-data="'+info.i+'">'+E(m[0])+'</button>'
@@ -4361,9 +6452,10 @@ function drawVersionEntry(id){
  const E=escapeText,v=versions.get(id),idx=FISCH_VERSIONS.indexOf(v)
  const [,date,en,zh]=v,cur=VER_CURATED[id],prev=FISCH_VERSIONS[idx+1],next=FISCH_VERSIONS[idx-1]
  const title=L===2?en:zh,vl=ui('版本 ','版本 ','Version '),ch=ui('更新日誌','更新日志','Changelogs')
- const intro=id==='2.0'?ui('本次更新加入永久島嶼天冠島、新魚種與新夥伴，提供一次許願獲取絕版任務魚竿的機會，並調整遊戲平衡與操作體驗。','本次更新加入永久岛屿天冠岛、新鱼种与新伙伴，提供一次许愿获取绝版任务鱼竿的机会，并调整游戏平衡与操作体验。','Skycrest introduced a permanent island, new fish and a companion, a one-time wish for retired quest rods, balance adjustments and usability improvements.'):cur?.lead||title
+ const intro=id==='2.0'?ui('本次更新加入永久島嶼天冠島、新魚種與新夥伴，提供一次許願獲取絕版任務魚竿的機會，並調整遊戲平衡與操作體驗。','本次更新加入永久岛屿天冠岛、新鱼种与新伙伴，提供一次许愿获取绝版任务鱼竿的机会，并调整游戏平衡与操作体验。','Skycrest introduced a permanent island, new fish and a companion, a one-time wish for retired quest rods, balance adjustments and usability improvements.'):id==='2.16'?ui('是 Fisch 的第 117 個正式更新版本，對既有內容進行了小型最佳化與調整。','是 Fisch 的第 117 个正式更新版本，对既往内容进行了小型优化与调整。','is the one hundred and seventeenth release version of Fisch, which introduced minor improvements to content from previous updates.'):cur?.lead||title
+ const mbox216=id==='2.16'?'<div class="verMbox">'+ico('history')+'<div><b>'+ui('近期版本','近期版本','Recent Version')+'</b><br>'+ui('本條目記錄 Fisch 近期更新內容，後續補丁可能仍會補充或調整。','本条目记录 Fisch 近期更新内容，后续补丁可能仍会补充或调整。','This article documents a recent version of Fisch. The version includes new content with a potential for future patches, so this changelog and its related pages may still be updated.')+'</div></div>':''
  const nav=(obj,label)=>obj?'<div><dt>'+label+'</dt><dd>'+versionLink(obj[0])+'</dd></div>':''
- const infoBox='<div class="mutAside rodAside verAside"><h3>'+vl+id+'<small class="verSubTtl">'+E(title)+'</small></h3>'+(cur?.img?'<img class="verBanner" src="'+E(cur.img)+'" alt="">':'')+'<div class="ibGrp"><dl>'+(date?'<div><dt>'+ui('發布日期','发布日期','Release date')+'</dt><dd>'+E(date)+'</dd></div>':'')+nav(prev,ui('上一版本','上一版本','Previous'))+nav(next,ui('下一版本','下一版本','Next'))+'</dl></div></div>'
+ const infoBox='<div class="mutAside rodAside verAside"><h3>'+vl+id+'<small class="verSubTtl">'+E(title)+'</small></h3>'+(cur?.img?'<img class="verBanner" src="'+E(cur.img)+'" alt="">':'')+'<div class="ibGrp"><dl>'+(date?'<div><dt>'+ui('發布日期','发布日期','Release date')+'</dt><dd>'+E(date)+(id==='2.16'?' 17:00 UTC':'')+'</dd></div>':'')+nav(prev,ui('上一版本','上一版本','Previous'))+nav(next,ui('下一版本','下一版本','Next'))+'</dl></div></div>'
  const jumpBtn=(key,label)=>'<button type="button" data-rsec="'+key+'">'+E(label)+'</button>'
  let toc='<div class="catToc"><div class="catTocHdr"><b>'+ui('目錄','目录','Contents')+'</b><button onclick="toggleCatToc(this)">'+ui('隱藏','隐藏','hide')+'</button></div><ol><li>'+jumpBtn('v-changelogs',ch)+'<ol>'
  let body='<h2 id="v-changelogs">'+ch+'</h2>'
@@ -4371,16 +6463,72 @@ function drawVersionEntry(id){
  const txt=(t)=>verLinkify(t)
  const sublist=ls=>'<ul>'+ls.map(t=>'<li>'+txt(t)+'</li>').join('')+'</ul>'
  const first=ui('首次加入','首次加入','Introduced')
+ const rodChip216=(nm,col,withIco=true)=>{
+  const ri=data.findIndex((r,k)=>rod(k)&&r[0]===nm)
+  const disp=nm
+  const icoTag=(withIco&&ri>=0)?'<img class="verRodIco" src="'+E(info[ri][0]>=0?'img/'+info[ri][0]+'.webp':'catch/'+ri+'.webp')+'" alt="">':''
+  const sty=col?' style="color:'+col+';font-weight:700"':''
+  return ri>=0?'<button type="button" class="howLink verRodChip" data-data="'+ri+'">'+icoTag+'<span'+sty+'>'+E(disp)+'</span></button>':'<span class="verRodChip"'+sty+'>'+E(disp)+'</span>'
+ }
+ const mutChip216=(nm,col)=>{
+  const mi=mutations.findIndex(m=>m.name.toLowerCase()===nm.toLowerCase())
+  const sty=' style="color:'+col+';font-weight:700"'
+  return mi>=0?'<button type="button" class="howLink inlineMutation" data-mut="'+mi+'"><span'+sty+'>'+E(L===2?nm:mName(mutations[mi]))+'</span></button>':'<span'+sty+'>'+E(nm)+'</span>'
+ }
  const patches=[...patchIndex.values()].filter(p=>p.id===id).sort((a,b)=>vSort(a.number,b.number))
  for(const p of patches){
   const key='patch-'+p.number.replaceAll('.','-')
   let sections=p.sections.map(([label,ls])=>[label,sublist(ls)])
+  if(id==='2.16'&&p.number==='2.16.0'){
+   const affixes=[
+    ['Doomed','#3c100a','#ff491c','厄運','厄运'],
+    ['Eldritch','#2c1242','#d481fe','邪祟','邪祟'],
+    ['Grim','#242d42','#d5f2ff','陰冷','阴冷'],
+    ['Holiday','#265a2a','#69ff58','節日','节日'],
+    ['Northstar','#000000','#ffe770','北極星','北极星'],
+    ['Ribboned','#2a0a0a','#ff9393','彩帶','彩带'],
+    ['Vile','#242d42','#d5f2ff','惡濁','恶浊'],
+    ['Yuletide','#2a0a0a','#e75f5f','聖誕','圣诞'],
+    ['Calor Fugax','#ffc655','#84632f','流火','流火']
+   ]
+   const rIdx=nm=>data.findIndex((r,k)=>rod(k)&&r[0]===nm)
+   const vrow=nm=>{const k=rIdx(nm);return k>=0?' data-vrow="r'+k+'"':''}
+   const newHtml=
+    '<ul><li>'+ui('新增 9 個 ','新增 9 个 ','Added 9 new ')+'<a data-ver-ext="1" target="_blank" rel="noopener" href="'+wikiPrefix+'Affixes">'+ui('詞綴附魔','词缀附魔','Affix Enchantments')+' ↗</a>'+ui('：','：',':')+
+     '<ul class="verCol2">'+affixes.map(([n,c,s,tc,sc])=>'<li><a data-ver-ext="1" class="enchAffix" style="--ec:'+c+';--es:'+s+'" target="_blank" rel="noopener" href="'+wikiPrefix+'Enchanting#'+encodeURIComponent(n.replaceAll(' ','_')+'_Affix')+'">'+E(L===2?n:((L===1?sc:tc)+'（'+n+'）'))+'</a></li>').join('')+'</ul></li>'+
+    '<li>'+ui('新增 1 款 ','新增 1 款 ','Added 1 new ')+'<button type="button" class="howLink" data-jump="12|Shop">'+ui('商店','商店','Shop')+'</button>'+ui(' 限定 ',' 限定 ','-exclusive ')+ui('造型','皮肤','Skin')+ui('：','：',':')+
+     '<ul><li><span class="verRodChip"><img class="verRodIco" src="media/skin_pengwimpy.webp" alt=""><a data-ver-ext="1" class="verSkinLeg" target="_blank" rel="noopener" href="'+wikiPrefix+'Pengwimpy">Pengwimpy</a> <small class="rodMuted">('+ui('適用於 ','适用于 ','for ')+rodChip216('Oppressor','#dce6f5',false)+')</small></span></li></ul></li></ul>'
+   const balHtml=
+    '<ul><li>'+ui('以下 ','以下 ','The following ')+'<button type="button" class="howLink" onclick="reset(1)">'+local(names[1])+'</button>'+ui(' 現已歸類為 ',' 现已归类为 ',' are now categorized as ')+'<a data-ver-ext="1" target="_blank" rel="noopener" href="'+wikiPrefix+'Category:Warm_Rods">'+ui('溫暖魚竿','温暖鱼竿','warm')+' ↗</a>'+ui('：','：',':')+
+     '<ul>'+
+      '<li'+vrow('Masterline Rod')+'>'+rodChip216('Masterline Rod','#ffffff')+'</li>'+
+      '<li'+vrow('Fallen Divinity')+'>'+rodChip216('Fallen Divinity','#ffd146')+'</li>'+
+      '<li'+vrow('Nevermoor')+'>'+rodChip216('Nevermoor','#ffd146')+'</li>'+
+      '<li'+vrow('Scalding Hook')+'>'+rodChip216('Scalding Hook','#ff6a28')+'</li>'+
+      '<li'+vrow('Dusekkar Rod')+'>'+rodChip216('Dusekkar Rod','#6f7cff')+'</li>'+
+      '<li'+vrow('Doomsekkar Rod')+'>'+rodChip216('Doomsekkar Rod','#ad5cff')+'</li>'+
+      '<li'+vrow('Sword of Light')+'>'+rodChip216('Sword of Light','#ffffff')+'</li>'+
+      '<li'+vrow('Frostfire Rod')+'>'+rodChip216('Frostfire Rod','#90f0ff')+'</li>'+
+      '<li'+vrow('Wind Elemental')+'>'+rodChip216('Wind Elemental','#ddce5c')+ui(' 的特定模式：',' 的特定模式：',"'s specific modes:")+
+       '<ul><li><b>'+ui('全元素模式（Omni Elemental Mode）','全元素模式（Omni Elemental Mode）','Omni Elemental Mode')+'</b></li><li><b><span style="color:#ff7327">'+ui('火元素','火元素','Fire Elemental')+'</span> '+ui('模式（Fire Elemental Mode）','模式（Fire Elemental Mode）','Mode')+'</b></li></ul></li>'+
+     '</ul></li>'+
+    '<li'+vrow("Hades' Soul-Scythe")+'>'+rodChip216("Hades' Soul-Scythe",'#53ff7e')+ui('：','：',':')+
+     '<ul><li>'+ui('提高 ','提高 ','Increased ')+mutChip216('Soultouched','#a7ffd6')+ui(' 觸發機率',' 触发概率',' chances')+' <i>(40% → 50%)</i></li>'+
+      '<li>'+(L===2?'Added <b>75%</b> chance for '+mutChip216('Soultouched','#a7ffd6')+' during <button type="button" class="howLink" data-jump="9|Night"><b style="color:#fff">Night</b></button>':'<button type="button" class="howLink" data-jump="9|Night"><b style="color:#fff">'+ui('夜晚','夜晚','')+'</b></button>'+ui(' 期間新增 <b>75%</b> 機率觸發 ',' 期间新增 <b>75%</b> 概率触发 ','')+mutChip216('Soultouched','#a7ffd6'))+'</li></ul></li></ul>'
+   const addHtml=
+    '<ul><li>'+rodChip216('Fallen Divinity','#ffd146',false)+ui(' 兩種模式現已支援自訂介面（Custom UI）。',' 两种模式现已支持自定义界面（Custom UI）。',' now has Custom UI for both modes.')+'</li>'+
+    '<li><a data-ver-ext="1" target="_blank" rel="noopener" href="'+wikiPrefix+'Divine_Hunter">'+ui('神聖獵手（Divine Hunter）','神圣猎手（Divine Hunter）','Divine Hunter')+' ↗</a>'+ui('：','：',':')+
+     '<ul><li>'+ui('新增 ','新增 ','Added ')+'<a data-ver-ext="1" target="_blank" rel="noopener" style="color:#c4c4c4;font-weight:700" href="'+wikiPrefix+'Him_(Companion)">Him</a>'+ui('（它 · 夥伴）作為全新 ','（它 · 伙伴）作为全新 ',' (Companion) as a new ')+'<span class="rTxt-divinesecret" style="font-weight:700">'+ui('神聖秘藏（Divine Secret）','神圣秘藏（Divine Secret）','Divine Secret')+'</span>'+ui(' 獎勵。',' 奖励。',' reward.')+'</li></ul></li>'+
+    '<li><a data-ver-ext="1" target="_blank" rel="noopener" href="'+wikiPrefix+'Keeper_Warden">'+ui('守護者典獄長（Keeper Warden）','守护者典狱长（Keeper Warden）','Keeper Warden')+' ↗</a>'+ui('：','：',':')+
+     '<ul><li>'+ui('縮短「君主補給（Sovereign Supply）」任務冷卻時間','缩短“君主补给（Sovereign Supply）”任务冷却时间',"Decreased 'Sovereign Supply' quest cooldown")+' <i>('+ui('1 小時 → 30 分鐘','1 小时 → 30 分钟','1 hour → 30 minutes')+')</i></li></ul></li></ul>'
+   sections=[[ui('新增內容','新增内容','New Content'),newHtml],[ui('平衡調整','平衡调整','Balance Changes'),balHtml],[ui('其他調整','其他调整','Additional Changes'),addHtml]]
+  }
   if(p.number==='2.0.2.1'){
    const i=data.findIndex(r=>r[0]==='Ancestral Abaia')
    const price=ui('基礎售價降低','基础售价降低','Base price decreased')
    sections.unshift([ui('平衡調整','平衡调整','Balance Changes'),'<ul><li>'+(i>=0?profile(i,L===2?data[i][0]:data[i][1]):'Ancestral Abaia')+'<ul><li>'+price+'（120,000C$ → 75,000C$）</li></ul></li></ul>'])
   }
-  if(p.rods.length)sections.push([local(names[1]),'<ul>'+p.rods.map(({i,lines})=>'<li data-vrow="r'+i+'">'+profile(i,L===2?data[i][0]:data[i][1])+(lines?patchLines(lines):' · '+first)+'</li>').join('')+'</ul>'])
+  if(id!=='2.16'&&p.rods.length)sections.push([local(names[1]),'<ul>'+p.rods.map(({i,lines})=>'<li data-vrow="r'+i+'">'+profile(i,L===2?data[i][0]:data[i][1])+(lines?patchLines(lines):' · '+first)+'</li>').join('')+'</ul>'])
   if(p.muts.length)sections.push([local(names[4]),'<ul>'+p.muts.map(([i,ls])=>'<li data-vrow="m'+i+'"><button class="howLink" data-mut="'+i+'">'+mutStyled(i,E(mName(mutations[i])))+'</button>'+(ls?sublist(ls):' · '+first)+'</li>').join('')+'</ul>'])
   for(const [i,h] of p.cats)sections.push([local(names[i])+' · '+ui('欄目記錄','栏目记录','Category history'),'<div class="versionSource" data-category="'+i+'">'+h+'</div>'])
   if(id==='2.0'){
@@ -4406,12 +6554,12 @@ function drawVersionEntry(id){
    }
   }
   toc+='<li>'+jumpBtn(key,p.number)+(sections.length?'<ol>'+sections.map(([label],j)=>'<li>'+jumpBtn(key+'-s'+j,label)+'</li>').join('')+'</ol>':'')+'</li>'
-  body+='<div class="verPatch" id="'+key+'"><h3>'+p.number+'</h3><div class="verPatchMeta">'+E(p.number==='2.0.2.1'?'2026-09-08 · 07:05 UTC':p.meta)+'</div>'+sections.map(([label,h],j)=>'<h4 id="'+key+'-s'+j+'">'+E(label)+'</h4>'+h).join('')+(sections.length?'':'<p class="rodMuted">'+ui('本地尚未收錄這次補丁的詳細說明。','本地尚未收录这次补丁的详细说明。','Patch details are not available offline.')+'</p>')+'</div>'
+  body+='<div class="verPatch" id="'+key+'"><h3>'+p.number+'</h3><div class="verPatchMeta">'+E(p.number==='2.0.2.1'?'2026-09-08 · 07:05 UTC':p.number==='2.16.0'?ui('小型更新 — 2026年12月26日 17:00 UTC','小型更新 — 2026年12月26日 17:00 UTC','Minor Update — 26 December 2026 - 17:00 UTC'):p.meta)+'</div>'+sections.map(([label,h],j)=>'<h4 id="'+key+'-s'+j+'">'+E(label)+'</h4>'+h).join('')+(sections.length?'':'<p class="rodMuted">'+ui('本地尚未收錄這次補丁的詳細說明。','本地尚未收录这次补丁的详细说明。','Patch details are not available offline.')+'</p>')+'</div>'
  }
  toc+='</ol></li></ol></div>'
  document.getElementById('mutCategories')?.remove()
  $('#right').insertAdjacentHTML('afterbegin','<div class="panel" id="mutCategories"><b>'+ui('版本導覽','版本导航','Versions')+'</b><button onclick="openVersionHistory()">'+ui('全部版本','全部版本','All versions')+'</button>'+[prev,next].filter(Boolean).map(x=>versionLink(x[0])).join('')+'</div>')
- view.innerHTML='<div class="mutTop"><button onclick="closeMutation()">← '+ui('返回','返回','Back')+'</button><button onclick="openVersionHistory()">'+ui('版本歷史','版本历史','Version History')+'</button></div><h1 tabindex="-1">'+id+'</h1><div class="mutLinks"><strong>'+ui('條目','条目','Page')+'</strong><span></span><a target="_blank" rel="noopener" href="'+wikiPrefix+id+'">'+ui('查看原文','查看原文','Source')+' ↗</a></div><div class="mutLayout versionLayout">'+infoBox+'<div class="mutCopy"><p data-keep="1"><b>'+vl+id+'</b> '+E(intro)+'</p>'+toc+'</div></div><div class="versionBody" data-keep="1">'+body+'</div>'
+ view.innerHTML='<div class="mutTop"><button onclick="closeMutation()">← '+ui('返回','返回','Back')+'</button><button onclick="openVersionHistory()">'+ui('版本歷史','版本历史','Version History')+'</button></div><h1 tabindex="-1">'+id+'</h1><div class="mutLinks"><strong>'+ui('條目','条目','Page')+'</strong><span></span><a target="_blank" rel="noopener" href="'+wikiPrefix+id+'">'+ui('查看原文','查看原文','Source')+' ↗</a></div>'+mbox216+'<div class="mutLayout versionLayout">'+infoBox+'<div class="mutCopy"><p data-keep="1"><b>'+vl+id+'</b> '+E(intro)+'</p>'+toc+'</div></div><div class="versionBody" data-keep="1">'+body+'</div>'
  for(const p of patches){
   if(p.rods.length||p.muts.length||p.cats.length||p.sections.length)continue
   const el=view.querySelector('#patch-'+p.number.replaceAll('.','-'))
@@ -4431,7 +6579,7 @@ function addLogIcons(){
  const titleIcon=(el,pi)=>el.insertAdjacentHTML('afterbegin',logIcon(pi))
  const imageFor=i=>info[i][0]>=0?'img/'+info[i][0]+'.webp':'catch/'+i+'.webp'
  const decorate=(el,pi,src)=>{
-  if(el.querySelector('.a2Icon'))return
+  if(el.querySelector('.a2Icon')||el.querySelector('img.verRodIco')||el.hasAttribute('data-ver-ext'))return
   el.insertAdjacentHTML('afterbegin',logIcon(pi,src))
  }
  for(const h of body.querySelectorAll('h2,h3,h4,h5')){
@@ -4448,6 +6596,7 @@ function addLogIcons(){
   decorate(b,4,m.art||'')
  }
  for(const a of body.querySelectorAll('a[href]')){
+  if(a.hasAttribute('data-ver-ext'))continue
   if(!a.textContent.trim()){if(a.nextElementSibling?.getAttribute("href")===a.getAttribute("href")||!a.parentElement.textContent.trim().length&&!a.href){a.remove();continue}if(a.parentElement.textContent.trim()){a.remove();continue}a.textContent=wikiKey(a.getAttribute("href")).split("#").pop().replaceAll("_"," ")}
   const url=wikiKey(a.getAttribute('href'))
   if(!url)continue
@@ -4497,7 +6646,7 @@ function openVersionHistory(push=true){
  drawEntry();window.scrollTo(0,0);view.querySelector('h1')?.focus({preventScroll:true})
 }
 function drawVersionHistory(){
- const E=escapeText,title=ui('Fisch 遊戲版本歷史 (1.0 – 2.15)','Fisch 游戏版本历史 (1.0 – 2.15)','Fisch Version History (1.0 – 2.15)')
+ const E=escapeText,title=ui('Fisch 遊戲版本歷史 (1.0 – 2.16)','Fisch 游戏版本历史 (1.0 – 2.16)','Fisch Version History (1.0 – 2.16)')
  let list=FISCH_VERSIONS.slice()
  if(vhEra==='2x')list=list.filter(x=>x[0].startsWith('2.'))
  else if(vhEra==='15')list=list.filter(x=>{const n=parseFloat(x[0]);return n>=1.5&&n<2})
@@ -4520,9 +6669,9 @@ function drawVersionHistory(){
  const selP=activeSearch?document.activeElement.selectionStart:null
  view.innerHTML='<div class="mutTop"><button onclick="closeMutation()">← '+ui('返回','返回','Back')+'</button><button onclick="reset(9)">'+ui('首頁','首页','Home')+'</button><span></span><span class="logBadge">'+FISCH_VERSIONS.length+' '+ui('個大版本','个大版本','Major Versions')+'</span></div>'+
  '<h1 tabindex="-1">'+ico('history')+E(title)+'</h1>'+
- '<div class="mutNote">'+ui('完整收錄 Fisch 自 2024 年 10 月 5 日 1.0 正式發布以來至 2.15 的全部版本更新記錄，點擊任意版本即可查看詳細更新內容。','选择主版本查看更新概览，或点击补丁号直接定位。本页根据本地 Wiki 资料整理（已更新至 2.15）。','Complete Fisch version history from 1.0 (Oct 5, 2024) to 2.15. Click any version to view its full changelog.')+'</div>'+
+ '<div class="mutNote">'+ui('完整收錄 Fisch 自 2024 年 10 月 5 日 1.0 正式發布以來至 2.16 的全部版本更新記錄，點擊任意版本即可查看詳細更新內容。','选择主版本查看更新概览，或点击补丁号直接定位。本页根据本地 Wiki 资料整理（已更新至 2.16）。','Complete Fisch version history from 1.0 (Oct 5, 2024) to 2.16. Click any version to view its full changelog.')+'</div>'+
  '<div class="vhCtrl">'+
-  [['all',ui('全部 (1.0–2.15)','全部 (1.0–2.15)','All')],['2x','2.0 – 2.15'],['15','1.50 – 1.99'],['10','1.0 – 1.49']].map(([k,lb])=>'<button type="button" class="fPill'+(vhEra===k?' on':'')+'" data-vhera="'+k+'">'+lb+'</button>').join('')+
+  [['all',ui('全部 (1.0–2.16)','全部 (1.0–2.16)','All')],['2x','2.0 – 2.16'],['15','1.50 – 1.99'],['10','1.0 – 1.49']].map(([k,lb])=>'<button type="button" class="fPill'+(vhEra===k?' on':'')+'" data-vhera="'+k+'">'+lb+'</button>').join('')+
   '<button type="button" class="fPill'+(vhAsc?' on':'')+'" data-vhsort="1">'+(vhAsc?ui('↑ 從 1.0 開始（正序）','↑ 从 1.0 开始（正序）','↑ Oldest first (1.0+)'):ui('↓ 最新版本優先（倒序）','↓ 最新版本优先（倒序）','↓ Newest first'))+'</button>'+
   '<input id="vhSearch" type="search" value="'+E(vhQ)+'" placeholder="'+ui('搜尋版本號或更新名稱…','搜索版本号或更新名称…','Search versions...')+'">'+
  '</div>'+
@@ -4532,6 +6681,22 @@ function drawVersionHistory(){
 view.addEventListener('input',e=>{if(e.target.id==='vhSearch'){vhQ=e.target.value;drawVersionHistory()}})
 const fixes121=[['修正魚竿取得方式的同名誤跳，補充本地來源與條件。','修正鱼竿获取方式的同名误跳，补充本地来源与条件。','Corrected rod source links and added offline acquisition requirements.'],['魚竿概覽新增藍色連結，可在本機查看屬性、魚類和附魔。','鱼竿概览新增蓝色链接，可在本地查看属性、鱼类和附魔。','Rod overviews link to local stats, fish and enchantments.'],['魚竿一覽新增屬性切換、圖鑑與來源篩選及排序。','鱼竿一览新增属性切换、图鉴与来源筛选及排序。','Added rod stat tabs, journal and source filters, and sortable columns.'],['修正正文誤跳官網的問題，保留本地附魔與突變詳情。','修复正文误跳官网的问题，附魔、突变等已收录条目可在软件内查看。','Keep available enchantments and mutations in the app and remove unintended external links.'],['改善簡體中文翻譯，補齊圖鑑名稱、魚竿技能和更新記錄。','补齐简体中文图鉴名称，改进鱼竿被动、突变、更新历史和栏目正文的翻译。','Expanded Simplified Chinese translations for the catalog, rod abilities and update history.'],["依照 Wiki 原文逐句核對魚竿被動中的連結，移除普通文字誤加的連結。", "对照 Wiki 原文逐句核对鱼竿被动中的链接，移除普通文字上误加的链接。", "Matched links in rod abilities to the corresponding Wiki passages and removed unintended links from ordinary text."], ["魚竿被動中的突變連結沿用圖鑑的專屬顏色與漸層，點選名稱或倍率即可查看詳情。", "鱼竿被动中的突变链接沿用图鉴的专属颜色和渐变，点击名称或倍率即可查看详情。", "Mutation links in rod abilities now use the catalog colors and gradients. Select a linked name or multiplier to open its details."], ["修正魚竿概覽與控制條預覽的文字排版，避免段落被拆成多個窄欄。", "修复鱼竿概览和控制条预览中的异常换行，避免段落被拆成多个窄列。", "Fixed narrow columns and broken line wrapping in rod overviews and control bar previews."], ["修正魚竿屬性欄的標籤錯位，上鉤速度、幸運值、控制條寬度、控魚穩定性與最大承重現在對應正確數值。", "修复鱼竿属性栏的标签错位，上钩速度、幸运值、控制条宽度、控鱼稳定性和最大承重现在对应正确的数值。", "Corrected the labels for lure speed, luck, control, resilience and maximum weight in rod details."],['補齊 287 支魚竿的首次發布版本與 1,535 條更新記錄。點選版本號即可查看該版魚竿改動。','补齐 287 支鱼竿的首次发布版本和 1,535 条更新记录。点击版本号即可查看该版鱼竿改动。','Added release links for 287 rods and 1,535 change entries. Select a version to see its rod changes.'],["中文介面可用中英文名稱搜尋突變，點選結果即可開啟詳情。", "中文界面可用中英文名称搜索突变，点击结果即可打开详情。", "Search for mutations by Chinese or English name and open a match directly."], ["篩選收藏後，若取消收藏本頁最後一項，會自動返回有結果的頁面。", "筛选收藏后，若取消收藏本页最后一项，会自动返回有结果的页面。", "Removing the last filtered favorite on a page now returns you to a populated page."], ["補充寧靜護手等關聯條目的效果說明，修正部分魚名和裝備名稱中英文混雜的問題。", "补充宁静护手等关联条目的效果说明，修正部分鱼名和装备名称中英文混杂的问题。", "Added effect descriptions for linked entries such as Calm Gauntlets and improved Chinese fish and equipment names."], ["補齊 13 個突變的列表圖和詳情圖。奇蹟、北極星光等 9 項標為「效果示意」，其餘 4 項標為「外觀不變」。", "补齐 13 个突变的列表图和详情图。奇迹、北极星光等 9 项标为「效果示意」，其余 4 项标为「外观不变」。", "Added 13 missing mutation previews in lists and details. Nine are labeled as illustrations and four show unchanged appearances."], ["對照 Fischipedia 核對 287 支魚竿。268 支已同步被動資料，19 支標明原站未單列被動。精通強化與基礎效果分開顯示。", "对照 Fischipedia 核对 287 支鱼竿。268 支已同步被动资料，19 支标明原站未单列被动。精通强化与基础效果分开显示。", "Reviewed 287 rods against Fischipedia. Updated 268 ability records and marked 19 without a dedicated ability section. Mastery bonuses appear separately."], ["修正同名魚竿混用突變機率的問題。Acidgrinder 滿蓄力時，普通收線速度和強制收線速度各提高 35%。", "修正同名鱼竿混用突变概率的问题。Acidgrinder 满蓄力时，普通收线速度和强制收线速度各提高 35%。", "Separated mutation chances for similarly named rods. At full charge, Acidgrinder grants +35% progress speed and +35% forced progress speed."], ["魚竿被動說明中的突變名稱與倍率可直接開啟詳情，例如阿拜亞之怨（10.5×）。返回時保留閱讀位置及已展開的內容。", "鱼竿被动说明中的突变名称与倍率可直接打开详情，例如阿拜亚之怨（10.5×）。返回时保留阅读位置及已展开的内容。", "Open mutation details from linked names and multipliers in rod abilities, including Abaia’s Spite (10.5×). Going back restores your reading position and expanded sections."], ["新增「Wiki 相關連結」，修正同名條目跳錯及段落定位遺失的問題。標有 ↗ 的外部連結需連網，會在瀏覽器開啟。", "新增「Wiki 相关链接」，修正同名条目跳错及段落定位丢失的问题。标有 ↗ 的外部链接需联网，会在浏览器打开。", "Added related Wiki links and fixed incorrect destinations and lost section anchors. External links marked ↗ open in your browser and require internet access."]];
 const APP_CHANGELOG=[
+ ['v1.2.1 Alpha4','2026-12-31',[
+ ["全站 Wiki 頁面圖片清晰度升級與 UI 動效最佳化：船隻列表與更新歷史升級為原站 2× 高清縮圖（50px → 100px，871 處），船隻與地點詳情頁大圖直連無損原圖（失敗自動回退縮圖／本地圖）；並新增 GPU 合成入場動畫、篩選膠囊回彈與計數脈衝、折疊面板／目錄／分頁平滑展開、錨點跳轉高亮閃爍、主題化排序箭頭與細緻暗色捲軸（全程無 backdrop-filter／content-visibility，完整相容 prefers-reduced-motion）。", "全站 Wiki 页面图片清晰度升级与 UI 动效优化：船只列表与更新历史升级为原站 2× 高清缩略图（50px → 100px，871 处），船只与地点详情页大图直连无损原图（失败自动回退缩略图／本地图）；并新增 GPU 合成入场动画、筛选胶囊回弹与计数脉冲、折叠面板／目录／分页平滑展开、锚点跳转高亮闪烁、主题化排序箭头与精致暗色滚动条（全程无 backdrop-filter／content-visibility，完整兼容 prefers-reduced-motion）。", "HD Image Upgrade & Wiki UI Motion Polish: Upgraded Boats list/history icons to 2× HD thumbs (50px → 100px, 871 imgs) and boat/location detail hero/gallery images to lossless originals with automatic fallback. Added GPU-composited settle animations, filter pill pop & counter tick, smooth collapsible/TOC/tabber reveals, anchor jump highlight pulse, accent sort arrows, and slim themed scrollbars (zero backdrop-filter/content-visibility, full prefers-reduced-motion support)."],
+ ["船隻總覽頁與全部 357 艘船隻詳情頁 1:1 還原官方 Wiki 並完成中文化：新增 boatsWikiHtml.js（2.81 MB，抓取全部 357 艘船隻 0 失敗）與 boatsWikiZh.js（1,128 段帶佔位符無損正文 + 648 條船名／術語翻譯）；還原官方可互動篩選列（類型：潛水艇／功能船／活動，獲取方式：全部／Robux／等級／C$／兌換碼／精通，可獲取：是／否，即時搜尋與重置）、數值排序（支援 ∞）、高對比鎖定綠 ✓／紅 ✗、更新歷史與物品類型折疊導覽框，且全部 357 艘船隻支援站內離線直跳。", "船只总览页与全部 357 艘船只详情页 1:1 还原官方 Wiki 并完成中文化：新增 boatsWikiHtml.js（2.81 MB，抓取全部 357 艘船只 0 失败）与 boatsWikiZh.js（1,128 段带占位符无损正文 + 648 条船名／术语翻译）；还原官方可交互筛选栏（类型：潜水艇／功能船／活动，获取方式：全部／Robux／等级／C$／兑换码／精通，可获取：是／否，实时搜索与重置）、数值排序（支持 ∞）、高对比锁定绿 ✓／红 ✗、更新历史与物品类型折叠导航框，且全部 357 艘船只支持站内离线直跳。", "1:1 Official Wiki Boats Page & All 357 Boat Detail Pages with Chinese Translation: Added boatsWikiHtml.js (2.81 MB, 357/357 fetched with 0 failures) and boatsWikiZh.js (1,128 placeholder-safe prose blocks + 648 boat names/terms). Restored the interactive filter bar (Type, Obtainment, Available?, Search, Reset all), numeric sorting (incl. ∞), locked high-contrast green ✓ / red ✗ availability cells, Change History, and Item Types navbox—all 357 boats open offline in-app."],
+ ["地點詳情頁 1:1 還原官方 Wiki、補齊圖鑑稀有度配色與全量 127 頁中文化：新增 locWikiHtml.js（127 個地點原站完整結構、資訊框、目錄 #toc、子地點實景圖、畫廊、NPC、商店表、完整圖鑑與更新歷史）與 locWikiZh.js（3,513 段帶佔位符無損正文翻譯 + 3,858 條行內詞條，涵蓋全部 127 頁簡介、子地點、任務、排行榜、徽章、趣聞與更新歷史，保留全部站內連結、圖示與彩色座標）；依官方 MediaWiki:Timeless.css 補齊全部魚類稀有度整行底色、字色與 Exotic/Secret/Divine Secret 等漸層特效及貨幣配色；修復兩行表頭魚類圖鑑表的摺疊展開與數值排序，並將 [收起]/[展開] 固定於表頭外欄。", "地点详情页 1:1 还原官方 Wiki、补齐图鉴稀有度配色与全量 127 页中文化：新增 locWikiHtml.js（127 个地点原站完整结构、信息框、目录 #toc、子地点实景图、画廊、NPC、商店表、完整图鉴与更新历史）与 locWikiZh.js（3,513 段带占位符无损正文翻译 + 3,858 条行内词条，涵盖全部 127 页简介、子地点、任务、排行榜、徽章、趣闻与更新历史，保留全部站内链接、图标与彩色坐标）；依官方 MediaWiki:Timeless.css 补齐全部鱼类稀有度整行底色、字色与 Exotic/Secret/Divine Secret 等渐变特效及货币配色；修复两行表头鱼类图鉴表的折叠展开与数值排序，并将 [收起]/[展开] 固定于表头外栏。", "1:1 Official Wiki Location Detail Pages, Official Rarity Colors & Full 127-Page Chinese Translation: Added locWikiHtml.js (127 full pages) and locWikiZh.js (3,513 placeholder-safe prose blocks + 3,858 inline terms translating leads, sublocations, quests, leaderboards, badges, trivia, and change histories while preserving every link, icon, and colored coordinate). Restored official MediaWiki:Timeless.css rarity row backgrounds, gradients, and currency colors, plus fixed 2-row collapsible/sortable fish tables with pinned [Expand]/[Collapse] bars."],
+ ["地點總覽頁 1:1 還原官方 Wiki 並完成 100% 中文化：新增 locationsData.js 與 126 張本地離線封面圖（media\\loc_*.png），完整呈現 30 個主要地點、66 個子地點、17 個已移除第二海域地點與 17 個限時地點（共 130 張卡片與 187 條更新歷史條目全部繁／簡中文翻譯），並支援即時搜尋、巢狀目錄與 Game Systems 折疊導覽框。", "地点总览页 1:1 还原官方 Wiki 并完成 100% 中文化：新增 locationsData.js 与 126 张本地离线封面图（media\\loc_*.png），完整呈现 30 个主要地点、66 个子地点、17 个已移除第二海域地点与 17 个限时地点（共 130 张卡片与 187 条更新历史条目全部繁／简中文翻译），并支持实时搜索、嵌套目录与 Game Systems 折叠导航框。", "1:1 Official Wiki Locations Gallery (100% Localized): Added locationsData.js and 126 offline local cover images (media\\loc_*.png) displaying 30 Major, 66 Sub-Locations, 17 Removed Second Sea, and 17 Limited-Time cards (all 130 cards and 187 change-history lines translated in TC/SC) with live search, nested TOC, and a collapsible Game Systems navbox."],
+ ["魚叉槍總覽頁與全部 16 把詳情頁 1:1 還原官方 Wiki：新增 harpoonDetails.js 與 30 個本地離線素材（含 4 段離線 MP3 音效與 5 款外觀皮膚），補齊用法按鍵圖示、數值公式、附魔推薦與 5 組折疊導覽；並鎖定魚叉／魚叉槍頁面「可獲取」欄 ✓（綠）/ ✗（紅）的高對比配色，同時修復資源打包路徑問題（全面改為單層反斜線，解決本地寫入報錯）。", "鱼叉枪总览页与全部 16 把详情页 1:1 还原官方 Wiki：新增 harpoonDetails.js 与 30 个本地离线素材（含 4 段离线 MP3 音效与 5 款外观皮肤），补齐用法按键图示、数值公式、附魔推荐与 5 组折叠导航；并锁定鱼叉／鱼叉枪页面「可获取」栏 ✓（绿）/ ✗（红）的高对比配色，同时修复资源打包路径问题（全面改为单层反斜线，解决本地写入报错）。", "1:1 Official Wiki Harpoon Guns Page & All 16 Detail Pages: Added harpoonDetails.js and 30 offline local assets (including 4 MP3 sounds and 5 skins) with usage control icons, stat formulas, enchanting recommendations, and collapsible 5-group navigation. Locked high-contrast green ✓ / red ✗ availability cells across all themes, and flattened bundle paths to single-level Windows backslashes to fix local extraction errors."],
+ ["新增「Fisch區UP主」欄目：入口位於首頁路徑列與 Ctrl+K 搜尋，內建 2 位預置攻略教程 B 站 UP 主（烏鴨croduck、冰冰不是桃冰，含離線本地 128×128 WebP 頭像），支援本地增刪改查、分類篩選、搜尋、置頂、備註、兩步確認刪除與 JSON 匯入匯出。", "新增「Fisch区UP主」栏目：入口位于首页路径栏与 Ctrl+K 搜索，内置 2 位预置攻略教程 B 站 UP 主（乌鸭croduck、冰冰不是桃冰，含离线本地 128×128 WebP 头像），支持本地增删改查、分类筛选、搜索、置顶、备注、两步确认删除与 JSON 导入导出。", "Added Fisch Creators Directory: Accessible from the home trail bar and Ctrl+K search. Pre-seeded with 2 Bilibili guide creators (乌鸭croduck, 冰冰不是桃冰) with offline local 128×128 WebP avatars, plus full local CRUD, category filtering, search, pin/unpin, notes, 2-step delete confirmation, and JSON import/export."],
+ ["頂欄搜尋框精準置中與 UI 動效最佳化：修復寬屏下頂欄搜尋欄右偏 105px 的問題（≥1160px 精確置中、窄屏自動切換彈性佈局）；補齊卡片錯峰入場、置頂星標彈跳、下拉選單展開、計算結果脈衝、聚焦外框與平滑捲動微互動，並相容 prefers-reduced-motion。", "顶栏搜索框精准居中与 UI 动效优化：修复宽屏下顶栏搜索栏右偏 105px 的问题（≥1160px 精确居中、窄屏自动切换弹性布局）；补齐卡片错峰入场、置顶星标弹跳、下拉菜单展开、计算结果脉冲、聚焦外框与平滑滚动微互动，并兼容 prefers-reduced-motion。", "Header Search Centering & UI Motion Polish: Centered the Ctrl+K search bar at ≥1160px (fixing the +105px right offset while preserving narrow-screen flex layout). Added staggered card settle animations, pin star pop, dropdown reveal, calculator value pulse, focus-visible rings, and smooth scroll with prefers-reduced-motion support."],
+ ["升級「發現新版本」更新彈窗設計（Alpha3 與 Alpha4 同步更新）：支援 Markdown 標題、條列與行內程式碼安全渲染、醒目「⚠ 重要提醒」提示卡（自動提取更新說明首段引言）、圓角膠囊「前往 Release」主按鈕、「稍後再說」、「直鏈下載」與「跳過此版本」，並完整跟隨當前主題配色。", "升级「发现新版本」更新弹窗设计（Alpha3 与 Alpha4 同步更新）：支持 Markdown 标题、列表与行内代码安全渲染、醒目「⚠ 重要提醒」提示卡（自动提取更新说明首段引言）、圆角胶囊「前往 Release」主按钮、「稍后再说」、「直链下载」与「跳过此版本」，并完整跟随当前主题配色。", "Upgraded Update Available Dialog (Both Alpha3 & Alpha4): Safely renders Markdown headings, bullets, bold text, and inline code, highlights an Important Notice callout card (auto-extracted from leading blockquote), and features rounded Go to Release pill, Later, Direct .exe, and Skip actions matching the active theme."],
+ ["新增離線「魚價計算器（Tools:Fish Value Calculator）」：100% 採用 Fischipedia 官方計算公式與資料（1,847 種魚類基礎重量/售價 + 410 種官方著色突變），支援中英文搜尋選魚與突變、重量加減步進與快捷倍率、Alpha（2.5×）/ Sparkling（1.85×）/ Shiny（1.85×）/ Glitched（0×）屬性勾選、即時公式明細、一鍵複製結果；首頁「賣魚能賺多少」、左側工具欄、魚類詳情頁「估算售價」與 Ctrl+K 命令搜尋均可直達。", "新增离线「鱼价计算器（Tools:Fish Value Calculator）」：100% 采用 Fischipedia 官方计算公式与数据（1,847 种鱼类基础重量/售价 + 410 种官方着色突变），支持中英文搜索选鱼与突变、重量加减步进与快捷倍率、Alpha（2.5×）/ Sparkling（1.85×）/ Shiny（1.85×）/ Glitched（0×）属性勾选、实时公式明细、一键复制结果；首页「卖鱼能赚多少」、左侧工具栏、鱼类详情页「估算售价」与 Ctrl+K 命令搜索均可直达。", "Added Offline Fish Value Calculator (Tools:Fish Value Calculator): Uses the exact official Fischipedia formula & bucket data (1,847 fish base weights/values + 410 colored mutations), searchable Chinese/English fish & mutation dropdowns, weight −/+ stepper with quick presets, Alpha/Sparkling/Shiny/Glitched checkboxes, live formula breakdown, and copy button. Accessible from Home toolstrip, left sidebar Tools, Fish detail pages, and Ctrl+K search."],
+ ["魚竿詳情頁「概覽」「玩法說明」「趣聞」支援內文魚竿離線直跳（_linkRodRefs）：自動識別 292 支魚竿的中英文名稱並轉為跟隨主題配色的可點擊連結（共覆蓋 48 支魚竿、83 處連結；例如 Masterline Rod 玩法說明中的 Resourceful Rod、Dave Rod、Polaris Serenade 等 18 處），並修復 overviewLinks 覆蓋內文連結的問題。", "鱼竿详情页「概览」「玩法说明」「趣闻」支持正文鱼竿离线直跳（_linkRodRefs）：自动识别 292 支鱼竿的中英文名称并转为跟随主题配色的可点击链接（共覆盖 48 支鱼竿、83 处链接；例如 Masterline Rod 玩法说明中的 Resourceful Rod、Dave Rod、Polaris Serenade 等 18 处），并修复 overviewLinks 覆盖正文链接的问题。", "Clickable Inline Rod Links in Overviews, Gameplay Notes & Trivia: Added _linkRodRefs() across all 292 rods (48 rods, 83 links—including 18 in Masterline Rod's Gameplay Notes) matching Chinese & English rod names to offline detail pages, and updated overviewLinks() to preserve inline rod links."],
+ ["新增仿官方 Fischipedia 浮層命令列搜尋框（Ctrl+K / 快捷鍵 / 或點擊頂部搜尋欄）：支援中英文即時跨欄目檢索（魚類、魚竿、突變含官方配色、魚叉、魚餌、附魔、地點、天氣、物品、兌換碼、版本歷史 1.0–2.16 等）、雙欄「最佳匹配」與「正文匹配」高光摘要（檢索魚竿概覽/玩法說明/趣聞/更新歷史）、`/` 分類模式過濾（/fish /rod /mut /bait /spear /loc /ver /ench /item /npc /weather /code）、最近瀏覽記錄（可單項移除）與完整鍵盤導航（↑↓ / ↵ / tab / esc）。", "新增仿官方 Fischipedia 浮层命令面板搜索框（Ctrl+K / 快捷键 / 或点击顶部搜索栏）：支持中英文即时跨栏目检索（鱼类、鱼竿、突变含官方配色、鱼叉、鱼饵、附魔、地点、天气、物品、兑换码、版本历史 1.0–2.16 等）、双栏「最佳匹配」与「正文匹配」高亮摘要（检索鱼竿概览/玩法说明/趣闻/更新历史）、`/` 分类模式过滤（/fish /rod /mut /bait /spear /loc /ver /ench /item /npc /weather /code）、最近浏览记录（可单项移除）与完整键盘导航（↑↓ / ↵ / tab / esc）。", "Added Official Fischipedia-Style Command Palette Search (Ctrl+K, /, or click the top search bar): Instant cross-catalog search in Chinese & English across fish, rods, colored mutations, spears, baits, enchantments, locations, weather, items, codes, and versions 1.0–2.16. Features 2-column Top Matches & highlighted In-page Text snippets (rod overviews/notes/trivia/history), slash category modes (/fish /rod /mut /bait /spear /loc /ver /ench /item /npc /weather /code), persistent Recent items with delete buttons, and full keyboard navigation (↑↓ / ↵ / tab / esc)."],
+ ["中文化最佳化與通俗潤色：新增 rodWikiZh.js 完整中文化全部 292 支魚竿的「引語（292）」「概覽（269）」「玩法說明（58 支 / 151 條）」「趣聞（72 支 / 197 條）」與「推薦附魔（256）」及替補遺物提示、18 支多狀態控制條條件（同步修正控制條「寬度 / 宽度」簡繁順序）、279 條圖鑑提示；修復 HTML 實體漏出（&times; / &mdash; / &ndash; / &rarr; / &#39;）與機翻錯譯（Hades' Soul-Scythe、Astraeus、Tryhard 等）；擴充魚竿更新歷史與精通任務翻譯（修正「釣獲 20 條 fish」等）；並為版本 2.16 的 9 個詞綴附魔補齊易懂中文標籤（保留官方配色）。", "中文化优化与通俗润色：新增 rodWikiZh.js 完整中文化全部 292 支鱼竿的「引语（292）」「概览（269）」「玩法说明（58 支 / 151 条）」「趣闻（72 支 / 197 条）」与「推荐附魔（256）」及替补遗物提示、18 支多状态控制条条件（同步修正控制条“宽度 / 寬度”简繁顺序）、279 条图鉴提示；修复 HTML 实体漏出（&times; / &mdash; / &ndash; / &rarr; / &#39;）与机翻错译（Hades' Soul-Scythe、Astraeus、Tryhard 等）；扩充鱼竿更新历史与精通任务翻译（修正“钓获 20 条 fish”等）；并为版本 2.16 的 9 个词缀附魔补齐易懂中文标签（保留官方配色）。", "Complete Natural Chinese Translation Pass: Added rodWikiZh.js covering Quotes (292), Overviews (269), Gameplay Notes (58 rods / 151 bullets), and Trivia (72 rods / 197 bullets) across all 292 rods, plus Enchanting descriptions & fallback relic notes, 18 multi-bar Control Preview conditions (fixed SC/TC width label order), and 279 Journal Hints. Fixed HTML entity leaks (&times;, &mdash;, &ndash;, &rarr;, &#39;), garbled machine translations (Hades' Soul-Scythe, Astraeus Serenade, Tryhard Rod, etc.), Change History & Mastery quest phrasing, and added readable Chinese labels for Version 2.16's 9 Affix Enchantments."],
+ ["更新遊戲版本 2.16（2.16.0 小型更新）並 1:1 對齊官方排版、恢復封面圖：收錄 9 個新詞綴附魔（Doomed、Eldritch、Grim、Holiday、Northstar、Ribboned、Vile、Yuletide、Calor Fugax，官方配色與描邊）、商店皮膚 Pengwimpy、溫暖魚竿歸類（Masterline Rod、Fallen Divinity、Nevermoor、Scalding Hook、Dusekkar Rod、Doomsekkar Rod、Sword of Light、Frostfire Rod 及 Wind Elemental 雙模式）、Hades' Soul-Scythe 數值同步（Soultouched 40% → 50%，新增夜晚 75%）、Fallen Divinity 雙模式自訂介面、Divine Hunter 新夥伴 Him 與 Keeper Warden 冷卻縮短；首頁卡片更新為 2.15 / 2.16，版本歷史擴展至 1.0 – 2.16，並修復詞綴誤鏈、雙重圖示與 V215 覆蓋歷史的問題。", "更新游戏版本 2.16（2.16.0 小型更新）并 1:1 对齐官方排版、恢复封面图：收录 9 个新词缀附魔（Doomed、Eldritch、Grim、Holiday、Northstar、Ribboned、Vile、Yuletide、Calor Fugax，官方配色与描边）、商店皮肤 Pengwimpy、温暖鱼竿归类（Masterline Rod、Fallen Divinity、Nevermoor、Scalding Hook、Dusekkar Rod、Doomsekkar Rod、Sword of Light、Frostfire Rod 及 Wind Elemental 双模式）、Hades' Soul-Scythe 数值同步（Soultouched 40% → 50%，新增夜晚 75%）、Fallen Divinity 双模式自定义界面、Divine Hunter 新伙伴 Him 与 Keeper Warden 冷却缩短；首页卡片更新为 2.15 / 2.16，版本历史扩展至 1.0 – 2.16，并修复词缀误链、双重图标与 V215 覆盖历史的问题。", "Updated to Game Version 2.16 (2.16.0 Minor Update) with 1:1 Official Layout & Restored Banner: Added 9 new Affix Enchantments with official fill+stroke colors, shop skin Pengwimpy, Warm Rod categorizations (incl. Wind Elemental modes), synced Hades' Soul-Scythe (Soultouched 40% → 50%, +75% at Night), updated Fallen Divinity Custom UI flag, Divine Hunter companion Him, and Keeper Warden cooldown. Updated home cards to 2.15 / 2.16, extended Version History to 1.0–2.16, and fixed affix mis-linking, duplicate icons, and V215 history overrides."],
+ ["版本號升級至 v1.2.1 Alpha4：同步更新視窗標題列、頁面標題、更新日誌徽章、檢查更新版本號與可執行檔版本資訊；並修復魚竿技能頁 rodZh 未定義報錯，確保全部 292 支魚竿零錯誤開啟。", "版本号升级至 v1.2.1 Alpha4：同步更新窗口标题栏、页面标题、更新日志徽章、检查更新版本号与可执行文件版本信息；并修复鱼竿技能页 rodZh 未定义报错，确保全部 292 支鱼竿零错误打开。", "Bumped Version to v1.2.1 Alpha4: Updated window title, page title, changelog badge, update-checker version, and executable version metadata, and fixed the undefined rodZh ReferenceError so all 292 rods open cleanly with zero errors."]
+ ]],
  ['v1.2.1 Alpha3','2026-12-25',[
  ["全部 292 支魚竿圖示升級為本地官方高清透明 WebP（最高 520px）：替換原本僅 220px 的 280 支魚竿縮圖並自動裁切多餘透明邊緣，同時在資訊框改用 .rodPicWrap 置中容器避免小圖過度拉伸發糊，並正確擴展 EXE 資源區（.rsrc）實現 100% 離線高清顯示。", "全部 292 支鱼竿图标升级为本地官方高清透明 WebP（最高 520px）：替换原本仅 220px 的 280 支鱼竿缩略图并自动裁切多余透明边缘，同时在信息框改用 .rodPicWrap 居中容器避免小图过度拉伸发糊，并正确扩展 EXE 资源区（.rsrc）实现 100% 离线高清显示。", "Upgraded All 292 Fishing Rod Images to Local HD Transparent WebP (up to 520px): Replaced all 280 legacy 220px rod images with auto-trimmed official HD WebP assets, wrapped infobox previews in .rodPicWrap to prevent upscaling blur, and cleanly expanded the PE .rsrc section for 100% offline HD display."],
  ["修復更新歷史中「倍率更改（rate changed）」等寫法的突變連結遺漏：補齊星神小夜曲（Astraeus Serenade）版本 1.64.7 的星神、天界、微風、新星以及 Lemonade Serenade、Summit Rod、Zeus Rod 等共 26 處可點擊著色突變連結（中文總計 159 → 185 處），並過濾稀有度與複合詞誤鏈。", "修复更新历史中「倍率更改（rate changed）」等写法的突变链接遗漏：补齐星神小夜曲（Astraeus Serenade）版本 1.64.7 的星神、天界、微风、新星以及 Lemonade Serenade、Summit Rod、Zeus Rod 等共 26 处可点击着色突变链接（中文总计 159 → 185 处），并过滤稀有度与复合词误链。", "Fixed Missing Mutation Links in Change Histories (rate changed, etc.): Restored 26 colored clickable mutation links—including Astraeus, Celestial, Breezed, and Nova on Astraeus Serenade v1.64.7 plus Lemonade Serenade, Summit Rod, and Zeus Rod (159 → 185 in Chinese)—while filtering rarity and compound-word false positives."],
@@ -4613,6 +6778,11 @@ function paintEntry(){
  if(curEntry.k==='rodpatch'){paintRodPatch(curEntry);return}
  if(curEntry.k==='vh'){drawVersionHistory();return}
  if(curEntry.k==='ver'){drawVersionEntry(curEntry.v);return}
+ if(curEntry.k==='calc'){drawFishCalc(curEntry.fish);return}
+ if(curEntry.k==='creators'){drawCreators();return}
+ if(curEntry.k==='hg'){drawHarpoonEntry(curEntry.i);return}
+ if(curEntry.k==='loc'){drawWikiLocation(curEntry.slug,curEntry.label);return}
+ if(curEntry.k==='boat'){drawWikiBoat(curEntry.slug,curEntry.label);return}
  if(curEntry.k==='log'){
   const li=L===2?2:L===0?0:1
   const title=ui('軟體更新日誌','软件更新日志','App Changelog')
@@ -4998,7 +7168,7 @@ document.querySelector('header>div').prepend(backButton)
 tab=9;init();syncBack()
 setInterval(updateSeasonTimers,1000)
 
-const APP_VER='v1.2.1 Alpha3'
+const APP_VER='v1.2.1 Alpha4'
 const APP_REPO_BASE='https://github.com/m1LL10N-Project/Fisch-Wiki-Desktop'
 const APP_RELEASES_API='https://api.github.com/repos/m1LL10N-Project/Fisch-Wiki-Desktop/releases?per_page=3'
 const APP_RELEASES_FALLBACK='https://ungh.cc/repos/m1LL10N-Project/Fisch-Wiki-Desktop/releases'
@@ -5087,21 +7257,48 @@ function getRelLabel(rel){
  const t=String(rel?.tag_name||'').trim()
  return n||t||'New Release'
 }
-function renderUpdNotes(body){
+function _updInlineMd(raw){
  const E=escapeText
+ let s=E(raw)
+ s=s.replace(/`([^`]+)`/g,'<code>$1</code>')
+ s=s.replace(/\*\*([^*]+)\*\*/g,'<strong>$1</strong>')
+ return s
+}
+function parseUpdContent(body){
  const lines=String(body||'').replace(/\r\n/g,'\n').split('\n')
- const out=[];let ul=[]
- const flush=()=>{if(ul.length){out.push('<ul>'+ul.join('')+'</ul>');ul=[]}}
+ const noticeLines=[],bodyLines=[]
+ let inQuote=false,gotNotice=false
  for(const raw of lines){
   const ln=raw.trim()
+  if(!gotNotice&&ln.startsWith('>')){
+   inQuote=true
+   const clean=ln.replace(/^>\s*/,'').trim()
+   if(clean)noticeLines.push(clean)
+   continue
+  }
+  if(inQuote&&!ln){gotNotice=true;inQuote=false;continue}
+  if(inQuote)gotNotice=true
+  inQuote=false
+  bodyLines.push(raw)
+ }
+ const out=[];let ul=[]
+ const flush=()=>{if(ul.length){out.push('<ul>'+ul.join('')+'</ul>');ul=[]}}
+ for(const raw of bodyLines){
+  const ln=raw.trim()
   if(!ln){flush();continue}
-  const bm=ln.match(/^(?:[•·\-*+])\s*(.+)$/)
-  if(bm){ul.push('<li>'+E(bm[1])+'</li>')}
-  else{flush();out.push('<p>'+E(ln)+'</p>')}
+  const hm=ln.match(/^#{1,4}\s+(.+)$/)
+  if(hm){flush();out.push('<h3>'+_updInlineMd(hm[1])+'</h3>');continue}
+  const bm=ln.match(/^(?:[•·\-*+])\s+(.+)$/)
+  if(bm){ul.push('<li>'+_updInlineMd(bm[1])+'</li>');continue}
+  flush();out.push('<p>'+_updInlineMd(ln)+'</p>')
  }
  flush()
- return out.length?out.join(''):'<p class="updEmpty">'+ui('此版本未填寫更新說明。','此版本未填写更新说明。','No release notes provided.')+'</p>'
+ return {
+  notice:noticeLines.join(' ').trim(),
+  html:out.length?out.join(''):'<p class="updEmpty">'+ui('此版本未填寫更新說明。','此版本未填写更新说明。','No release notes provided.')+'</p>'
+ }
 }
+function renderUpdNotes(body){return parseUpdContent(body).html}
 function isUpdSkipped(rel){
  try{return !!rel?.tag_name&&localStorage.getItem('fischUpdateSkipVer')===rel.tag_name}catch(e){return false}
 }
@@ -5154,32 +7351,24 @@ function openUpdateDialog(rel){
  const dt=rel.published_at?String(rel.published_at).slice(0,10):''
  const relUrl=rel.html_url||APP_RELEASES_PAGE
  const asset=getRelExeAsset(rel)
- const dlUrl=asset?asset.url:relUrl
- const dlTxt=asset
-  ?ui('下載最新版 (.exe)','下载最新版 (.exe)','Download (.exe)')
-  :ui('前往下載頁面 ↗','前往下载页面 ↗','Go to Release ↗')
+ const parsed=parseUpdContent(rel.body)
+ const noticeHtml=parsed.notice
+  ?_updInlineMd(parsed.notice)
+  :ui('目前版本 <strong>','当前版本 <strong>','Current <strong>')+E(APP_VER)+'</strong> → '+E(verLabel)+(asset?' · '+E(asset.name)+(asset.size?' ('+E(fmtUpdBytes(asset.size))+')':''):'')+ui('，建議更新以取得最新內容與修復。','，建议更新以获取最新内容与修复。','. Update recommended for the latest data and fixes.')
  dlg.setAttribute('data-keep','1')
  dlg.innerHTML=
-  '<div class="thHead"><b>'+ico('sparkles')+ui('發現新版本','发现新版本','Update Available')+'</b><button type="button" class="thClose" id="updCloseX">✕</button></div>'+
-  '<div class="updVers">'+
-   '<span class="updVerPill cur">'+E(APP_VER)+'</span>'+
-   '<span class="updArr">→</span>'+
-   '<span class="updVerPill new">'+E(verLabel)+'</span>'+
-   (tag&&verLabel.toLowerCase()!==tag.toLowerCase()?'<span class="updTag">'+E(tag)+'</span>':'')+
-   (dt?'<span class="updDate">'+E(dt)+'</span>':'')+
-  '</div>'+
-  (asset?'<div class="updAssetMeta">'+ico('package')+'<span>'+E(asset.name)+'</span>'+(asset.size?'<b>'+E(fmtUpdBytes(asset.size))+'</b>':'')+'</div>':'')+
-  '<div class="updNotesLbl">'+ui('更新內容','更新内容','Release Notes')+'</div>'+
-  '<div class="updNotes">'+renderUpdNotes(rel.body)+'</div>'+
-  '<div class="thActions">'+
-   '<button type="button" id="updSkipBtn">'+ui('跳過此版本','跳过此版本','Skip this version')+'</button>'+
-   (asset?'<a class="updExtBtn" href="'+E(relUrl)+'" target="_blank" rel="noopener">'+ui('Release 頁面 ↗','Release 页面 ↗','Release Page ↗')+'</a>':'')+
-   '<button type="button" id="updLaterBtn" class="updLater">'+ui('稍後提醒','稍后提醒','Later')+'</button>'+
-   '<a class="updDlBtn" href="'+E(dlUrl)+'" target="_blank" rel="noopener">'+E(dlTxt)+'</a>'+
+  '<h2 class="updHeadTitle">'+ui('發現新版本 ','发现新版本 ','Update Available ')+E(verLabel)+'</h2>'+
+  (dt||tag?'<div class="updHeadMeta"><span>'+E(APP_VER)+' → <b>'+E(verLabel)+'</b></span>'+(dt?'<span>· '+E(dt)+'</span>':'')+(asset&&asset.size?'<span>· '+E(fmtUpdBytes(asset.size))+'</span>':'')+'</div>':'')+
+  '<div class="updCallout"><div class="updCalloutHdr"><span aria-hidden="true">⚠</span><span>'+ui('重要提醒','重要提醒','Important Notice')+'</span></div><p>'+noticeHtml+'</p></div>'+
+  '<div class="updNotes">'+parsed.html+'</div>'+
+  '<div class="updFoot">'+
+   '<button type="button" id="updSkipBtn" class="updSkipTxt">'+ui('跳過此版本','跳过此版本','Skip')+'</button>'+
+   (asset?'<a class="updSubDl" href="'+E(asset.url)+'" target="_blank" rel="noopener">'+ui('直鏈下載','直链下载','Direct .exe')+'</a>':'')+
+   '<button type="button" id="updLaterBtn" class="updLaterTxt">'+ui('稍後再說','稍后再说','Later')+'</button>'+
+   '<a class="updPrimaryPill" href="'+E(relUrl)+'" target="_blank" rel="noopener">'+ui('前往 Release','前往 Release','Go to Release')+'</a>'+
   '</div>'
  const close=()=>{try{dlg.close()}catch(e){dlg.removeAttribute('open')}}
  dlg.onclick=e=>{if(e.target===dlg)close()}
- document.getElementById('updCloseX').onclick=close
  document.getElementById('updLaterBtn').onclick=close
  document.getElementById('updSkipBtn').onclick=()=>{
   if(tag)persist('fischUpdateSkipVer',tag)
@@ -5675,7 +7864,12 @@ applyTheme(getActiveThemeId())
 restoreCustomBg()
 lang.addEventListener('change',()=>{syncBack();localNotice();localTheme();updateSeasonTimers()});localNotice()
 document.addEventListener('keydown',e=>{
- if(e.ctrlKey&&e.key.toLowerCase()==='k'){e.preventDefault();q.focus();q.select()}
+ if(e.ctrlKey&&e.key.toLowerCase()==='k'){e.preventDefault();if(typeof openCmdSearch==='function')openCmdSearch();else{q.focus();q.select()}return}
+ if(e.key==='/'&&!e.ctrlKey&&!e.metaKey&&!e.altKey&&!document.getElementById('cmdScrim')?.classList.contains('open')){
+  const tag=(document.activeElement?.tagName||'').toLowerCase()
+  if(tag!=='input'&&tag!=='textarea'&&tag!=='select'&&!document.activeElement?.isContentEditable){e.preventDefault();if(typeof openCmdSearch==='function')openCmdSearch('');return}
+ }
+ if(document.getElementById('cmdScrim')?.classList.contains('open'))return
  if((selected>=0||curEntry)&&(e.key==='Escape'||e.altKey&&e.key==='ArrowLeft')){e.preventDefault();closeMutation();return}
  if(e.altKey&&e.key==='ArrowLeft'){e.preventDefault();appBack()}
 })
@@ -5917,4 +8111,986 @@ function indexBoosts(pi,items){
  put('Santa Affix','Enchanting#Santa_affix','鱼重提高 10%，收线速度提高 15%，有 10% 概率触发节日突变。','魚重提高 10%，收線速度提高 15%，有 10% 機率觸發節日突變。','Adds 10% fish weight and 15% progress speed, with a 10% holiday mutation chance.')
  put('Festive Affix','Enchanting#Festive_affix','上钩速度和幸运值各提高 10%，鱼重提高 5%，有 10% 概率触发节日突变。','上鉤速度和幸運值各提高 10%，魚重提高 5%，有 10% 機率觸發節日突變。','Adds 10% lure speed and luck, 5% fish weight and a 10% holiday mutation chance.')
  }
+}
+
+/* === Official Fischipedia-style Command Palette Search === */
+;(()=>{
+const CMD_MODES=[
+ {k:'fish',cmd:'/fish',lbl:['魚類','鱼类','Fish'],ico:'fish'},
+ {k:'rod',cmd:'/rod',lbl:['魚竿','鱼竿','Rods'],ico:'rod'},
+ {k:'mut',cmd:'/mut',lbl:['突變','突变','Mutations'],ico:'dna'},
+ {k:'bait',cmd:'/bait',lbl:['魚餌','鱼饵','Bait'],ico:'worm'},
+ {k:'spear',cmd:'/spear',lbl:['魚叉','鱼叉','Spears'],ico:'spear'},
+ {k:'loc',cmd:'/loc',lbl:['地點','地点','Locations'],ico:'map-pin'},
+ {k:'ver',cmd:'/ver',lbl:['版本','版本','Versions'],ico:'history'},
+ {k:'ench',cmd:'/ench',lbl:['附魔','附魔','Enchanting'],ico:'wand-sparkles'},
+ {k:'item',cmd:'/item',lbl:['物品','物品','Items'],ico:'backpack'},
+ {k:'npc',cmd:'/npc',lbl:['NPC','NPC','NPCs'],ico:'users'},
+ {k:'weather',cmd:'/weather',lbl:['天氣','天气','Weather'],ico:'cloud-sun'},
+ {k:'code',cmd:'/code',lbl:['兌換碼','兑换码','Codes'],ico:'ticket'},
+]
+const MODE_MAP=new Map(CMD_MODES.map(m=>[m.k,m]))
+const PI_MODE={2:'bait',5:'spear',6:'spear',7:'loc',9:'weather',11:'npc',13:'item',14:'code',15:'ench'}
+const CMD_RECENT_KEY='fischCmdRecent'
+let _cmdItems=null,_cmdTextDocs=null,_cmdMode='',_cmdAct=0,_cmdRows=[],_cmdScrim=null,_cmdInput=null,_cmdBody=null,_cmdPill=null,_cmdClear=null,_cmdSweep=null
+
+function li(){return L===2?2:L===0?0:1}
+function modeLabel(k){const m=MODE_MAP.get(k);return m?m.lbl[li()]:''}
+function loadRecent(){
+ try{const a=JSON.parse(localStorage.getItem(CMD_RECENT_KEY)||'[]');return Array.isArray(a)?a.slice(0,6):[]}catch{return[]}
+}
+function saveRecent(arr){try{localStorage.setItem(CMD_RECENT_KEY,JSON.stringify(arr.slice(0,6)))}catch{}}
+function pushRecent(it){
+ if(!it||!it.id)return
+ const prev=loadRecent().filter(x=>x.id!==it.id)
+ prev.unshift({id:it.id,t:it.t,en:it.en||it.t,mode:it.mode,img:it.img||'',ico:it.ico||'search',act:it.act,url:it.url||''})
+ saveRecent(prev)
+}
+function removeRecent(id){
+ saveRecent(loadRecent().filter(x=>x.id!==id))
+ renderCmd()
+}
+
+function buildCmdIndex(){
+ if(_cmdItems)return
+ const list=[]
+ // Fish & Rods
+ for(let i=0;i<data.length;i++){
+  const r=data[i],det=info[i],isR=rod(i),id=det?.[0]
+  const img=id>=0?'img/'+id+'.webp':'catch/'+i+'.webp'
+  const tc=r[1]||r[0],sc=simp(tc),en=r[0]
+  list.push({
+   id:(isR?'r:':'f:')+i,mode:isR?'rod':'fish',
+   en,tc,sc,loc:String(r[2]||''),
+   s:normText([en,tc,sc,isR?det?.[3]?.[0]||'':r[2]||''].join(' ')),
+   sName:normText([en,tc,sc].join(' ')),
+   img,ico:isR?'rod':'fish',
+   act:{k:'d',i},url:det?.[2]||''
+  })
+ }
+ // Mutations
+ mutations.forEach((m,i)=>{
+  const en=m.name,sc=cnMut[en]||m.name,tc=mLex[en]?.split('|')[0]||mutTranslations[en]?.[0]||en
+  list.push({
+   id:'m:'+i,mode:'mut',mutIdx:i,
+   en,tc,sc,
+   s:normText([en,tc,sc,m.fields?.Source||'',m.fields?.Type||''].join(' ')),
+   sName:normText([en,tc,sc].join(' ')),
+   img:m.art||'',ico:'dna',
+   act:{k:'m',i},url:m.url||''
+  })
+ })
+ // Versions
+ for(const v of FISCH_VERSIONS){
+  const [vid,dt,enN,zhN,subs]=v
+  const sc=simp(zhN||enN)
+  list.push({
+   id:'v:'+vid,mode:'ver',
+   en:vid+' · '+enN,tc:vid+' · '+(zhN||enN),sc:vid+' · '+sc,
+   short:vid,sub:dt||'',
+   s:normText([vid,'version '+vid,'版本 '+vid,enN,zhN,sc,(subs||[]).map(p=>p[0]).join(' ')].join(' ')),
+   sName:normText([vid,'v'+vid,enN,zhN,sc].join(' ')),
+   img:'',ico:'history',
+   act:{k:'ver',v:vid},url:wikiPrefix+vid
+  })
+ }
+ // Page items across key wiki categories
+ const cats=[2,5,6,7,9,11,13,14,15]
+ for(const pi of cats){
+  let its=[];try{its=getPageItems(pi)||[]}catch{continue}
+  const md=PI_MODE[pi]||'item',mObj=MODE_MAP.get(md)
+  its.forEach((it,idx)=>{
+   const nm=it.name||''
+   if(!nm)return
+   const zhRaw=trForCmd(nm)
+   const sc=simp(zhRaw),tc=zhRaw
+   const img=it.img||vImages[nm.replaceAll(' ','_')]||''
+   list.push({
+    id:'p:'+pi+':'+idx,mode:md,
+    en:nm,tc,sc,sub:it.section||'',
+    s:normText([nm,tc,sc,it.section||''].join(' ')),
+    sName:normText([nm,tc,sc].join(' ')),
+    img,ico:mObj?.ico||'search',
+    act:{k:'exact',pi,idx},url:it.url||''
+   })
+  })
+ }
+ _cmdItems=list
+}
+function trForCmd(nm){
+ try{
+  if(Object.hasOwn(wording?.dict||{},nm))return wording.dict[nm][0]
+  if(Object.hasOwn(cnTable||{},nm))return cnTable[nm]
+ }catch{}
+ return nm
+}
+function buildCmdTextDocs(){
+ if(_cmdTextDocs)return
+ const docs=[]
+ for(let i=0;i<data.length;i++){
+  if(!rod(i))continue
+  const en=data[i][0],tc=data[i][1]||en,sc=simp(tc)
+  const w=(typeof ROD_WIKI_ALL!=='undefined'&&ROD_WIKI_ALL[en])||null
+  const wz=(typeof ROD_WIKI_ZH!=='undefined'&&ROD_WIKI_ZH[en])||null
+  const ex=(typeof ROD_EXTRA!=='undefined'&&ROD_EXTRA[en])||null
+  const hist=(typeof rodHistory!=='undefined'&&rodHistory[en])||null
+  const zhParts=[],enParts=[]
+  if(ex?.overview?.[0])zhParts.push(ex.overview[0])
+  if(wz?.o)zhParts.push(wz.o)
+  if(wz?.g?.length)zhParts.push(wz.g.join(' '))
+  if(wz?.t?.length)zhParts.push(wz.t.join(' '))
+  if(w?.o)enParts.push(w.o)
+  if(w?.g?.length)enParts.push(w.g.join(' '))
+  if(w?.t?.length)enParts.push(w.t.join(' '))
+  if(w?.h)enParts.push(w.h)
+  if(hist?.[2]?.length)enParts.push(hist[2].map(([vn,,ls])=>vn+': '+(ls||[]).map(x=>x[1]).join(' ')).join(' | '))
+  const zhBlob=zhParts.join(' · ').replace(/\s+/g,' ').trim()
+  const enBlob=enParts.join(' · ').replace(/\s+/g,' ').trim()
+  const blob=[zhBlob,enBlob].filter(Boolean).join(' · ')
+  if(blob)docs.push({id:'r:'+i,mode:'rod',en,tc,sc,zhBlob,enBlob,blob,low:normText(blob),act:{k:'d',i},ico:'book-open'})
+ }
+ for(const v of FISCH_VERSIONS){
+  const [vid,dt,enN,zhN,subs]=v
+  const blob=[dt,enN,zhN,(subs||[]).map(x=>x.join(' ')).join(' · ')].filter(Boolean).join(' · ')
+  docs.push({id:'v:'+vid,mode:'ver',en:vid,tc:vid,sc:vid,blob,low:normText(blob),act:{k:'ver',v:vid},ico:'history'})
+ }
+ mutations.forEach((m,i)=>{
+  const blob=[m.fields?.Source,m.fields?.Notes,m.fields?.Type].filter(Boolean).join(' · ')
+  if(blob)docs.push({id:'m:'+i,mode:'mut',mutIdx:i,en:m.name,tc:mName(m),sc:cnMut[m.name]||m.name,blob,low:normText(blob),act:{k:'m',i},ico:'dna'})
+ })
+ _cmdTextDocs=docs
+}
+
+function itemDisplayName(it){
+ if(it.mode==='mut'&&it.mutIdx>=0){
+  const m=mutations[it.mutIdx]
+  if(m)return mName(m)
+ }
+ if(L===2)return it.en
+ if(L===0)return it.tc||it.en
+ return it.sc||it.tc||it.en
+}
+function itemSub(it){
+ const ml=modeLabel(it.mode)
+ if(it.mode==='ver'&&it.sub)return ml+' · '+it.sub
+ return ml
+}
+function execCmdAction(act,meta){
+ if(!act)return
+ if(meta)pushRecent({...meta,act})
+ closeCmdSearch()
+ if(act.k==='d'){openDataEntry(act.i,null,true);return}
+ if(act.k==='m'){openMutation(act.i,null,true);return}
+ if(act.k==='ver'){openVersion(act.v,true,'');return}
+ if(act.k==='exact'){openPageEntry(act.pi,act.idx,null);return}
+ if(act.k==='cat'){reset(act.tab);return}
+ if(act.k==='log'){openAppLog(true);return}
+ if(act.k==='calc'){openFishCalc(act.fish||'');return}
+ if(act.k==='creators'){openCreators(true);return}
+ if(act.k==='vh'){openVersionHistory(true);return}
+ if(act.k==='full'){
+  q.value=act.q||''
+  if(q.oninput)q.oninput()
+  return
+ }
+}
+
+function hlSnippet(text,rawQ){
+ const E=escapeText,qStr=String(rawQ||'').trim()
+ if(!qStr)return E(text.slice(0,95))
+ const low=text.toLowerCase(),ql=qStr.toLowerCase()
+ let idx=low.indexOf(ql)
+ if(idx<0){
+  const tok=ql.split(/\s+/).find(Boolean)||ql
+  idx=low.indexOf(tok)
+  if(idx<0)return E(text.slice(0,95))
+ }
+ const st=Math.max(0,idx-26),en=Math.min(text.length,idx+qStr.length+68)
+ const pre=(st>0?'…':'')+text.slice(st,idx)
+ const mid=text.slice(idx,idx+qStr.length)
+ const post=text.slice(idx+qStr.length,en)+(en<text.length?'…':'')
+ return E(pre)+'<mark>'+E(mid)+'</mark>'+E(post)
+}
+
+function thumbHtml(it){
+ if(it.img)return '<span class="cmdThumb"><img src="'+escapeText(it.img)+'" alt="" loading="lazy" onerror="this.parentElement.innerHTML=ico(\''+escapeText(it.ico||'search')+'\')"></span>'
+ return '<span class="cmdThumb">'+ico(it.ico||'search')+'</span>'
+}
+
+function ensureCmdDom(){
+ if(_cmdScrim)return
+ const el=document.createElement('div')
+ el.id='cmdScrim'
+ el.innerHTML=
+  '<div id="cmdModal" role="dialog" aria-modal="true" aria-label="Search">'+
+   '<div class="cmdBar">'+
+    ico('search')+
+    '<button type="button" class="cmdModePill" id="cmdModePill" hidden></button>'+
+    '<input id="cmdInput" type="text" autocomplete="off" spellcheck="false" placeholder="">'+
+    '<button type="button" class="cmdClear" id="cmdClear" aria-label="Clear">×</button>'+
+    '<span class="cmdSweep" id="cmdSweep"></span>'+
+   '</div>'+
+   '<div class="cmdBody" id="cmdBody"></div>'+
+   '<div class="cmdFoot" id="cmdFoot"></div>'+
+  '</div>'
+ document.body.append(el)
+ _cmdScrim=el
+ _cmdInput=el.querySelector('#cmdInput')
+ _cmdBody=el.querySelector('#cmdBody')
+ _cmdPill=el.querySelector('#cmdModePill')
+ _cmdClear=el.querySelector('#cmdClear')
+ _cmdSweep=el.querySelector('#cmdSweep')
+
+ el.addEventListener('mousedown',e=>{if(e.target===el)closeCmdSearch()})
+ _cmdPill.addEventListener('click',()=>{_cmdMode='';_cmdInput.focus();renderCmd()})
+ _cmdClear.addEventListener('click',()=>{_cmdInput.value='';_cmdMode='';_cmdInput.focus();renderCmd()})
+ _cmdInput.addEventListener('input',()=>{
+  const v=_cmdInput.value
+  if(v.startsWith('/')&&v.includes(' ')){
+   const sp=v.indexOf(' '),tok=v.slice(1,sp).toLowerCase()
+   const match=CMD_MODES.find(m=>m.k===tok||m.cmd==='/'+tok)
+   if(match){_cmdMode=match.k;_cmdInput.value=v.slice(sp+1)}
+  }
+  _cmdAct=0
+  _cmdSweep.classList.remove('run');void _cmdSweep.offsetWidth;_cmdSweep.classList.add('run')
+  renderCmd()
+ })
+ _cmdInput.addEventListener('keydown',e=>{
+  if(e.key==='Escape'){
+   e.preventDefault()
+   if(_cmdMode){_cmdMode='';renderCmd();return}
+   closeCmdSearch();return
+  }
+  if(e.key==='ArrowDown'){e.preventDefault();if(_cmdRows.length){_cmdAct=(_cmdAct+1)%_cmdRows.length;syncCmdAct()}return}
+  if(e.key==='ArrowUp'){e.preventDefault();if(_cmdRows.length){_cmdAct=(_cmdAct+_cmdRows.length-1)%_cmdRows.length;syncCmdAct()}return}
+  if(e.key==='Tab'){
+   e.preventDefault()
+   if(_cmdInput.value.startsWith('/')){
+    const qm=_cmdInput.value.slice(1).toLowerCase()
+    const cand=CMD_MODES.find(m=>m.k.startsWith(qm)||m.cmd.startsWith('/'+qm))
+    if(cand){_cmdMode=cand.k;_cmdInput.value='';_cmdAct=0;renderCmd()}
+   }else{
+    const idx=CMD_MODES.findIndex(m=>m.k===_cmdMode)
+    _cmdMode=CMD_MODES[(idx+1)%(CMD_MODES.length+1)]?.k||''
+    _cmdAct=0;renderCmd()
+   }
+   return
+  }
+  if(e.key==='Backspace'&&!_cmdInput.value&&_cmdMode){_cmdMode='';renderCmd();return}
+  if(e.key==='Enter'){
+   e.preventDefault()
+   if(_cmdRows[_cmdAct]){_cmdRows[_cmdAct].run();return}
+   const raw=_cmdInput.value.trim()
+   if(raw)execCmdAction({k:'full',q:raw})
+  }
+ })
+ _cmdBody.addEventListener('click',e=>{
+  const del=e.target.closest('[data-cmd-del]')
+  if(del){e.stopPropagation();removeRecent(del.dataset.cmdDel);return}
+  const ext=e.target.closest('[data-cmd-ext]')
+  if(ext){e.stopPropagation();return}
+  const row=e.target.closest('.cmdRow[data-ci]')
+  if(row){const i=Number(row.dataset.ci);if(_cmdRows[i])_cmdRows[i].run()}
+ })
+ _cmdBody.addEventListener('mousemove',e=>{
+  const row=e.target.closest('.cmdRow[data-ci]')
+  if(!row)return
+  const i=Number(row.dataset.ci)
+  if(i!==_cmdAct){_cmdAct=i;syncCmdAct(false)}
+ })
+}
+
+function syncCmdAct(scroll=true){
+ const els=_cmdBody.querySelectorAll('.cmdRow[data-ci]')
+ els.forEach(el=>el.classList.toggle('is-act',Number(el.dataset.ci)===_cmdAct))
+ if(scroll){
+  const cur=_cmdBody.querySelector('.cmdRow.is-act')
+  if(cur)cur.scrollIntoView({block:'nearest'})
+ }
+}
+
+function makeRowHtml(ci,titleHtml,thumb,tag,snip,extraBtns){
+ return '<button type="button" class="cmdRow'+(ci===_cmdAct?' is-act':'')+'" data-ci="'+ci+'">'+
+  thumb+
+  '<span class="cmdText"><span class="cmdTitleLine"><span class="cmdTitle">'+titleHtml+'</span>'+(tag?'<span class="cmdTag">'+escapeText(tag)+'</span>':'')+'</span>'+
+  (snip?'<span class="cmdSnip">'+snip+'</span>':'')+'</span>'+
+  (extraBtns?'<span class="cmdActs">'+extraBtns+'</span>':'')+
+ '</button>'
+}
+
+function renderCmd(){
+ ensureCmdDom()
+ buildCmdIndex()
+ _cmdInput.placeholder=ui('搜尋條目，或輸入 / 切換分類模式…','搜索条目，或输入 / 切换分类模式…','Search pages, or type / for modes')
+ _cmdPill.hidden=!_cmdMode
+ if(_cmdMode)_cmdPill.textContent='/'+_cmdMode+' · '+modeLabel(_cmdMode)+' ×'
+ _cmdClear.classList.toggle('show',!!(_cmdInput.value||_cmdMode))
+ _cmdScrim.querySelector('#cmdFoot').innerHTML=
+  '<span><kbd>↑</kbd><kbd>↓</kbd> '+ui('導航','导航','navigate')+'</span>'+
+  '<span><kbd>↵</kbd> '+ui('開啟','打开','open')+'</span>'+
+  '<span class="cmdHintOpt"><kbd>tab</kbd> '+ui('切換分類','切换分类','mode')+'</span>'+
+  '<span><kbd>esc</kbd> '+ui('關閉','关闭','close')+'</span>'+
+  '<span class="cmdHintOpt"><kbd>/</kbd> '+ui('分類','分类','modes')+'</span>'
+
+ _cmdRows=[]
+ const raw=_cmdInput.value.trim()
+ const E=escapeText
+ let html=''
+
+ // Slash mode picker
+ if(raw.startsWith('/')){
+  const qm=raw.slice(1).toLowerCase()
+  const modes=CMD_MODES.filter(m=>!qm||m.k.includes(qm)||m.lbl.join(' ').toLowerCase().includes(qm))
+  html+='<div class="cmdSec">'+ui('分類搜尋模式','分类搜索模式','Search modes')+'</div><div class="cmdGrid2">'
+  for(const m of modes){
+   const ci=_cmdRows.length
+   _cmdRows.push({run:()=>{_cmdMode=m.k;_cmdInput.value='';_cmdAct=0;_cmdInput.focus();renderCmd()}})
+   html+=makeRowHtml(ci,E(m.cmd)+' · '+E(m.lbl[li()]),'<span class="cmdThumb">'+ico(m.ico)+'</span>','',ui('僅搜尋此分類','仅搜索此分类','Filter to this category'),'')
+  }
+  html+='</div>'
+  if(!modes.length)html+='<div class="cmdEmpty">'+ui('沒有符合的分類模式','没有匹配的分类模式','No matching modes')+'</div>'
+  _cmdBody.innerHTML=html
+  if(_cmdAct>=_cmdRows.length)_cmdAct=0
+  syncCmdAct(false)
+  return
+ }
+
+ // Empty state: Recent + Related/Popular
+ if(!raw){
+  const rec=loadRecent().filter(x=>!_cmdMode||x.mode===_cmdMode)
+  if(rec.length){
+   html+='<div class="cmdSec">'+ui('最近瀏覽','最近浏览','Recent')+'</div><div class="cmdList">'
+   for(const r of rec){
+    const ci=_cmdRows.length
+    _cmdRows.push({run:()=>execCmdAction(r.act,r)})
+    const delBtn='<span role="button" class="cmdActBtn" data-cmd-del="'+E(r.id)+'" title="'+ui('移除','移除','Remove')+'">×</span>'
+    html+=makeRowHtml(ci,E(L===2?(r.en||r.t):r.t),thumbHtml(r),modeLabel(r.mode),'',delBtn)
+   }
+   html+='</div>'
+  }
+  const rel=[
+   {t:ui('版本 2.16','版本 2.16','2.16'),ico:'history',tag:'2026-12',act:{k:'ver',v:'2.16'}},
+   {t:ui('版本 2.15','版本 2.15','2.15'),ico:'history',tag:'2026-12',act:{k:'ver',v:'2.15'}},
+   {t:ui('魚竿','鱼竿','Fishing Rods'),ico:'rod',tag:'292',act:{k:'cat',tab:1}},
+   {t:ui('突變','突变','Mutations'),ico:'dna',tag:'407',act:{k:'cat',tab:4}},
+   {t:ui('魚餌','鱼饵','Bait'),ico:'worm',tag:'135',act:{k:'cat',tab:10}},
+   {t:ui('天氣','天气','Weather'),ico:'cloud-sun',tag:'',act:{k:'cat',tab:16}},
+   {t:ui('魚叉','鱼叉','Spears'),ico:'spear',tag:'14',act:{k:'cat',tab:12}},
+   {t:ui('魚價計算器','鱼价计算器','Fish Value Calculator'),ico:'badge-check',tag:'1847',act:{k:'calc'}},
+   {t:ui('Fisch區UP主','Fisch区UP主','Fisch Creators'),ico:'users',tag:'B站',act:{k:'creators'}},
+   {t:ui('軟體更新日誌','软件更新日志','App Changelog'),ico:'logs',tag:APP_VER,act:{k:'log'}},
+  ]
+  html+='<div class="cmdSec">'+ui('熱門與快速入口','热门与快速入口','Related')+'</div><div class="cmdGrid2">'
+  for(const x of rel){
+   const ci=_cmdRows.length
+   _cmdRows.push({run:()=>execCmdAction(x.act)})
+   html+=makeRowHtml(ci,E(x.t),'<span class="cmdThumb">'+ico(x.ico)+'</span>',x.tag,'','')
+  }
+  html+='</div>'
+  _cmdBody.innerHTML=html
+  if(_cmdAct>=_cmdRows.length)_cmdAct=0
+  syncCmdAct(false)
+  return
+ }
+
+ // Live search
+ const nq=normText(raw)
+ const toks=nq.split(/\s+/).filter(Boolean)
+ const scored=[]
+ for(const it of _cmdItems){
+  if(_cmdMode&&it.mode!==_cmdMode)continue
+  if(!toks.every(t=>it.s.includes(t)))continue
+  let sc=0
+  const sn=it.sName
+  if(sn===nq||normText(it.en)===nq||normText(it.sc)===nq||normText(it.tc)===nq)sc=100
+  else if(sn.startsWith(nq)||normText(it.en).startsWith(nq))sc=70
+  else if(sn.includes(nq))sc=45
+  else sc=20
+  if(it.mode==='rod')sc+=6
+  else if(it.mode==='mut')sc+=4
+  else if(it.mode==='ver')sc+=5
+  else if(it.mode==='fish')sc+=3
+  scored.push([sc,it])
+ }
+ scored.sort((a,b)=>b[0]-a[0]||a[1].en.length-b[1].en.length)
+ const top=scored.slice(0,8).map(x=>x[1])
+
+ if(top.length){
+  html+='<div class="cmdSec">'+ui('最佳匹配','最佳匹配','Matches')+'（'+scored.length+'）</div><div class="cmdGrid2">'
+  for(const it of top){
+   const ci=_cmdRows.length
+   const disp=itemDisplayName(it)
+   const meta={id:it.id,t:disp,en:it.en,mode:it.mode,img:it.img,ico:it.ico,url:it.url}
+   _cmdRows.push({run:()=>execCmdAction(it.act,meta)})
+   const ttl=it.mode==='mut'&&it.mutIdx>=0?mutStyled(it.mutIdx,E(disp)):E(disp)
+   const extBtn=it.url?'<a class="cmdActBtn" data-cmd-ext="1" target="_blank" rel="noopener" href="'+E(it.url)+'" title="Fischipedia ↗">↗</a>':''
+   html+=makeRowHtml(ci,ttl,thumbHtml(it),itemSub(it),'',extBtn)
+  }
+  html+='</div>'
+ }
+
+ // In-page text matches
+ buildCmdTextDocs()
+ const seenIds=new Set(top.map(x=>x.id))
+ const txHits=[]
+ for(const d of _cmdTextDocs){
+  if(_cmdMode&&d.mode!==_cmdMode)continue
+  if(seenIds.has(d.id))continue
+  if(!toks.every(t=>d.low.includes(t)))continue
+  txHits.push(d)
+  if(txHits.length>=6)break
+ }
+ if(txHits.length){
+  html+='<div class="cmdSec">'+ui('正文匹配','正文匹配','In page text')+'</div><div class="cmdGrid2">'
+  for(const d of txHits){
+   const ci=_cmdRows.length
+   const disp=L===2?d.en:L===0?d.tc:d.sc
+   const meta={id:d.id,t:disp,en:d.en,mode:d.mode,img:'',ico:d.ico}
+   _cmdRows.push({run:()=>execCmdAction(d.act,meta)})
+   const snipSrc=(L!==2&&d.zhBlob&&d.zhBlob.toLowerCase().includes(raw.toLowerCase()))?d.zhBlob:(L===2&&d.enBlob?d.enBlob:d.blob)
+   html+=makeRowHtml(ci,E(disp),'<span class="cmdThumb">'+ico(d.ico)+'</span>',modeLabel(d.mode),hlSnippet(snipSrc,raw),'')
+  }
+  html+='</div>'
+ }
+
+ if(!top.length&&!txHits.length){
+  html+='<div class="cmdEmpty">'+ui('找不到符合「','找不到匹配“','No matches for "')+E(raw)+ui('」的條目','”的条目','"')+'</div>'
+ }
+
+ // More actions
+ html+='<div class="cmdSec">'+ui('更多','更多','More')+'</div><div class="cmdGrid2">'
+ if(top[0]){
+  const ci=_cmdRows.length,first=top[0],fDisp=itemDisplayName(first)
+  _cmdRows.push({run:()=>execCmdAction(first.act,{id:first.id,t:fDisp,en:first.en,mode:first.mode,img:first.img,ico:first.ico,url:first.url})})
+  html+=makeRowHtml(ci,'<b>'+ui('前往「','前往“','Go to "')+E(fDisp)+ui('」','”','"')+'</b>','<span class="cmdThumb">'+ico('compass')+'</span>','','','')
+ }
+ const ciFull=_cmdRows.length
+ _cmdRows.push({run:()=>execCmdAction({k:'full',q:raw})})
+ html+=makeRowHtml(ciFull,ui('在列表中全文篩選「','在列表中全文筛选“','Search full text for "')+E(raw)+ui('」','”','"'),'<span class="cmdThumb">'+ico('search')+'</span>','','','')
+ html+='</div>'
+
+ _cmdBody.innerHTML=html
+ if(_cmdAct>=_cmdRows.length)_cmdAct=0
+ syncCmdAct(false)
+}
+
+window.openCmdSearch=function(initQ){
+ ensureCmdDom()
+ _cmdScrim.classList.add('open')
+ _cmdInput.value=typeof initQ==='string'?initQ:(q?.value||'')
+ _cmdAct=0
+ renderCmd()
+ requestAnimationFrame(()=>{_cmdInput.focus();if(_cmdInput.value)_cmdInput.select()})
+}
+window.closeCmdSearch=function(){
+ if(_cmdScrim)_cmdScrim.classList.remove('open')
+}
+
+// Enhance top header search input with wrap + shortcut hint + click-to-open command palette
+if(q&&!q.parentElement?.classList.contains('cmdSearchWrap')){
+ const wrap=document.createElement('div')
+ wrap.className='cmdSearchWrap'
+ const sIco=q.previousElementSibling?.classList.contains('searchIcon')?q.previousElementSibling:document.querySelector('header .searchIcon')
+ q.before(wrap)
+ if(sIco)wrap.append(sIco)
+ wrap.append(q)
+ const hint=document.createElement('span')
+ hint.className='cmdKbdHint'
+ hint.textContent='Ctrl K'
+ wrap.append(hint)
+ q.addEventListener('click',e=>{e.preventDefault();openCmdSearch(q.value)})
+ q.addEventListener('keydown',e=>{
+  if(e.key==='Enter'||e.key==='ArrowDown'){e.preventDefault();openCmdSearch(q.value)}
+ })
+}
+})()
+
+/* === Offline Fish Value Calculator (Official Fischipedia formula) === */
+const FVC_ATTRS=[
+ ['alpha','首領（Alpha）','首领（Alpha）','Alpha',2.5],
+ ['sparkling','閃耀（Sparkling）','闪耀（Sparkling）','Sparkling',1.85],
+ ['shiny','閃光（Shiny）','闪光（Shiny）','Shiny',1.85],
+ ['glitched','故障（Glitched）','故障（Glitched）','Glitched',0],
+]
+let _fvcFishIdx=null,_fvcState={fish:'',weight:'',mut:'',attrs:new Set()}
+function _fvcBuildMeta(){
+ if(_fvcFishIdx)return _fvcFishIdx
+ const dMap=new Map()
+ for(let i=0;i<data.length;i++){
+  if(rod(i))continue
+  const det=info[i],id=det?.[0]
+  dMap.set(data[i][0].toLowerCase(),{i,tc:data[i][1]||data[i][0],sc:simp(data[i][1]||data[i][0]),img:id>=0?'img/'+id+'.webp':'catch/'+i+'.webp'})
+ }
+ _fvcFishIdx=dMap
+ return dMap
+}
+function _fvcMutStyleHtml(name,cols,stroke){
+ const E=escapeText,nm=String(name||'')
+ const mi=mutations.findIndex(m=>m.name.toLowerCase()===nm.toLowerCase())
+ const disp=mi>=0?mName(mutations[mi]):nm
+ if(mi>=0)return mutStyled(mi,E(L===2?nm:(disp===nm?nm:disp+' ('+nm+')')))
+ if(cols?.length>1)return '<span class="rmGrad" style="background-image:linear-gradient(90deg,'+cols.map(c=>E(c)).join(',')+')">'+E(nm)+'</span>'
+ if(cols?.length===1)return '<span style="color:'+E(liftDarkHex(cols[0]))+';font-weight:700'+(stroke?';text-shadow:0 0 2px '+E(stroke):'')+'">'+E(nm)+'</span>'
+ return E(nm)
+}
+window.calcFishValueOfficial=function(currentWeight,baseValue,baseWeight,mutMult,attrMults){
+ if(!Number.isFinite(currentWeight)||currentWeight<=0||!Number.isFinite(baseValue)||!Number.isFinite(baseWeight)||baseWeight<=0)return NaN
+ if((attrMults||[]).some(v=>Number(v)===0))return 0
+ const weightPrice=Math.ceil((baseValue/baseWeight)*currentWeight)
+ const attrProd=(attrMults||[]).reduce((a,v)=>a*Number(v),1)
+ return Math.ceil(weightPrice*Number(mutMult||1)*attrProd)
+}
+window.openFishCalc=function(initFish){
+ entrySeq++
+ if(selected>=0||curEntry){
+  if(curEntry?.k==='calc'&&(!initFish||curEntry.fish===initFish))return
+  pushCur()
+ }
+ enterView(document.activeElement)
+ selected=-1
+ curEntry={k:'calc',fish:initFish||_fvcState.fish||'Jollyfrost Hydra'}
+ drawEntry();window.scrollTo(0,0);view.querySelector('h1')?.focus({preventScroll:true})
+}
+function drawFishCalc(initFish){
+ const E=escapeText,dMap=_fvcBuildMeta()
+ const fList=(typeof FISH_CALC_FISH!=='undefined')?FISH_CALC_FISH:[]
+ const mList=(typeof FISH_CALC_MUTS!=='undefined')?FISH_CALC_MUTS:[]
+ if(initFish&&initFish!==_fvcState.fish){
+  const f=fList.find(x=>x[0].toLowerCase()===initFish.toLowerCase())
+  if(f){_fvcState.fish=f[0];_fvcState.weight=String(f[1])}
+ }
+ if(!_fvcState.fish&&fList.length){
+  const def=fList.find(x=>x[0]==='Jollyfrost Hydra')||fList[0]
+  _fvcState.fish=def[0];_fvcState.weight=String(def[1])
+ }
+ const getFish=nm=>fList.find(x=>x[0].toLowerCase()===String(nm||'').toLowerCase())||null
+ const getMut=nm=>mList.find(x=>x[0].toLowerCase()===String(nm||'').toLowerCase())||null
+ const fishDisp=x=>{const dm=dMap.get(x[0].toLowerCase());if(L===2)return x[0];const zh=dm?(L===0?dm.tc:dm.sc):'';return zh&&zh!==x[0]?zh+' ('+x[0]+')':x[0]}
+ const mutDispPlain=x=>{const mi=mutations.findIndex(m=>m.name.toLowerCase()===x[0].toLowerCase());const zh=mi>=0?mName(mutations[mi]):'';if(L===2)return x[0];return zh&&zh!==x[0]?zh+' ('+x[0]+')':x[0]}
+ const title=ui('魚價計算器','鱼价计算器','Tools:Fish Value Calculator')
+ document.getElementById('mutCategories')?.remove()
+ $('#right').insertAdjacentHTML('afterbegin','<div class="panel" id="mutCategories"><b>'+ui('工具與計算器','工具与计算器','Calculators')+'</b><button onclick="reset(9)">'+ico('house')+ui('返回首頁','返回首页','Home')+'</button><button onclick="reset(0)">'+ico('fish')+local(names[0])+'</button><button onclick="reset(4)">'+ico('dna')+local(names[4])+'</button><a target="_blank" rel="noopener" href="https://fischipedia.org/wiki/Tools:Fish_Value_Calculator">'+ico('external-link')+ui('官方網頁版','官方网页版','Online Tool')+' ↗</a></div>')
+ view.innerHTML=
+  '<div class="mutTop"><button onclick="closeMutation()">← '+ui('返回','返回','Back')+'</button><button onclick="reset(9)">'+ui('首頁','首页','Home')+'</button><span></span><span class="logBadge" data-keep="1">'+fList.length+' '+ui('種魚類','种鱼类','Fish')+' · '+mList.length+' '+ui('種突變','种突变','Mutations')+'</span></div>'+
+  '<h1 tabindex="-1">'+ico('badge-check')+E(title)+'</h1>'+
+  '<div class="mutNote">'+ui('完全離線執行，公式與基礎資料 100% 同步自官方 Fischipedia。支援輸入中英文搜尋魚類或突變。','完全离线运行，公式与基础数据 100% 同步自官方 Fischipedia。支持输入中英文搜索鱼类或突变。','Runs 100% offline using the exact formula and bucket data from Fischipedia.')+'</div>'+
+  '<div class="fvcWrap" data-keep="1">'+
+   '<div class="fvcField"><label class="fvcLabel" for="fvcFishIn">'+ui('魚類','鱼类','Fish')+' <small id="fvcFishMeta"></small></label>'+
+    '<div class="fvcCombo"><div class="fvcComboBtn"><img id="fvcFishIco" class="fvcComboIco" alt="" hidden><input id="fvcFishIn" type="text" autocomplete="off" spellcheck="false" placeholder="'+ui('輸入中英文魚名搜尋…','输入中英文鱼名搜索…','Type to search fish…')+'"><button type="button" class="fvcDropArrow" id="fvcFishArr" aria-label="Toggle">▾</button></div><div class="fvcMenu" id="fvcFishMenu" hidden></div></div></div>'+
+   '<div class="fvcField"><label class="fvcLabel" for="fvcWeight">'+ui('重量（kg）','重量（kg）','Weight')+' <small id="fvcWeightHint"></small></label>'+
+    '<div class="fvcStepper"><button type="button" id="fvcWMinus" aria-label="Decrease">−</button><input id="fvcWeight" type="number" step="any" min="0.1" inputmode="decimal"><button type="button" id="fvcWPlus" aria-label="Increase">+</button></div>'+
+    '<div class="fvcQuick"><button type="button" data-wm="0.5">×0.5</button><button type="button" data-wm="1">'+ui('基礎重量','基础重量','Base')+'</button><button type="button" data-wm="1.5">Big (1.5×)</button><button type="button" data-wm="2">Giant (2×)</button><button type="button" data-wm="10">10×</button></div></div>'+
+   '<div class="fvcField"><label class="fvcLabel" for="fvcMutIn">'+ui('突變','突变','Mutation')+' <small id="fvcMutMeta"></small></label>'+
+    '<div class="fvcCombo"><div class="fvcComboBtn"><input id="fvcMutIn" type="text" autocomplete="off" spellcheck="false" placeholder="'+ui('無突變（1×），可輸入中英文搜尋…','无突变（1×），可输入中英文搜索…','None (1×), type to search…')+'"><span id="fvcMutPrev" class="fvcPrev"></span><button type="button" class="fvcDropArrow" id="fvcMutArr" aria-label="Toggle">▾</button></div><div class="fvcMenu" id="fvcMutMenu" hidden></div></div></div>'+
+   '<div class="fvcField"><span class="fvcLabel">'+ui('屬性','属性','Attributes')+'</span><div class="fvcAttrs">'+
+    FVC_ATTRS.map(([k,tc,sc,en,mv])=>'<label class="fvcAttr"><input type="checkbox" data-fvca="'+k+'"'+(_fvcState.attrs.has(k)?' checked':'')+'><span>'+E(ui(tc,sc,en))+'</span><span class="fvcMult'+(mv===0?' zero':'')+'">'+mv+'×</span></label>').join('')+
+   '</div></div>'+
+   '<div class="fvcField"><span class="fvcLabel">'+ui('預估售價','预估售价','Fish Value')+'</span>'+
+    '<div class="fvcResultBox"><span class="fvcResultVal" id="fvcResVal">—</span><button type="button" class="fvcCopyBtn" id="fvcCopyBtn">'+ui('複製結果','复制结果','Copy')+'</button></div>'+
+    '<div class="fvcBreak" id="fvcBreak"></div></div>'+
+   '<div class="fvcNavbox"><div class="fvcNavHdr">'+ui('計算器導覽','计算器导航','Calculators')+'</div><div class="fvcNavBody"><b>'+ui('魚價計算器','鱼价计算器','Fish Value')+'</b> · <a target="_blank" rel="noopener" href="https://fischipedia.org/wiki/Tools:Personal_Aquarium_Calculator">'+ui('個人水族箱計算器','个人水族箱计算器','Personal Aquarium')+' ↗</a> · <a target="_blank" rel="noopener" href="https://fischipedia.org/wiki/Tools:Required_XP">'+ui('所需經驗計算器','所需经验计算器','Required XP')+' ↗</a></div></div>'+
+  '</div>'
+
+ const fIn=view.querySelector('#fvcFishIn'),fMenu=view.querySelector('#fvcFishMenu'),fArr=view.querySelector('#fvcFishArr'),fIco=view.querySelector('#fvcFishIco'),fMeta=view.querySelector('#fvcFishMeta')
+ const wIn=view.querySelector('#fvcWeight'),wHint=view.querySelector('#fvcWeightHint')
+ const mIn=view.querySelector('#fvcMutIn'),mMenu=view.querySelector('#fvcMutMenu'),mArr=view.querySelector('#fvcMutArr'),mPrev=view.querySelector('#fvcMutPrev'),mMeta=view.querySelector('#fvcMutMeta')
+ const rVal=view.querySelector('#fvcResVal'),rBrk=view.querySelector('#fvcBreak'),cBtn=view.querySelector('#fvcCopyBtn')
+
+ let _fvcLastVal=''
+ function updateCalc(pulse=false){
+  const f=getFish(_fvcState.fish),m=getMut(_fvcState.mut)
+  const dm=f?dMap.get(f[0].toLowerCase()):null
+  if(dm&&dm.img){fIco.src=dm.img;fIco.hidden=false;fIco.onerror=()=>{fIco.hidden=true}}else fIco.hidden=true
+  fMeta.textContent=f?ui('基礎 ','基础 ','Base ')+f[1].toLocaleString('en-US')+' kg · '+f[2].toLocaleString('en-US')+' C$ · '+f[3]:''
+  mMeta.textContent=m?m[1]+'×':ui('無突變 (1×)','无突变 (1×)','None (1×)')
+  mPrev.innerHTML=m?_fvcMutStyleHtml(m[0],m[2],m[3]):''
+  const cw=Number(wIn.value)
+  if(Number.isFinite(cw)&&cw>0){
+   wHint.textContent=cw>=1000?(cw/1000).toLocaleString('en-US',{maximumFractionDigits:2})+' t':''
+  }else wHint.textContent=''
+  if(!f||!Number.isFinite(cw)||cw<=0){rVal.textContent='—';_fvcLastVal='';rVal.classList.remove('zero','fw-pop');rBrk.textContent='';return}
+  const attrList=FVC_ATTRS.filter(([k])=>_fvcState.attrs.has(k))
+  const mutMult=m?m[1]:1
+  const val=calcFishValueOfficial(cw,f[2],f[1],mutMult,attrList.map(a=>a[4]))
+  const wp=Math.ceil((f[2]/f[1])*cw)
+  const valTxt=val.toLocaleString('en-US')+'C$'
+  rVal.textContent=valTxt
+  rVal.classList.toggle('zero',val===0)
+  if(pulse&&valTxt!==_fvcLastVal){
+   rVal.classList.remove('fw-pop');void rVal.offsetWidth;rVal.classList.add('fw-pop')
+  }
+  _fvcLastVal=valTxt
+  if(attrList.some(a=>a[4]===0)){
+   rBrk.innerHTML=ui('已勾選 <b>Glitched（0×）</b>，售價固定為 <b>0C$</b>。','已勾选 <b>Glitched（0×）</b>，售价固定为 <b>0C$</b>。','<b>Glitched (0×)</b> sets value to <b>0C$</b>.')
+  }else{
+   const parts=['ceil(('+f[2].toLocaleString('en-US')+' ÷ '+f[1].toLocaleString('en-US')+') × '+cw.toLocaleString('en-US')+') = <b>'+wp.toLocaleString('en-US')+'</b>']
+   if(m&&mutMult!==1)parts.push('× '+mutMult+' ('+E(m[0])+')')
+   for(const [,,,en,mv] of attrList)parts.push('× '+mv+' ('+en+')')
+   rBrk.innerHTML=ui('計算明細：','计算明细：','Formula: ')+parts.join(' ')+' = <b>'+val.toLocaleString('en-US')+'C$</b>'
+  }
+ }
+
+ function renderFishMenu(filterText){
+  const qf=String(filterText||'').trim().toLowerCase()
+  const rows=[]
+  for(const x of fList){
+   const dm=dMap.get(x[0].toLowerCase())
+   const hay=(x[0]+' '+(dm?dm.tc+' '+dm.sc:'')).toLowerCase()
+   if(qf&&!hay.includes(qf))continue
+   rows.push(x)
+   if(rows.length>=80)break
+  }
+  fMenu.innerHTML=rows.map(x=>{
+   const dm=dMap.get(x[0].toLowerCase()),rk=rarKey(x[3])
+   return '<button type="button" class="fvcOpt" data-fvcf="'+E(x[0])+'">'+(dm?.img?'<img class="fvcComboIco" src="'+E(dm.img)+'" alt="" loading="lazy">':'')+'<span class="rTxt rTxt-'+rk+'">'+E(fishDisp(x))+'</span><span class="fvcOptMeta">'+x[1].toLocaleString('en-US')+' kg · '+x[2].toLocaleString('en-US')+' C$</span></button>'
+  }).join('')||'<div class="cmdEmpty">'+ui('找不到符合的魚類','找不到匹配的鱼类','No matching fish')+'</div>'
+  fMenu.hidden=false
+ }
+ function renderMutMenu(filterText){
+  const qm=String(filterText||'').trim().toLowerCase()
+  const rows=[]
+  if(!qm||'none无突變突变'.includes(qm))rows.push(null)
+  for(const x of mList){
+   const mi=mutations.findIndex(m=>m.name.toLowerCase()===x[0].toLowerCase())
+   const zh=mi>=0?mName(mutations[mi]):''
+   if(qm&&!(x[0]+' '+zh).toLowerCase().includes(qm))continue
+   rows.push(x)
+   if(rows.length>=100)break
+  }
+  mMenu.innerHTML=rows.map(x=>x
+   ?'<button type="button" class="fvcOpt" data-fvcm="'+E(x[0])+'">'+_fvcMutStyleHtml(x[0],x[2],x[3])+'<span class="fvcOptMeta">'+x[1]+'×</span></button>'
+   :'<button type="button" class="fvcOpt" data-fvcm=""><span>'+ui('無突變','无突变','None')+'</span><span class="fvcOptMeta">1×</span></button>'
+  ).join('')||'<div class="cmdEmpty">'+ui('找不到符合的突變','找不到匹配的突变','No matching mutation')+'</div>'
+  mMenu.hidden=false
+ }
+
+ const initF=getFish(_fvcState.fish)
+ fIn.value=initF?fishDisp(initF):_fvcState.fish
+ wIn.value=_fvcState.weight||(initF?String(initF[1]):'1')
+ const initM=getMut(_fvcState.mut)
+ mIn.value=initM?mutDispPlain(initM):''
+
+ fIn.addEventListener('focus',()=>{renderFishMenu('');fIn.select()})
+ fIn.addEventListener('input',()=>renderFishMenu(fIn.value))
+ fArr.addEventListener('click',()=>{if(fMenu.hidden){renderFishMenu('');fIn.focus()}else fMenu.hidden=true})
+ fMenu.addEventListener('mousedown',e=>{
+  const opt=e.target.closest('[data-fvcf]');if(!opt)return
+  e.preventDefault()
+  const f=getFish(opt.dataset.fvcf);if(!f)return
+  _fvcState.fish=f[0];_fvcState.weight=String(f[1])
+  fIn.value=fishDisp(f);wIn.value=String(f[1]);fMenu.hidden=true;updateCalc(true)
+ })
+
+ mIn.addEventListener('focus',()=>{renderMutMenu('');mIn.select()})
+ mIn.addEventListener('input',()=>{renderMutMenu(mIn.value);if(!mIn.value.trim()){_fvcState.mut='';updateCalc(true)}})
+ mArr.addEventListener('click',()=>{if(mMenu.hidden){renderMutMenu('');mIn.focus()}else mMenu.hidden=true})
+ mMenu.addEventListener('mousedown',e=>{
+  const opt=e.target.closest('[data-fvcm]');if(!opt)return
+  e.preventDefault()
+  const nm=opt.dataset.fvcm
+  _fvcState.mut=nm
+  const m=nm?getMut(nm):null
+  mIn.value=m?mutDispPlain(m):''
+  mMenu.hidden=true;updateCalc(true)
+ })
+
+ view.querySelectorAll('.fvcCombo').forEach(cb=>{
+  cb.addEventListener('focusout',e=>{if(!cb.contains(e.relatedTarget)){cb.querySelector('.fvcMenu').hidden=true}})
+ })
+ const stepW=delta=>{
+  const f=getFish(_fvcState.fish)
+  const cur=Number(wIn.value)||(f?f[1]:1)
+  const st=cur>=10000?100:cur>=100?10:cur>=10?1:0.1
+  const next=Math.max(0.1,Math.round((cur+delta*st)*100)/100)
+  wIn.value=String(next);_fvcState.weight=wIn.value;updateCalc(true)
+ }
+ view.querySelector('#fvcWMinus').onclick=()=>stepW(-1)
+ view.querySelector('#fvcWPlus').onclick=()=>stepW(1)
+ wIn.addEventListener('input',()=>{_fvcState.weight=wIn.value;updateCalc(true)})
+ view.querySelectorAll('[data-wm]').forEach(b=>b.onclick=()=>{
+  const f=getFish(_fvcState.fish);if(!f)return
+  const nw=Math.round(f[1]*Number(b.dataset.wm)*100)/100
+  wIn.value=String(nw);_fvcState.weight=wIn.value;updateCalc(true)
+ })
+ view.querySelectorAll('[data-fvca]').forEach(chk=>chk.addEventListener('change',()=>{
+  if(chk.checked)_fvcState.attrs.add(chk.dataset.fvca);else _fvcState.attrs.delete(chk.dataset.fvca)
+  updateCalc(true)
+ }))
+ cBtn.onclick=()=>{
+  const tx=rVal.textContent
+  if(tx&&tx!=='—'){
+   navigator.clipboard?.writeText(tx).catch(()=>{})
+   const old=cBtn.textContent;cBtn.textContent=ui('已複製 ✓','已复制 ✓','Copied ✓');setTimeout(()=>{cBtn.textContent=old},1100)
+  }
+ }
+ updateCalc()
+}
+
+/* === Fisch Zone UP Creators (Local editable directory) === */
+const CREATOR_STORE_KEY='fischCreatorsV1'
+const CREATOR_SEED_KEY='fischCreatorsSeedV1'
+const CREATOR_AVATARS={
+ '1829012812':'media/up_1829012812.webp',
+ '178018195':'media/up_178018195.webp'
+}
+const CREATOR_DEFAULTS=[
+ {id:'def_1829012812',name:'乌鸭croduck',uid:'1829012812',url:'https://space.bilibili.com/1829012812',avatar:'media/up_1829012812.webp',cat:'guide',note:'',pinned:false,addedAt:1767181391000},
+ {id:'def_178018195',name:'冰冰不是桃冰',uid:'178018195',url:'https://space.bilibili.com/178018195',avatar:'media/up_178018195.webp',cat:'guide',note:'',pinned:false,addedAt:1767181390000}
+]
+const CREATOR_CATS=[
+ ['all','全部|全部|All'],
+ ['pinned','已置頂|已置顶|Pinned'],
+ ['guide','攻略教學|攻略教程|Guides'],
+ ['data','圖鑑數值|图鉴数值|Wiki & Stats'],
+ ['update','版本更新|版本更新|Updates'],
+ ['translate','搬運翻譯|搬运翻译|Translations'],
+ ['fun','娛樂實況|娱乐实况|Gameplay'],
+ ['other','其他|其他|Other']
+]
+const CREATOR_CAT_MAP=Object.fromEntries(CREATOR_CATS.map(([k,v])=>[k,v]))
+const _upState={cat:'all',q:'',delId:'',editingId:''}
+function _upSafeUrl(raw){
+ const s=String(raw||'').trim()
+ if(!s)return ''
+ try{const u=new URL(s);return u.protocol==='https:'||u.protocol==='http:'?u.href:''}catch(e){return ''}
+}
+function _upParseBili(raw){
+ const s=String(raw||'').trim()
+ if(!s)return {uid:'',url:''}
+ if(/^\d{1,20}$/.test(s))return {uid:s,url:'https://space.bilibili.com/'+s}
+ const m=s.match(/space\.bilibili\.com\/(\d{1,20})/i)
+ if(m)return {uid:m[1],url:'https://space.bilibili.com/'+m[1]}
+ const withScheme=/^https?:\/\//i.test(s)?s:(/^[\w.-]+\.[a-z]{2,}\//i.test(s)?'https://'+s:'')
+ const safe=_upSafeUrl(withScheme)
+ return safe?{uid:'',url:safe}:null
+}
+function _upCleanItem(x){
+ if(!x||typeof x!=='object')return null
+ const name=String(x.name||'').trim().slice(0,60)
+ if(!name)return null
+ const rawUid=String(x.uid||'').replace(/\D/g,'').slice(0,20)
+ const rawUrl=_upSafeUrl(x.url)||(rawUid?'https://space.bilibili.com/'+rawUid:'')
+ const rawAva=String(x.avatar||'').trim()
+ const avatar=/^media\/up_[\w-]+\.(webp|png|jpe?g)$/i.test(rawAva)?rawAva:(_upSafeUrl(rawAva)||(CREATOR_AVATARS[rawUid]||''))
+ const cat=CREATOR_CAT_MAP[x.cat]&&x.cat!=='all'&&x.cat!=='pinned'?x.cat:'guide'
+ return {
+  id:String(x.id||('u_'+Date.now()+'_'+Math.random().toString(36).slice(2,7))),
+  name,
+  uid:rawUid,
+  url:rawUrl,
+  avatar,
+  cat,
+  note:String(x.note||'').trim().slice(0,400),
+  pinned:!!x.pinned,
+  addedAt:Number(x.addedAt)||Date.now()
+ }
+}
+function loadCreators(){
+ try{
+  const raw=localStorage.getItem(CREATOR_STORE_KEY)
+  let list=[]
+  if(raw!==null){
+   const arr=JSON.parse(raw)
+   if(Array.isArray(arr))list=arr.map(_upCleanItem).filter(Boolean)
+  }
+  if(localStorage.getItem(CREATOR_SEED_KEY)!=='1'){
+   const seen=new Set(list.map(x=>x.uid).filter(Boolean))
+   for(const d of CREATOR_DEFAULTS){
+    if(!seen.has(d.uid)){seen.add(d.uid);list.push(_upCleanItem(d))}
+   }
+   localStorage.setItem(CREATOR_STORE_KEY,JSON.stringify(list))
+   localStorage.setItem(CREATOR_SEED_KEY,'1')
+  }
+  return list
+ }catch(e){return CREATOR_DEFAULTS.map(_upCleanItem).filter(Boolean)}
+}
+function saveCreators(list){
+ try{localStorage.setItem(CREATOR_STORE_KEY,JSON.stringify(list))}catch(e){}
+}
+function _upAvaColor(str){
+ let h=0;const s=String(str||'F')
+ for(let i=0;i<s.length;i++)h=(h*31+s.charCodeAt(i))%360
+ return 'hsl('+h+' 52% 38%)'
+}
+window.openCreators=function(push=true){
+ entrySeq++
+ if(push&&(selected>=0||curEntry)){if(curEntry?.k==='creators')return;pushCur()}
+ enterView(document.getElementById('creatorsTrailBtn'))
+ selected=-1;curEntry={k:'creators'}
+ drawEntry();window.scrollTo(0,0);view.querySelector('h1')?.focus({preventScroll:true})
+}
+function drawCreators(skipAnim=false,popId=''){
+ const E=escapeText
+ const all=loadCreators()
+ const title=ui('Fisch 區 UP 主','Fisch 区 UP 主','Fisch Creators')
+ document.getElementById('mutCategories')?.remove()
+ $('#right').insertAdjacentHTML('afterbegin','<div class="panel" id="mutCategories"><b>'+E(title)+'</b><button onclick="openCreatorDialog()">'+ico('users')+ui('新增 UP 主','添加 UP 主','Add Creator')+'</button><button onclick="reset(9)">'+ico('house')+ui('返回首頁','返回首页','Home')+'</button><button onclick="reset(0)">'+ico('fish')+local(names[0])+'</button><button onclick="reset(1)">'+ico('rod')+local(names[1])+'</button><button onclick="openFishCalc()">'+ico('badge-check')+ui('魚價計算器','鱼价计算器','Fish Value Calc')+'</button></div>')
+ const counts={all:all.length,pinned:0}
+ for(const [k] of CREATOR_CATS)if(k!=='all'&&k!=='pinned')counts[k]=0
+ for(const c of all){if(c.pinned)counts.pinned++;counts[c.cat]=(counts[c.cat]||0)+1}
+ const ql=_upState.q.trim().toLowerCase()
+ const filtered=all.filter(c=>{
+  if(_upState.cat==='pinned'&&!c.pinned)return false
+  if(_upState.cat!=='all'&&_upState.cat!=='pinned'&&c.cat!==_upState.cat)return false
+  if(ql){
+   const catTxt=local(CREATOR_CAT_MAP[c.cat]||'')
+   if(!(c.name+' '+c.uid+' '+c.note+' '+catTxt).toLowerCase().includes(ql))return false
+  }
+  return true
+ }).sort((a,b)=>(b.pinned?1:0)-(a.pinned?1:0)||(b.addedAt-a.addedAt))
+ const catPills=CREATOR_CATS.map(([k,v])=>'<button type="button" class="upCatPill'+(_upState.cat===k?' on':'')+'" data-upcat="'+k+'">'+E(local(v))+' <small>'+E(counts[k]||0)+'</small></button>').join('')
+ let bodyHtml=''
+ if(!all.length){
+  bodyHtml='<div class="upEmpty"><div class="upEmptyIco">'+ico('users')+'</div><h3>'+ui('還沒有新增 Fisch 區 UP 主','还没有添加 Fisch 区 UP 主','No creators added yet')+'</h3><p>'+ui('你可以自行新增常看的 B 站 Fisch 區 UP 主，支援填寫 UID 或貼上空間連結、分類標籤、置頂收藏與個人備註，資料儲存在本機。','你可以自行添加常看的 B 站 Fisch 区 UP 主，支持填写 UID 或粘贴空间链接、分类标签、置顶收藏与个人备注，数据保存在本地。','Add your favorite Bilibili Fisch creators with UID or profile URL, categories, pinning, and personal notes. Saved locally.')+'</p><button type="button" class="upAddBtn" onclick="openCreatorDialog()">+ '+ui('新增第一位 UP 主','添加第一位 UP 主','Add First Creator')+'</button></div>'
+ }else if(!filtered.length){
+  bodyHtml='<div class="upEmpty"><p>'+ui('沒有符合篩選條件的 UP 主。','没有符合筛选条件的 UP 主。','No creators match your filter.')+'</p><button type="button" class="upSecBtn" id="upResetFilter">'+ui('清空篩選','清空筛选','Clear Filters')+'</button></div>'
+ }else{
+  bodyHtml='<div class="upGrid">'+filtered.map(c=>{
+   const initials=E(c.name.replace(/^[@\s]+/,'').slice(0,2)||'UP')
+   const avaUrl=c.avatar||CREATOR_AVATARS[c.uid]||''
+   const avaHtml=avaUrl
+    ?'<span class="upAva upAvaPic" style="background:'+_upAvaColor(c.name)+'"><img src="'+E(avaUrl)+'" alt="'+E(c.name)+'" referrerpolicy="no-referrer" onerror="this.remove();this.parentElement.classList.remove(\'upAvaPic\')"><span>'+initials+'</span></span>'
+    :'<span class="upAva" style="background:'+_upAvaColor(c.name)+'"><span>'+initials+'</span></span>'
+   const catLabel=E(local(CREATOR_CAT_MAP[c.cat]||CREATOR_CAT_MAP.other))
+   const searchUrl='https://search.bilibili.com/all?keyword='+encodeURIComponent(c.name+' Fisch')
+   const homeUrl=c.url||searchUrl
+   const delArm=_upState.delId===c.id
+   return '<div class="upCard'+(c.pinned?' is-pinned':'')+(popId===c.id?' fw-pin-pop':'')+'" data-upid="'+E(c.id)+'">'+
+    '<div class="upCardTop">'+
+     avaHtml+
+     '<div class="upMeta">'+
+      '<div class="upNameRow"><span class="upName" title="'+E(c.name)+'">'+E(c.name)+'</span>'+(c.pinned?'<span class="upPinBadge" title="'+ui('已置頂','已置顶','Pinned')+'">★</span>':'')+'</div>'+
+      '<div class="upSub"><span class="upTag">'+catLabel+'</span>'+(c.uid?'<span class="upUid">UID: '+E(c.uid)+'</span>':'')+'</div>'+
+     '</div>'+
+    '</div>'+
+    (c.note?'<div class="upNote">'+E(c.note)+'</div>':'')+
+    '<div class="upActs">'+
+     (c.url?'<a class="upLinkBtn is-main" href="'+E(homeUrl)+'" target="_blank" rel="noopener">'+ui('B站主頁','B站主页','Bilibili Profile')+' ↗</a>':'')+
+     '<a class="upLinkBtn" href="'+E(searchUrl)+'" target="_blank" rel="noopener">'+ui('搜 Fisch 影片','搜 Fisch 视频','Search Fisch Videos')+' ↗</a>'+
+     '<span class="upActSpacer"></span>'+
+     '<button type="button" class="upIconBtn'+(c.pinned?' is-on':'')+'" data-uppin="'+E(c.id)+'" title="'+(c.pinned?ui('取消置頂','取消置顶','Unpin'):ui('置頂收藏','置顶收藏','Pin'))+'">★</button>'+
+     '<button type="button" class="upIconBtn" data-upedit="'+E(c.id)+'" title="'+ui('編輯','编辑','Edit')+'">'+ui('編輯','编辑','Edit')+'</button>'+
+     '<button type="button" class="upIconBtn upDelBtn'+(delArm?' is-arm':'')+'" data-updel="'+E(c.id)+'" title="'+ui('刪除','删除','Delete')+'">'+(delArm?ui('確認?','确认?','Sure?'):ui('刪除','删除','Delete'))+'</button>'+
+    '</div>'+
+   '</div>'
+  }).join('')+'</div>'
+ }
+ view.innerHTML=
+  '<div class="mutTop"><button onclick="closeMutation()">← '+ui('返回','返回','Back')+'</button><button onclick="reset(9)">'+ui('首頁','首页','Home')+'</button><span></span><span class="logBadge" data-keep="1">'+ui('已收錄 ','已收录 ','Saved ')+all.length+' '+ui('位 UP 主','位 UP 主','Creators')+'</span></div>'+
+  '<h1 tabindex="-1">'+ico('users')+E(title)+'</h1>'+
+  '<div class="mutNote">'+ui('整理你常看的 B 站 Fisch 區 UP 主：資料完全保存在本機，支援分類篩選、置頂收藏、個人備註與 JSON 匯出備份，點擊連結將在瀏覽器中開啟。','整理你常看的 B 站 Fisch 区 UP 主：数据完全保存在本地，支持分类筛选、置顶收藏、个人备注与 JSON 导出备份，点击链接将在浏览器中打开。','Organize your favorite Bilibili Fisch creators locally. Supports categories, pinning, personal notes, and JSON backup/restore. Links open in your browser.')+'</div>'+
+  '<div class="upWrap'+(skipAnim?' upNoAnim':'')+'" data-keep="1">'+
+   '<div class="upToolbar">'+
+    '<div class="upSearchBox">'+ico('search')+'<input id="upSearch" type="search" value="'+E(_upState.q)+'" placeholder="'+ui('搜尋 UP 主名稱、UID 或備註…','搜索 UP 主名称、UID 或备注…','Search name, UID, or notes…')+'"></div>'+
+    '<button type="button" class="upAddBtn" onclick="openCreatorDialog()">+ '+ui('新增 UP 主','添加 UP 主','Add Creator')+'</button>'+
+    '<button type="button" class="upSecBtn" id="upExportBtn"'+(all.length?'':' disabled')+'>'+ui('匯出','导出','Export')+'</button>'+
+    '<button type="button" class="upSecBtn" id="upImportBtn">'+ui('匯入','导入','Import')+'</button>'+
+    '<input type="file" id="upImportFile" accept=".json,application/json" hidden>'+
+   '</div>'+
+   '<div class="upCats">'+catPills+'</div>'+
+   bodyHtml+
+  '</div>'
+ const si=view.querySelector('#upSearch')
+ if(si)si.addEventListener('input',()=>{
+  const pos=si.selectionStart;_upState.q=si.value;_upState.delId=''
+  drawCreators(true)
+  const nsi=view.querySelector('#upSearch')
+  if(nsi){nsi.focus();try{nsi.setSelectionRange(pos,pos)}catch(e){}}
+ })
+ view.querySelectorAll('[data-upcat]').forEach(b=>b.onclick=()=>{_upState.cat=b.dataset.upcat;_upState.delId='';drawCreators(false)})
+ const rf=view.querySelector('#upResetFilter')
+ if(rf)rf.onclick=()=>{_upState.cat='all';_upState.q='';drawCreators(false)}
+ view.querySelectorAll('[data-uppin]').forEach(b=>b.onclick=()=>{
+  const list=loadCreators(),it=list.find(x=>x.id===b.dataset.uppin)
+  if(it){it.pinned=!it.pinned;saveCreators(list);drawCreators(true,it.pinned?it.id:'')}
+ })
+ view.querySelectorAll('[data-upedit]').forEach(b=>b.onclick=()=>openCreatorDialog(b.dataset.upedit))
+ view.querySelectorAll('[data-updel]').forEach(b=>b.onclick=()=>{
+  const id=b.dataset.updel
+  if(_upState.delId!==id){_upState.delId=id;drawCreators(true);return}
+  _upState.delId=''
+  saveCreators(loadCreators().filter(x=>x.id!==id))
+  drawCreators(true)
+ })
+ const exBtn=view.querySelector('#upExportBtn')
+ if(exBtn)exBtn.onclick=exportCreators
+ const imBtn=view.querySelector('#upImportBtn'),imFile=view.querySelector('#upImportFile')
+ if(imBtn&&imFile){
+  imBtn.onclick=()=>imFile.click()
+  imFile.onchange=async()=>{
+   const f=imFile.files?.[0];imFile.value=''
+   if(!f)return
+   try{
+    const parsed=JSON.parse(await f.text())
+    const arr=(Array.isArray(parsed)?parsed:[]).map(_upCleanItem).filter(Boolean)
+    if(!arr.length)return
+    const cur=loadCreators()
+    const seen=new Set(cur.map(x=>(x.uid||x.name).toLowerCase()))
+    for(const item of arr){
+     const k=(item.uid||item.name).toLowerCase()
+     if(!seen.has(k)){seen.add(k);cur.push(item)}
+    }
+    saveCreators(cur);drawCreators()
+   }catch(e){}
+  }
+ }
+}
+function exportCreators(){
+ const blob=new Blob([JSON.stringify(loadCreators(),null,2)],{type:'application/json'})
+ const a=document.createElement('a')
+ a.href=URL.createObjectURL(blob);a.download='fisch-creators.json'
+ document.body.appendChild(a);a.click();a.remove()
+ setTimeout(()=>URL.revokeObjectURL(a.href),1500)
+}
+window.openCreatorDialog=function(editId=''){
+ const dlg=document.getElementById('creatorDialog')
+ if(!dlg)return
+ const E=escapeText
+ const existing=editId?loadCreators().find(x=>x.id===editId):null
+ _upState.editingId=existing?existing.id:''
+ const catOpts=CREATOR_CATS.filter(([k])=>k!=='all'&&k!=='pinned').map(([k,v])=>'<option value="'+k+'"'+(existing?.cat===k||(!existing&&k==='guide')?' selected':'')+'>'+E(local(v))+'</option>').join('')
+ dlg.innerHTML=
+  '<form id="upForm" method="dialog" novalidate>'+
+   '<h2 class="upDlgTitle">'+(existing?ui('編輯 UP 主','编辑 UP 主','Edit Creator'):ui('新增 Fisch 區 UP 主','添加 Fisch 区 UP 主','Add Fisch Creator'))+'</h2>'+
+   '<div class="upField"><label for="upInName">'+ui('UP 主暱稱','UP 主昵称','Creator Name')+' <span class="upReq">*</span></label><input id="upInName" type="text" maxlength="60" value="'+E(existing?.name||'')+'" placeholder="'+ui('例如：某某UP主','例如：某某UP主','e.g. Bilibili creator name')+'"></div>'+
+   '<div class="upField"><label for="upInLink">'+ui('B 站 UID 或主頁連結（選填）','B 站 UID 或主页链接（选填）','Bilibili UID or Profile URL (optional)')+'</label><input id="upInLink" type="text" value="'+E(existing?.url||existing?.uid||'')+'" placeholder="'+ui('例如：12345678 或 https://space.bilibili.com/12345678','例如：12345678 或 https://space.bilibili.com/12345678','e.g. 12345678 or https://space.bilibili.com/12345678')+'"></div>'+
+   '<div class="upField"><label for="upInCat">'+ui('分類標籤','分类标签','Category')+'</label><select id="upInCat">'+catOpts+'</select></div>'+
+   '<div class="upField"><label for="upInNote">'+ui('個人備註（選填）','个人备注（选填）','Personal Note (optional)')+'</label><textarea id="upInNote" rows="3" maxlength="400" placeholder="'+ui('記錄擅長內容、代表攻略或推薦理由…','记录擅长内容、代表攻略或推荐理由…','What guides they make, why you like them…')+'">'+E(existing?.note||'')+'</textarea></div>'+
+   '<label class="upChk"><input id="upInPin" type="checkbox"'+(existing?.pinned?' checked':'')+'><span>'+ui('置頂收藏（優先顯示在最前方）','置顶收藏（优先显示在最前方）','Pin to top')+'</span></label>'+
+   '<div class="upErr" id="upErr" hidden></div>'+
+   '<div class="upDlgFoot"><button type="button" class="upCancelBtn" id="upDlgCancel">'+ui('取消','取消','Cancel')+'</button><button type="submit" class="upSaveBtn">'+(existing?ui('儲存修改','保存修改','Save'):ui('新增到列表','添加到列表','Add Creator'))+'</button></div>'+
+  '</form>'
+ dlg.querySelector('#upDlgCancel').onclick=()=>dlg.close()
+ dlg.onclick=e=>{if(e.target===dlg)dlg.close()}
+ dlg.querySelector('#upForm').onsubmit=e=>{
+  e.preventDefault()
+  const errEl=dlg.querySelector('#upErr')
+  const name=dlg.querySelector('#upInName').value.trim()
+  const rawLink=dlg.querySelector('#upInLink').value.trim()
+  const cat=dlg.querySelector('#upInCat').value
+  const note=dlg.querySelector('#upInNote').value.trim()
+  const pinned=dlg.querySelector('#upInPin').checked
+  if(!name){
+   errEl.textContent=ui('請填寫 UP 主暱稱','请填写 UP 主昵称','Please enter a creator name.');errEl.hidden=false
+   dlg.querySelector('#upInName').focus();return
+  }
+  const parsed=_upParseBili(rawLink)
+  if(parsed===null){
+   errEl.textContent=ui('連結格式無效：請填入純數字 UID 或合法的 http(s):// 連結','链接格式无效：请填入纯数字 UID 或合法的 http(s):// 链接','Invalid link: enter a numeric UID or a valid http(s):// URL.');errEl.hidden=false
+   dlg.querySelector('#upInLink').focus();return
+  }
+  const list=loadCreators()
+  if(_upState.editingId){
+   const it=list.find(x=>x.id===_upState.editingId)
+   if(it){it.name=name.slice(0,60);it.uid=parsed.uid;it.url=parsed.url;it.cat=cat;it.note=note.slice(0,400);it.pinned=pinned}
+  }else{
+   list.push({id:'u_'+Date.now()+'_'+Math.random().toString(36).slice(2,7),name:name.slice(0,60),uid:parsed.uid,url:parsed.url,cat,note:note.slice(0,400),pinned,addedAt:Date.now()})
+  }
+  saveCreators(list)
+  dlg.close()
+  if(curEntry?.k==='creators')drawCreators()
+  else openCreators(true)
+ }
+ dlg.showModal()
+ setTimeout(()=>dlg.querySelector('#upInName')?.focus(),30)
 }
